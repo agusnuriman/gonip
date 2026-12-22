@@ -1,0 +1,285 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { AttemptItemView, AttemptView, ItemState } from "@/lib/exam/attempts";
+import { createSaveQueue, type SendResult } from "@/lib/exam/save-queue";
+import type { OptionKey } from "@/lib/exam/question";
+import { QuestionNav } from "./question-nav";
+import { Timer } from "./timer";
+
+type StatusSimpan = "saved" | "saving" | "offline";
+
+const STATUS_TEXT: Record<StatusSimpan, string> = {
+  saved: "Tersimpan",
+  saving: "Menyimpan",
+  offline: "Offline, jawaban disimpan di perangkat ini",
+};
+
+function svgSource(svg: string) {
+  return `data:image/svg+xml,${encodeURIComponent(svg)}`;
+}
+
+export function Exam({ attempt }: { attempt: AttemptView }) {
+  const router = useRouter();
+  const [items, setItems] = useState<AttemptItemView[]>(attempt.items);
+  const [waktu, setWaktu] = useState({ endsAt: attempt.endsAt, serverNow: attempt.serverNow });
+  const [index, setIndex] = useState(0);
+  const [status, setStatus] = useState<StatusSimpan>("saved");
+  const [pesan, setPesan] = useState<string | null>(null);
+  const dialogSelesai = useRef<HTMLDialogElement>(null);
+  const queueRef = useRef<ReturnType<typeof createSaveQueue> | null>(null);
+
+  const kirim = useCallback(
+    async (item: ItemState): Promise<SendResult> => {
+      try {
+        const response = await fetch(`/api/attempts/${attempt.id}/items/${item.position}`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(item),
+        });
+        if (response.status === 410) return { status: "finished" };
+        if (response.status === 409) return { status: "conflict", item: (await response.json()) as ItemState };
+        if (!response.ok) return { status: "network_error" };
+        return { status: "saved", item: (await response.json()) as ItemState };
+      } catch {
+        return { status: "network_error" };
+      }
+    },
+    [attempt.id],
+  );
+
+  const keHasil = useCallback(() => router.replace(`/hasil/${attempt.id}`), [attempt.id, router]);
+
+  useEffect(() => {
+    const queue = createSaveQueue({
+      attemptId: attempt.id,
+      storage: window.localStorage,
+      send: kirim,
+      onChange: setStatus,
+      onConflict: (server) => {
+        setItems((prev) => prev.map((item) => (item.position === server.position ? { ...item, ...server } : item)));
+        setPesan(`Jawaban soal ${server.position} diubah dari perangkat lain. Nilai terbaru yang dipakai.`);
+      },
+      onFinished: keHasil,
+    });
+    queueRef.current = queue;
+    // Jawaban yang tertahan di perangkat saat offline dikirim ulang.
+    void queue.flush();
+    return () => {
+      queueRef.current = null;
+    };
+  }, [attempt.id, kirim, keHasil]);
+
+  // Waktu server disegarkan saat tab kembali terlihat.
+  useEffect(() => {
+    async function segarkan() {
+      if (document.visibilityState !== "visible") return;
+      const response = await fetch(`/api/attempts/${attempt.id}`, { cache: "no-store" }).catch(() => null);
+      if (!response) return;
+      if (response.status === 410) {
+        keHasil();
+        return;
+      }
+      if (!response.ok) return;
+      const data = (await response.json()) as AttemptView;
+      setWaktu({ endsAt: data.endsAt, serverNow: data.serverNow });
+      setItems((prev) =>
+        prev.map((item) => {
+          const server = data.items.find((i) => i.position === item.position);
+          return server ? { ...item, ...server } : item;
+        }),
+      );
+    }
+    document.addEventListener("visibilitychange", segarkan);
+    return () => document.removeEventListener("visibilitychange", segarkan);
+  }, [attempt.id, keHasil]);
+
+  const soal = items[index]!;
+  const terjawab = useMemo(() => items.map((item) => item.selectedKey !== null), [items]);
+  const diragukan = useMemo(() => items.map((item) => item.flagged), [items]);
+  const jumlahKosong = terjawab.filter((v) => !v).length;
+  const jumlahRagu = diragukan.filter(Boolean).length;
+
+  function ubahJawaban(selectedKey: OptionKey | null, flagged = soal.flagged) {
+    const next: AttemptItemView = { ...soal, selectedKey, flagged };
+    setItems((prev) => prev.map((item) => (item.position === soal.position ? next : item)));
+    setPesan(null);
+    queueRef.current?.enqueue({
+      position: soal.position,
+      selectedKey,
+      flagged,
+      revision: soal.revision,
+    });
+  }
+
+  async function selesaikan() {
+    const queue = queueRef.current;
+    if (queue && !(await queue.flush())) {
+      setPesan("Masih ada jawaban yang belum terkirim. Periksa koneksi, lalu coba lagi.");
+      dialogSelesai.current?.close();
+      return;
+    }
+    await fetch(`/api/attempts/${attempt.id}/submit`, { method: "POST" }).catch(() => null);
+    keHasil();
+  }
+
+  return (
+    <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6">
+      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-200 pb-4">
+        <div>
+          <h1 className="text-lg font-semibold text-zinc-900">Simulasi SKD</h1>
+          <p className="text-sm text-zinc-600">
+            Soal {soal.position} dari {items.length} — {soal.section} {soal.topic}
+          </p>
+        </div>
+        <Timer endsAt={waktu.endsAt} onExpire={keHasil} serverNow={waktu.serverNow} />
+      </header>
+
+      <p aria-live="polite" className="mt-2 text-sm text-zinc-700">
+        {STATUS_TEXT[status]}
+      </p>
+      {pesan ? (
+        <p className="mt-2 rounded-md bg-amber-50 px-3 py-2 text-sm text-amber-900" role="status">
+          {pesan}
+        </p>
+      ) : null}
+
+      <div className="mt-4 grid gap-6 lg:grid-cols-[1fr_320px]">
+        <section aria-labelledby="judul-soal" className="rounded-lg border border-zinc-200 p-5">
+          <h2 className="sr-only" id="judul-soal">
+            Soal nomor {soal.position}
+          </h2>
+          {soal.figureSvg ? (
+            <img
+              alt={`Gambar untuk soal nomor ${soal.position}`}
+              className="mb-4 max-w-full rounded-md border border-zinc-200"
+              src={svgSource(soal.figureSvg)}
+            />
+          ) : null}
+          <p className="whitespace-pre-line text-base text-zinc-900">{soal.stem}</p>
+
+          <fieldset className="mt-4">
+            <legend className="sr-only">Pilihan jawaban</legend>
+            <div className="space-y-2">
+              {soal.options.map((option) => (
+                <label
+                  className="flex items-start gap-3 rounded-md border border-zinc-200 p-3 hover:bg-zinc-50"
+                  key={option.key}
+                >
+                  <input
+                    checked={soal.selectedKey === option.key}
+                    className="mt-1"
+                    name={`jawaban-${soal.position}`}
+                    onChange={() => ubahJawaban(option.key)}
+                    type="radio"
+                    value={option.key}
+                  />
+                  <span className="flex-1">
+                    <span className="font-medium text-zinc-900">{option.key}. </span>
+                    {option.figureSvg ? (
+                      <img
+                        alt={`Gambar pilihan ${option.key}`}
+                        className="my-1 max-w-full rounded-md border border-zinc-200"
+                        src={svgSource(option.figureSvg)}
+                      />
+                    ) : null}
+                    <span className="whitespace-pre-line text-zinc-800">{option.text}</span>
+                  </span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+
+          <div className="mt-5 flex flex-wrap gap-2">
+            <button
+              className="rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium text-zinc-800 hover:bg-zinc-100 disabled:opacity-50"
+              disabled={index === 0}
+              onClick={() => setIndex((i) => i - 1)}
+              type="button"
+            >
+              Sebelumnya
+            </button>
+            <button
+              className={`rounded-md border px-3 py-2 text-sm font-medium ${
+                soal.flagged
+                  ? "border-amber-500 bg-amber-50 text-amber-900"
+                  : "border-zinc-300 text-zinc-800 hover:bg-zinc-100"
+              }`}
+              onClick={() => ubahJawaban(soal.selectedKey, !soal.flagged)}
+              type="button"
+            >
+              Ragu-ragu
+            </button>
+            <button
+              className="rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium text-zinc-800 hover:bg-zinc-100 disabled:opacity-50"
+              disabled={index === items.length - 1}
+              onClick={() => setIndex((i) => i + 1)}
+              type="button"
+            >
+              Berikutnya
+            </button>
+            <button
+              className="rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium text-zinc-800 hover:bg-zinc-100 disabled:opacity-50"
+              disabled={soal.selectedKey === null}
+              onClick={() => ubahJawaban(null)}
+              type="button"
+            >
+              Kosongkan jawaban
+            </button>
+            <button
+              className="ml-auto rounded-md bg-emerald-700 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-800"
+              onClick={() => dialogSelesai.current?.showModal()}
+              type="button"
+            >
+              Selesai ujian
+            </button>
+          </div>
+        </section>
+
+        <aside className="rounded-lg border border-zinc-200 p-4">
+          <h2 className="text-sm font-semibold text-zinc-900">Navigasi soal</h2>
+          <div className="mt-3">
+            <QuestionNav
+              answered={terjawab}
+              current={soal.position}
+              flagged={diragukan}
+              onJump={(position) => setIndex(position - 1)}
+              total={items.length}
+            />
+          </div>
+        </aside>
+      </div>
+
+      <dialog
+        aria-labelledby="judul-selesai"
+        className="w-full max-w-md rounded-lg border border-zinc-300 p-6 backdrop:bg-zinc-900/40"
+        ref={dialogSelesai}
+      >
+        <h2 className="text-lg font-semibold text-zinc-900" id="judul-selesai">
+          Selesaikan ujian?
+        </h2>
+        <p className="mt-2 text-sm text-zinc-700">
+          Jawaban kosong: <strong>{jumlahKosong}</strong>. Ditandai ragu-ragu: <strong>{jumlahRagu}</strong>. Setelah
+          dikirim, jawaban tidak bisa diubah lagi.
+        </p>
+        <div className="mt-4 flex justify-end gap-3">
+          <button
+            className="rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium text-zinc-800 hover:bg-zinc-100"
+            onClick={() => dialogSelesai.current?.close()}
+            type="button"
+          >
+            Lanjutkan ujian
+          </button>
+          <button
+            className="rounded-md bg-emerald-700 px-3 py-2 text-sm font-medium text-white hover:bg-emerald-800"
+            onClick={() => void selesaikan()}
+            type="button"
+          >
+            Ya, selesaikan
+          </button>
+        </div>
+      </dialog>
+    </main>
+  );
+}

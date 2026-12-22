@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { authClient } from "@/lib/auth-client";
-import { SiteFooter } from "@/components/site-footer";
 
 export default function MasukPage() {
   const router = useRouter();
@@ -28,8 +27,7 @@ export default function MasukPage() {
   }
 
   return (
-    <div className="flex min-h-screen flex-col">
-      <main className="flex flex-1 items-center justify-center px-4 py-12">
+    <main className="flex flex-1 items-center justify-center px-4 py-12">
         <div className="w-full max-w-md">
           <h1 className="text-2xl font-semibold text-zinc-900">Masuk ke GoNIP</h1>
           <p className="mt-1 text-sm text-zinc-600">
@@ -84,8 +82,6 @@ export default function MasukPage() {
             </button>
           </form>
         </div>
-      </main>
-      <SiteFooter />
-    </div>
+    </main>
   );
 }
