@@ -57,7 +57,19 @@ export async function seedQuestions(
   return db.transaction(async (tx) => {
     const upserted = await tx
       .insert(questions)
-      .values(rows.map(({ source: _source, ...row }) => row))
+      .values(
+        rows.map((r) => ({
+          slug: r.slug,
+          section: r.section,
+          topic: r.topic,
+          stem: r.stem,
+          figureSvg: r.figureSvg,
+          options: r.options,
+          explanation: r.explanation,
+          reference: r.reference,
+          status: r.status,
+        })),
+      )
       .onConflictDoUpdate({
         target: questions.slug,
         set: {

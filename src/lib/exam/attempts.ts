@@ -83,6 +83,8 @@ const MAX_SCORE: Record<Section, number> = { TWK: 150, TIU: 175, TKP: 225 };
 
 type AttemptRow = typeof attempts.$inferSelect;
 type ItemRow = typeof attemptItems.$inferSelect;
+/** Koneksi atau transaksi: keduanya bisa menjalankan query yang sama. */
+type Tx = Parameters<Parameters<Db["transaction"]>[0]>[0];
 
 function pointsOf(snapshot: Snapshot, selectedKey: OptionKey | null) {
   if (!selectedKey) return 0;
@@ -95,7 +97,7 @@ function correctKeyOf(snapshot: Snapshot): OptionKey {
 }
 
 /** Kunci baris attempt; mengembalikan null bila bukan milik pengguna ini. */
-async function lockAttempt(tx: Db, userId: string, id: string) {
+async function lockAttempt(tx: Tx, userId: string, id: string) {
   const rows = await tx
     .select()
     .from(attempts)
@@ -106,7 +108,7 @@ async function lockAttempt(tx: Db, userId: string, id: string) {
 
 /** Tandai percobaan selesai bila waktunya habis. Mengembalikan baris terbaru. */
 async function expireIfNeeded(
-  tx: Db,
+  tx: Tx,
   row: AttemptRow,
   now: Date,
 ): Promise<AttemptRow> {
@@ -118,7 +120,7 @@ async function expireIfNeeded(
 }
 
 async function applyScores(
-  tx: Db,
+  tx: Tx,
   row: AttemptRow,
   submittedAt: Date,
   status: "submitted" | "expired",

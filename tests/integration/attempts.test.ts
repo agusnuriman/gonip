@@ -38,7 +38,7 @@ describe("startSimulation", () => {
       .select()
       .from(attempts)
       .where(sql`${attempts.id} = ${id}`);
-    expect(row.endsAt?.getTime() - T0.getTime()).toBe(100 * 60_000);
+    expect(row!.endsAt!.getTime() - T0.getTime()).toBe(100 * 60_000);
 
     const netra = await createUser("u-2");
     const second = await startSimulation(db, netra, "disabilitas_netra", T0);
@@ -46,7 +46,7 @@ describe("startSimulation", () => {
       .select()
       .from(attempts)
       .where(sql`${attempts.id} = ${second.id}`);
-    expect(netraRow.endsAt?.getTime() - T0.getTime()).toBe(130 * 60_000);
+    expect(netraRow!.endsAt!.getTime() - T0.getTime()).toBe(130 * 60_000);
   });
 
   it("dua panggilan bersamaan mengembalikan id yang sama", async () => {
@@ -119,7 +119,7 @@ describe("getAttempt", () => {
       .select()
       .from(attempts)
       .where(sql`${attempts.id} = ${id}`);
-    expect(row.submittedAt?.getTime()).toBe(row.endsAt?.getTime());
+    expect(row!.submittedAt?.getTime()).toBe(row!.endsAt?.getTime());
   });
 });
 
