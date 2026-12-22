@@ -215,7 +215,7 @@ remainingMs(endsAt: string, serverNow: string, elapsedMs: number): number;
 
 **Interfaces:** Consumes: `requireUser`, `getResult`.
 
-- [ ] **Step 1:** Tulis E2E yang gagal. `webServer` Playwright menjalankan aplikasi dengan `DATABASE_URL` diisi nilai `TEST_DATABASE_URL`, dan soal berasal dari fixture: daftar, mulai, jawab soal 1-3, tandai ragu soal 4, refresh (jawaban tetap ada), selesai, lalu skor yang tampil sama dengan perhitungan fixture. Tes kedua: matikan jaringan, jawab, refresh setelah jaringan kembali, jawaban tersimpan. Tes ketiga: ubah `ends_at` ke masa lalu, buka ujian, dan halaman berpindah ke hasil. Tes keempat: pengguna kedua membuka hasil pengguna pertama dan mendapat 404.
+- [ ] **Step 1:** Tulis E2E yang gagal. — Skrip 4 tes sudah ditulis di `tests/e2e/simulasi.spec.ts` plus `playwright.config.ts` dan `global-setup.ts`; belum pernah dijalankan karena browser Playwright belum dipasang (`pnpm exec playwright install chromium`). `webServer` Playwright menjalankan aplikasi dengan `DATABASE_URL` diisi nilai `TEST_DATABASE_URL`, dan soal berasal dari fixture: daftar, mulai, jawab soal 1-3, tandai ragu soal 4, refresh (jawaban tetap ada), selesai, lalu skor yang tampil sama dengan perhitungan fixture. Tes kedua: matikan jaringan, jawab, refresh setelah jaringan kembali, jawaban tersimpan. Tes ketiga: ubah `ends_at` ke masa lalu, buka ujian, dan halaman berpindah ke hasil. Tes keempat: pengguna kedua membuka hasil pengguna pertama dan mendapat 404.
 - [x] **Step 2:** Buat halaman hasil sesuai sketsa: status, total, formasi, tiap syarat dengan selisih kekurangan, dan persentase semua topik dari yang terendah beserta jumlah soalnya. Batas minimal 5 soal pada spec berlaku untuk statistik gabungan di tahap 2, karena satu simulasi hanya memuat 3-4 soal per topik TIU.
 - [x] **Step 3:** Buat pembahasan dengan saringan Semua, Belum maksimal (nilai di bawah 5), dan tiap bagian. Untuk TKP tampilkan poin tiap opsi dan catatan "Bobot TKP adalah perkiraan penyusun, bukan kunci resmi."
 - [ ] **Step 4:** Run: `pnpm playwright test`. Expected: 4 tes PASS. Commit `feat: tambah hasil dan pembahasan`.
@@ -239,7 +239,7 @@ remainingMs(endsAt: string, serverNow: string, elapsedMs: number): number;
 
 **Files:** Create: `README.md`.
 
-- [ ] **Step 1:** Tulis README: tujuan, cara menjalankan, cara meninjau soal, cara menguji, dan keterangan bukan aplikasi resmi.
-- [ ] **Step 2:** Run: `pnpm tsc --noEmit && pnpm lint && pnpm vitest run && pnpm build && pnpm playwright test`. Expected: semua PASS.
+- [x] **Step 1:** Tulis README: tujuan, cara menjalankan, cara meninjau soal, cara menguji, dan keterangan bukan aplikasi resmi.
+- [ ] **Step 2:** Run: `pnpm tsc --noEmit && pnpm lint && pnpm vitest run && pnpm build && pnpm playwright test`. Expected: semua PASS. — `tsc`, `lint`, `vitest` (59 tes), dan `build` sudah lolos 22 Des 2026; `playwright test` belum.
 - [ ] **Step 3:** Selesaikan satu simulasi hanya dengan keyboard. Periksa respons jaringan `GET /api/attempts/:id` tidak memuat kunci.
 - [ ] **Step 4:** Commit `docs: tambah README`.
