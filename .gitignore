@@ -1,0 +1,6 @@
+# Referensi pribadi: memuat nama akun dan tampilan situs asli
+replica/screens/
+node_modules/
+dist/
+.env*
+.superpowers/

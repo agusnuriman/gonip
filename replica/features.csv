@@ -1,0 +1,21 @@
+feature,area,priority,original,clone,notes
+Simulasi SKD 110 soal 100 menit,ujian,must,yes,no,
+Timer tetap benar setelah refresh,ujian,must,unknown,no,situs asli melarang refresh
+Jawaban tersimpan otomatis,ujian,must,yes,no,
+Navigasi nomor soal,ujian,must,unknown,no,layar ujian tidak dibuka
+Tandai ragu-ragu,ujian,must,unknown,no,
+Lewati soal,ujian,must,yes,no,sumber 2024
+Konfirmasi mulai dan selesai,ujian,must,yes,no,
+Skor dan kelulusan per bagian,hasil,must,unknown,no,
+Simulasi bisa diulang,ujian,must,no,no,asli hanya 1 kali
+Pembahasan tiap soal,belajar,must,unknown,no,
+Riwayat ujian,hasil,must,no,no,asli menampilkan 404
+Latihan per topik,belajar,should,no,no,
+Analisis topik terlemah,belajar,should,no,no,
+Ulangi soal yang salah,belajar,should,no,no,
+Ambang batas per jenis formasi,hasil,should,no,no,
+Bantuan,bantuan,should,no,no,asli menampilkan 404
+Simulasi PPPK,ujian,could,yes,no,
+Akun dan sinkronisasi antarperangkat,akun,could,yes,no,
+Logo dan identitas BKN,merek,could,yes,skip,milik instansi
+Bank soal BKN,konten,could,yes,skip,milik BKN; tulis soal sendiri
