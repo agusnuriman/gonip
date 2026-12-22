@@ -194,20 +194,20 @@ type SendResult = { status: "saved" | "conflict"; item: ItemState } | { status: 
 remainingMs(endsAt: string, serverNow: string, elapsedMs: number): number;
 ```
 
-- [ ] **Step 1:** Muat skill `design-taste-frontend` dan `impeccable` untuk arah visual. Susunan mengikuti sketsa di spec.
-- [ ] **Step 2:** Tulis tes yang gagal:
+- [x] **Step 1:** Muat skill `design-taste-frontend` dan `impeccable` untuk arah visual. Susunan mengikuti sketsa di spec.
+- [x] **Step 2:** Tulis tes yang gagal:
   - Tiga perubahan cepat pada satu soal mengirim nilai terakhir, dengan satu permintaan berjalan pada satu waktu.
   - Setelah `network_error`, antrean baru dari `storage` yang sama masih memuat jawaban itu dan mengirimnya.
   - `conflict` membuang jawaban tertunda dan memanggil `onConflict`.
   - `flush()` mengembalikan `false` jika masih ada yang belum terkirim.
   - `remainingMs` tidak memakai jam perangkat dan tidak pernah negatif.
-- [ ] **Step 3:** Implementasikan antrean: kunci `gonip:attempt:<id>`, jeda ulang 1, 2, 4, lalu maksimal 15 detik, dan langsung mencoba saat event `online`. `elapsedMs` berasal dari `performance.now()`; waktu server disegarkan saat tab kembali terlihat.
-- [ ] **Step 4:** Buat `/simulasi`: ringkasan 30/35/45 soal, pilihan formasi, ambang yang berlaku, dan konfirmasi mulai memakai `<dialog>`. Jika soal kurang, tampilkan "Soal terbit belum cukup untuk memulai simulasi."
-- [ ] **Step 5:** Buat layar ujian: pilihan jawaban memakai `<input type="radio">`, tombol Sebelumnya, Ragu-ragu, Berikutnya, Kosongkan jawaban, dan daftar nomor. Status simpan: "Tersimpan", "Menyimpan", "Offline, jawaban disimpan di perangkat ini". SVG ditampilkan lewat `<img src="data:image/svg+xml,...">` dengan teks alternatif.
-- [ ] **Step 6:** Dialog selesai menampilkan jumlah kosong dan ragu-ragu. Selesai menjalankan `flush()` dulu; jika gagal, ujian tidak diakhiri dan muncul "Masih ada jawaban yang belum terkirim. Periksa koneksi, lalu coba lagi." Waktu habis langsung menuju `/hasil/:id`.
-- [ ] **Step 7:** Timer diumumkan ke pembaca layar hanya pada sisa 10 menit, 5 menit, dan 1 menit.
-- [ ] **Step 8:** Buat beranda: tombol "Lanjutkan simulasi" jika ada yang aktif, "Mulai simulasi", dan tautan hasil terakhir.
-- [ ] **Step 9:** Run: `pnpm vitest run tests/unit`. Expected: PASS. Periksa tampilan pada lebar 375 dan 1280 px. Commit `feat: tambah layar ujian`.
+- [x] **Step 3:** Implementasikan antrean: kunci `gonip:attempt:<id>`, jeda ulang 1, 2, 4, lalu maksimal 15 detik, dan langsung mencoba saat event `online`. `elapsedMs` berasal dari `performance.now()`; waktu server disegarkan saat tab kembali terlihat.
+- [x] **Step 4:** Buat `/simulasi`: ringkasan 30/35/45 soal, pilihan formasi, ambang yang berlaku, dan konfirmasi mulai memakai `<dialog>`. Jika soal kurang, tampilkan "Soal terbit belum cukup untuk memulai simulasi."
+- [x] **Step 5:** Buat layar ujian: pilihan jawaban memakai `<input type="radio">`, tombol Sebelumnya, Ragu-ragu, Berikutnya, Kosongkan jawaban, dan daftar nomor. Status simpan: "Tersimpan", "Menyimpan", "Offline, jawaban disimpan di perangkat ini". SVG ditampilkan lewat `<img src="data:image/svg+xml,...">` dengan teks alternatif.
+- [x] **Step 6:** Dialog selesai menampilkan jumlah kosong dan ragu-ragu. Selesai menjalankan `flush()` dulu; jika gagal, ujian tidak diakhiri dan muncul "Masih ada jawaban yang belum terkirim. Periksa koneksi, lalu coba lagi." Waktu habis langsung menuju `/hasil/:id`.
+- [x] **Step 7:** Timer diumumkan ke pembaca layar hanya pada sisa 10 menit, 5 menit, dan 1 menit.
+- [x] **Step 8:** Buat beranda: tombol "Lanjutkan simulasi" jika ada yang aktif, "Mulai simulasi", dan tautan hasil terakhir.
+- [ ] **Step 9:** Run: `pnpm vitest run tests/unit`. Expected: PASS. Periksa tampilan pada lebar 375 dan 1280 px. Commit `feat: tambah layar ujian`. — tes unit dan build lolos 22 Des 2026 (34 tes unit, 59 total); pemeriksaan visual 375/1280 px belum; commit sudah dibuat.
 
 ### Task 7: Hasil dan pembahasan
 
@@ -216,8 +216,8 @@ remainingMs(endsAt: string, serverNow: string, elapsedMs: number): number;
 **Interfaces:** Consumes: `requireUser`, `getResult`.
 
 - [ ] **Step 1:** Tulis E2E yang gagal. `webServer` Playwright menjalankan aplikasi dengan `DATABASE_URL` diisi nilai `TEST_DATABASE_URL`, dan soal berasal dari fixture: daftar, mulai, jawab soal 1-3, tandai ragu soal 4, refresh (jawaban tetap ada), selesai, lalu skor yang tampil sama dengan perhitungan fixture. Tes kedua: matikan jaringan, jawab, refresh setelah jaringan kembali, jawaban tersimpan. Tes ketiga: ubah `ends_at` ke masa lalu, buka ujian, dan halaman berpindah ke hasil. Tes keempat: pengguna kedua membuka hasil pengguna pertama dan mendapat 404.
-- [ ] **Step 2:** Buat halaman hasil sesuai sketsa: status, total, formasi, tiap syarat dengan selisih kekurangan, dan persentase semua topik dari yang terendah beserta jumlah soalnya. Batas minimal 5 soal pada spec berlaku untuk statistik gabungan di tahap 2, karena satu simulasi hanya memuat 3-4 soal per topik TIU.
-- [ ] **Step 3:** Buat pembahasan dengan saringan Semua, Belum maksimal (nilai di bawah 5), dan tiap bagian. Untuk TKP tampilkan poin tiap opsi dan catatan "Bobot TKP adalah perkiraan penyusun, bukan kunci resmi."
+- [x] **Step 2:** Buat halaman hasil sesuai sketsa: status, total, formasi, tiap syarat dengan selisih kekurangan, dan persentase semua topik dari yang terendah beserta jumlah soalnya. Batas minimal 5 soal pada spec berlaku untuk statistik gabungan di tahap 2, karena satu simulasi hanya memuat 3-4 soal per topik TIU.
+- [x] **Step 3:** Buat pembahasan dengan saringan Semua, Belum maksimal (nilai di bawah 5), dan tiap bagian. Untuk TKP tampilkan poin tiap opsi dan catatan "Bobot TKP adalah perkiraan penyusun, bukan kunci resmi."
 - [ ] **Step 4:** Run: `pnpm playwright test`. Expected: 4 tes PASS. Commit `feat: tambah hasil dan pembahasan`.
 
 ### Task 8: Paket soal pertama
