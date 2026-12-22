@@ -58,18 +58,18 @@ Ditunda ke tahap berikutnya: riwayat, latihan, statistik, admin, profil, akun ta
 **Interfaces:**
 - Produces: `db` dan tipe `Db` dari `@/db`; tabel `questions`, `attempts`, `attemptItems` dari `@/db/schema`; `getUser(): Promise<{ id: string; name: string } | null>` dan `requireUser()` (redirect ke `/masuk`) dari `@/lib/session`.
 
-- [ ] **Step 1:** `git init -b main`, lalu commit dokumen yang ada. `replica/screens/` tetap diabaikan Git.
-- [ ] **Step 2:** Buat kerangka di folder sementara dengan nama `gonip`, lalu salin ke akar proyek tanpa menimpa `docs`, `replica`, dan `.gitignore` (gabungkan isinya). `create-next-app` menolak folder yang sudah berisi dan nama berhuruf besar.
+- [x] **Step 1:** `git init -b main`, lalu commit dokumen yang ada. `replica/screens/` tetap diabaikan Git.
+- [x] **Step 2:** Buat kerangka di folder sementara dengan nama `gonip`, lalu salin ke akar proyek tanpa menimpa `docs`, `replica`, dan `.gitignore` (gabungkan isinya). `create-next-app` menolak folder yang sudah berisi dan nama berhuruf besar.
   Run: `pnpm create next-app@16.5.3 gonip --ts --tailwind --eslint --app --src-dir --use-pnpm --import-alias "@/*"`
-- [ ] **Step 3:** Pasang `drizzle-orm pg better-auth @better-auth/drizzle-adapter zod`; dev: `drizzle-kit @types/pg vitest @playwright/test tsx`.
-- [ ] **Step 4:** Tulis `.env.example` berisi `DATABASE_URL`, `TEST_DATABASE_URL`, `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL=http://localhost:3000`. **Berhenti:** pemilik proyek membuat database `gonip` dan `gonip_test`, lalu mengisi `.env`.
-- [ ] **Step 5:** Konfigurasi Better Auth: adapter Drizzle `provider: "pg"`, `emailAndPassword.enabled`, plugin `nextCookies()` terakhir. Buat `auth-schema.ts` dengan `pnpm dlx auth@latest generate`.
-- [ ] **Step 6:** Atur `fileParallelism: false` di `vitest.config.ts` karena tes integrasi berbagi `gonip_test`. Tulis tes skema yang gagal: memasukkan dua simulasi aktif untuk satu pengguna ditolak oleh `one_active_simulation`; `mode = 'simulation'` tanpa `ends_at` ditolak; menghapus pengguna menghapus percobaan dan itemnya.
-- [ ] **Step 7:** Tulis `schema.ts` sesuai `replica/schema.sql`, termasuk semua check dan indeks. Buat dan jalankan migrasi pada kedua database.
+- [x] **Step 3:** Pasang `drizzle-orm pg better-auth @better-auth/drizzle-adapter zod`; dev: `drizzle-kit @types/pg vitest @playwright/test tsx`.
+- [x] **Step 4:** Tulis `.env.example` berisi `DATABASE_URL`, `TEST_DATABASE_URL`, `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL=http://localhost:3000`. **Berhenti:** pemilik proyek membuat database `gonip` dan `gonip_test`, lalu mengisi `.env`.
+- [x] **Step 5:** Konfigurasi Better Auth: adapter Drizzle `provider: "pg"`, `emailAndPassword.enabled`, plugin `nextCookies()` terakhir. Buat `auth-schema.ts` dengan `pnpm dlx auth@latest generate`.
+- [x] **Step 6:** Atur `fileParallelism: false` di `vitest.config.ts` karena tes integrasi berbagi `gonip_test`. Tulis tes skema yang gagal: memasukkan dua simulasi aktif untuk satu pengguna ditolak oleh `one_active_simulation`; `mode = 'simulation'` tanpa `ends_at` ditolak; menghapus pengguna menghapus percobaan dan itemnya.
+- [x] **Step 7:** Tulis `schema.ts` sesuai `replica/schema.sql`, termasuk semua check dan indeks. Buat dan jalankan migrasi pada kedua database.
   Run: `pnpm drizzle-kit generate && pnpm drizzle-kit migrate && pnpm vitest run tests/integration/schema.test.ts`. Expected: PASS.
-- [ ] **Step 8:** Buat form daftar (nama, email, password minimal 8) dan masuk. Pesan gagal masuk: "Email atau password salah."
-- [ ] **Step 9:** Daftar, keluar, dan masuk lagi di browser. Run: `pnpm tsc --noEmit && pnpm lint && pnpm build`. Expected: tanpa error.
-- [ ] **Step 10:** Commit `feat: siapkan proyek, database, dan akun`.
+- [x] **Step 8:** Buat form daftar (nama, email, password minimal 8) dan masuk. Pesan gagal masuk: "Email atau password salah."
+- [ ] **Step 9:** Daftar, keluar, dan masuk lagi di browser. Run: `pnpm tsc --noEmit && pnpm lint && pnpm build`. Expected: tanpa error. — `tsc`, `lint`, `build` sudah lolos 22 Des 2026; klik di browser belum.
+- [x] **Step 10:** Commit `feat: siapkan proyek, database, dan akun`. → `c279a1e`.
 
 ### Task 2: Aturan ujian
 
@@ -94,7 +94,7 @@ const questionSchema; const questionFileSchema; type Question; type Option; // O
   - TIU: Silogisme 4, Penalaran Induktif 3, Penalaran Analitis 4, Berhitung 4, Deret Angka 4, Perbandingan Kuantitatif 3, Soal Cerita 4, Figural Serial 3, Figural Analogi 3, Figural Matriks 3
   - TKP: Pelayanan Publik 8, Jejaring Kerja 8, Sosial Budaya 8, Teknologi Informasi 7, Profesionalisme 7, Anti Radikalisme 7
 
-- [ ] **Step 1:** Tulis tes yang gagal:
+- [x] **Step 1:** Tulis tes yang gagal:
 ```ts
 expect(sum(BLUEPRINT, "TWK")).toBe(30); expect(sum(BLUEPRINT, "TIU")).toBe(35); expect(sum(BLUEPRINT, "TKP")).toBe(45);
 expect(evaluate("umum", { TWK: 65, TIU: 80, TKP: 166 }).passed).toBe(true);
@@ -107,9 +107,9 @@ expect(durationMinutes("disabilitas_netra")).toBe(130); expect(durationMinutes("
 ```
   `pickQuestions`: hasil 110 tanpa duplikat, urutan bagian TWK-TIU-TKP, kuota tiap topik tepat; melempar `NotEnoughQuestionsError` jika satu topik kurang.
   `questionSchema`: menolak TWK dengan dua opsi bernilai 5, TKP yang nilainya bukan 1-5 masing-masing sekali, key yang bukan A-E berurutan, dan topik di luar `BLUEPRINT`.
-- [ ] **Step 2:** Run: `pnpm vitest run tests/unit`. Expected: FAIL, modul belum ada.
-- [ ] **Step 3:** Implementasikan. Soal diacak dalam tiap bagian, bukan dikelompokkan per topik.
-- [ ] **Step 4:** Jalankan lagi. Expected: PASS. Commit `feat: tambah aturan skor dan pemilihan soal`.
+- [x] **Step 2:** Run: `pnpm vitest run tests/unit`. Expected: FAIL, modul belum ada.
+- [x] **Step 3:** Implementasikan. Soal diacak dalam tiap bagian, bukan dikelompokkan per topik.
+- [x] **Step 4:** Jalankan lagi. Expected: PASS. Commit `feat: tambah aturan skor dan pemilihan soal`. → `3e13139`, 29 tes lolos.
 
 ### Task 3: Impor soal
 
@@ -120,9 +120,9 @@ expect(durationMinutes("disabilitas_netra")).toBe(130); expect(durationMinutes("
 - Produces: `seedQuestions(db: Db, files: QuestionFile[]): Promise<{ upserted: number; archived: number }>`; `fixtureFiles(): QuestionFile[]` (110 soal terbit untuk tes); perintah `pnpm seed`.
 - Bentuk berkas: `{ "section", "topic", "status": "draft" | "published", "questions": [{ slug, stem, figureSvg?, options, explanation, reference? }] }`. Status berlaku untuk satu berkas, jadi peninjauan selesai dengan mengubah satu kata.
 
-- [ ] **Step 1:** Tulis tes yang gagal: menjalankan dua kali tetap 110 baris; slug yang hilang dari berkas menjadi `archived`; satu soal tidak valid membatalkan seluruh impor; slug ganda ditolak.
-- [ ] **Step 2:** Implementasikan dalam satu transaksi. Pesan galat menyebut nama berkas dan slug.
-- [ ] **Step 3:** Run: `pnpm vitest run tests/integration/seed.test.ts`. Expected: PASS. Commit `feat: tambah impor soal`.
+- [x] **Step 1:** Tulis tes yang gagal: menjalankan dua kali tetap 110 baris; slug yang hilang dari berkas menjadi `archived`; satu soal tidak valid membatalkan seluruh impor; slug ganda ditolak.
+- [x] **Step 2:** Implementasikan dalam satu transaksi. Pesan galat menyebut nama berkas dan slug.
+- [x] **Step 3:** Run: `pnpm vitest run tests/integration/seed.test.ts`. Expected: PASS. Commit `feat: tambah impor soal`. → 5 tes lolos 22 Des 2026.
 
 ### Task 4: Mesin percobaan
 
@@ -144,7 +144,7 @@ getHomeState(db, userId, now): Promise<{ activeId: string | null; lastFinishedId
 ```
   `ResultView` berisi formasi, `evaluate(...)`, skor dan maksimum tiap bagian, persentase tiap topik, serta semua soal dengan jawaban, poin, opsi berpoin, pembahasan, dan rujukan.
 
-- [ ] **Step 1:** Tulis tes yang gagal:
+- [x] **Step 1:** Tulis tes yang gagal:
   - `startSimulation` membuat 110 item dan `endsAt` tepat 100 menit kemudian; 130 menit untuk netra.
   - Dua `startSimulation` bersamaan (`Promise.all`) mengembalikan id yang sama.
   - `JSON.stringify(getAttempt(...))` tidak memuat `points`, `explanation`, atau `reference`.
@@ -155,9 +155,9 @@ getHomeState(db, userId, now): Promise<{ activeId: string | null; lastFinishedId
   - Dua `submitAttempt` bersamaan menghasilkan satu nilai yang sama.
   - Semua jawaban terbaik menghasilkan 150/175/225; semua kosong menghasilkan 0/0/0.
   - Mengubah soal di `questions` tidak mengubah `getResult` lama.
-- [ ] **Step 2:** Run: `pnpm vitest run tests/integration/attempts.test.ts`. Expected: FAIL.
-- [ ] **Step 3:** Implementasikan. `saveItem`, `submitAttempt`, dan penyelesaian karena waktu habis mengunci baris `attempts` dengan `FOR UPDATE` dalam transaksi. Benturan indeks `one_active_simulation` ditangkap, lalu simulasi aktif dikembalikan. Bentuk `AttemptView` dengan memilih kolom satu per satu, bukan menghapus kolom rahasia.
-- [ ] **Step 4:** Jalankan lagi. Expected: PASS. Commit `feat: tambah mesin simulasi`.
+- [x] **Step 2:** Run: `pnpm vitest run tests/integration/attempts.test.ts`. Expected: FAIL.
+- [x] **Step 3:** Implementasikan. `saveItem`, `submitAttempt`, dan penyelesaian karena waktu habis mengunci baris `attempts` dengan `FOR UPDATE` dalam transaksi. Benturan indeks `one_active_simulation` ditangkap, lalu simulasi aktif dikembalikan. Bentuk `AttemptView` dengan memilih kolom satu per satu, bukan menghapus kolom rahasia.
+- [x] **Step 4:** Jalankan lagi. Expected: PASS. Commit `feat: tambah mesin simulasi`. → 11 tes lolos 22 Des 2026.
 
 ### Task 5: API
 
@@ -176,9 +176,9 @@ getHomeState(db, userId, now): Promise<{ activeId: string | null; lastFinishedId
 
 Hasil dibaca langsung oleh halaman server lewat `getResult`, jadi route `/result` tidak dibuat.
 
-- [ ] **Step 1:** Tulis tes yang gagal untuk setiap status pada tabel dengan `getUser` dipalsukan. Termasuk id bukan UUID (404), posisi 0 dan 111 (404), dan `selectedKey: "F"` (400).
-- [ ] **Step 2:** Implementasikan dengan Zod. Semua respons memakai `Cache-Control: no-store`.
-- [ ] **Step 3:** Run: `pnpm vitest run tests/integration/api.test.ts`. Expected: PASS. Commit `feat: tambah API simulasi`.
+- [x] **Step 1:** Tulis tes yang gagal untuk setiap status pada tabel dengan `getUser` dipalsukan. Termasuk id bukan UUID (404), posisi 0 dan 111 (404), dan `selectedKey: "F"` (400).
+- [x] **Step 2:** Implementasikan dengan Zod. Semua respons memakai `Cache-Control: no-store`.
+- [x] **Step 3:** Run: `pnpm vitest run tests/integration/api.test.ts`. Expected: PASS. Commit `feat: tambah API simulasi`. → 6 tes lolos 22 Des 2026.
 
 ### Task 6: Layar ujian
 
