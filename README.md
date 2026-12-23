@@ -8,6 +8,12 @@ The exam format, scoring and thresholds follow KepmenPANRB No. 674/2026, the dec
 
 **GoNIP is an independent practice tool, not an official BKN application.** It contains no BKN branding and no official BKN questions. Every question was written for this project.
 
+## Try it
+
+**Live demo: https://gonip.vercel.app** (sign in with Google, or create an account with email and password).
+
+To use it like an app on Android, open the link in Chrome, tap the menu, then **Install app**. Chrome installs it with its own icon and splash screen, with no address bar. On iPhone, use Safari, then Share, then **Add to Home Screen**.
+
 ## Screenshots
 
 | Exam (desktop) | Exam (phone) |
@@ -27,11 +33,13 @@ The exam format, scoring and thresholds follow KepmenPANRB No. 674/2026, the dec
 - Pass rules for each applicant category: general (TWK 65, TIU 80, TKP 166), cum laude and diaspora (total 311 and TIU 85), and applicants with disabilities or from Papua (total 286 and TIU 60). Visually impaired applicants get 130 minutes.
 - Results with a score per subtest, the topics you scored lowest on, and a review of every question with its explanation.
 - Figural TIU questions drawn as SVG: series, analogies and 3 × 3 matrices.
-- Answer keys, points and explanations never reach the browser while an exam is running.
+- Sign in with email and password, or with Google when the OAuth keys are configured.
+- Answer keys never reach the browser while an exam is running. After the exam, regular users see their own answer and the explanation; only the superadmin account sees the key and option points.
+- Installable as a web app (manifest, icons, shortcuts), with button micro-interactions that respect the reduced-motion setting.
 
 ## Tech stack
 
-Next.js 16 (App Router), React 19, Tailwind CSS 4, PostgreSQL 16, Drizzle ORM, Better Auth, Zod, GSAP, Vitest and Playwright, managed with pnpm.
+Next.js 16 (App Router), React 19, Tailwind CSS 4, PostgreSQL 16 (Neon in production), Drizzle ORM, Better Auth, Zod, GSAP, Vitest and Playwright, managed with pnpm. Hosted on Vercel.
 
 ## How it is built
 
@@ -81,6 +89,9 @@ The app runs on Vercel with a Neon PostgreSQL database, both on free plans. `ver
    pnpm prod:seed
    ```
 3. Import the repository in Vercel and set `DATABASE_URL`, `BETTER_AUTH_SECRET` and `BETTER_AUTH_URL` (the site's https URL).
+4. Optional: set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` to turn on Google sign-in (redirect URI: `<BETTER_AUTH_URL>/api/auth/callback/google`), and `SUPERADMIN_EMAIL` to choose the one account that can see answer keys. Create that account with `pnpm prod:superadmin`, which reads `SUPERADMIN_EMAIL` and `SUPERADMIN_PASSWORD` from `.env.production.local`.
+
+The Google button is decided at build time, so redeploy after adding the keys.
 
 ## Project layout
 
