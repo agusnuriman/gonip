@@ -477,7 +477,7 @@ function buatPaket(n: number, p: PaketFigural): File[] {
 
 const PAKET_BARU: Record<number, PaketFigural> = {
   2: {
-    status: "draft",
+    status: "published",
     serial: [
       { ulang: { shape: ["bintang", "segienam", "belahketupat"], fill: ["penuh", "kosong"] } },
       { putar: [0, -90], ulang: { fill: ["kosong", "setengah", "penuh"] } },
@@ -495,7 +495,7 @@ const PAKET_BARU: Record<number, PaketFigural> = {
     ],
   },
   3: {
-    status: "draft",
+    status: "published",
     serial: [
       { putar: [0, 180], ulang: { fill: ["penuh", "setengah", "kosong"] } },
       { tetap: { count: 2 }, ulang: { shape: ["segitiga", "bintang", "lingkaran"], fill: ["setengah", "kosong"] } },
@@ -513,7 +513,7 @@ const PAKET_BARU: Record<number, PaketFigural> = {
     ],
   },
   4: {
-    status: "draft",
+    status: "published",
     serial: [
       { ulang: { shape: ["segienam", "bintang"], fill: ["penuh", "setengah", "kosong"] } },
       { putar: [180, -90], ulang: { fill: ["setengah", "penuh"] } },
@@ -531,7 +531,7 @@ const PAKET_BARU: Record<number, PaketFigural> = {
     ],
   },
   5: {
-    status: "draft",
+    status: "published",
     serial: [
       { tetap: { count: 3 }, putar: [270, 90], ulang: { fill: ["penuh", "kosong", "setengah"] } },
       { tetap: { count: 3 }, ulang: { shape: ["lingkaran", "belahketupat", "bintang"], fill: ["kosong", "setengah"] } },
