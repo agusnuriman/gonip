@@ -50,3 +50,9 @@ next-env.d.ts
 /test-results/
 /playwright-report/
 /graphify-out/
+
+# Kunci tanda tangan APK: jangan pernah di-commit
+*.keystore
+*.jks
+signing-key-info.txt
+/android-build/
