@@ -11,7 +11,8 @@
     "e2e": "playwright test",
     "seed": "tsx --env-file=.env scripts/seed.ts",
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "drizzle-kit migrate"
+    "db:migrate": "drizzle-kit migrate",
+    "seed:preview": "tsx --env-file=.env scripts/seed-dev-preview.ts"
   },
   "dependencies": {
     "next": "16.5.3",
