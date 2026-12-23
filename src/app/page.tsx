@@ -3,6 +3,7 @@ import { LogoutButton } from "@/components/logout-button";
 import { db } from "@/db";
 import { getHomeState } from "@/lib/exam/attempts";
 import { requireUser } from "@/lib/session";
+import { Logo } from "@/components/logo";
 
 export const dynamic = "force-dynamic";
 
@@ -14,7 +15,7 @@ export default async function HomePage() {
     <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-10">
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="font-mono text-xs uppercase tracking-widest text-primary">GoNIP — latihan SKD CPNS</p>
+          <Logo tagline="latihan SKD CPNS" />
           <h1 className="mt-1 text-3xl font-bold text-secondary">Halo, {user.name}</h1>
         </div>
         <LogoutButton />

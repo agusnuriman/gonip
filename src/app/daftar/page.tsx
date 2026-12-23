@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { authClient } from "@/lib/auth-client";
+import { Logo } from "@/components/logo";
 
 export default function DaftarPage() {
   const router = useRouter();
@@ -38,7 +39,7 @@ export default function DaftarPage() {
   return (
     <main className="flex flex-1 items-center justify-center px-4 py-12">
       <div className="w-full max-w-md rounded-lg border-2 border-secondary bg-surface p-6 shadow-riso sm:p-8">
-        <p className="font-mono text-xs uppercase tracking-widest text-primary">GoNIP</p>
+        <Logo />
         <h1 className="mt-1 text-2xl font-bold text-secondary">Daftar akun</h1>
         <p className="mt-2 text-sm text-ink-soft">
           Sudah punya akun?{" "}
