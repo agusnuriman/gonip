@@ -182,3 +182,22 @@ test("halaman mulai tanpa pilihan bagian; tab bagian di ujian pindah ke soal 31 
   await bagian.getByRole("button", { name: /^TKP/ }).click();
   await expect(page.getByText(/Soal 66 dari 110 — TKP/)).toBeVisible();
 });
+
+test("tombol gulir membawa ke bawah dan kembali ke atas di layar ponsel", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await daftar(page, emailBaru("e2e-gulir"));
+  await page.goto("/simulasi");
+  const judul = page.getByRole("heading", { name: "Mulai simulasi" });
+  const kaki = page.getByText("GoNIP adalah aplikasi latihan mandiri");
+  await expect(judul).toBeInViewport();
+  await expect(page.getByRole("button", { name: "Gulir ke atas" })).toBeHidden();
+
+  await page.getByRole("button", { name: "Gulir ke bawah" }).click();
+  await expect(kaki).toBeInViewport();
+  await expect(page.getByRole("button", { name: "Gulir ke bawah" })).toBeHidden();
+
+  await page.getByRole("button", { name: "Gulir ke atas" }).click();
+  await expect(judul).toBeInViewport();
+});

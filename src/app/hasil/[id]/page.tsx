@@ -16,6 +16,14 @@ export default async function HasilPage({ params }: { params: Promise<{ id: stri
 
   return (
     <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-8">
+      <p className="mb-4">
+        <Link
+          className="inline-flex min-h-11 items-center font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2"
+          href="/"
+        >
+          ← Kembali ke beranda
+        </Link>
+      </p>
       <header>
         <p className="font-mono text-xs uppercase tracking-widest text-primary">
           {result.status === "expired" ? "Waktu habis — ujian ditutup otomatis" : "Ujian selesai"}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Overpass_Mono, Space_Grotesk } from "next/font/google";
+import { ScrollButtons } from "@/components/scroll-buttons";
 import { SiteFooter } from "@/components/site-footer";
 import "./globals.css";
 
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </div>
         <SiteFooter />
+        <ScrollButtons />
       </body>
     </html>
   );
