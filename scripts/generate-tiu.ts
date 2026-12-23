@@ -19,7 +19,7 @@ type Question = {
 type File = {
   section: "TIU";
   topic: string;
-  status: "draft";
+  status: "published";
   questions: Question[];
 };
 
@@ -214,12 +214,12 @@ perbandingan.push({
 });
 
 const files: File[] = [
-  { section: "TIU", topic: "Berhitung", status: "draft", questions: berhitung },
-  { section: "TIU", topic: "Deret Angka", status: "draft", questions: deret },
+  { section: "TIU", topic: "Berhitung", status: "published", questions: berhitung },
+  { section: "TIU", topic: "Deret Angka", status: "published", questions: deret },
   {
     section: "TIU",
     topic: "Perbandingan Kuantitatif",
-    status: "draft",
+    status: "published",
     questions: perbandingan,
   },
 ];

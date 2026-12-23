@@ -50,7 +50,7 @@ Next.js 16 (App Router), React 19, Tailwind CSS 4, PostgreSQL 16, Drizzle ORM, B
    pnpm install
    pnpm db:migrate
    ```
-4. Load the questions. A simulation starts only when every topic has enough questions marked `published`. While the files are still `draft`, `pnpm seed:preview` publishes them to your development database only:
+4. Load the questions. A simulation starts only when every topic has enough questions marked `published`. `pnpm seed:preview` also publishes files still marked `draft`, to your development database only:
    ```bash
    pnpm seed            # published questions only
    pnpm seed:preview    # every question, development database only
@@ -69,6 +69,18 @@ pnpm tsc --noEmit   # type check
 pnpm lint
 pnpm build
 ```
+
+## Deploying
+
+The app runs on Vercel with a Neon PostgreSQL database, both on free plans. `vercel.json` pins the functions to Singapore (`sin1`); create the Neon project in Singapore too so each query stays in the same region.
+
+1. Create a Neon project and copy its pooled connection string.
+2. Put it in an untracked `.env.production.local` as `DATABASE_URL`, then create the tables and load the questions:
+   ```bash
+   pnpm prod:migrate
+   pnpm prod:seed
+   ```
+3. Import the repository in Vercel and set `DATABASE_URL`, `BETTER_AUTH_SECRET` and `BETTER_AUTH_URL` (the site's https URL).
 
 ## Project layout
 
@@ -89,7 +101,7 @@ pnpm build
 
 Phase 1 is complete: accounts, the full simulation, results and explanations.
 
-The question bank (110 questions) is still a draft under review. It was checked against the 2026 decree: the exam format and scoring match, topic names use the decree's terms, and five topics were revised so the questions test what the decree asks for (applying the four national consensuses, reading comprehension, adapting to ICT, constrained reasoning and comparing three quantities). Planned next: history and charts, practice by topic, retrying wrong answers, and an admin page for questions.
+The question bank has 110 published questions. It was checked against the 2026 decree: the exam format and scoring match, topic names use the decree's terms, and five topics were revised so the questions test what the decree asks for (applying the four national consensuses, reading comprehension, adapting to ICT, constrained reasoning and comparing three quantities). Planned next: history and charts, practice by topic, retrying wrong answers, and an admin page for questions.
 
 ## Disclaimer
 

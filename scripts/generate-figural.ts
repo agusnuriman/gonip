@@ -21,7 +21,7 @@ type Question = {
 type File = {
   section: "TIU";
   topic: string;
-  status: "draft";
+  status: "published";
   questions: Question[];
 };
 
@@ -278,19 +278,19 @@ const files: File[] = [
   {
     section: "TIU",
     topic: "Figural Serial",
-    status: "draft",
+    status: "published",
     questions: serial,
   },
   {
     section: "TIU",
     topic: "Figural Analogi",
-    status: "draft",
+    status: "published",
     questions: analogi,
   },
   {
     section: "TIU",
     topic: "Figural Matriks",
-    status: "draft",
+    status: "published",
     questions: matriks,
   },
 ];
