@@ -15,9 +15,13 @@ async function daftar(page: Page, email: string) {
 
 async function mulai(page: Page) {
   await page.getByRole("link", { name: "Mulai simulasi" }).click();
-  await page.getByRole("button", { name: "Mulai simulasi", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Mulai simulasi", exact: true })
+    .click();
   await page.getByRole("button", { name: "Ya, mulai" }).click();
-  await expect(page.getByRole("heading", { name: "Simulasi SKD" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Simulasi SKD" }),
+  ).toBeVisible();
 }
 
 function attemptId(page: Page) {
@@ -28,51 +32,86 @@ function attemptId(page: Page) {
 
 const emailBaru = (prefix: string) => `${prefix}-${Date.now()}@contoh.test`;
 
-test("simulasi penuh: jawab, ragu, refresh, selesai, dan skor cocok dengan hitungan terpisah", async ({ page }) => {
+test("simulasi penuh: jawab, ragu, refresh, selesai, dan skor cocok dengan hitungan terpisah", async ({
+  page,
+}) => {
   await daftar(page, emailBaru("e2e-penuh"));
   await mulai(page);
 
   for (let soal = 1; soal <= 3; soal++) {
     await page.locator(`input[name="jawaban-${soal}"][value="A"]`).check();
-    if (soal < 3) await page.getByRole("button", { name: "Berikutnya" }).click();
+    if (soal < 3)
+      await page.getByRole("button", { name: "Berikutnya" }).click();
   }
   await page.getByRole("button", { name: "Berikutnya" }).click();
   await page.getByRole("button", { name: "Ragu-ragu" }).click();
-  await expect(page.getByRole("button", { name: /Soal 4, terjawab|Soal 4, kosong/ })).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: /Soal 4, terjawab|Soal 4, kosong/ }),
+  ).toBeVisible();
+
+  // Tunggu antrean simpan selesai dikirim sebelum reload, agar jawaban sudah di server.
+  await expect(page.getByText("Tersimpan")).toBeVisible();
 
   await page.reload();
-  await expect(page.getByRole("heading", { name: "Simulasi SKD" })).toBeVisible();
-  await page.getByRole("button", { name: /^1/ }).first().click();
-  await expect(page.locator('input[name="jawaban-1"][value="A"]')).toBeChecked();
+  await expect(
+    page.getByRole("heading", { name: "Simulasi SKD" }),
+  ).toBeVisible();
+  await page
+    .getByRole("button", { name: /^Soal 1,/ })
+    .first()
+    .click();
+  await expect(
+    page.locator('input[name="jawaban-1"][value="A"]'),
+  ).toBeChecked();
 
   await page.getByRole("button", { name: "Selesai ujian" }).click();
   await page.getByRole("button", { name: "Ya, selesaikan" }).click();
   await expect(page).toHaveURL(/\/hasil\//);
-  await expect(page.getByRole("heading", { name: "Hasil simulasi" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Hasil simulasi" }),
+  ).toBeVisible();
 
   const id = attemptId(page);
-  const { rows } = await db.execute<{ snapshot: { options: { key: string; points: number }[] }; selected_key: string | null }>(
+  const { rows } = await db.execute<{
+    snapshot: { options: { key: string; points: number }[] };
+    selected_key: string | null;
+  }>(
     sql`select snapshot, selected_key from attempt_items where attempt_id = ${id}`,
   );
   const expected = rows.reduce((total, row) => {
     if (!row.selected_key) return total;
-    return total + (row.snapshot.options.find((o) => o.key === row.selected_key)?.points ?? 0);
+    return (
+      total +
+      (row.snapshot.options.find((o) => o.key === row.selected_key)?.points ??
+        0)
+    );
   }, 0);
-  await expect(page.getByText(`Total skor ${expected}`, { exact: false })).toBeVisible();
+  await expect(
+    page.getByText(`Total skor ${expected}`, { exact: false }),
+  ).toBeVisible();
 });
 
-test("jawaban offline tetap tersimpan dan terkirim setelah jaringan kembali", async ({ page }) => {
+test("jawaban offline tetap tersimpan dan terkirim setelah jaringan kembali", async ({
+  page,
+}) => {
   await daftar(page, emailBaru("e2e-offline"));
   await mulai(page);
 
   await page.context().setOffline(true);
   await page.locator('input[name="jawaban-1"][value="B"]').check();
-  await expect(page.getByText("Offline, jawaban disimpan di perangkat ini")).toBeVisible();
+  await expect(
+    page.getByText("Offline, jawaban disimpan di perangkat ini"),
+  ).toBeVisible();
 
   await page.context().setOffline(false);
   await page.reload();
-  await page.getByRole("button", { name: /^1/ }).first().click();
-  await expect(page.locator('input[name="jawaban-1"][value="B"]')).toBeChecked();
+  await page
+    .getByRole("button", { name: /^Soal 1,/ })
+    .first()
+    .click();
+  await expect(
+    page.locator('input[name="jawaban-1"][value="B"]'),
+  ).toBeChecked();
   await expect(page.getByText("Tersimpan")).toBeVisible();
 });
 
@@ -81,7 +120,9 @@ test("waktu habis mengarahkan pengguna ke halaman hasil", async ({ page }) => {
   await mulai(page);
 
   const id = attemptId(page);
-  await db.execute(sql`update attempts set ends_at = now() - interval '1 minute' where id = ${id}`);
+  await db.execute(
+    sql`update attempts set ends_at = now() - interval '1 minute' where id = ${id}`,
+  );
   await page.reload();
   await expect(page).toHaveURL(/\/hasil\//);
   await expect(page.getByText("Waktu habis", { exact: false })).toBeVisible();

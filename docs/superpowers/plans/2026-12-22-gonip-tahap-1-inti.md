@@ -207,7 +207,7 @@ remainingMs(endsAt: string, serverNow: string, elapsedMs: number): number;
 - [x] **Step 6:** Dialog selesai menampilkan jumlah kosong dan ragu-ragu. Selesai menjalankan `flush()` dulu; jika gagal, ujian tidak diakhiri dan muncul "Masih ada jawaban yang belum terkirim. Periksa koneksi, lalu coba lagi." Waktu habis langsung menuju `/hasil/:id`.
 - [x] **Step 7:** Timer diumumkan ke pembaca layar hanya pada sisa 10 menit, 5 menit, dan 1 menit.
 - [x] **Step 8:** Buat beranda: tombol "Lanjutkan simulasi" jika ada yang aktif, "Mulai simulasi", dan tautan hasil terakhir.
-- [ ] **Step 9:** Run: `pnpm vitest run tests/unit`. Expected: PASS. Periksa tampilan pada lebar 375 dan 1280 px. Commit `feat: tambah layar ujian`. — tes unit dan build lolos 22 Des 2026 (34 tes unit, 59 total); pemeriksaan visual 375/1280 px belum; commit sudah dibuat.
+- [x] **Step 9:** Run: `pnpm vitest run tests/unit`. Expected: PASS. Periksa tampilan pada lebar 375 dan 1280 px. Commit `feat: tambah layar ujian`. — tes unit dan build lolos (59 tes); pemeriksaan visual 375/1280 px selesai 23 Des 2026 lewat browser (gaya riso: heading biru #2C40A7, tombol aksi pink #F237A1 + print-shadow offset 4px, latar kertas #FBF7F0, timer Overpass Mono, nav 6 kolom di 375 px tanpa terpotong, tap target ≥44 px); commit sudah dibuat.
 
 ### Task 7: Hasil dan pembahasan
 
@@ -215,10 +215,10 @@ remainingMs(endsAt: string, serverNow: string, elapsedMs: number): number;
 
 **Interfaces:** Consumes: `requireUser`, `getResult`.
 
-- [ ] **Step 1:** Tulis E2E yang gagal. — Skrip 4 tes sudah ditulis di `tests/e2e/simulasi.spec.ts` plus `playwright.config.ts` dan `global-setup.ts`; belum pernah dijalankan karena browser Playwright belum dipasang (`pnpm exec playwright install chromium`). `webServer` Playwright menjalankan aplikasi dengan `DATABASE_URL` diisi nilai `TEST_DATABASE_URL`, dan soal berasal dari fixture: daftar, mulai, jawab soal 1-3, tandai ragu soal 4, refresh (jawaban tetap ada), selesai, lalu skor yang tampil sama dengan perhitungan fixture. Tes kedua: matikan jaringan, jawab, refresh setelah jaringan kembali, jawaban tersimpan. Tes ketiga: ubah `ends_at` ke masa lalu, buka ujian, dan halaman berpindah ke hasil. Tes keempat: pengguna kedua membuka hasil pengguna pertama dan mendapat 404.
+- [x] **Step 1:** Tulis E2E yang gagal. — Skrip 4 tes sudah ditulis di `tests/e2e/simulasi.spec.ts` plus `playwright.config.ts` dan `global-setup.ts`; chromium sudah dipasang (`node node_modules\@playwright\test\cli.js install chromium`) dan skrip kini berjalan. `webServer` Playwright menjalankan aplikasi dengan `DATABASE_URL` diisi nilai `TEST_DATABASE_URL`, dan soal berasal dari fixture: daftar, mulai, jawab soal 1-3, tandai ragu soal 4, refresh (jawaban tetap ada), selesai, lalu skor yang tampil sama dengan perhitungan fixture. Tes kedua: matikan jaringan, jawab, refresh setelah jaringan kembali, jawaban tersimpan. Tes ketiga: ubah `ends_at` ke masa lalu, buka ujian, dan halaman berpindah ke hasil. Tes keempat: pengguna kedua membuka hasil pengguna pertama dan mendapat 404.
 - [x] **Step 2:** Buat halaman hasil sesuai sketsa: status, total, formasi, tiap syarat dengan selisih kekurangan, dan persentase semua topik dari yang terendah beserta jumlah soalnya. Batas minimal 5 soal pada spec berlaku untuk statistik gabungan di tahap 2, karena satu simulasi hanya memuat 3-4 soal per topik TIU.
 - [x] **Step 3:** Buat pembahasan dengan saringan Semua, Belum maksimal (nilai di bawah 5), dan tiap bagian. Untuk TKP tampilkan poin tiap opsi dan catatan "Bobot TKP adalah perkiraan penyusun, bukan kunci resmi."
-- [ ] **Step 4:** Run: `pnpm playwright test`. Expected: 4 tes PASS. Commit `feat: tambah hasil dan pembahasan`.
+- [x] **Step 4:** Run: `pnpm playwright test`. Expected: 4 tes PASS. Commit `feat: tambah hasil dan pembahasan`. — 4 tes PASS (46,5 dtk) 23 Des 2026; commit hasil/pembahasan sudah ada (`d41a87f`), perubahan E2E di-commit sebagai `test: jalankan E2E simulasi`.
 
 ### Task 8: Paket soal pertama
 
