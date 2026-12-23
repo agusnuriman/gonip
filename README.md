@@ -12,7 +12,9 @@ The exam format, scoring and thresholds follow KepmenPANRB No. 674/2026, the dec
 
 **Live demo: https://gonip.vercel.app** (sign in with Google, or create an account with email and password).
 
-To use it like an app on Android, open the link in Chrome, tap the menu, then **Install app**. Chrome installs it with its own icon and splash screen, with no address bar. On iPhone, use Safari, then Share, then **Add to Home Screen**.
+**Android APK:** [download GoNIP.apk](https://github.com/agusnuriman/gonip/releases/latest/download/GoNIP.apk) (see the [release notes](https://github.com/agusnuriman/gonip/releases/latest)). Allow installs from unknown sources when Android asks.
+
+Or, with no download and no address bar: open the link in Chrome, tap the menu, then **Install app**. Chrome installs it with its own icon and splash screen, with no address bar. On iPhone, use Safari, then Share, then **Add to Home Screen**.
 
 ## Screenshots
 
