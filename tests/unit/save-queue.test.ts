@@ -141,6 +141,50 @@ describe("createSaveQueue", () => {
     expect(storage.getItem("gonip:attempt:a4")).toBeNull();
   });
 
+  it("nilai yang diubah selagi permintaan berjalan tetap dikirim, tidak hilang", async () => {
+    const storage = memoryStorage();
+    const sent: ItemState[] = [];
+    let resolveFirst: (() => void) | null = null;
+    let firstCall = true;
+
+    const queue = createSaveQueue({
+      attemptId: "a6",
+      storage,
+      send: (i) => {
+        if (firstCall) {
+          firstCall = false;
+          // Ubah jawaban soal yang sama selagi permintaan pertama masih berjalan.
+          queue.enqueue(item(1, "B"));
+          return new Promise<SendResult>((resolve) => {
+            resolveFirst = () => {
+              sent.push(i);
+              resolve({ status: "saved", item: i });
+            };
+          });
+        }
+        sent.push(i);
+        return Promise.resolve({
+          status: "saved",
+          item: i,
+        } satisfies SendResult);
+      },
+      onChange: () => {},
+      onConflict: () => {},
+      onFinished: () => {},
+    });
+
+    queue.enqueue(item(1, "A"));
+    const flushing = queue.flush();
+    // send pertama berjalan sinkron sampai await, jadi resolveFirst sudah terisi.
+    resolveFirst!();
+    expect(await flushing).toBe(true);
+
+    // Nilai "B" yang di-enqueue saat in-flight wajib terkirim, bukan terhapus diam-diam.
+    expect(sent.map((s) => s.selectedKey)).toEqual(["A", "B"]);
+    expect(queue.pending()).toEqual([]);
+    expect(storage.getItem("gonip:attempt:a6")).toBeNull();
+  });
+
   it("mengulang dengan jeda 1, 2, 4 detik lalu maksimal 15 detik", async () => {
     vi.useFakeTimers();
     const storage = memoryStorage();

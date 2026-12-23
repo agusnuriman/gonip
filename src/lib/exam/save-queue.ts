@@ -65,7 +65,10 @@ export function createSaveQueue(options: SaveQueueOptions) {
           scheduleRetry();
           break;
         }
-        queue.delete(item.position);
+        // Hanya hapus bila nilai di antrean masih item yang barusan dikirim.
+        // Bila jawaban diubah selagi permintaan berjalan, nilai baru bertahan
+        // dan terkirim pada iterasi berikutnya.
+        if (queue.get(item.position) === item) queue.delete(item.position);
         retries = 0;
         if (result.status === "finished") {
           finished = true;
