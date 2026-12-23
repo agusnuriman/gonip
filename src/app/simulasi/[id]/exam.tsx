@@ -149,7 +149,11 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
       ) : null}
 
       <div className="mt-4 grid gap-6 lg:grid-cols-[1fr_320px]">
-        <section aria-labelledby="judul-soal" className="rounded-lg border-2 border-secondary bg-surface p-5 shadow-riso-sm">
+        <section aria-labelledby="judul-soal" className="overflow-hidden rounded-lg border-2 border-secondary bg-surface p-5 shadow-riso-sm">
+          <div aria-hidden="true" className="-mx-5 -mt-5 mb-4 flex items-center justify-between bg-secondary px-5 py-2 font-mono text-sm text-white">
+            <span className="font-bold tracking-wide">NO. {soal.position}</span>
+            <span className="rounded-sm bg-primary px-2 py-0.5 text-xs font-bold">{soal.section}</span>
+          </div>
           <h2 className="sr-only" id="judul-soal">
             Soal nomor {soal.position}
           </h2>
@@ -169,8 +173,8 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
                 <label
                   className={`flex items-start gap-3 rounded-md border-2 p-3 transition-colors ${
                     soal.selectedKey === option.key
-                      ? "border-primary bg-primary-soft"
-                      : "border-paper-edge bg-surface hover:bg-secondary-soft"
+                      ? "border-primary bg-primary-soft shadow-riso-pink"
+                      : "border-paper-edge bg-surface hover:border-secondary hover:bg-secondary-soft"
                   }`}
                   key={option.key}
                 >

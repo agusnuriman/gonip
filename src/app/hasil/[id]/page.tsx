@@ -26,16 +26,27 @@ export default async function HasilPage({ params }: { params: Promise<{ id: stri
           ← Kembali ke beranda
         </Link>
       </p>
-      <header>
-        <p className="font-mono text-xs uppercase tracking-widest text-primary">
+      <header className="animate-rise relative overflow-hidden rounded-lg border-2 border-secondary bg-surface p-6 shadow-riso sm:p-8">
+        <div aria-hidden="true" className="halftone-pink absolute -right-6 -top-6 h-40 w-40 opacity-40" />
+        <p className="relative font-mono text-xs uppercase tracking-widest text-primary">
           {result.status === "expired" ? "Waktu habis — ujian ditutup otomatis" : "Ujian selesai"}
         </p>
-        <h1 className="mt-1 text-3xl font-bold text-secondary">Hasil simulasi</h1>
-        <p className="mt-1 text-sm text-ink">
-          Formasi: {FORMATION_NAMES[result.formation]} · Total skor{" "}
-          <strong className={result.passed ? "text-success" : "text-danger"}>{result.total}</strong> ·{" "}
-          {result.passed ? "Memenuhi ambang batas" : "Belum memenuhi ambang batas"}
-        </p>
+        <h1 className="relative mt-1 text-3xl font-bold text-secondary">Hasil simulasi</h1>
+        <div className="relative mt-4 flex flex-wrap items-end gap-x-6 gap-y-2">
+          <p className={`font-mono text-6xl font-bold tabular-nums sm:text-7xl ${result.passed ? "text-success" : "text-danger"}`}>
+            <span className="sr-only">Total skor </span>
+            {result.total}
+            <span className="text-2xl font-normal text-ink-soft"> / 550</span>
+          </p>
+          <span
+            className={`mb-2 rounded-md border-2 px-3 py-1 font-semibold ${
+              result.passed ? "border-success bg-success-soft text-success" : "border-danger bg-danger-soft text-danger"
+            }`}
+          >
+            {result.passed ? "Memenuhi ambang batas" : "Belum memenuhi ambang batas"}
+          </span>
+        </div>
+        <p className="relative mt-3 text-sm text-ink-soft">Formasi: {FORMATION_NAMES[result.formation]}</p>
       </header>
 
       <section aria-labelledby="syarat" className="mt-6 rounded-lg border-2 border-secondary bg-surface p-5 shadow-riso-sm">
@@ -88,7 +99,7 @@ export default async function HasilPage({ params }: { params: Promise<{ id: stri
           Skor per bagian
         </h2>
         {result.sections.map((section) => (
-          <div className="rounded-lg border-2 border-secondary bg-surface p-4 shadow-riso-sm" key={section.section}>
+          <div className="animate-rise rounded-lg border-2 border-secondary bg-surface p-4 shadow-riso-sm" key={section.section}>
             <p className="text-sm text-ink-soft">{SECTION_NAMES[section.section]}</p>
             <p className="mt-1 font-mono text-3xl font-bold tabular-nums text-secondary">
               {section.score}
@@ -116,7 +127,10 @@ export default async function HasilPage({ params }: { params: Promise<{ id: stri
                 className="mt-1 h-3 w-full rounded border-2 border-paper-edge bg-paper"
                 role="presentation"
               >
-                <div className="h-full rounded-sm bg-primary" style={{ width: `${topic.percentage}%` }} />
+                <div
+                  className={`h-full rounded-sm ${topic.percentage >= 80 ? "bg-success" : topic.percentage >= 50 ? "bg-secondary" : "bg-primary"}`}
+                  style={{ width: `${topic.percentage}%` }}
+                />
               </div>
             </li>
           ))}

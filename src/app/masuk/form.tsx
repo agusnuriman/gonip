@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { authClient } from "@/lib/auth-client";
+import { AuthShell } from "@/components/auth-shell";
 import { GoogleButton } from "@/components/google-button";
 import { Logo } from "@/components/logo";
 
@@ -29,8 +30,8 @@ export function MasukForm({ googleEnabled }: { googleEnabled: boolean }) {
   }
 
   return (
-    <main className="flex flex-1 items-center justify-center px-4 py-12">
-      <div className="w-full max-w-md rounded-lg border-2 border-secondary bg-surface p-6 shadow-riso sm:p-8">
+    <AuthShell>
+      <div className="w-full max-w-md justify-self-center rounded-lg border-2 border-secondary bg-surface p-6 shadow-riso sm:p-8">
         <Logo />
         <h1 className="mt-1 text-2xl font-bold text-secondary">Masuk</h1>
         <p className="mt-2 text-sm text-ink-soft">
@@ -91,6 +92,6 @@ export function MasukForm({ googleEnabled }: { googleEnabled: boolean }) {
           </button>
         </form>
       </div>
-    </main>
+    </AuthShell>
   );
 }
