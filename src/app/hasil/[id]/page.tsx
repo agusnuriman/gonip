@@ -128,14 +128,6 @@ export default async function HasilPage({ params }: { params: Promise<{ id: stri
         <Review items={result.items} />
       </section>
 
-      <p className="mt-8">
-        <Link
-          className="font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2"
-          href="/"
-        >
-          Kembali ke beranda
-        </Link>
-      </p>
     </main>
   );
 }
