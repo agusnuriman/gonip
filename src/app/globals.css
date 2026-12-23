@@ -189,6 +189,23 @@ html {
   dialog {
     margin: auto;
   }
+
+  /* Rasa aplikasi: teks tidak bisa diseleksi dengan tekan-tahan, jadi menu seleksi Android
+     dan panel pencarian Google tidak muncul. Kolom isian tetap bisa diketik dan ditempel. */
+  html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    touch-action: manipulation;
+  }
+  body {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  input,
+  textarea {
+    -webkit-user-select: text;
+    user-select: text;
+  }
 }
 
 body {
