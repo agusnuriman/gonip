@@ -162,24 +162,23 @@ for (const viewport of [
   });
 }
 
-test("mulai dari bagian TIU membuka soal 31, lalu tab TKP pindah ke soal 66", async ({
+test("halaman mulai tanpa pilihan bagian; tab bagian di ujian pindah ke soal 31 dan 66", async ({
   page,
 }) => {
   await daftar(page, emailBaru("e2e-bagian"));
   await page.getByRole("link", { name: "Mulai simulasi" }).click();
-  await page
-    .getByRole("group", { name: "Mulai dari bagian" })
-    .getByRole("radio", { name: /^TIU/ })
-    .check();
+  await expect(page.getByRole("heading", { name: "Mulai simulasi" })).toBeVisible();
+  await expect(page.getByRole("group", { name: "Formasi" })).toBeVisible();
+  await expect(page.getByRole("group", { name: "Mulai dari bagian" })).toHaveCount(0);
   await page
     .getByRole("button", { name: "Mulai simulasi", exact: true })
     .click();
   await page.getByRole("button", { name: "Ya, mulai" }).click();
 
+  await expect(page.getByText(/Soal 1 dari 110 — TWK/)).toBeVisible();
+  const bagian = page.getByRole("navigation", { name: "Bagian ujian" });
+  await bagian.getByRole("button", { name: /^TIU/ }).click();
   await expect(page.getByText(/Soal 31 dari 110 — TIU/)).toBeVisible();
-  await page
-    .getByRole("navigation", { name: "Bagian ujian" })
-    .getByRole("button", { name: /^TKP/ })
-    .click();
+  await bagian.getByRole("button", { name: /^TKP/ }).click();
   await expect(page.getByText(/Soal 66 dari 110 — TKP/)).toBeVisible();
 });

@@ -5,7 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { AttemptItemView, AttemptView, ItemState } from "@/lib/exam/attempts";
 import { createSaveQueue, type SendResult } from "@/lib/exam/save-queue";
 import type { OptionKey } from "@/lib/exam/question";
-import { SECTIONS, SECTION_NAMES, type Section } from "@/lib/exam/rules";
+import { SECTIONS, SECTION_NAMES } from "@/lib/exam/rules";
 import { QuestionNav } from "./question-nav";
 import { Timer } from "./timer";
 import { Logo } from "@/components/logo";
@@ -22,13 +22,11 @@ function svgSource(svg: string) {
   return `data:image/svg+xml,${encodeURIComponent(svg)}`;
 }
 
-export function Exam({ attempt, startSection }: { attempt: AttemptView; startSection?: Section }) {
+export function Exam({ attempt }: { attempt: AttemptView }) {
   const router = useRouter();
   const [items, setItems] = useState<AttemptItemView[]>(attempt.items);
   const [waktu, setWaktu] = useState({ endsAt: attempt.endsAt, serverNow: attempt.serverNow });
-  const [index, setIndex] = useState(() =>
-    Math.max(0, attempt.items.findIndex((item) => item.section === startSection)),
-  );
+  const [index, setIndex] = useState(0);
   const [status, setStatus] = useState<StatusSimpan>("saved");
   const [pesan, setPesan] = useState<string | null>(null);
   const dialogSelesai = useRef<HTMLDialogElement>(null);

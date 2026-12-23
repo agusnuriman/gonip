@@ -2,9 +2,9 @@
 
 import { useRouter } from "next/navigation";
 import { useRef, useState } from "react";
-import { FORMATIONS, FORMATION_NAMES, THRESHOLDS, durationMinutes, type Formation, type Section } from "@/lib/exam/rules";
+import { FORMATIONS, FORMATION_NAMES, THRESHOLDS, durationMinutes, type Formation } from "@/lib/exam/rules";
 
-const RINGKASAN: { section: Section; label: string; count: number }[] = [
+const RINGKASAN = [
   { section: "TWK", label: "Tes Wawasan Kebangsaan", count: 30 },
   { section: "TIU", label: "Tes Intelegensia Umum", count: 35 },
   { section: "TKP", label: "Tes Karakteristik Pribadi", count: 45 },
@@ -14,7 +14,6 @@ export function MulaiSimulasi() {
   const router = useRouter();
   const dialog = useRef<HTMLDialogElement>(null);
   const [formation, setFormation] = useState<Formation>("umum");
-  const [startSection, setStartSection] = useState<Section>("TWK");
   const [error, setError] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
 
@@ -46,7 +45,7 @@ export function MulaiSimulasi() {
       return;
     }
     const { id } = (await response.json()) as { id: string };
-    router.push(`/simulasi/${id}?mulai=${startSection}`);
+    router.push(`/simulasi/${id}`);
   }
 
   return (
@@ -106,40 +105,6 @@ export function MulaiSimulasi() {
             .join(" dan ")}
           .
         </p>
-      </fieldset>
-
-      <fieldset className="rounded-lg border-2 border-secondary bg-surface p-5 shadow-riso-sm">
-        <legend className="px-1 text-lg font-bold text-secondary">Mulai dari bagian</legend>
-        <p className="mt-1 text-sm text-ink-soft">
-          Pilih bagian yang ingin dikerjakan lebih dulu. Semua 110 soal tetap ada, dan Anda bisa pindah bagian kapan saja.
-        </p>
-        <div className="mt-3 grid gap-2 sm:grid-cols-3">
-          {RINGKASAN.map((item) => (
-            <label
-              className={`flex items-start gap-2 rounded-md border-2 p-3 text-sm transition-colors ${
-                startSection === item.section
-                  ? "border-primary bg-primary-soft"
-                  : "border-paper-edge bg-surface hover:bg-secondary-soft"
-              }`}
-              key={item.section}
-            >
-              <input
-                checked={startSection === item.section}
-                className="mt-0.5 accent-[#f237a1]"
-                name="startSection"
-                onChange={() => setStartSection(item.section)}
-                type="radio"
-                value={item.section}
-              />
-              <span>
-                <span className="font-semibold text-ink">{item.section}</span>
-                <span className="mt-0.5 block text-ink-soft">
-                  {item.label}, {item.count} soal
-                </span>
-              </span>
-            </label>
-          ))}
-        </div>
       </fieldset>
 
       {error ? (
