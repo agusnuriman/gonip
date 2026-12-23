@@ -14,7 +14,8 @@ function slugify(topic: string) {
  * 110 soal terbit yang mengikuti BLUEPRINT persis, untuk tes integrasi.
  * Kunci jawaban diputar berdasarkan indeks supaya tidak selalu A.
  */
-export function fixtureFiles(): QuestionFile[] {
+export function fixtureFiles(paket = 1): QuestionFile[] {
+  const akhiran = paket === 1 ? "" : `-p${paket}`;
   return BLUEPRINT.map(({ section, topic, count }) => {
     const questions = Array.from({ length: count }, (_, i) => {
       const correct = (i + section.length) % 5;
@@ -29,7 +30,7 @@ export function fixtureFiles(): QuestionFile[] {
               : 0,
       }));
       return {
-        slug: `${section.toLowerCase()}-${slugify(topic)}-${i + 1}`,
+        slug: `${section.toLowerCase()}-${slugify(topic)}-${i + 1}${akhiran}`,
         stem: `Soal ${topic} nomor ${i + 1}: manakah pernyataan yang paling tepat?`,
         options,
         explanation: `Pilihan ${KEYS[correct]} paling tepat karena ${topic} nomor ${i + 1}.`,

@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import type { QuestionFile } from "@/lib/exam/question";
 
 const file = JSON.parse(
-  readFileSync(path.resolve(process.cwd(), "content/questions/tiu-figural-matriks.json"), "utf8"),
+  readFileSync(path.resolve(process.cwd(), "content/questions/paket-1/tiu-figural-matriks.json"), "utf8"),
 ) as QuestionFile;
 
 const ATTRS = ["shape", "count", "fill", "rot"] as const;

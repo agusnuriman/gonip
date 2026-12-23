@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ResetHistoryButton } from "@/components/reset-history-button";
 import { db } from "@/db";
-import { getResult } from "@/lib/exam/attempts";
+import { getHomeState, getResult } from "@/lib/exam/attempts";
 import { FORMATION_NAMES, SECTION_NAMES } from "@/lib/exam/rules";
 import { isSuperadmin, requireUser } from "@/lib/session";
 import { Review } from "./review";
@@ -15,17 +16,19 @@ export default async function HasilPage({ params }: { params: Promise<{ id: stri
     revealKey: isSuperadmin(user.email),
   });
   if (!result) notFound();
+  const { finishedCount } = await getHomeState(db, user.id, new Date());
 
   return (
     <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-8">
-      <p className="mb-4">
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <Link
           className="inline-flex min-h-11 items-center font-semibold text-secondary underline decoration-primary decoration-2 underline-offset-2"
           href="/"
         >
           ← Kembali ke beranda
         </Link>
-      </p>
+        <ResetHistoryButton count={finishedCount} />
+      </div>
       <header className="animate-rise relative overflow-hidden rounded-lg border-2 border-secondary bg-surface p-6 shadow-riso sm:p-8">
         <div aria-hidden="true" className="halftone-pink absolute -right-6 -top-6 h-40 w-40 opacity-40" />
         <p className="relative font-mono text-xs uppercase tracking-widest text-primary">

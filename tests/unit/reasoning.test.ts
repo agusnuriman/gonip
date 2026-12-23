@@ -3,7 +3,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import type { QuestionFile } from "@/lib/exam/question";
 
-const CONTENT_DIR = path.resolve(process.cwd(), "content/questions");
+const CONTENT_DIR = path.resolve(process.cwd(), "content/questions/paket-1");
 const KEYS = ["A", "B", "C", "D", "E"];
 
 function load(name: string): QuestionFile {

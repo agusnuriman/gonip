@@ -1,38 +1,15 @@
-import { existsSync, readdirSync, readFileSync } from "node:fs";
-import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { questionFileSchema, type QuestionFile } from "@/lib/exam/question";
+import { loadQuestionFiles } from "@/lib/exam/content";
+import type { QuestionFile } from "@/lib/exam/question";
 import { BLUEPRINT } from "@/lib/exam/rules";
 
-const CONTENT_DIR = path.resolve(process.cwd(), "content/questions");
-
-type Stored = QuestionFile & { file: string };
-
-function loadFiles(): Stored[] {
-  if (!existsSync(CONTENT_DIR)) return [];
-  return readdirSync(CONTENT_DIR)
-    .filter((name) => name.endsWith(".json"))
-    .sort()
-    .map((name) => {
-      const raw = readFileSync(path.join(CONTENT_DIR, name), "utf8");
-      const parsed = questionFileSchema.safeParse(JSON.parse(raw));
-      if (!parsed.success) {
-        const issues = parsed.error.issues
-          .map(
-            (issue) => `${issue.path.join(".") || "(akar)"}: ${issue.message}`,
-          )
-          .join("; ");
-        throw new Error(`Berkas ${name} tidak valid — ${issues}`);
-      }
-      return { ...parsed.data, file: name };
-    });
-}
-
-const files = loadFiles();
+const files = loadQuestionFiles().map(({ paket, file, data }) => ({ ...data, paket, file: `${paket}/${file}` }));
+const PAKET = [...new Set(files.map((file) => file.paket))];
 
 type FlatQuestion = QuestionFile["questions"][number] & {
   section: QuestionFile["section"];
   topic: string;
+  paket: string;
   file: string;
 };
 
@@ -41,6 +18,7 @@ const allQuestions: FlatQuestion[] = files.flatMap((file) =>
     ...question,
     section: file.section,
     topic: file.topic,
+    paket: file.paket,
     file: file.file,
   })),
 );
@@ -52,28 +30,19 @@ function correctKey(question: FlatQuestion): string {
 }
 
 describe("paket soal content/questions", () => {
-  it("memuat berkas untuk setiap topik BLUEPRINT dengan jumlah soal yang tepat", () => {
-    expect(
-      files.length,
-      "folder content/questions masih kosong",
-    ).toBeGreaterThan(0);
-    for (const { section, topic, count } of BLUEPRINT) {
-      const matching = files.filter(
-        (file) => file.section === section && file.topic === topic,
-      );
-      expect(
-        matching.length,
-        `topik ${section} ${topic} harus punya tepat satu berkas`,
-      ).toBe(1);
-      expect(
-        matching[0]!.questions.length,
-        `jumlah soal ${section} ${topic}`,
-      ).toBe(count);
-    }
+  it("ada paket-1 dan setiap folder bernama paket-N", () => {
+    expect(PAKET).toContain("paket-1");
+    for (const paket of PAKET) expect(paket).toMatch(/^paket-[1-9]\d*$/);
   });
 
-  it("total soal sama dengan 110", () => {
-    expect(allQuestions.length).toBe(110);
+  it.each(PAKET)("%s: satu berkas per topik BLUEPRINT dengan jumlah soal yang tepat", (paket) => {
+    const milik = files.filter((file) => file.paket === paket);
+    expect(milik).toHaveLength(BLUEPRINT.length);
+    for (const { section, topic, count } of BLUEPRINT) {
+      const matching = milik.filter((file) => file.section === section && file.topic === topic);
+      expect(matching, `${paket}: ${section} ${topic} harus punya tepat satu berkas`).toHaveLength(1);
+      expect(matching[0]!.questions.length, `${paket}: jumlah soal ${section} ${topic}`).toBe(count);
+    }
   });
 
   it("tidak ada berkas di luar BLUEPRINT", () => {
@@ -130,20 +99,20 @@ describe("paket soal content/questions", () => {
     }
   });
 
-  it("posisi kunci TWK dan TIU tersebar, tidak ada huruf melebihi 35%", () => {
-    const scored = allQuestions.filter(
-      (question) => question.section === "TWK" || question.section === "TIU",
+  it("setiap soal TWK di paket baru punya reference, kecuali Bahasa Indonesia", () => {
+    const wajib = allQuestions.filter(
+      (q) => q.section === "TWK" && q.topic !== "Bahasa Indonesia" && q.paket !== "paket-1",
     );
+    for (const q of wajib) expect(q.reference?.trim(), `${q.slug}: reference wajib diisi`).toBeTruthy();
+  });
+
+  it.each(PAKET)("%s: posisi kunci TWK dan TIU tersebar, tidak ada huruf melebihi 35%%", (paket) => {
+    const scored = allQuestions.filter((q) => q.paket === paket && q.section !== "TKP");
     expect(scored.length).toBe(65);
-    const tally: Record<string, number> = { A: 0, B: 0, C: 0, D: 0, E: 0 };
-    for (const question of scored)
-      tally[correctKey(question)] = (tally[correctKey(question)] ?? 0) + 1;
     const limit = Math.ceil(scored.length * 0.35);
-    for (const [key, count] of Object.entries(tally)) {
-      expect(
-        count,
-        `kunci ${key} dipakai ${count} kali, melebihi batas ${limit}`,
-      ).toBeLessThanOrEqual(limit);
+    for (const key of ["A", "B", "C", "D", "E"]) {
+      const count = scored.filter((q) => correctKey(q) === key).length;
+      expect(count, `kunci ${key} dipakai ${count} kali, batas ${limit}`).toBeLessThanOrEqual(limit);
     }
   });
 });

@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import type { QuestionFile } from "@/lib/exam/question";
 
 const load = (name: string) =>
-  JSON.parse(readFileSync(path.resolve(process.cwd(), "content/questions", name), "utf8")) as QuestionFile;
+  JSON.parse(readFileSync(path.resolve(process.cwd(), "content/questions/paket-1", name), "utf8")) as QuestionFile;
 
 const ATTRS = ["shape", "count", "fill", "rot"] as const;
 type Cell = Partial<Record<(typeof ATTRS)[number], string>>;

@@ -11,7 +11,7 @@ vi.mock("@/lib/session", () => ({
   },
 }));
 
-import { POST as createAttempt } from "@/app/api/attempts/route";
+import { DELETE as resetAttempts, POST as createAttempt } from "@/app/api/attempts/route";
 import { GET as readAttempt } from "@/app/api/attempts/[id]/route";
 import { PUT as putItem } from "@/app/api/attempts/[id]/items/[position]/route";
 import { POST as submitAttempt } from "@/app/api/attempts/[id]/submit/route";
@@ -59,6 +59,7 @@ describe("tanpa sesi", () => {
     expect(
       (await createAttempt(req("POST", { formation: "umum" }))).status,
     ).toBe(401);
+    expect((await resetAttempts()).status).toBe(401);
     expect((await readAttempt(req("GET"), params(RANDOM_UUID))).status).toBe(
       401,
     );
@@ -191,5 +192,17 @@ describe("PUT /api/attempts/:id/items/:position", () => {
       params(id, "1"),
     );
     expect(late.status).toBe(410);
+  });
+});
+
+describe("DELETE /api/attempts", () => {
+  it("menghapus riwayat selesai milik pengguna dan melaporkan jumlahnya", async () => {
+    const userId = await createUser("api-reset");
+    const { id } = await start(userId);
+    await submitAttempt(req("POST"), params(id));
+    const response = await resetAttempts();
+    expect(response.status).toBe(200);
+    expect(await response.json()).toEqual({ deleted: 1 });
+    expect((await readAttempt(req("GET"), params(id))).status).toBe(404);
   });
 });

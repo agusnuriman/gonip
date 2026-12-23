@@ -1,4 +1,4 @@
-import { and, eq, sql } from "drizzle-orm";
+import { and, eq, isNotNull, max, ne, sql } from "drizzle-orm";
 import type { Db } from "@/db";
 import { attemptItems, attempts, questions, type Snapshot } from "@/db/schema";
 import {
@@ -179,7 +179,14 @@ export async function startSimulation(
     .select()
     .from(questions)
     .where(sql`${questions.status} = 'published'`);
-  const picked = pickQuestions(pool); // melempar NotEnoughQuestionsError bila soal kurang
+  const seen = await db
+    .select({ id: attemptItems.questionId, at: max(attempts.startedAt) })
+    .from(attemptItems)
+    .innerJoin(attempts, eq(attempts.id, attemptItems.attemptId))
+    .where(and(eq(attempts.userId, userId), isNotNull(attemptItems.questionId)))
+    .groupBy(attemptItems.questionId);
+  const seenAt = new Map(seen.map((s) => [s.id!, s.at!.getTime()]));
+  const picked = pickQuestions(pool, seenAt); // melempar NotEnoughQuestionsError bila soal kurang
 
   try {
     const created = await db.transaction(async (tx) => {
@@ -474,13 +481,21 @@ export async function getHomeState(db: Db, userId: string, now: Date) {
   const finished = await db
     .select({ id: attempts.id })
     .from(attempts)
-    .where(
-      and(eq(attempts.userId, userId), sql`${attempts.status} <> 'active'`),
-    )
-    .orderBy(sql`${attempts.submittedAt} desc`)
-    .limit(1);
+    .where(and(eq(attempts.userId, userId), ne(attempts.status, "active")))
+    .orderBy(sql`${attempts.submittedAt} desc`);
   return {
     activeId: active?.id ?? null,
     lastFinishedId: finished[0]?.id ?? null,
+    finishedCount: finished.length,
   };
+}
+
+/** Hapus semua simulasi selesai milik pengguna (itemnya ikut lewat cascade). Yang masih berjalan disisakan. */
+export async function resetHistory(db: Db, userId: string, now: Date): Promise<number> {
+  await findActive(db, userId, now); // simulasi yang waktunya habis ditutup dulu, jadi terhitung selesai
+  const deleted = await db
+    .delete(attempts)
+    .where(and(eq(attempts.userId, userId), ne(attempts.status, "active")))
+    .returning({ id: attempts.id });
+  return deleted.length;
 }

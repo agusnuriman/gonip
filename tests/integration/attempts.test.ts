@@ -1,11 +1,12 @@
 import { sql } from "drizzle-orm";
 import { beforeEach, describe, expect, it } from "vitest";
 import { db } from "@/db";
-import { attempts, questions } from "@/db/schema";
+import { attemptItems, attempts, questions } from "@/db/schema";
 import {
   getAttempt,
   getResult,
   getHomeState,
+  resetHistory,
   saveItem,
   startSimulation,
   submitAttempt,
@@ -295,6 +296,7 @@ describe("getHomeState", () => {
     expect(await getHomeState(db, userId, T0)).toEqual({
       activeId: null,
       lastFinishedId: null,
+      finishedCount: 0,
     });
 
     const { id } = await startSimulation(db, userId, "umum", T0);
@@ -304,5 +306,58 @@ describe("getHomeState", () => {
     const state = await getHomeState(db, userId, T0);
     expect(state.activeId).toBeNull();
     expect(state.lastFinishedId).toBe(id);
+  });
+});
+
+describe("variasi soal antar simulasi", () => {
+  it("simulasi kedua memakai soal yang belum pernah dilihat pengguna itu", async () => {
+    await seedQuestions(db, [...fixtureFiles(), ...fixtureFiles(2)]);
+    const userId = await createUser("u-variasi");
+    const soalDari = async (id: string) =>
+      (await db.select({ q: attemptItems.questionId }).from(attemptItems).where(sql`attempt_id = ${id}`)).map((r) => r.q);
+
+    const satu = await startSimulation(db, userId, "umum", T0);
+    await submitAttempt(db, userId, satu.id, T0);
+    const dua = await startSimulation(db, userId, "umum", inMinutes(5));
+
+    const lama = new Set(await soalDari(satu.id));
+    const baru = await soalDari(dua.id);
+    expect(baru).toHaveLength(110);
+    expect(baru.filter((q) => lama.has(q))).toEqual([]);
+  });
+});
+
+describe("resetHistory", () => {
+  it("menghapus simulasi selesai beserta itemnya, menyisakan yang masih berjalan", async () => {
+    const userId = await createUser("u-reset");
+    const selesai = await startSimulation(db, userId, "umum", T0);
+    await submitAttempt(db, userId, selesai.id, T0);
+    const berjalan = await startSimulation(db, userId, "umum", inMinutes(1));
+
+    expect((await getHomeState(db, userId, inMinutes(2))).finishedCount).toBe(1);
+    expect(await resetHistory(db, userId, inMinutes(2))).toBe(1);
+
+    const state = await getHomeState(db, userId, inMinutes(2));
+    expect(state).toEqual({ activeId: berjalan.id, lastFinishedId: null, finishedCount: 0 });
+    const sisa = await db.select({ id: attemptItems.attemptId }).from(attemptItems);
+    expect(new Set(sisa.map((r) => r.id))).toEqual(new Set([berjalan.id]));
+  });
+
+  it("tidak menyentuh riwayat pengguna lain", async () => {
+    const saya = await createUser("u-reset-a");
+    const lain = await createUser("u-reset-b");
+    for (const u of [saya, lain]) {
+      const { id } = await startSimulation(db, u, "umum", T0);
+      await submitAttempt(db, u, id, T0);
+    }
+    expect(await resetHistory(db, saya, T0)).toBe(1);
+    expect((await getHomeState(db, lain, T0)).finishedCount).toBe(1);
+  });
+
+  it("simulasi yang waktunya sudah habis dihitung selesai dan ikut terhapus", async () => {
+    const userId = await createUser("u-reset-habis");
+    await startSimulation(db, userId, "umum", T0);
+    expect(await resetHistory(db, userId, inMinutes(101))).toBe(1);
+    expect(await db.select().from(attempts)).toHaveLength(0);
   });
 });

@@ -81,9 +81,19 @@ export function evaluate(formation: Formation, scores: Scores) {
 
 export class NotEnoughQuestionsError extends Error {}
 
-export function pickQuestions<T extends { section: Section; topic: string }>(pool: T[]): T[] {
+/**
+ * Ambil 110 soal acak sesuai BLUEPRINT. `seenAt` (id soal → waktu terakhir dilihat) membuat
+ * soal yang belum pernah dilihat terpilih dulu, lalu yang paling lama tidak muncul.
+ */
+export function pickQuestions<T extends { id: string; section: Section; topic: string }>(
+  pool: T[],
+  seenAt: ReadonlyMap<string, number> = new Map(),
+): T[] {
   const picked = BLUEPRINT.flatMap(({ section, topic, count }) => {
-    const candidates = shuffle(pool.filter((q) => q.section === section && q.topic === topic));
+    // sort stabil: soal dengan waktu yang sama tetap dalam urutan acak dari shuffle.
+    const candidates = shuffle(pool.filter((q) => q.section === section && q.topic === topic)).sort(
+      (a, b) => (seenAt.get(a.id) ?? 0) - (seenAt.get(b.id) ?? 0),
+    );
     if (candidates.length < count) {
       throw new NotEnoughQuestionsError(`${topic}: perlu ${count} soal, tersedia ${candidates.length}`);
     }

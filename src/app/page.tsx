@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { LogoutButton } from "@/components/logout-button";
 import { Logo } from "@/components/logo";
+import { ResetHistoryButton } from "@/components/reset-history-button";
 import { RisoArt } from "@/components/riso-art";
 import { db } from "@/db";
 import { getHomeState } from "@/lib/exam/attempts";
@@ -59,6 +60,12 @@ export default async function HomePage() {
               </Link>
             ) : null}
           </div>
+          {state.finishedCount > 0 ? (
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t-2 border-paper-edge pt-4">
+              <p className="text-sm text-ink-soft">{state.finishedCount} simulasi selesai tersimpan.</p>
+              <ResetHistoryButton count={state.finishedCount} />
+            </div>
+          ) : null}
         </div>
         <RisoArt className="hidden aspect-square w-full max-w-sm justify-self-center md:block" />
       </section>

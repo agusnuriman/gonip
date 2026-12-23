@@ -201,3 +201,24 @@ test("tombol gulir membawa ke bawah dan kembali ke atas di layar ponsel", async 
   await page.getByRole("button", { name: "Gulir ke atas" }).click();
   await expect(judul).toBeInViewport();
 });
+
+test("hapus riwayat: batal tidak menghapus, konfirmasi mengosongkan beranda", async ({ page }) => {
+  await daftar(page, emailBaru("e2e-reset"));
+  await expect(page.getByRole("button", { name: "Hapus riwayat" })).toHaveCount(0);
+
+  await mulai(page);
+  await page.getByRole("button", { name: "Selesai ujian" }).click();
+  await page.getByRole("button", { name: "Ya, selesaikan" }).click();
+  await expect(page.getByRole("heading", { name: "Hasil simulasi" })).toBeVisible();
+
+  await page.getByRole("button", { name: "Hapus riwayat" }).click();
+  await expect(page.getByRole("heading", { name: "Hapus 1 simulasi yang sudah selesai?" })).toBeVisible();
+  await page.getByRole("button", { name: "Batal" }).click();
+  await expect(page.getByRole("heading", { name: "Hasil simulasi" })).toBeVisible();
+
+  await page.getByRole("button", { name: "Hapus riwayat" }).click();
+  await page.getByRole("button", { name: "Ya, hapus" }).click();
+  await expect(page.getByRole("link", { name: "Mulai simulasi" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Lihat hasil terakhir" })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Hapus riwayat" })).toHaveCount(0);
+});

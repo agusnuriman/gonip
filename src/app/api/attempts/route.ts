@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { getUser } from "@/lib/session";
-import { startSimulation } from "@/lib/exam/attempts";
+import { resetHistory, startSimulation } from "@/lib/exam/attempts";
 import { FORMATIONS, NotEnoughQuestionsError } from "@/lib/exam/rules";
 import { noStore } from "@/lib/http";
 import { db } from "@/db";
@@ -27,4 +27,11 @@ export async function POST(req: Request) {
       return noStore(503, { error: "not_enough_questions" });
     throw error;
   }
+}
+
+/** Hapus riwayat simulasi yang sudah selesai milik pengguna yang login. */
+export async function DELETE() {
+  const user = await getUser();
+  if (!user) return noStore(401, { error: "unauthorized" });
+  return noStore(200, { deleted: await resetHistory(db, user.id, new Date()) });
 }

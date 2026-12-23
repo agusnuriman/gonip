@@ -6,7 +6,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 
-const OUT = path.resolve(process.cwd(), "content/questions");
+const OUT = path.resolve(process.cwd(), "content/questions/paket-1");
 const KEYS = ["A", "B", "C", "D", "E"] as const;
 
 type Option = { key: string; text: string; points: number };

@@ -135,6 +135,15 @@
   .btn-secondary:hover:not(:disabled) {
     background: var(--color-secondary-soft);
   }
+  .btn-danger {
+    border: 2px solid var(--color-danger);
+    background: var(--color-surface);
+    color: var(--color-danger);
+    box-shadow: 1px 1px 0 var(--color-danger);
+  }
+  .btn-danger:hover:not(:disabled) {
+    background: var(--color-danger-soft);
+  }
   /* Bingkai tabrakan: warna terbalik sesaat. */
   .btn[data-impact-inv] {
     background: var(--color-ink);

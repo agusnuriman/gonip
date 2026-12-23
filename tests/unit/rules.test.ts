@@ -99,3 +99,22 @@ test("mengacak soal di dalam bagian", () => {
 test("menolak bila satu topik kekurangan soal", () => {
   expect(() => pickQuestions(pool.filter((q) => q.topic !== "Silogisme"))).toThrow(NotEnoughQuestionsError);
 });
+
+test("soal yang belum pernah dilihat didahulukan", () => {
+  const stok = BLUEPRINT.flatMap((b) =>
+    Array.from({ length: b.count * 2 }, (_, i) => ({ section: b.section, topic: b.topic, id: `${b.topic}-${i}` })),
+  );
+  const pertama = pickQuestions(stok);
+  const kedua = pickQuestions(stok, new Map(pertama.map((q) => [q.id, 1])));
+  const dilihat = new Set(pertama.map((q) => q.id));
+  expect(kedua).toHaveLength(110);
+  expect(kedua.filter((q) => dilihat.has(q.id))).toEqual([]);
+});
+
+test("bila stok baru habis, soal yang paling lama dilihat dipakai lebih dulu", () => {
+  const stok = BLUEPRINT.flatMap((b) =>
+    Array.from({ length: b.count * 2 }, (_, i) => ({ section: b.section, topic: b.topic, id: `${b.topic}-${i}`, i, b })),
+  );
+  const dilihat = new Map(stok.map((q) => [q.id, q.i < q.b.count ? 100 : 200]));
+  expect(pickQuestions(stok, dilihat).every((q) => q.i < q.b.count)).toBe(true);
+});

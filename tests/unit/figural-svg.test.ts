@@ -1,9 +1,5 @@
-import { readdirSync, readFileSync } from "node:fs";
-import path from "node:path";
 import { describe, expect, it } from "vitest";
-import type { QuestionFile } from "@/lib/exam/question";
-
-const DIR = path.resolve(process.cwd(), "content/questions");
+import { loadQuestionFiles } from "@/lib/exam/content";
 
 /**
  * SVG ditampilkan lewat <img src="data:...">, jadi harus XML yang sah:
@@ -25,15 +21,12 @@ function xmlProblems(svg: string): string[] {
   return problems;
 }
 
-const svgs = readdirSync(DIR)
-  .filter((n) => n.endsWith(".json"))
-  .flatMap((n) => {
-    const file = JSON.parse(readFileSync(path.join(DIR, n), "utf8")) as QuestionFile;
-    return file.questions.flatMap((q) => [
-      ...(q.figureSvg ? [[`${q.slug} soal`, q.figureSvg] as const] : []),
-      ...q.options.flatMap((o) => (o.figureSvg ? [[`${q.slug} opsi ${o.key}`, o.figureSvg] as const] : [])),
-    ]);
-  });
+const svgs = loadQuestionFiles().flatMap(({ data }) =>
+  data.questions.flatMap((q) => [
+    ...(q.figureSvg ? [[`${q.slug} soal`, q.figureSvg] as const] : []),
+    ...q.options.flatMap((o) => (o.figureSvg ? [[`${q.slug} opsi ${o.key}`, o.figureSvg] as const] : [])),
+  ]),
+);
 
 describe("gambar SVG soal adalah XML yang sah", () => {
   it("ada gambar yang diperiksa", () => expect(svgs.length).toBeGreaterThan(0));
