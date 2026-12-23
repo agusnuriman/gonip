@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Analitis",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-analitis-p2-1",
+      "stem": "Lima tamu, yaitu Ayu, Beni, Cici, Dodi, dan Eka, dipanggil satu per satu. Ayu dipanggil sebelum Beni. Cici dipanggil tepat setelah Beni. Dodi dipanggil pertama. Eka dipanggil terakhir. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ayu dipanggil kedua",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Ayu dipanggil setelah Cici",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Cici dipanggil ketiga",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Beni dipanggil kedua",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Beni dipanggil tepat sebelum Eka",
+          "points": 0
+        }
+      ],
+      "explanation": "Dodi menempati urutan pertama dan Eka kelima. Beni dan Cici berurutan, sedangkan Ayu di depan Beni, jadi urutannya Dodi, Ayu, Beni, Cici, Eka."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p2-2",
+      "stem": "Dari enam pegawai, yaitu Fajar, Gita, Hadi, Intan, Joko, dan Kirana, dipilih tiga orang. Syaratnya: Fajar dan Gita harus dipilih bersama atau tidak sama sekali; Hadi tidak boleh bersama Intan; Kirana hanya dipilih bila Joko dipilih. Susunan yang memenuhi semua syarat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hadi, Intan, Joko",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Fajar, Hadi, Joko",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Fajar, Gita, Kirana",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Gita, Intan, Joko",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Hadi, Joko, Kirana",
+          "points": 5
+        }
+      ],
+      "explanation": "Fajar atau Gita sendirian melanggar syarat pertama. Hadi bersama Intan melanggar syarat kedua. Kirana tanpa Joko melanggar syarat ketiga. Hanya Hadi, Joko, dan Kirana yang memenuhi semuanya."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p2-3",
+      "stem": "Empat kegiatan, yaitu lokakarya, monitoring, sosialisasi, dan evaluasi, dijadwalkan Senin sampai Kamis, satu kegiatan per hari. Evaluasi dilaksanakan setelah monitoring. Sosialisasi tidak dilaksanakan pada hari Senin. Lokakarya tepat satu hari sebelum sosialisasi. Bila monitoring dilaksanakan hari Senin, kegiatan hari Kamis ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "lokakarya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "monitoring",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "tidak ada kegiatan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "evaluasi atau sosialisasi",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "lokakarya atau monitoring",
+          "points": 0
+        }
+      ],
+      "explanation": "Monitoring hari Senin. Lokakarya dan sosialisasi berurutan, jadi tersisa dua susunan: lokakarya, sosialisasi, evaluasi atau evaluasi, lokakarya, sosialisasi. Hari Kamis diisi evaluasi atau sosialisasi."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p2-4",
+      "stem": "Lima rumah berderet dari kiri ke kanan dihuni keluarga P, Q, R, S, dan T. Keluarga P tinggal di ujung kiri. Keluarga T tinggal di antara Q dan R serta bersebelahan dengan keduanya. Keluarga S tinggal tepat di sebelah P. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Keluarga S bersebelahan dengan T",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Keluarga Q tinggal di rumah ketiga",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Keluarga Q tinggal di ujung kanan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Keluarga T tinggal di rumah keempat",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Keluarga R tinggal di rumah kelima",
+          "points": 0
+        }
+      ],
+      "explanation": "P di rumah pertama dan S di rumah kedua. Tiga rumah tersisa diisi Q, T, R dengan T di tengah, jadi T pasti di rumah keempat. Letak Q dan R bisa bertukar sehingga tidak pasti."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Silogisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-silogisme-p2-1",
+      "stem": "Semua pegawai kontrak wajib mengikuti pelatihan. Sebagian penghuni mes bukan peserta wajib pelatihan. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua penghuni mes bukan pegawai kontrak",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua yang wajib mengikuti pelatihan adalah pegawai kontrak",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua pegawai kontrak adalah penghuni mes",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian penghuni mes adalah pegawai kontrak",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian penghuni mes bukan pegawai kontrak",
+          "points": 5
+        }
+      ],
+      "explanation": "Penghuni mes yang tidak wajib mengikuti pelatihan pasti bukan pegawai kontrak, karena semua pegawai kontrak wajib mengikutinya. Penghuni mes lainnya tidak diketahui, jadi simpulannya hanya \"sebagian\"."
+    },
+    {
+      "slug": "tiu-silogisme-p2-2",
+      "stem": "Tidak ada dokumen rahasia yang boleh difoto. Semua berkas penyidikan adalah dokumen rahasia. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian yang boleh difoto adalah berkas penyidikan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Tidak ada berkas penyidikan yang boleh difoto",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Semua dokumen rahasia adalah berkas penyidikan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian berkas penyidikan boleh difoto",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua yang tidak boleh difoto adalah berkas penyidikan",
+          "points": 0
+        }
+      ],
+      "explanation": "Berkas penyidikan termasuk dokumen rahasia, dan dokumen rahasia tidak boleh difoto. Jadi tidak satu pun berkas penyidikan boleh difoto."
+    },
+    {
+      "slug": "tiu-silogisme-p2-3",
+      "stem": "Jika anggaran disetujui, maka proyek dimulai bulan ini. Jika proyek dimulai bulan ini, maka jalan ditutup sementara. Ternyata jalan tidak ditutup sementara. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Proyek dimulai bulan ini, tetapi jalan tidak ditutup",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Anggaran tidak disetujui dan proyek tidak dimulai bulan ini",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Proyek dimulai bulan ini tanpa persetujuan anggaran",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Anggaran disetujui atau proyek dimulai bulan ini",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Anggaran disetujui, tetapi proyek ditunda",
+          "points": 0
+        }
+      ],
+      "explanation": "Jalan tidak ditutup, jadi proyek tidak dimulai. Karena proyek tidak dimulai, anggaran juga tidak disetujui. Penalaran mundur ini disebut modus tollens dan dipakai dua kali."
+    },
+    {
+      "slug": "tiu-silogisme-p2-4",
+      "stem": "Semua peserta magang membuat laporan. Sebagian peserta magang adalah mahasiswa hukum. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua mahasiswa hukum adalah peserta magang",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua yang membuat laporan adalah peserta magang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebagian peserta magang tidak membuat laporan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian mahasiswa hukum membuat laporan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Semua mahasiswa hukum membuat laporan",
+          "points": 0
+        }
+      ],
+      "explanation": "Mahasiswa hukum yang menjadi peserta magang pasti membuat laporan. Mahasiswa hukum lain tidak diketahui, jadi yang pasti hanya \"sebagian\"."
+    }
+  ]
+}

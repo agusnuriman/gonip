@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Profesionalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-profesionalisme-p3-1",
+      "stem": "Atasan meminta Anda menandatangani laporan kegiatan yang belum Anda periksa karena waktunya mendesak. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menandatangani dengan catatan tertulis bahwa isinya belum Anda periksa secara menyeluruh",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan yang menyusun laporan itu menjelaskan isinya secara lisan kepada Anda",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta waktu singkat untuk memeriksa pokok-pokoknya sebelum menandatangani",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menandatangani karena atasan yang bertanggung jawab",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta orang lain menandatangani atas nama Anda",
+          "points": 1
+        }
+      ],
+      "explanation": "Tanda tangan berarti ikut bertanggung jawab atas isinya. Memeriksa hal pokok menyeimbangkan kecepatan dan ketelitian."
+    },
+    {
+      "slug": "tkp-profesionalisme-p3-2",
+      "stem": "Anda bekerja keras menyusun usulan, tetapi pimpinan memilih usulan rekan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunjukkan kekurangan usulan rekan kepada pegawai lain",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menerima keputusan itu dan kembali mengerjakan tugas Anda yang lain dengan baik",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mendukung pelaksanaannya dan menanyakan hal yang perlu diperbaiki dari usulan Anda",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menawarkan sebagian gagasan Anda agar dimasukkan ke dalam usulan rekan yang terpilih",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menerima keputusan, tetapi enggan membantu pelaksanaannya",
+          "points": 2
+        }
+      ],
+      "explanation": "Orang profesional mengutamakan keberhasilan bersama dan menjadikan penolakan sebagai bahan belajar. Menerima saja sudah baik, tetapi tidak menambah kemampuan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p3-3",
+      "stem": "Anda terlambat menyelesaikan tugas karena salah memperkirakan waktu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu sampai atasan menanyakan hasil pekerjaan Anda",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Bekerja lembur sampai larut malam agar keterlambatannya tidak lebih dari satu hari kerja",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyerahkan bagian yang sudah selesai pada waktunya dan menyusulkan sisanya kemudian",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengabari atasan sebelum tenggat, menjelaskan sebabnya, dan mengajukan jadwal baru yang realistis",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan bahwa keterlambatan itu disebabkan oleh pihak lain",
+          "points": 1
+        }
+      ],
+      "explanation": "Kabar lebih awal memberi atasan kesempatan menyesuaikan rencana. Lembur menunjukkan kesungguhan, tetapi atasan tetap tidak mengetahui masalahnya."
+    },
+    {
+      "slug": "tkp-profesionalisme-p3-4",
+      "stem": "Rekan Anda sering meminta Anda mengisikan daftar hadirnya. Kali ini alasannya anaknya sakit. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak dan menyarankan ia menghubungi atasan sendiri untuk menjelaskan keadaannya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menolak dan membantunya mengajukan izin secara resmi",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan kebenaran alasannya sebelum memutuskan akan membantunya atau tidak",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengisikannya sekali ini saja karena keadaannya darurat",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengisikannya karena ia pernah menolong Anda",
+          "points": 1
+        }
+      ],
+      "explanation": "Membantu melalui jalur resmi menunjukkan kepedulian tanpa mengorbankan kejujuran. Mengisikan daftar hadir, apa pun alasannya, adalah pemalsuan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p3-5",
+      "stem": "Anda dipercaya menangani dokumen rahasia. Sahabat Anda bertanya tentang isinya karena menyangkut usahanya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi petunjuk umum tanpa menyebutkan rinciannya",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengatakan bahwa Anda tidak mengetahui isi dokumen tersebut agar ia berhenti bertanya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menolak menjelaskan isinya dan menyarankan ia mencari informasi melalui jalur resmi",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memberitahukannya karena ia dapat dipercaya",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menolak dan mengalihkan pembicaraan agar hubungan persahabatan kalian tidak terganggu",
+          "points": 4
+        }
+      ],
+      "explanation": "Menolak dengan jujur sambil menunjukkan jalur resmi menjaga rahasia jabatan dan hubungan baik. Berpura-pura tidak tahu melindungi rahasia, tetapi tidak jujur."
+    },
+    {
+      "slug": "tkp-profesionalisme-p3-6",
+      "stem": "Tugas rutin Anda terasa membosankan dan tidak pernah berubah selama dua tahun. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencari cara mengerjakannya lebih cepat atau lebih baik, lalu mengusulkannya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengurangi ketelitian karena tidak ada yang memperhatikan",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Tetap mengerjakannya dengan teliti seperti biasa karena itu merupakan tanggung jawab Anda",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta atasan memberi tugas tambahan yang lebih menantang di samping tugas rutin",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakannya secepat mungkin agar segera dapat bersantai",
+          "points": 2
+        }
+      ],
+      "explanation": "Memperbaiki cara kerja mengubah kebosanan menjadi sumbangan nyata. Tetap teliti juga profesional, meskipun tidak menghasilkan kemajuan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p3-7",
+      "stem": "Menurut Anda, seorang pegawai layak disebut kompeten apabila ia ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jarang meminta bantuan kepada rekan kerjanya",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Hafal seluruh peraturan yang berkaitan dengan tugas dan jabatannya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Terus belajar dan mampu menerapkan keahliannya untuk memecahkan masalah",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memiliki sertifikat keahlian yang sesuai dengan bidang pekerjaannya dan masih berlaku",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Memiliki pengalaman kerja yang paling lama di kantornya",
+          "points": 2
+        }
+      ],
+      "explanation": "Kompetensi tampak pada penerapan dan kemauan berkembang. Sertifikat dan hafalan mendukungnya, tetapi belum membuktikan kemampuan memecahkan masalah."
+    }
+  ]
+}

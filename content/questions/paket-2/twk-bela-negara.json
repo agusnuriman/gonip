@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Bela Negara",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-bela-negara-p2-1",
+      "stem": "Nilai dasar bela negara menurut UU Nomor 23 Tahun 2019 meliputi cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila sebagai ideologi negara, kemampuan awal bela negara, dan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "rela berkorban untuk bangsa dan negara",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "mengikuti wajib militer",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "mahir menggunakan senjata untuk membela diri",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "taat kepada pimpinan organisasi",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "aktif dalam partai politik",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 7 ayat (3) menyebut lima nilai dasar, salah satunya rela berkorban untuk bangsa dan negara. Mahir bersenjata dan wajib militer tidak termasuk nilai dasar bela negara.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3)."
+    },
+    {
+      "slug": "twk-bela-negara-p2-2",
+      "stem": "Seorang ahli keamanan siber sukarela membantu instansi pemerintah memulihkan data layanan publik yang diserang peretas. Dalam konteks bela negara, tindakannya menunjukkan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "keikutsertaan dalam komponen utama pertahanan negara",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pelanggaran karena pertahanan negara hanya tugas TNI",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "pengabdian sesuai profesi dalam menghadapi ancaman nonmiliter",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "kegiatan pribadi yang tidak berkaitan dengan pertahanan negara",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "kewajiban yang hanya berlaku saat negara dalam keadaan perang",
+          "points": 0
+        }
+      ],
+      "explanation": "Bela negara dapat dilakukan lewat pengabdian sesuai profesi, dan serangan siber termasuk ancaman nonmiliter. Komponen utama pertahanan adalah TNI, sedangkan keikutsertaan warga tidak terbatas pada masa perang.",
+      "reference": "UUD NRI Tahun 1945 Pasal 27 ayat (3) dan Pasal 30 ayat (1)."
+    },
+    {
+      "slug": "twk-bela-negara-p2-3",
+      "stem": "Menurut UUD NRI Tahun 1945, dalam sistem pertahanan dan keamanan rakyat semesta, kedudukan rakyat adalah sebagai ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pelaksana operasi militer",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pengawas TNI dan Polri",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kekuatan pendukung",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "kekuatan cadangan di bawah kepolisian",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "kekuatan utama",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 30 ayat (2) menempatkan TNI dan Polri sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung.",
+      "reference": "UUD NRI Tahun 1945 Pasal 30 ayat (2)."
+    },
+    {
+      "slug": "twk-bela-negara-p2-4",
+      "stem": "Warga sebuah desa di perbatasan lebih sering memakai mata uang negara tetangga karena barangnya lebih mudah didapat dari sana. Upaya bela negara yang paling menyentuh akar masalah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyita semua mata uang asing tanpa penjelasan kepada warga",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "membiarkannya karena tidak mengancam wilayah negara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "memindahkan seluruh warga desa ke wilayah yang jauh dari perbatasan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "memperkuat pasokan barang dan ekonomi lokal sehingga rupiah kembali dipakai",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "melarang warga berhubungan dengan penduduk negara tetangga",
+          "points": 0
+        }
+      ],
+      "explanation": "Penyebabnya adalah barang lebih mudah diperoleh dari negara tetangga, jadi pemecahannya memperkuat pasokan dan ekonomi setempat. Larangan dan penyitaan hanya menekan gejala.",
+      "reference": "UUD NRI Tahun 1945 Pasal 33 ayat (4)."
+    },
+    {
+      "slug": "twk-bela-negara-p2-5",
+      "stem": "Tindakan yang termasuk penerapan nilai \"sadar berbangsa dan bernegara\" di lingkungan masyarakat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menggunakan hak pilih dengan bertanggung jawab dan menghormati hasil pemilihan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "mengikuti pemilihan bila mendapat imbalan dari calon",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menghindari pembayaran pajak karena pembangunan belum merata",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menolak mengikuti musyawarah warga karena sibuk bekerja",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "memilih tetangga hanya dari suku yang sama agar kepentingan daerah asal lebih mudah diperjuangkan",
+          "points": 0
+        }
+      ],
+      "explanation": "Sadar berbangsa dan bernegara tampak pada pelaksanaan hak dan kewajiban sebagai warga negara, termasuk memilih secara bertanggung jawab dan menerima hasilnya.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf b."
+    },
+    {
+      "slug": "twk-bela-negara-p2-6",
+      "stem": "Pembinaan Kesadaran Bela Negara diselenggarakan di tiga lingkup. Ketiganya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pusat, provinsi, dan kabupaten",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pendidikan, masyarakat, dan pekerjaan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "darat, laut, dan udara",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "pelajar, buruh, dan petani",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "keluarga, sekolah, dan militer sejak usia dini",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 7 ayat (2) menetapkan tiga lingkup pembinaan, yaitu pendidikan, masyarakat, dan pekerjaan. Artinya, bela negara dibina sejak sekolah sampai tempat kerja.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (2)."
+    }
+  ]
+}

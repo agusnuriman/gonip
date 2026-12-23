@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Profesionalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-profesionalisme-p4-1",
+      "stem": "Atasan memuji Anda atas pekerjaan yang sebagian besar dikerjakan bawahan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima pujian itu sebagai pujian bagi seluruh unit tanpa menyebut nama siapa pun",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menerimanya dan menyebutkan kesulitan yang telah Anda hadapi",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menerimanya karena Anda yang mengarahkan pekerjaan tersebut sejak awal",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan peran bawahan Anda dan meneruskan pujian itu kepadanya",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Berterima kasih dan memberi penghargaan kepada bawahan setelah pertemuan",
+          "points": 4
+        }
+      ],
+      "explanation": "Mengakui peran bawahan di depan atasan adalah kejujuran sekaligus kepemimpinan yang baik. Penghargaan diam-diam belum meluruskan penilaian atasan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p4-2",
+      "stem": "Anda diminta menyelesaikan pekerjaan dengan cara yang menurut Anda kurang tepat, tetapi tidak melanggar aturan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan pertimbangan dan usul Anda, lalu melaksanakan keputusan akhir dengan baik",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Melaksanakannya dengan cara Anda sendiri selama hasil akhirnya tetap sama baiknya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Melaksanakannya sesuai perintah dan mencatat hasilnya sebagai bahan evaluasi",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengulur waktu sampai atasan mengubah pikirannya",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta atasan memberikan perintah itu secara tertulis lebih dahulu",
+          "points": 2
+        }
+      ],
+      "explanation": "Pendapat disampaikan pada tempatnya, dan keputusan dilaksanakan dengan sungguh-sungguh. Mengganti cara tanpa izin mengabaikan arahan, meskipun niatnya baik."
+    },
+    {
+      "slug": "tkp-profesionalisme-p4-3",
+      "stem": "Data yang Anda perlukan untuk laporan tidak lengkap, sedangkan tenggatnya besok. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan laporan dengan data yang ada dan menandai bagian yang masih kosong beserta rencananya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta perpanjangan waktu agar laporan dapat diserahkan dalam keadaan lengkap",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengisi bagian yang kosong dengan perkiraan yang masuk akal tanpa keterangan agar laporan tampak lengkap",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menghubungi semua sumber data malam ini dan melengkapi sebanyak yang dapat diperoleh",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyalin angka dari laporan tahun lalu agar tidak terlihat kosong",
+          "points": 1
+        }
+      ],
+      "explanation": "Laporan tepat waktu yang jujur tentang kekurangannya tetap berguna bagi pimpinan. Mengisi perkiraan tanpa keterangan atau menyalin data lama adalah pemalsuan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p4-4",
+      "stem": "Anda sedang cuti ketika kantor mengalami masalah yang hanya Anda pahami. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kembali ke kantor sebentar untuk menyelesaikannya, lalu melanjutkan cuti Anda pada hari berikutnya seperti rencana semula",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Memberi petunjuk dari jauh dan setelah cuti menyusun panduan agar rekan lain mampu menanganinya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menjanjikan akan menyelesaikannya pada hari pertama setelah cuti",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mematikan telepon karena cuti adalah hak yang tidak boleh diganggu",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Memberi petunjuk melalui telepon sampai masalah itu selesai",
+          "points": 4
+        }
+      ],
+      "explanation": "Bantuan dari jauh menyelesaikan masalah hari ini, dan panduan mencegah ketergantungan pada satu orang. Kembali ke kantor menunjukkan komitmen, tetapi tidak memperbaiki penyebabnya."
+    },
+    {
+      "slug": "tkp-profesionalisme-p4-5",
+      "stem": "Rekan mengajak Anda membicarakan kejelekan atasan saat istirahat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendengarkan sebentar tanpa memberi komentar, lalu kembali ke meja kerja",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengalihkan pembicaraan ke hal lain yang lebih bermanfaat",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Tidak ikut serta dan menyarankan keberatannya disampaikan langsung kepada atasan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Melaporkan pembicaraan itu kepada atasan agar rekan tersebut ditegur",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menceritakan pengalaman Anda sendiri agar ia merasa tidak sendirian",
+          "points": 2
+        }
+      ],
+      "explanation": "Mengarahkan keberatan ke jalur yang tepat membantu menyelesaikan masalah. Mengalihkan topik menghentikan gunjingan, tetapi keberatannya tetap tersimpan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p4-6",
+      "stem": "Pekerjaan Anda selesai dua jam sebelum jam pulang, sedangkan rekan-rekan masih sibuk. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pulang lebih awal karena tugas Anda sudah selesai",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mempelajari peraturan baru yang berkaitan dengan tugas-tugas Anda di kantor",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memeriksa kembali hasil pekerjaan Anda agar tidak ada kesalahan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Beristirahat di meja kerja sambil menunggu waktu pulang",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menawarkan bantuan kepada rekan atau menyiapkan pekerjaan untuk besok",
+          "points": 5
+        }
+      ],
+      "explanation": "Waktu kerja dipakai untuk menambah hasil bersama. Memeriksa ulang dan belajar juga bermanfaat, sedangkan pulang lebih awal melanggar jam kerja."
+    },
+    {
+      "slug": "tkp-profesionalisme-p4-7",
+      "stem": "Menurut Anda, etika kerja paling teruji ketika seseorang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dapat memperoleh keuntungan dari berbuat curang tanpa diketahui siapa pun",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Bekerja dengan rekan yang sifatnya berbeda dengan dirinya",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menerima penghargaan atas hasil kerjanya di depan orang banyak",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengerjakan banyak tugas dengan tenggat yang hampir bersamaan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menghadapi tekanan dari atasan untuk melanggar aturan yang berlaku",
+          "points": 4
+        }
+      ],
+      "explanation": "Ketika tidak ada pengawasan dan ada keuntungan, hanya nilai yang diyakini yang menahan seseorang. Tekanan atasan juga ujian berat, tetapi biasanya masih ada pihak lain yang mengetahui."
+    }
+  ]
+}

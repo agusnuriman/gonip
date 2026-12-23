@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Adaptasi terhadap Perkembangan TIK",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-adaptasi-tik-p5-1",
+      "stem": "Kantor memperkenalkan sistem kerja tanpa kertas. Pada minggu pertama, pekerjaan Anda justru melambat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berlatih memakai sistem itu di luar jam sibuk sampai terbiasa",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Memakai sistem baru sambil tetap mencetak dokumen sebagai cadangan untuk berjaga-jaga",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan agar penerapan sistem ditunda sampai semua pegawai siap",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Kembali memakai kertas secara diam-diam agar pekerjaan cepat selesai",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mencatat hambatan yang Anda alami, mempelajari jalan keluarnya, dan membagikannya kepada rekan",
+          "points": 5
+        }
+      ],
+      "explanation": "Perlambatan di awal adalah bagian dari belajar, dan catatan hambatan mempercepat penyesuaian semua orang. Berlatih sendiri juga baik, tetapi manfaatnya hanya bagi Anda."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p5-2",
+      "stem": "Anda menerima pesan dari nomor tidak dikenal yang mengaku sebagai pimpinan dan meminta data pegawai segera. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengirimkannya segera karena pimpinan yang meminta",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Tidak menanggapinya dan memberi tahu rekan-rekan agar berhati-hati",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memastikannya melalui nomor resmi pimpinan sebelum melakukan apa pun",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengirimkan data yang menurut Anda tidak rahasia",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta pengirimnya menyebutkan nama lengkap, jabatan, dan alasan memerlukan data itu",
+          "points": 3
+        }
+      ],
+      "explanation": "Pemeriksaan melalui saluran resmi memastikan kebenarannya tanpa mengabaikan kemungkinan permintaan itu asli. Pertanyaan kepada pengirim mudah dijawab oleh penipu."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p5-3",
+      "stem": "Pelatihan daring dari kantor dapat diselesaikan dengan membiarkan videonya berputar tanpa ditonton. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkan videonya berputar sambil mengerjakan tugas kantor",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menonton bagian yang berkaitan dengan tugas Anda dan melewati bagian yang lain",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengikutinya dengan sungguh-sungguh dan menerapkan satu hal baru dalam pekerjaan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan mengerjakan ujian akhirnya untuk Anda",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menontonnya sampai selesai dan mengerjakan ujian akhirnya sendiri",
+          "points": 4
+        }
+      ],
+      "explanation": "Kemudahan teknologi menuntut kejujuran pada diri sendiri. Menerapkan hal baru membuktikan bahwa pelatihan itu bermanfaat, lebih dari sekadar menyelesaikannya."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p5-4",
+      "stem": "Warga mengeluh aplikasi kantor sulit dipakai, sedangkan pengembangnya merasa aplikasi sudah lengkap. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyatakan bahwa masalahnya terletak pada kemampuan warga",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Membuat video panduan pemakaian aplikasi agar warga dapat mempelajarinya sendiri di rumah",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengumpulkan keluhan warga dan mengirimkannya kepada pengembang",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan warga sering berlatih supaya terbiasa memakainya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengamati warga memakainya, mencatat titik kesulitannya, dan menyampaikannya kepada pengembang",
+          "points": 5
+        }
+      ],
+      "explanation": "Pengamatan langsung memberi bukti yang dapat ditindaklanjuti pengembang. Kumpulan keluhan berguna, tetapi sering tidak menjelaskan di mana warga tersesat."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p5-5",
+      "stem": "Rekan mengajak Anda memakai perangkat lunak bajakan karena anggaran kantor terbatas. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakai versi percobaan yang resmi sampai masa berlakunya berakhir, lalu mencari yang lain",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menolak dan mengusulkan perangkat lunak gratis yang legal dengan fungsi serupa",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Memakainya karena banyak kantor lain melakukan hal yang sama",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memakainya sementara sambil menunggu anggaran disetujui",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menolak dan mengajukan pembelian lisensi resmi pada anggaran berikutnya",
+          "points": 4
+        }
+      ],
+      "explanation": "Perangkat lunak legal yang gratis memenuhi kebutuhan sekarang tanpa melanggar hak cipta. Mengajukan anggaran juga benar, tetapi pekerjaan hari ini belum terbantu."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p5-6",
+      "stem": "Grup percakapan kantor sangat ramai sehingga pengumuman penting sering terlewat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Merangkum pengumuman penting setiap sore dan membagikannya kepada rekan-rekan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan-rekan mengurangi obrolan yang tidak penting",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Keluar dari grup dan meminta kabar kepada rekan terdekat",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan kanal khusus pengumuman beserta aturan pemakaian yang disepakati",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menandai pesan penting untuk diri Anda sendiri agar tidak terlewat pada kemudian hari",
+          "points": 3
+        }
+      ],
+      "explanation": "Kanal khusus menyelesaikan sumber masalahnya bagi semua orang. Rangkuman harian membantu, tetapi bergantung pada satu orang."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p5-7",
+      "stem": "Menurut Anda, risiko terbesar bila pegawai terlalu bergantung pada teknologi adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pekerjaan terhenti ketika sistem mengalami gangguan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Pegawai menjadi terlalu cepat menyelesaikan pekerjaannya",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Meningkatnya biaya listrik dan pemeliharaan perangkat di kantor",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Berhenti memeriksa kebenaran dan melupakan pertimbangan manusia",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Berkurangnya kesempatan bertemu dan berbincang langsung dengan rekan kerja",
+          "points": 3
+        }
+      ],
+      "explanation": "Hasil teknologi dapat keliru, dan akibatnya ditanggung manusia. Gangguan sistem merepotkan, tetapi dapat diatasi dengan cara cadangan."
+    }
+  ]
+}

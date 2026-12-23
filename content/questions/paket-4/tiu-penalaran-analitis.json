@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Analitis",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-analitis-p4-1",
+      "stem": "Lima siswa, yaitu A, B, C, D, dan E, dibandingkan nilainya dan tidak ada nilai yang sama. Nilai A lebih tinggi daripada B. Nilai C lebih rendah daripada D. Nilai E paling tinggi. Nilai B lebih tinggi daripada D. Peringkat ketiga ditempati ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "A",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "B",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "C",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "D",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "E",
+          "points": 0
+        }
+      ],
+      "explanation": "E paling tinggi, lalu A di atas B, B di atas D, dan D di atas C. Urutannya E, A, B, D, C, jadi peringkat ketiga adalah B."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p4-2",
+      "stem": "Tiga dari lima petugas, yaitu V, W, X, Y, dan Z, dipilih untuk piket. Syaratnya: V dan X tidak boleh bersama; bila W dipilih, Y juga dipilih; Z tidak dipilih bila Y dipilih. Susunan yang memenuhi semua syarat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "W, Y, Z",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "V, X, Y",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "V, W, Z",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "W, X, Z",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "V, W, Y",
+          "points": 5
+        }
+      ],
+      "explanation": "V bersama X melanggar syarat pertama. W tanpa Y melanggar syarat kedua. Y bersama Z melanggar syarat ketiga. Hanya V, W, Y yang memenuhi semuanya."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p4-3",
+      "stem": "Enam kursi berderet dari kiri ke kanan ditempati P, Q, R, S, T, dan U. P duduk di kursi pertama dan U di kursi keenam. Q duduk tepat di antara R dan S. T bersebelahan dengan U. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "S duduk di kursi keempat",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "R duduk di kursi kedua",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "S bersebelahan dengan T",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Q duduk di kursi ketiga",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "R bersebelahan dengan P",
+          "points": 0
+        }
+      ],
+      "explanation": "U di kursi keenam, jadi T di kursi kelima. Kursi kedua sampai keempat diisi R, Q, S atau S, Q, R. Pada kedua susunan itu Q selalu di kursi ketiga."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p4-4",
+      "stem": "Empat paket, yaitu W, X, Y, dan Z, dikirim pada hari berbeda dari Senin sampai Kamis. X dikirim sebelum Z. W tidak dikirim pada hari Senin atau Kamis. Y dikirim tepat setelah W. Urutan pengiriman yang mungkin adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Z, W, Y, X",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "X, W, Y, Z",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "W, Y, X, Z",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "X, Y, W, Z",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "X, W, Z, Y",
+          "points": 0
+        }
+      ],
+      "explanation": "W hanya boleh hari Selasa atau Rabu dan Y tepat setelahnya. Urutan X, W, Y, Z memenuhi semuanya. Pilihan lain melanggar letak W, letak Y, atau urutan X sebelum Z."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Induktif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-induktif-p2-1",
+      "stem": "Dalam lima tahun terakhir, setiap kali harga pupuk naik lebih dari 20%, luas tanam jagung di suatu kabupaten turun pada musim berikutnya. Tahun ini harga pupuk naik 25%. Perkiraan yang paling berpeluang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luas tanam jagung di kabupaten itu kemungkinan turun pada musim berikutnya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Luas tanam jagung naik karena petani ingin menutup biaya pupuk",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Harga jagung akan turun sebesar 25% pada musim berikutnya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Luas tanam jagung di seluruh Indonesia pasti turun pada musim berikutnya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Petani di kabupaten itu akan berhenti menanam jagung untuk selamanya",
+          "points": 0
+        }
+      ],
+      "explanation": "Pola yang berulang selama lima tahun mendukung perkiraan serupa untuk kabupaten yang sama. Kata \"kemungkinan\" menjaga simpulan tetap sesuai bukti, sedangkan pilihan lain meluas ke luar data atau berlawanan dengan pola."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p2-2",
+      "stem": "Sebuah klinik mencatat bahwa pasien yang menerima pesan pengingat datang tepat waktu lebih sering daripada pasien yang tidak menerimanya. Temuan tambahan yang paling memperkuat dugaan bahwa pesan pengingat berpengaruh adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Klinik menambah jumlah dokter pada bulan yang sama",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Pesan hanya dikirim kepada pasien yang biasanya disiplin",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Pasien dibagi secara acak ke kelompok yang menerima dan yang tidak menerima pesan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Jumlah pasien klinik tetap sama selama pencatatan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Pasien yang menerima pesan tinggal lebih dekat dengan klinik",
+          "points": 0
+        }
+      ],
+      "explanation": "Pembagian acak membuat kedua kelompok serupa, jadi perbedaannya lebih mungkin disebabkan pesan. Jarak rumah dan sifat disiplin justru memberi penjelasan lain yang melemahkan dugaan."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p2-3",
+      "stem": "Empat dari lima kota yang membangun jalur khusus bus mengalami penurunan waktu tempuh. Satu kota tidak mengalaminya karena jalurnya sering dipakai kendaraan pribadi. Generalisasi yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jalur khusus bus selalu menurunkan waktu tempuh di kota mana pun",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Jalur khusus bus cenderung menurunkan waktu tempuh bila benar-benar steril dari kendaraan lain",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Kota yang tidak memiliki jalur khusus bus pasti macet",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Jalur khusus bus tidak berpengaruh karena ada kota yang gagal",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Kendaraan pribadi harus dilarang di seluruh jalan kota",
+          "points": 0
+        }
+      ],
+      "explanation": "Empat kota mendukung manfaat jalur khusus, dan satu kota yang gagal menunjukkan syaratnya. Generalisasi yang baik memuat keduanya tanpa memakai kata \"selalu\" atau \"pasti\"."
+    }
+  ]
+}

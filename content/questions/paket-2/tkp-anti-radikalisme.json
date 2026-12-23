@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Anti Radikalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-anti-radikalisme-p2-1",
+      "stem": "Seorang teman lama mengajak Anda ke kajian tertutup dan meminta Anda merahasiakannya dari keluarga. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Datang sekali untuk mengetahui isinya",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Datang dan merahasiakannya sesuai permintaan",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mencari tahu lebih dahulu tentang kelompok penyelenggaranya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menolak dan menyarankan kajian yang terbuka untuk umum dengan pembicara yang dikenal luas oleh masyarakat",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menolak, menanyakan isi kajiannya, dan mengajak ia berdiskusi secara terbuka",
+          "points": 5
+        }
+      ],
+      "explanation": "Permintaan merahasiakan dari keluarga merupakan tanda bahaya. Menolak sambil membuka dialog melindungi Anda dan memberi teman itu kesempatan berpikir ulang."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p2-2",
+      "stem": "Keponakan Anda mulai menyebut orang yang berbeda pendapat dengannya sebagai musuh. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menasihatinya bahwa pandangan itu keliru",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menganggapnya sebagai kenakalan remaja biasa",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Memberi tahu orang tuanya agar bersama-sama mendampinginya dan mengawasi siapa saja yang sering berhubungan dengannya di media sosial",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membatasi penggunaan ponselnya tanpa penjelasan",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengajaknya berbincang tenang, mendengarkan sumber pandangannya, dan mengenalkan sudut pandang lain",
+          "points": 5
+        }
+      ],
+      "explanation": "Mendengarkan membuka jalan untuk memahami dari mana pandangan itu datang. Nasihat sepihak atau larangan tanpa penjelasan sering membuat remaja makin tertutup."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p2-3",
+      "stem": "Di grup percakapan warga beredar video lama yang disebut sebagai kerusuhan antaragama hari ini. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghapusnya dari ponsel Anda",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Memeriksa asal video, lalu menyampaikan klarifikasi beserta sumbernya di grup",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta anggota grup tidak menyebarkannya sebelum jelas kebenarannya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Melaporkannya kepada admin grup",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Meneruskannya agar orang lain waspada",
+          "points": 1
+        }
+      ],
+      "explanation": "Klarifikasi dengan sumber menghentikan kabar bohong di tempat ia beredar. Meminta menahan diri juga baik, tetapi warga tetap belum mengetahui faktanya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p2-4",
+      "stem": "Rekan kerja Anda menolak mengikuti upacara bendera karena menganggap Pancasila bertentangan dengan keyakinannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajaknya berdialog tentang kewajiban sebagai pegawai dan melaporkannya kepada atasan bila ia tetap menolak",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyerahkan persoalan itu kepada atasan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan bahwa Pancasila menghormati semua agama, lalu memberinya waktu untuk memikirkan kembali sikapnya sebelum upacara bendera berikutnya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membantu mencarikan alasan agar ia tidak dikenai sanksi",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menghormati pilihannya sebagai urusan pribadi",
+          "points": 2
+        }
+      ],
+      "explanation": "Setia pada Pancasila adalah kewajiban pegawai ASN. Dialog didahulukan, dan pelaporan dilakukan bila penolakan berlanjut. Menganggapnya urusan pribadi mengabaikan kewajiban itu."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p2-5",
+      "stem": "Sebuah organisasi meminta izin memakai aula kantor. Dari penelusuran, pengurusnya pernah menyerukan kekerasan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi izin karena semua warga berhak berkumpul",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Meneruskan permohonan kepada pimpinan tanpa catatan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan temuan beserta buktinya kepada pimpinan dan menyarankan penolakan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta organisasi itu menjelaskan isi acaranya secara tertulis dan melampirkan daftar pembicara",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Memberi izin dengan syarat acara diawasi",
+          "points": 2
+        }
+      ],
+      "explanation": "Pimpinan membutuhkan informasi lengkap untuk memutuskan. Hak berkumpul dibatasi oleh kewajiban menghormati hak orang lain dan ketertiban umum, sehingga seruan kekerasan tidak dapat diabaikan."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p2-6",
+      "stem": "Seorang mantan narapidana terorisme yang sudah menjalani pembinaan pindah ke lingkungan Anda. Warga menolaknya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengunjunginya dan mengajaknya mengikuti kegiatan warga tanpa menunggu persetujuan warga lain",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengajak warga dan aparat berdialog agar ia diterima dan tetap didampingi",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mendukung penolakan demi keamanan lingkungan",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menjaga jarak sambil mengamati kegiatannya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta warga menunggu penjelasan dari aparat",
+          "points": 3
+        }
+      ],
+      "explanation": "Penerimaan masyarakat membantu mencegah seseorang kembali ke kelompok lama, dan pendampingan aparat menjawab kekhawatiran warga. Penolakan justru dapat mendorongnya kembali."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p2-7",
+      "stem": "Menurut Anda, perbedaan pandangan politik di tempat kerja sebaiknya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dijadikan dasar memilih rekan satu tim",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Dibahas hanya dengan rekan yang sepaham",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Dihormati tanpa memengaruhi pelayanan dan kerja sama",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Diselesaikan dengan mengikuti pandangan pimpinan",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Tidak dibicarakan selama jam kerja",
+          "points": 4
+        }
+      ],
+      "explanation": "Perbedaan pandangan yang tidak bertentangan dengan ideologi bangsa adalah hal wajar. Yang penting, perbedaan itu tidak mengganggu netralitas pelayanan dan kerja sama."
+    }
+  ]
+}

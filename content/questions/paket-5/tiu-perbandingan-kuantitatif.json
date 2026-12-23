@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Perbandingan Kuantitatif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p5-1",
+      "stem": "P = 12% dari 450 dan Q = 450% dari 12. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P = 10Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "10P = Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P = Q",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "P < Q",
+          "points": 0
+        }
+      ],
+      "explanation": "P = 12/100 × 450 = 54 dan Q = 450/100 × 12 = 54. Kedua perkalian itu memakai bilangan yang sama."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p5-2",
+      "stem": "Diketahui x bilangan bulat dari −4 sampai 4, P = x² + 1, dan Q = 2x. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P < Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P = Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "P ≥ Q",
+          "points": 5
+        }
+      ],
+      "explanation": "P − Q = x² − 2x + 1 = (x − 1)², yang tidak pernah negatif. Keduanya sama ketika x = 1, jadi P ≥ Q."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p5-3",
+      "stem": "Dalam satu jam, mesin P membuat 150 baut, mesin Q membuat 6 baut setiap 2 menit, dan mesin R membuat 1 baut setiap 25 detik. Urutan mesin dari yang paling lambat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Q, P, R",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P, R, Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P, Q, R",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "R, Q, P",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "R, P, Q",
+          "points": 5
+        }
+      ],
+      "explanation": "Samakan satuannya per jam: P 150 baut, Q 6 × 30 = 180 baut, dan R 3.600 ÷ 25 = 144 baut. Yang paling lambat R, lalu P, lalu Q."
+    }
+  ]
+}

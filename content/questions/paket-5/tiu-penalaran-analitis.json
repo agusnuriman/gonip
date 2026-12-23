@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Analitis",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-analitis-p5-1",
+      "stem": "Lima mobil, yaitu merah, putih, hitam, biru, dan silver, diparkir berderet dari kiri ke kanan. Mobil hitam berada di tengah. Mobil merah tepat di sebelah kiri mobil hitam. Mobil biru di sebelah kanan mobil silver. Mobil putih tidak berada di ujung. Mobil yang berada paling kanan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "merah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "putih",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "hitam",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "biru",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "silver",
+          "points": 0
+        }
+      ],
+      "explanation": "Hitam di posisi 3 dan merah di posisi 2. Putih tidak di ujung, jadi di posisi 4. Silver dan biru mengisi posisi 1 dan 5, dan karena biru di kanan silver, biru berada di posisi 5."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p5-2",
+      "stem": "Dari tujuh buah, yaitu apel, belimbing, ceri, duku, elai, feijoa, dan gandaria, dipilih tiga. Syaratnya: apel atau belimbing harus dipilih, tetapi tidak keduanya; ceri dan duku harus dipilih bersama atau tidak sama sekali; elai tidak dipilih bila apel dipilih. Susunan yang memenuhi semua syarat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "apel, ceri, feijoa",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "belimbing, elai, gandaria",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "elai, feijoa, gandaria",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "apel, elai, gandaria",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "apel, belimbing, feijoa",
+          "points": 0
+        }
+      ],
+      "explanation": "Apel bersama belimbing, atau tanpa keduanya, melanggar syarat pertama. Ceri tanpa duku melanggar syarat kedua. Apel bersama elai melanggar syarat ketiga. Belimbing, elai, gandaria memenuhi semuanya."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p5-3",
+      "stem": "Enam peserta, yaitu K, L, M, N, O, dan P, tampil bergiliran. K tampil tepat sebelum L. M tampil tepat setelah L. N tampil pertama atau terakhir. O tampil sebelum K. P tampil keenam. Peserta yang tampil kelima adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "K",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "L",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "M",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "N",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "O",
+          "points": 0
+        }
+      ],
+      "explanation": "P keenam, jadi N pertama. K, L, M berurutan dan O sebelum K, sehingga O kedua, K ketiga, L keempat, dan M kelima."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p5-4",
+      "stem": "Lima tugas, yaitu A, B, C, D, dan E, dikerjakan satu per hari dari Senin sampai Jumat. A dikerjakan sebelum C. D dikerjakan hari Rabu. E tidak dikerjakan bersebelahan hari dengan D. B dikerjakan setelah D. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "C dikerjakan hari Jumat",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "A dikerjakan hari Senin",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "E dikerjakan hari Senin atau Jumat",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "B dikerjakan hari Kamis",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "C dikerjakan setelah D",
+          "points": 0
+        }
+      ],
+      "explanation": "D di hari Rabu, jadi E tidak mungkin Selasa atau Kamis. Sisanya Senin atau Jumat. Hari untuk A, B, dan C bergantung pada letak E sehingga tidak pasti."
+    }
+  ]
+}

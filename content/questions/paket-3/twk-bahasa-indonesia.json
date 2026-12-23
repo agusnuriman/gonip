@@ -1,0 +1,199 @@
+{
+  "section": "TWK",
+  "topic": "Bahasa Indonesia",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-bahasa-indonesia-p3-1",
+      "stem": "Penulisan yang sesuai dengan kaidah ejaan terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ibu membeli: jeruk, mangga, dan apel di Pasar Senen.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Ibu membeli jeruk, mangga, dan apel di pasar Senen.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Ibu membeli Jeruk, Mangga, dan Apel di Pasar Senen.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Ibu membeli jeruk, mangga, dan apel di Pasar Senen.",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Ibu membeli jeruk mangga, dan apel di Pasar senen.",
+          "points": 0
+        }
+      ],
+      "explanation": "Nama diri \"Pasar Senen\" berhuruf kapital, sedangkan nama buah tidak. Tanda titik dua tidak dipakai bila rincian merupakan pelengkap yang mengakhiri pernyataan."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p3-2",
+      "stem": "Kata \"mengakomodasi\" dalam kalimat \"Aturan baru itu mengakomodasi kebutuhan penyandang disabilitas\" bermakna ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengumumkan secara terbuka",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mengumpulkan data mengenai",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menyewakan tempat tinggal kepada",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menyediakan sesuatu untuk memenuhi",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "membatasi pemenuhan terhadap",
+          "points": 0
+        }
+      ],
+      "explanation": "Dalam kalimat itu, mengakomodasi berarti menyediakan sesuatu untuk memenuhi kebutuhan. Makna \"tempat tinggal\" berkaitan dengan kata akomodasi dalam konteks perjalanan, bukan konteks ini."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p3-3",
+      "stem": "Kalimat yang tidak menimbulkan makna ganda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Buku sejarah baru itu dibeli oleh perpustakaan daerah.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Istri pegawai yang baru dilantik itu bernama Ratna, sedangkan pegawainya bernama Yusuf.",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Anak dokter yang ramah itu bersekolah di kota lain.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Istri pegawai baru itu datang ke kantor pada pagi hari.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rumah pejabat yang tua itu terletak di tepi jalan raya.",
+          "points": 0
+        }
+      ],
+      "explanation": "Empat kalimat lain tidak jelas menerangkan kata yang mana, misalnya siapa yang baru, tua, atau ramah. Kalimat tentang Ratna dan Yusuf menyebut kedua orangnya sehingga maksudnya terang."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p3-4",
+      "stem": "Bacalah paragraf berikut.\n\nPasar tradisional di kota itu kehilangan seperempat pembelinya dalam dua tahun. Pengelola lalu memperbaiki saluran air, menata lapak, dan menyediakan pembayaran nontunai. Enam bulan kemudian, jumlah pembeli kembali seperti semula, meskipun dua pasar swalayan baru dibuka di dekatnya.\n\nPernyataan yang didukung paragraf tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pengelola pasar swalayan membantu memperbaiki pasar tradisional",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Pembayaran nontunai adalah satu-satunya penyebab pembeli kembali datang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Perbaikan pasar berjalan seiring dengan pulihnya jumlah pembeli",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Pasar swalayan baru menyebabkan pasar tradisional kehilangan pembelinya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Jumlah pembeli pasar tradisional kini melebihi jumlah dua tahun yang lalu",
+          "points": 0
+        }
+      ],
+      "explanation": "Paragraf hanya menyebut perbaikan dan pulihnya pembeli secara berurutan. Pasar swalayan dibuka setelah penurunan terjadi, dan jumlah pembeli \"kembali seperti semula\", bukan melebihinya."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p3-5",
+      "stem": "Bacalah teks berikut.\n\nPenulis: \"Kota ini memerlukan taman kota, bukan gedung parkir baru. Tahun lalu, luas ruang hijau hanya 8% dari luas kota. Warga harus berjalan rata-rata tiga kilometer untuk menemukan taman.\"\n\nTujuan penulis menyajikan angka dalam teks tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menjelaskan cara menghitung luas ruang hijau di sebuah kota",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menunjukkan bahwa warga kota itu gemar berjalan kaki setiap hari",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "membuktikan bahwa jumlah gedung parkir sudah melebihi kebutuhan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "membandingkan luas gedung parkir dengan luas taman di kota itu",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mendukung pendapatnya bahwa kota memerlukan lebih banyak taman",
+          "points": 5
+        }
+      ],
+      "explanation": "Kalimat pertama berisi pendapat, dan dua kalimat berikutnya memberi data untuk mendukungnya. Teks tidak memuat data tentang gedung parkir."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p3-6",
+      "stem": "Bacalah pengumuman berikut.\n\nPendaftaran pelatihan dibuka 3–14 Februari. Peserta harus berusia 18–35 tahun dan belum pernah mengikuti pelatihan serupa. Berkas diserahkan langsung ke kantor kelurahan pada jam kerja. Peserta dari luar kota dapat mengirim berkas melalui pos.\n\nOrang yang memenuhi syarat dan tata cara pendaftaran adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sinta, 25 tahun, dari luar kota, menyerahkan berkas ke kelurahan pada 17 Februari",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Tono, 36 tahun, warga setempat, menyerahkan berkas ke kelurahan pada 5 Februari",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Wati, 34 tahun, dari luar kota, mengirim berkas melalui pos pada 10 Februari",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Yoga, 28 tahun, pernah mengikuti pelatihan serupa, mendaftar pada 4 Februari",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rudi, 20 tahun, warga setempat, mengirim berkas melalui pos pada 6 Februari",
+          "points": 0
+        }
+      ],
+      "explanation": "Wati memenuhi batas usia, waktu, dan cara pengiriman bagi peserta luar kota. Tono melewati batas usia, Rudi seharusnya menyerahkan langsung, Sinta terlambat, dan Yoga pernah mengikuti pelatihan serupa."
+    }
+  ]
+}

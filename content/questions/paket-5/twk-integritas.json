@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Integritas",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-integritas-p5-1",
+      "stem": "Seorang pejabat menjanjikan proyek kepada pengusaha dengan imbalan sumbangan untuk rumah ibadah di kampungnya. Penilaian yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tetap merupakan penyalahgunaan jabatan meskipun uangnya dipakai untuk kegiatan keagamaan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "menjadi salah hanya bila nilai proyeknya lebih besar daripada nilai sumbangannya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "tidak dapat dinilai karena sumbangan keagamaan adalah urusan pribadi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "dapat dibenarkan karena pejabat itu tidak menikmati sendiri uang sumbangan tersebut",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "dapat dibenarkan apabila seluruh sumbangan dicatat secara terbuka oleh pengurus rumah ibadah",
+          "points": 0
+        }
+      ],
+      "explanation": "Proyek dijadikan alat tukar, jadi kewenangan dipakai untuk kepentingan tertentu. Tujuan yang baik tidak membenarkan cara yang menyalahi jabatan.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 3."
+    },
+    {
+      "slug": "twk-integritas-p5-2",
+      "stem": "Menurut Penjelasan Pasal 12B, yang termasuk gratifikasi dalam arti luas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "warisan orang tua yang dibagikan kepada seluruh ahli waris menurut hukum",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "penggantian biaya perjalanan dinas yang sesuai dengan bukti pengeluaran sebenarnya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "keuntungan usaha milik pasangan yang tidak berhubungan dengan jabatan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "gaji pokok dan tunjangan jabatan yang dibayarkan negara setiap bulan kepada pejabat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "tiket perjalanan, fasilitas penginapan, dan rabat yang diterima pejabat",
+          "points": 5
+        }
+      ],
+      "explanation": "Gratifikasi mencakup uang, barang, rabat, komisi, pinjaman tanpa bunga, tiket perjalanan, fasilitas penginapan, dan lainnya. Gaji dan penggantian biaya resmi adalah hak yang diatur negara.",
+      "reference": "UU Nomor 31 Tahun 1999 jo. UU Nomor 20 Tahun 2001 Pasal 12B ayat (1) dan penjelasannya."
+    },
+    {
+      "slug": "twk-integritas-p5-3",
+      "stem": "Rina diminta mengubah hasil notula rapat agar keputusan yang tidak populer terlihat disetujui semua peserta. Sikap yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menghapus seluruh bagian pembahasan dan hanya menuliskan keputusan akhirnya saja",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mengubahnya sedikit saja agar pimpinan tidak kecewa kepada hasil kerjanya sebagai notulis",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "mempertahankan catatan sesuai jalannya rapat, termasuk pendapat yang berbeda",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "mengubahnya karena notula adalah dokumen internal yang jarang dibaca orang di luar kantor",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menyerahkan rekaman rapat kepada wartawan supaya kebenarannya diketahui",
+          "points": 0
+        }
+      ],
+      "explanation": "Notula adalah bukti proses pengambilan keputusan. Mengubah atau menghilangkan perbedaan pendapat sama dengan memalsukan catatan, sedangkan menyerahkan rekaman ke wartawan melanggar kerahasiaan.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 1."
+    },
+    {
+      "slug": "twk-integritas-p5-4",
+      "stem": "Seorang pimpinan selalu berbicara tentang disiplin, tetapi sering datang terlambat tanpa keterangan. Akibat yang paling mungkin terjadi di kantornya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pegawai menganggap aturan disiplin hanya berlaku di atas kertas",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "pegawai mengusulkan pimpinan itu memperoleh penghargaan disiplin",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "pegawai menjadi lebih menghormati pimpinan karena kesibukannya yang luar biasa",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "pegawai datang lebih awal supaya dapat menggantikan tugas pimpinannya setiap pagi",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pegawai meminta agar jam kerja kantor diperpanjang sampai sore hari setiap harinya",
+          "points": 0
+        }
+      ],
+      "explanation": "Perilaku pimpinan menjadi ukuran nyata bagi pegawai. Ucapan yang tidak sejalan dengan tindakan melemahkan kepercayaan terhadap aturan.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b."
+    },
+    {
+      "slug": "twk-integritas-p5-5",
+      "stem": "Dokumen lelang bocor sebelum waktunya. Budi mengetahui pelakunya adalah rekan dekatnya yang sedang kesulitan ekonomi. Langkah terbaik Budi adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menutupinya karena keadaan ekonomi rekannya memang sedang sangat memprihatinkan saat ini",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mendorong rekannya mengaku dan tetap melaporkan kebocoran itu melalui saluran resmi",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "mengaku sebagai pelakunya agar rekannya tidak kehilangan pekerjaan dan penghasilannya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menunggu hasil penyelidikan tanpa menyampaikan apa yang ia ketahui",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mengumpulkan sumbangan bagi rekannya dan menganggap persoalan itu telah selesai",
+          "points": 0
+        }
+      ],
+      "explanation": "Kepedulian kepada rekan ditunjukkan dengan mendorongnya bertanggung jawab. Menutupi atau mengaku palsu menghalangi pengungkapan dan merugikan peserta lelang yang jujur.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 3."
+    },
+    {
+      "slug": "twk-integritas-p5-6",
+      "stem": "Kantor menerapkan sistem pelaporan pelanggaran, tetapi hampir tidak ada laporan yang masuk. Padahal, survei tertutup menunjukkan banyak pegawai mengetahui pelanggaran. Perbaikan yang paling diperlukan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memberi sanksi kepada setiap pegawai yang terbukti tidak pernah membuat laporan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menjamin perlindungan pelapor dan menunjukkan bahwa laporan ditindaklanjuti",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "menghentikan sistem itu karena menandakan kantor sudah bebas dari pelanggaran",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mewajibkan setiap pegawai membuat paling sedikit satu laporan dalam sebulan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mengumumkan nama pelapor agar pegawai lain mencontoh keberaniannya",
+          "points": 0
+        }
+      ],
+      "explanation": "Pegawai mengetahui pelanggaran tetapi tidak melapor, kemungkinan karena takut atau tidak percaya. Perlindungan dan tindak lanjut menjawab kedua sebab itu, sedangkan mengumumkan nama pelapor memperbesar ketakutan.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 3."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Integritas",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-integritas-p3-1",
+      "stem": "Menurut UU Nomor 28 Tahun 1999, perbuatan penyelenggara negara yang secara melawan hukum menguntungkan keluarga atau kroninya di atas kepentingan masyarakat disebut ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "korupsi",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "kolusi",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "nepotisme",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "gratifikasi",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pencucian uang",
+          "points": 0
+        }
+      ],
+      "explanation": "Nepotisme menguntungkan keluarga atau kroni. Kolusi adalah permufakatan melawan hukum antarpenyelenggara negara atau dengan pihak lain, sedangkan gratifikasi adalah pemberian dalam arti luas.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 1 angka 5."
+    },
+    {
+      "slug": "twk-integritas-p3-2",
+      "stem": "Dimas menjadi anggota panitia pengadaan. Ia baru mengetahui bahwa salah satu peserta tender adalah perusahaan milik kakaknya. Langkah yang paling berintegritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tetap menilai karena ia yakin mampu bersikap objektif terhadap semua peserta tender",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "merahasiakannya dari panitia lain karena belum ada aturan yang dilanggar",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "meminta kakaknya mengganti nama perusahaan sebelum penilaian tender dimulai",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "memberi nilai rendah kepada perusahaan kakaknya agar tidak dituduh memihak",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menyatakan adanya konflik kepentingan dan meminta tidak dilibatkan dalam penilaian",
+          "points": 5
+        }
+      ],
+      "explanation": "Hubungan keluarga menimbulkan konflik kepentingan, terlepas dari niat Dimas. Menyatakannya secara terbuka menjaga keadilan. Memberi nilai rendah dengan sengaja juga tidak objektif.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 5."
+    },
+    {
+      "slug": "twk-integritas-p3-3",
+      "stem": "Seorang pegawai membocorkan rencana mutasi pejabat kepada wartawan karena merasa publik berhak tahu, padahal dokumennya masih rahasia. Tindakan itu melanggar nilai dasar ASN ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "loyal, karena tidak menjaga rahasia jabatan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "adaptif, karena tidak cepat menyesuaikan diri dengan perubahan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kompeten, karena tidak meningkatkan kemampuan diri",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kolaboratif, karena tidak melibatkan rekan kerja",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "harmonis, karena tidak menghargai perbedaan pendapat",
+          "points": 0
+        }
+      ],
+      "explanation": "Dalam UU ASN, menjaga rahasia jabatan dan negara termasuk penjabaran nilai loyal. Keterbukaan informasi memiliki saluran resmi, bukan pembocoran dokumen.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf e angka 3."
+    },
+    {
+      "slug": "twk-integritas-p3-4",
+      "stem": "Penyelenggara negara wajib melaporkan dan mengumumkan kekayaannya sebelum dan setelah menjabat. Tujuan utama kewajiban itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memungkinkan publik mengawasi pertambahan kekayaan yang tidak wajar",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "memastikan hanya orang yang berkecukupan yang dapat menduduki jabatan negara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menghitung pajak yang harus dibayar oleh seluruh anggota keluarga pejabat",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menentukan besarnya gaji dan tunjangan yang akan diterima selama menjabat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menjadi dasar pembagian tugas di antara para pejabat pada instansi yang sama",
+          "points": 0
+        }
+      ],
+      "explanation": "Laporan sebelum dan sesudah menjabat dapat dibandingkan, sehingga pertambahan yang tidak wajar terlihat. Kewajiban ini mencegah korupsi dan bukan dasar penetapan gaji.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 5."
+    },
+    {
+      "slug": "twk-integritas-p3-5",
+      "stem": "Lina menemukan bahwa nilai ujiannya lebih tinggi daripada seharusnya karena kesalahan sistem. Tidak ada orang lain yang mengetahuinya. Tindakan Lina yang menunjukkan integritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melaporkan kesalahan itu kepada panitia meskipun nilainya akan turun",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "belajar lebih giat supaya kemampuannya sesuai dengan nilai yang diterimanya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menunggu panitia menemukan kesalahan itu dan baru mengaku ketika ditanya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "memberitahukannya kepada teman dekat agar beban pikirannya berkurang",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "diam karena kesalahan itu berasal dari sistem, bukan dari perbuatannya sendiri",
+          "points": 0
+        }
+      ],
+      "explanation": "Integritas diuji ketika kejujuran merugikan diri sendiri dan tidak ada yang mengawasi. Belajar lebih giat itu baik, tetapi tidak memperbaiki nilai yang keliru.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 1."
+    },
+    {
+      "slug": "twk-integritas-p3-6",
+      "stem": "Kantor Anda menerapkan aturan antigratifikasi, tetapi pelanggaran masih terjadi. Upaya yang paling mungkin memperbaiki keadaan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menambah jumlah poster larangan gratifikasi di setiap ruangan kantor dan loket pelayanan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pimpinan memberi teladan dan setiap pelanggaran ditindak tanpa pengecualian",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "menghapus aturan itu karena terbukti tidak mampu mencegah pelanggaran",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mengumumkan nama pegawai yang dicurigai meskipun belum terbukti bersalah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "meminta pegawai menandatangani janji baru setiap bulan di hadapan atasannya",
+          "points": 0
+        }
+      ],
+      "explanation": "Aturan sudah ada, jadi yang kurang adalah keteladanan dan penegakannya. Poster dan janji tertulis hanya bersifat simbolis bila pelanggaran tetap dibiarkan.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 24 ayat (3)."
+    }
+  ]
+}

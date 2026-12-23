@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Silogisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-silogisme-p3-1",
+      "stem": "Semua obat keras memerlukan resep dokter. Semua yang memerlukan resep dokter dicatat apotek. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua obat keras dicatat apotek",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Sebagian obat keras tidak dicatat apotek",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua yang dicatat apotek adalah obat keras",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada obat keras yang dicatat apotek",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua yang memerlukan resep dokter adalah obat keras",
+          "points": 0
+        }
+      ],
+      "explanation": "Obat keras termasuk yang memerlukan resep, dan semua yang memerlukan resep dicatat. Jadi semua obat keras dicatat. Kebalikannya belum tentu benar."
+    },
+    {
+      "slug": "tiu-silogisme-p3-2",
+      "stem": "Sebagian anggota koperasi adalah pedagang. Tidak ada pedagang yang libur pada hari pasar. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian anggota koperasi tidak libur pada hari pasar",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Semua anggota koperasi tidak libur pada hari pasar",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua pedagang adalah anggota koperasi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian anggota koperasi libur pada hari pasar",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua yang tidak libur pada hari pasar adalah pedagang",
+          "points": 0
+        }
+      ],
+      "explanation": "Anggota koperasi yang menjadi pedagang pasti tidak libur pada hari pasar. Anggota lain tidak diketahui, jadi simpulannya terbatas pada \"sebagian\"."
+    },
+    {
+      "slug": "tiu-silogisme-p3-3",
+      "stem": "Jika Rudi lulus seleksi, maka ia pindah ke Makassar. Jika Rudi tidak lulus seleksi, maka ia melanjutkan kuliah. Rudi tidak pindah ke Makassar. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rudi tidak melanjutkan kuliah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Rudi pindah ke kota selain Makassar",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Rudi melanjutkan kuliah",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Rudi lulus seleksi, tetapi menolak pindah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rudi lulus seleksi dan melanjutkan kuliah",
+          "points": 0
+        }
+      ],
+      "explanation": "Rudi tidak pindah, jadi ia tidak lulus. Karena tidak lulus, ia melanjutkan kuliah. Perpindahan ke kota lain tidak pernah disebutkan."
+    },
+    {
+      "slug": "tiu-silogisme-p3-4",
+      "stem": "Pernyataan \"Jika sensor rusak, maka alarm tidak berbunyi\" bernilai benar. Pernyataan yang pasti setara dengannya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jika alarm tidak berbunyi, maka sensor rusak",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Jika alarm berbunyi, maka sensor tidak rusak",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Sensor rusak dan alarm berbunyi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Jika sensor tidak rusak, maka alarm berbunyi",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Sensor rusak dan alarm tidak berbunyi",
+          "points": 0
+        }
+      ],
+      "explanation": "Pernyataan \"jika p maka q\" setara dengan kontraposisinya, \"jika bukan q maka bukan p\". Alarm bisa tidak berbunyi karena sebab lain, jadi pembalikan biasa tidak setara."
+    }
+  ]
+}

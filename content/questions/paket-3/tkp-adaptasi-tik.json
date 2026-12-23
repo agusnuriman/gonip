@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Adaptasi terhadap Perkembangan TIK",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-adaptasi-tik-p3-1",
+      "stem": "Kantor mengganti aplikasi persuratan. Data lama harus dipindahkan, dan Anda menemukan banyak data ganda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membersihkan data ganda sesuai aturan yang disepakati sebelum memindahkannya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memindahkan semua data lebih dahulu agar aplikasi segera dipakai, lalu merapikannya secara bertahap",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memindahkan semuanya apa adanya karena pembersihan data bukan tugas Anda",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memindahkan data terbaru saja dan mengabaikan data lama",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Melaporkan adanya data ganda kepada pengelola aplikasi dan menunggu petunjuk berikutnya",
+          "points": 3
+        }
+      ],
+      "explanation": "Teknologi baru hanya bermanfaat bila datanya baik. Merapikan setelah pemindahan masih mungkin, tetapi pengguna akan bekerja dengan data keliru untuk sementara."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p3-2",
+      "stem": "Sebuah alat penerjemah otomatis tersedia untuk menyusun surat berbahasa Inggris. Anda kurang mahir berbahasa Inggris. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakainya, lalu membandingkan hasilnya dengan surat berbahasa Inggris yang pernah dikirim kantor",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menulis surat berbahasa Indonesia saja agar tidak repot",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengirim hasil terjemahannya karena alat itu biasanya cukup baik",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan yang mahir menulis seluruh suratnya agar hasilnya tidak keliru",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Memakainya untuk draf, memeriksa istilah pentingnya, dan meminta rekan yang mahir meninjau",
+          "points": 5
+        }
+      ],
+      "explanation": "Alat mempercepat kerja, sedangkan pemeriksaan menjaga ketepatan surat resmi. Menyerahkan semuanya kepada rekan aman, tetapi Anda tidak berkembang."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p3-3",
+      "stem": "Data kunjungan warga dapat diolah menjadi grafik, tetapi tidak ada yang meminta Anda membuatnya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu perintah karena tugas Anda hanya mencatat kunjungan",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mempelajari cara mengolah data itu agar siap apabila suatu saat atasan memintanya",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Membuat contoh grafik sederhana dan menawarkannya sebagai bahan perbaikan layanan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memberi tahu atasan bahwa data kunjungan itu sebenarnya dapat diolah menjadi grafik",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menghapus data lama agar penyimpanan komputer tidak penuh",
+          "points": 1
+        }
+      ],
+      "explanation": "Memanfaatkan data tanpa menunggu perintah menunjukkan sikap proaktif. Belajar mengolahnya baik, tetapi manfaatnya baru terasa setelah dipakai."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p3-4",
+      "stem": "Warga meminta Anda mengirim data pribadinya melalui aplikasi pesan agar lebih cepat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan risikonya dan mengarahkan ia ke saluran resmi yang aman",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memintanya datang ke kantor dengan membawa tanda pengenal agar datanya diserahkan langsung",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengirimkannya setelah memastikan bahwa nomor itu benar-benar miliknya sendiri",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengirimkan sebagian datanya saja agar risikonya lebih kecil",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengirimkannya karena ia sendiri yang meminta data tersebut",
+          "points": 1
+        }
+      ],
+      "explanation": "Kemudahan teknologi tetap harus menjaga kerahasiaan. Saluran resmi memberi keamanan sekaligus kemudahan, sedangkan meminta datang ke kantor aman tetapi memberatkan warga."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p3-5",
+      "stem": "Kantor membolehkan bekerja dari rumah dua hari seminggu. Anda merasa sulit berkonsentrasi di rumah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengerjakan tugas ringan di rumah dan menyimpan yang berat untuk di kantor",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Meminta izin bekerja di kantor pada semua hari kerja agar lebih mudah berkonsentrasi",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memakai hari itu untuk beristirahat karena tidak diawasi atasan",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mencoba beberapa cara kerja sampai menemukan yang paling cocok, meskipun hasilnya belum stabil",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyusun jadwal kerja, menyiapkan tempat khusus, dan melaporkan hasil harian secara daring",
+          "points": 5
+        }
+      ],
+      "explanation": "Pengaturan yang jelas membuat cara kerja baru tetap menghasilkan. Mencoba-coba menunjukkan kemauan beradaptasi, tetapi pekerjaan dapat terganggu bila tanpa rencana."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p3-6",
+      "stem": "Rekan Anda memakai akun aplikasi berlangganan milik kantor untuk keperluan usaha pribadinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya selama tidak mengganggu pekerjaan Anda",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Meminta izin memakainya juga untuk keperluan pribadi",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengingatkannya bahwa akun itu milik kantor dan memintanya berhenti",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memberitahukannya kepada pengelola akun agar hak akses rekan itu dibatasi",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan kepadanya apakah ia sudah mendapat izin dari atasan untuk memakainya",
+          "points": 3
+        }
+      ],
+      "explanation": "Teguran langsung memberi kesempatan memperbaiki diri. Bila tidak dihiraukan, barulah dilaporkan. Membiarkannya berarti membenarkan pemakaian milik kantor untuk kepentingan pribadi."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p3-7",
+      "stem": "Menurut Anda, kehadiran kecerdasan buatan dalam pekerjaan kantor sebaiknya ditanggapi dengan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolaknya karena dapat mengambil pekerjaan manusia",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menunggu sampai semua kantor lain memakainya dan terbukti aman",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengikuti panduan resmi pemakaiannya apabila kantor sudah menerbitkan aturan tentang hal itu",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mencobanya untuk keperluan pribadi lebih dahulu sebelum memakainya dalam pekerjaan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mempelajari kemampuan dan batasnya, lalu memakainya di bawah pengawasan manusia",
+          "points": 5
+        }
+      ],
+      "explanation": "Memahami batas alat dan tetap mengawasi hasilnya membuat pemakaiannya bermanfaat dan bertanggung jawab. Menunggu atau menolak membuat pegawai tertinggal."
+    }
+  ]
+}

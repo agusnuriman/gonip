@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Sosial Budaya",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-sosial-budaya-p5-1",
+      "stem": "Anda ditugaskan ke daerah bekas konflik antarkampung. Warga kedua kampung masih saling curiga. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Merancang kegiatan yang kebutuhannya sama bagi kedua kampung dan melibatkan keduanya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengunjungi kedua kampung secara bergantian untuk mendengarkan harapan warganya",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Membuat kegiatan terpisah agar kedua kampung tidak perlu bertemu",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Meminta aparat keamanan mendampingi setiap kegiatan agar tidak terjadi bentrokan kembali",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Memusatkan kegiatan di kampung yang lebih mudah menerima Anda",
+          "points": 1
+        }
+      ],
+      "explanation": "Kepentingan bersama menjadi alasan untuk bekerja sama kembali. Mendengarkan keduanya adalah awal yang baik, sedangkan kegiatan terpisah melestarikan jarak."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p5-2",
+      "stem": "Rekan Anda menolak bersalaman dengan lawan jenis karena keyakinannya. Seorang tamu merasa tersinggung. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta rekan Anda tidak menemui tamu lagi",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyapa tamu itu dengan hangat agar suasana kembali nyaman",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan Anda bersalaman demi menghormati tamu",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan rekan Anda memberi salam dengan isyarat tangan di dada setiap kali menerima tamu",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan kepada tamu dengan ramah bahwa itu bagian dari keyakinannya, bukan tanda tidak hormat",
+          "points": 5
+        }
+      ],
+      "explanation": "Penjelasan membuat kedua pihak saling memahami tanpa mengorbankan keyakinan siapa pun. Memaksa bersalaman melanggar kebebasan berkeyakinan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p5-3",
+      "stem": "Anak-anak pendatang di lingkungan Anda tidak dapat mengikuti pelajaran karena belum lancar berbahasa Indonesia. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu mereka terbiasa dengan sendirinya karena anak-anak cepat belajar",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan keadaan itu kepada pihak sekolah agar mereka memperoleh pelajaran tambahan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengajari anak-anak itu di rumah Anda setiap akhir pekan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan orang tua mereka memakai bahasa Indonesia di rumah",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengajak warga membuka kelompok belajar bersama yang mencampurkan anak setempat dan pendatang",
+          "points": 5
+        }
+      ],
+      "explanation": "Belajar bersama memperbaiki bahasa sekaligus membangun pertemanan. Mengajari sendiri sangat menolong, tetapi manfaat sosialnya lebih kecil."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p5-4",
+      "stem": "Dalam rapat warga, usul dari keluarga yang berbeda agama selalu dilewati tanpa dibahas. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menemui keluarga itu setelah rapat dan menyampaikan bahwa Anda menghargai usulnya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Meminta pemimpin rapat membahas usul itu seperti usul warga yang lain",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mendukung usul itu secara terbuka bila menurut Anda bermanfaat",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan keluarga itu menitipkan usulnya melalui warga yang lain",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Diam karena keputusan rapat berada di tangan pemimpin rapat",
+          "points": 1
+        }
+      ],
+      "explanation": "Meminta perlakuan yang sama menegakkan keadilan bagi semua warga. Mendukung isi usul juga berani, tetapi hak didengar tidak bergantung pada disetujui atau tidaknya usul itu."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p5-5",
+      "stem": "Kantor Anda menerima pegawai penyandang tunanetra. Beberapa rekan meragukan kemampuannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta rekan-rekan tidak membicarakan kemampuannya sebelum melihat hasil kerjanya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengerjakan sebagian tugasnya supaya ia tidak kesulitan",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan kebutuhannya, membantu menyiapkan sarana kerja, dan memperlakukannya seperti rekan lain",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mendampinginya pada minggu pertama agar ia mengenal lingkungan kantor",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan agar ia hanya diberi tugas yang ringan",
+          "points": 2
+        }
+      ],
+      "explanation": "Sarana yang sesuai membuatnya bekerja setara. Memberi tugas ringan atau mengerjakan tugasnya terlihat baik, tetapi meragukan kemampuannya."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p5-6",
+      "stem": "Upacara pemakaman menurut adat setempat berlangsung beberapa hari sehingga pegawai Anda meminta izin lebih lama. Anda sebagai atasan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi izin sesuai aturan yang berlaku dan mengatur pembagian tugasnya selama ia pergi",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memberi izin dan memintanya tetap dapat dihubungi untuk urusan yang mendesak",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta bukti tertulis tentang lamanya upacara adat tersebut",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Memberi izin satu hari dan mempersilakannya mengajukan cuti untuk hari-hari selanjutnya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menolak karena pekerjaan kantor tidak dapat menunggu",
+          "points": 1
+        }
+      ],
+      "explanation": "Aturan cuti memberi ruang untuk menghormati adat, dan pembagian tugas menjaga pekerjaan tetap berjalan. Meminta tetap dapat dihubungi masih wajar, tetapi dapat mengganggu kekhusyukan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p5-7",
+      "stem": "Anda mendengar lelucon tentang suatu suku dari pembicara di acara resmi. Banyak peserta tertawa. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan keberatan secara pribadi kepada pembicara dan panitia setelah sesi berakhir",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menganggapnya cara pembicara mencairkan suasana",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Tidak ikut tertawa dan membicarakannya dengan rekan di sebelah Anda",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menuliskan kritik pada lembar evaluasi acara tanpa menyebutkan nama Anda",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengulang lelucon itu kepada rekan yang tidak hadir",
+          "points": 1
+        }
+      ],
+      "explanation": "Masukan langsung memberi kesempatan memperbaiki diri tanpa mempermalukan di depan umum. Lembar evaluasi juga berguna, tetapi pesannya mudah terlewat."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p5-8",
+      "stem": "Menurut Anda, persatuan di tengah keberagaman paling baik dijaga dengan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berlaku adil kepada semua orang dalam kehidupan sehari-hari",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengingatkan masyarakat tentang bahaya perpecahan melalui berbagai media",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta semua orang mengikuti kebiasaan kelompok terbesar",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menghindari pembahasan tentang perbedaan di tempat umum",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengadakan kegiatan lintas budaya secara teratur di berbagai daerah",
+          "points": 4
+        }
+      ],
+      "explanation": "Rasa keadilan membuat setiap kelompok merasa memiliki negara ini. Kegiatan bersama memperkuatnya, sedangkan penyeragaman merampas jati diri kelompok kecil."
+    }
+  ]
+}

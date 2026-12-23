@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Bela Negara",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-bela-negara-p3-1",
+      "stem": "Serangan berita bohong yang memecah belah masyarakat menjelang pemilihan umum paling tepat digolongkan sebagai ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pelanggaran lalu lintas informasi yang menjadi urusan penyedia internet",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "ancaman nonmiliter yang menyasar persatuan bangsa",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "perbedaan pendapat biasa yang dilindungi oleh kebebasan berpendapat",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "ancaman militer karena dilakukan secara terencana dan melibatkan banyak pelaku",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "gangguan pribadi yang hanya merugikan calon peserta pemilihan umum",
+          "points": 0
+        }
+      ],
+      "explanation": "Serangan itu tidak memakai kekuatan bersenjata, tetapi mengancam persatuan. Karena itu, penanganannya melibatkan seluruh warga, misalnya dengan memeriksa kabar sebelum menyebarkannya.",
+      "reference": "UUD NRI Tahun 1945 Pasal 30 ayat (1)."
+    },
+    {
+      "slug": "twk-bela-negara-p3-2",
+      "stem": "Menurut UUD NRI Tahun 1945, tugas melindungi, mengayomi, melayani masyarakat, serta menegakkan hukum diemban oleh ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tentara Nasional Indonesia",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Kepolisian Negara Republik Indonesia",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Kejaksaan Republik Indonesia",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Mahkamah Konstitusi",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Komisi Yudisial",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 30 ayat (4) memberi tugas itu kepada Polri sebagai alat negara yang menjaga keamanan dan ketertiban masyarakat. TNI bertugas mempertahankan keutuhan dan kedaulatan negara menurut ayat (3).",
+      "reference": "UUD NRI Tahun 1945 Pasal 30 ayat (3) dan (4)."
+    },
+    {
+      "slug": "twk-bela-negara-p3-3",
+      "stem": "Seorang pengusaha tetap membayar pajak dengan benar meskipun pesaingnya menghindari pajak. Ditinjau dari bela negara, tindakannya mencerminkan nilai ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kemampuan awal bela negara, karena ia memiliki modal yang cukup untuk bersaing",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "setia pada Pancasila, karena pajak hanya diwajibkan kepada para pengusaha",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "cinta tanah air, karena ia menolak bekerja sama dengan perusahaan dari negara lain",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "tidak satu pun nilai bela negara, karena pajak adalah urusan ekonomi semata",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "rela berkorban, karena ia mendahulukan kepentingan negara atas keuntungan pribadi",
+          "points": 5
+        }
+      ],
+      "explanation": "Ia menanggung biaya yang dihindari pesaingnya demi kepentingan bersama. Kesediaan melepas keuntungan pribadi itulah inti rela berkorban untuk bangsa dan negara.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf d."
+    },
+    {
+      "slug": "twk-bela-negara-p3-4",
+      "stem": "Karang taruna ingin membuat kegiatan yang menumbuhkan kemampuan awal bela negara. Kegiatan yang paling sesuai adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pelatihan pertolongan pertama dan tanggap bencana bagi pemuda kampung",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "kunjungan wisata ke pusat perbelanjaan di ibu kota provinsi pada akhir tahun",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "lomba makan kerupuk dan tarik tambang antar-RT pada peringatan kemerdekaan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "penggalangan dana untuk membeli seragam baru bagi seluruh pengurus karang taruna",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pemutaran film perjuangan yang dihadiri pengurus tanpa melibatkan warga lain",
+          "points": 0
+        }
+      ],
+      "explanation": "Kemampuan awal bela negara berkaitan dengan kesiapan menghadapi ancaman, termasuk bencana. Lomba dan pemutaran film dapat menumbuhkan kebersamaan, tetapi tidak melatih kesiapan itu.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf e."
+    },
+    {
+      "slug": "twk-bela-negara-p3-5",
+      "stem": "Pelaut Indonesia melihat kapal asing menangkap ikan secara ilegal di perairan Indonesia. Tindakan bela negara yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "merekam kejadian itu, lalu mengunggahnya tanpa memberi tahu petugas",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "ikut menangkap ikan sebanyak mungkin agar tidak didahului oleh kapal asing itu",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "mencatat posisi dan ciri kapal, lalu segera melaporkannya kepada aparat berwenang",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "meninggalkan lokasi dan tidak menceritakannya agar tidak terlibat masalah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mendekati dan menghentikan kapal asing itu dengan kapal nelayan bersama awaknya",
+          "points": 0
+        }
+      ],
+      "explanation": "Laporan yang lengkap memungkinkan aparat bertindak tanpa membahayakan pelaut. Menghentikan kapal sendiri berbahaya dan bukan kewenangan warga.",
+      "reference": "UUD NRI Tahun 1945 Pasal 30 ayat (1) dan (2)."
+    },
+    {
+      "slug": "twk-bela-negara-p3-6",
+      "stem": "Pernyataan tentang hak dan kewajiban bela negara yang sesuai dengan UUD NRI Tahun 1945 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Warga negara boleh memilih untuk tidak ikut serta bila sedang bekerja di luar negeri",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Hanya warga negara laki-laki yang berhak ikut serta dalam upaya pembelaan negara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Hak ikut serta hanya diberikan kepada warga negara yang lulus pelatihan militer",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Setiap warga negara wajib menjadi anggota komponen utama ketika sudah berusia 18 tahun",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara",
+          "points": 5
+        }
+      ],
+      "explanation": "Pasal 27 ayat (3) menyebut \"berhak dan wajib\" tanpa membedakan jenis kelamin, usia, atau pelatihan. Bentuk keikutsertaannya dapat disesuaikan dengan peran masing-masing.",
+      "reference": "UUD NRI Tahun 1945 Pasal 27 ayat (3)."
+    }
+  ]
+}

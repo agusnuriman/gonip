@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Pelayanan Publik",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-pelayanan-publik-p5-1",
+      "stem": "Listrik padam ketika Anda sedang melayani warga terakhir hari itu. Rumahnya jauh. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menutup loket karena jam pelayanan sebentar lagi akan berakhir",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memintanya datang lagi besok pagi dan berjanji melayaninya pertama kali",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menerima berkasnya, memberi tanda terima, dan mengirimkan hasilnya secara daring esok hari",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memintanya menunggu sebentar kalau-kalau listrik segera menyala, sambil menyiapkan berkasnya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan ia mencoba kantor lain di kota yang listriknya tidak padam",
+          "points": 2
+        }
+      ],
+      "explanation": "Berkas diterima dan hasilnya dikirim, jadi warga tidak perlu kembali. Menunggu bisa berhasil, tetapi tidak memberi kepastian kepada warga yang rumahnya jauh."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p5-2",
+      "stem": "Seorang warga mengeluh bahwa petugas keamanan bersikap kasar kepadanya di pintu masuk. Anda petugas loket. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya memaklumi karena petugas keamanan sedang lelah",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan bahwa petugas keamanan berada di bawah perusahaan yang berbeda",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Memberikan formulir pengaduan dan menjelaskan ke mana formulir itu harus diserahkan nanti",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta maaf dan mempertemukannya dengan petugas keamanan itu agar persoalannya selesai",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta maaf, melayani keperluannya, dan meneruskan keluhannya kepada penanggung jawab keamanan",
+          "points": 5
+        }
+      ],
+      "explanation": "Warga menilai kantor sebagai satu kesatuan. Melayani lebih dahulu dan meneruskan keluhan menyelesaikan kebutuhannya sekaligus memperbaiki layanan. Mempertemukan keduanya saat itu berisiko memicu pertengkaran."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p5-3",
+      "stem": "Anda menemukan cara menyelesaikan layanan dalam 10 menit, padahal standar kantor 30 menit. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengujinya bersama rekan dan mengusulkannya menjadi standar baru bila terbukti aman",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memakainya hanya ketika antrean sedang panjang agar warga tidak menunggu terlalu lama",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memakainya untuk melayani warga dan menceritakannya kepada rekan yang bertanya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Tetap mengikuti standar 30 menit agar tidak diberi pekerjaan tambahan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Merahasiakannya agar kinerja Anda terlihat lebih baik daripada rekan-rekan",
+          "points": 2
+        }
+      ],
+      "explanation": "Pengujian bersama memastikan caranya aman, dan standar baru membuat semua warga merasakan manfaatnya. Memakainya sendiri baik, tetapi dampaknya terbatas."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p5-4",
+      "stem": "Warga salah mengisi formulir panjang dan harus mengulang dari awal. Ia terlihat hampir menangis. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengizinkannya memperbaiki dengan coretan dan paraf bila aturan memperbolehkannya, tanpa bantuan lain",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Memintanya mengisi ulang di rumah dan kembali ketika sudah tenang",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengingatkannya agar lebih teliti pada kesempatan berikutnya",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menenangkannya dan membantu memindahkan data yang sudah benar ke formulir baru",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memberikan formulir baru dan menandai bagian yang tadi salah diisi",
+          "points": 4
+        }
+      ],
+      "explanation": "Bantuan langsung meringankan beban warga tanpa melanggar aturan. Menandai bagian yang salah juga membantu, tetapi ia tetap harus menyalin semuanya sendiri."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p5-5",
+      "stem": "Pengunjung merokok di ruang tunggu yang terdapat anak-anak. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta petugas keamanan menegurnya dan mengantarnya ke luar ruangan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengumumkan melalui pengeras suara bahwa seluruh ruangan adalah kawasan tanpa rokok",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mendatanginya, meminta dengan sopan agar berhenti, dan menunjukkan tempat merokok",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menunggu pengunjung lain menegurnya karena Anda sedang melayani",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Memindahkan anak-anak ke sudut ruangan yang jauh dari asap rokoknya",
+          "points": 2
+        }
+      ],
+      "explanation": "Permintaan sopan yang disertai jalan keluar menyelesaikan masalah tanpa mempermalukan. Memindahkan anak-anak membebani pihak yang terganggu."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p5-6",
+      "stem": "Kantor Anda menerima permohonan dalam bahasa daerah dari warga yang tidak fasih berbahasa Indonesia. Anda tidak memahaminya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta warga menulis ulang permohonannya dalam bahasa Indonesia yang baik dan benar",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengembalikan permohonannya karena tidak sesuai dengan ketentuan kantor",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta warga membawa anggota keluarga yang dapat menerjemahkan permohonannya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Memakai aplikasi penerjemah dan mencocokkan hasilnya dengan penjelasan warga",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mencari rekan yang memahami bahasa itu dan memastikan maksud warga sebelum memprosesnya",
+          "points": 5
+        }
+      ],
+      "explanation": "Pemahaman yang tepat mencegah kesalahan layanan. Aplikasi penerjemah dapat membantu, tetapi ketepatannya untuk bahasa daerah belum tentu baik."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p5-7",
+      "stem": "Setelah menerima layanan, seorang warga menanyakan hal di luar tugas kantor Anda, yaitu cara mendaftar bantuan usaha. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberitahukan nama kantor yang mengurus bantuan tersebut beserta alamatnya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menyarankannya mencari informasi melalui situs resmi pemerintah daerah",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menjawab bahwa Anda tidak mengetahui urusan di luar tugas kantor Anda",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mencarikan informasi awalnya dan menunjukkan kantor serta persyaratan yang diperlukan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memintanya bertanya kepada warga lain yang pernah menerima bantuan itu",
+          "points": 1
+        }
+      ],
+      "explanation": "Informasi awal yang lengkap membuat warga tidak bolak-balik. Nama dan alamat kantor sudah membantu, tetapi ia belum tahu apa yang harus disiapkan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p5-8",
+      "stem": "Menurut Anda, kecepatan layanan sebaiknya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ditingkatkan tanpa mengurangi ketelitian dan keramahan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Diutamakan pada jam ramai dan boleh dikurangi ketika kantor sedang sepi",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Diserahkan kepada kebiasaan setiap petugas yang melayani",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Disesuaikan dengan tingkat kerumitan setiap urusan yang dibawa warga",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Dinomorduakan karena petugas tidak boleh tergesa-gesa",
+          "points": 1
+        }
+      ],
+      "explanation": "Warga membutuhkan layanan yang cepat sekaligus benar dan ramah. Menyesuaikan dengan kerumitan itu wajar, asalkan upaya perbaikan tetap berjalan."
+    }
+  ]
+}

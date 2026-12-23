@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Sosial Budaya",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-sosial-budaya-p3-1",
+      "stem": "Anda diundang menghadiri upacara adat yang tata caranya belum Anda pahami. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hadir sebentar untuk menyapa tuan rumah, lalu berpamitan sebelum upacara dimulai",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menanyakan tata cara dan pakaian yang pantas kepada warga setempat sebelum hadir",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Hadir dan mengikuti gerak-gerik tamu lain agar tidak melakukan kesalahan selama upacara",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengirim karangan bunga dan ucapan selamat sebagai pengganti kehadiran Anda",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Tidak hadir karena khawatir salah bersikap di depan warga",
+          "points": 1
+        }
+      ],
+      "explanation": "Bertanya lebih dahulu menunjukkan penghormatan dan mencegah kesalahan. Meniru tamu lain cukup membantu, tetapi Anda tetap tidak memahami maknanya."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p3-2",
+      "stem": "Rekan perempuan di tim Anda sering disela ketika berbicara dalam rapat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengulang pendapatnya setelah rapat dan menyampaikannya kepada pemimpin rapat atas namanya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta rapat memberi kesempatan kepadanya untuk menyelesaikan pendapatnya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menganggap hal itu biasa terjadi dalam rapat yang ramai",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menunggu ia sendiri yang menyampaikan keberatannya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan ia berbicara dengan suara yang lebih lantang agar tidak mudah disela orang",
+          "points": 3
+        }
+      ],
+      "explanation": "Bertindak saat kejadian menegaskan bahwa setiap orang berhak didengar. Menyuruhnya berbicara lebih lantang membebankan masalah kepada orang yang dirugikan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p3-3",
+      "stem": "Kelompok seni dari agama minoritas mendaftar tampil di acara kota, tetapi seorang panitia keberatan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta seluruh panitia mengambil keputusan melalui pemungutan suara agar terlihat adil",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan agar kelompok itu tampil dengan karya yang tidak memuat unsur keagamaan apa pun",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menerima keberatan itu demi menghindari protes dari sebagian warga",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan kelompok itu mendaftar pada acara lain yang lebih sesuai",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkan bahwa penilaian didasarkan pada kriteria yang sama bagi semua pendaftar",
+          "points": 5
+        }
+      ],
+      "explanation": "Kriteria yang sama menjamin perlakuan setara. Pemungutan suara tampak adil, tetapi hak kelompok kecil tidak seharusnya bergantung pada suara terbanyak."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p3-4",
+      "stem": "Di kampung Anda, gotong royong mulai ditinggalkan karena warga sibuk bekerja. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memulai kerja bakti bersama beberapa tetangga dan mengajak yang lain ikut serta secara perlahan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengingatkan warga lewat pengeras suara setiap akhir pekan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengajak warga menyepakati waktu yang longgar dan membagi tugas sesuai kemampuan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memaklumi bahwa gotong royong sudah tidak sesuai dengan zaman",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan iuran untuk membayar orang yang mengerjakan kebersihan lingkungan kampung",
+          "points": 3
+        }
+      ],
+      "explanation": "Menyesuaikan waktu dan tugas mempertahankan nilai kebersamaan dalam keadaan baru. Iuran menjaga kebersihan, tetapi kebersamaannya hilang."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p3-5",
+      "stem": "Rekan dari daerah lain memiliki kebiasaan berbicara dengan suara keras yang dianggap kasar oleh sebagian rekan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi tahu rekan itu dengan santun bahwa suara yang lebih pelan akan membuat rekan lain lebih nyaman",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan kepada rekan-rekan bahwa itu kebiasaan daerahnya dan membantu kedua pihak saling memahami",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Memaklumi kebiasaannya dan tidak membicarakannya dengan siapa pun di kantor",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menghindari percakapan dengannya di ruang kerja yang ramai",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menegurnya di depan rekan-rekan agar ia menyesuaikan diri",
+          "points": 1
+        }
+      ],
+      "explanation": "Membangun pengertian dua arah menghilangkan prasangka tanpa menyalahkan siapa pun. Memintanya menyesuaikan diri masih wajar, tetapi hanya mengubah satu pihak."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p3-6",
+      "stem": "Tempat ibadah di dekat kantor Anda memutar pengeras suara ketika Anda sedang rapat daring. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menemui pengurusnya setelah acara dan menanyakan jadwal pemakaian pengeras suara mereka",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mematikan mikrofon sementara dan melanjutkan rapat setelah kegiatan ibadah selesai",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memaklumi, memindahkan rapat ke ruang yang lebih tenang, dan menyesuaikan jadwal berikutnya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta petugas keamanan menegur pengurus tempat ibadah",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengeluhkannya kepada peserta rapat sebagai alasan gangguan",
+          "points": 2
+        }
+      ],
+      "explanation": "Penyesuaian dari pihak Anda paling mudah dan menghormati kegiatan ibadah. Menegur lewat petugas keamanan berpotensi menimbulkan ketegangan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p3-7",
+      "stem": "Anda melihat unggahan yang memotong ceramah tokoh agama sehingga terdengar menghina suku tertentu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencari rekaman lengkapnya dan membagikan konteks yang benar kepada orang yang menyebarkannya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Melewati unggahan itu karena tidak ingin terlibat perdebatan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Membagikannya agar tokoh itu memberikan penjelasan",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Melaporkan unggahan itu kepada pengelola media sosial agar segera ditinjau dan diturunkan",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menuliskan di kolom komentar bahwa rekaman tersebut mungkin sudah dipotong",
+          "points": 3
+        }
+      ],
+      "explanation": "Konteks lengkap meluruskan salah paham di sumbernya. Membagikan potongan itu, meskipun untuk meminta penjelasan, justru memperluas pertentangan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p3-8",
+      "stem": "Menurut Anda, menghormati budaya lain berarti ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkan setiap kelompok hidup di lingkungannya sendiri-sendiri",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Berusaha memahami maknanya tanpa harus kehilangan jati diri sendiri",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Tidak mengganggu orang yang sedang menjalankan kebiasaan atau kegiatan budayanya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyukai kesenian dan makanan dari berbagai daerah di Indonesia",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengikuti semua kebiasaan orang lain ketika berada di tengah-tengah lingkungan mereka",
+          "points": 3
+        }
+      ],
+      "explanation": "Penghormatan yang utuh mencakup upaya memahami. Tidak mengganggu adalah batas minimal, sedangkan mengikuti semuanya tidak selalu perlu atau tepat."
+    }
+  ]
+}

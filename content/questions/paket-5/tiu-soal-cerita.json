@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Soal Cerita",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-soal-cerita-p5-1",
+      "stem": "Sebuah kelas berisi 36 siswa. Rata-rata nilai siswa laki-laki 70 dan siswa perempuan 79, sedangkan rata-rata kelas 75. Banyaknya siswa perempuan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "20",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "14",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "16",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "18",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "22",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisih rata-rata kelas terhadap laki-laki 5 dan terhadap perempuan 4, jadi perbandingan laki-laki : perempuan = 4 : 5. Siswa perempuan 5/9 × 36 = 20."
+    },
+    {
+      "slug": "tiu-soal-cerita-p5-2",
+      "stem": "Kereta sepanjang 120 m melaju 72 km/jam dan melewati jembatan sepanjang 280 m. Waktu yang diperlukan sampai seluruh kereta melewati jembatan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "14 detik",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "6 detik",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "24 detik",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "16 detik",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "20 detik",
+          "points": 5
+        }
+      ],
+      "explanation": "Kecepatan 72 km/jam = 20 m/detik. Jarak yang ditempuh 120 + 280 = 400 m. Waktunya 400 ÷ 20 = 20 detik."
+    },
+    {
+      "slug": "tiu-soal-cerita-p5-3",
+      "stem": "Tiga orang patungan membeli hadiah dengan perbandingan 2 : 3 : 4. Selisih iuran terbesar dan terkecil Rp60.000. Harga hadiah itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp270.000",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Rp540.000",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp240.000",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp300.000",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp180.000",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisih 4 − 2 = 2 bagian bernilai Rp60.000, jadi satu bagian Rp30.000. Jumlah 2 + 3 + 4 = 9 bagian, yaitu Rp270.000."
+    },
+    {
+      "slug": "tiu-soal-cerita-p5-4",
+      "stem": "Persediaan beras cukup untuk 40 orang selama 15 hari. Setelah 5 hari, datang 10 orang. Sisa beras cukup untuk ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "6 hari",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "8 hari",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "10 hari",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "12 hari",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "7,5 hari",
+          "points": 0
+        }
+      ],
+      "explanation": "Setelah 5 hari, sisa beras cukup untuk 40 orang selama 10 hari, yaitu 400 porsi. Untuk 50 orang, 400 ÷ 50 = 8 hari."
+    }
+  ]
+}

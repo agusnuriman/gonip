@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Analitis",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-analitis-p3-1",
+      "stem": "Enam buku, yaitu A, B, C, D, E, dan F, disusun dari kiri ke kanan. A berada di sebelah kiri C. C berada di sebelah kiri F. B tepat di sebelah kanan F. D berada paling kiri. E berada di antara D dan A. Buku yang berada di urutan keempat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "A",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "B",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "C",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "E",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "F",
+          "points": 0
+        }
+      ],
+      "explanation": "D di posisi pertama dan E sebelum A. Lalu A, C, F, B berurutan. Susunannya D, E, A, C, F, B, sehingga posisi keempat ditempati C."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p3-2",
+      "stem": "Panitia memilih tiga dari enam calon pembicara: Ani, Budi, Clara, Dedi, Erna, dan Fikri. Tepat satu dari Ani dan Budi harus dipilih. Bila Clara dipilih, Dedi tidak boleh dipilih. Erna hanya dipilih bila Ani dipilih. Susunan yang memenuhi semua syarat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ani, Dedi, Erna",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Budi, Erna, Fikri",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Budi, Clara, Dedi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Ani, Budi, Fikri",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Clara, Erna, Fikri",
+          "points": 0
+        }
+      ],
+      "explanation": "Ani bersama Budi melanggar syarat pertama, dan tidak ada keduanya juga melanggarnya. Clara bersama Dedi melanggar syarat kedua. Budi bersama Erna melanggar syarat ketiga. Ani, Dedi, Erna memenuhi semuanya."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p3-3",
+      "stem": "Lima orang, yaitu K, L, M, N, dan O, duduk sebaris. K dan L tidak duduk bersebelahan. M duduk di tengah. N duduk tepat di sebelah kiri M. K duduk di sebelah kanan M. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "L duduk di antara M dan K",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "L duduk paling kiri",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "K duduk paling kanan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "O duduk paling kiri",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "O duduk tepat di sebelah kanan M",
+          "points": 0
+        }
+      ],
+      "explanation": "M di kursi ketiga dan N di kursi kedua. K di kursi keempat atau kelima. L tidak boleh bersebelahan dengan K, jadi L tidak dapat duduk di sisi kanan dan harus di kursi pertama."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p3-4",
+      "stem": "Lima rapat, yaitu P, Q, R, S, dan T, diadakan Senin sampai Jumat, satu rapat per hari. Q diadakan tepat dua hari setelah P. R diadakan pada hari Jumat. S diadakan sebelum Q. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rapat T tidak diadakan pada hari Selasa",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Rapat S diadakan pada hari Selasa",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Rapat Q diadakan pada hari Kamis",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Rapat T diadakan setelah rapat Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rapat P diadakan pada hari Senin",
+          "points": 0
+        }
+      ],
+      "explanation": "Jika P Senin dan Q Rabu, S harus Selasa sehingga T Kamis. Jika P Selasa dan Q Kamis, S dan T mengisi Senin dan Rabu. Pada semua kemungkinan itu, T tidak pernah jatuh pada hari Selasa."
+    }
+  ]
+}

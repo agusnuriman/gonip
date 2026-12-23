@@ -1,11 +1,7 @@
-import { readFileSync } from "node:fs";
-import path from "node:path";
 import { describe, expect, it } from "vitest";
-import type { QuestionFile } from "@/lib/exam/question";
+import { loadQuestionFiles } from "@/lib/exam/content";
 
-const file = JSON.parse(
-  readFileSync(path.resolve(process.cwd(), "content/questions/paket-1/tiu-figural-matriks.json"), "utf8"),
-) as QuestionFile;
+const files = loadQuestionFiles().filter((f) => f.file === "tiu-figural-matriks.json");
 
 const ATTRS = ["shape", "count", "fill", "rot"] as const;
 type Cell = Partial<Record<(typeof ATTRS)[number], string>>;
@@ -47,7 +43,7 @@ function expectedCell(grid: (Cell | null)[]): Cell {
   return result;
 }
 
-describe("TIU Figural Matriks: matriks 3 × 3 bergambar", () => {
+describe.each(files)("TIU Figural Matriks $paket: matriks 3 × 3 bergambar", ({ data: file }) => {
   it("berisi 3 soal", () => expect(file.questions).toHaveLength(3));
 
   for (const question of file.questions) {

@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Sosial Budaya",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-sosial-budaya-p4-1",
+      "stem": "Anda menjadi panitia lomba kampung. Seorang warga berkebutuhan khusus ingin ikut, tetapi lombanya tidak dirancang untuknya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membuat satu lomba tambahan yang dapat diikuti olehnya dan warga lain",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menanyakan kebutuhannya dan menyesuaikan aturan lomba agar ia dapat ikut serta",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan bahwa lomba itu berbahaya sehingga ia sebaiknya tidak ikut",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memberinya peran sebagai juri agar ia tetap dapat terlibat dalam kegiatan kampung",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mempersilakan ia menonton dan memberinya hadiah hiburan di akhir acara",
+          "points": 2
+        }
+      ],
+      "explanation": "Menyesuaikan aturan berdasarkan kebutuhannya membuatnya setara dengan peserta lain. Hadiah hiburan terlihat baik, tetapi menempatkannya sebagai penonton."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p4-2",
+      "stem": "Rapat penting dijadwalkan bertepatan dengan hari raya agama yang dianut dua orang rekan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap melaksanakan rapat karena sebagian besar anggota dapat hadir",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan pemindahan jadwal agar semua anggota dapat hadir",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Memberi tahu keduanya hasil rapat pada hari kerja berikutnya",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan keduanya menyampaikan masukan tertulis sebelum rapat dan menerima notulennya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan kepada keduanya apakah mereka tetap bersedia hadir secara daring sebentar saja",
+          "points": 3
+        }
+      ],
+      "explanation": "Pemindahan jadwal menghormati hari raya dan menjaga kesetaraan dalam mengambil keputusan. Masukan tertulis menjadi pilihan berikutnya bila jadwal tidak dapat diubah."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p4-3",
+      "stem": "Warga desa menganggap sebuah pohon besar keramat, sedangkan pohon itu berada di jalur pembangunan jalan. Sebagai petugas proyek, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berdialog dengan tetua desa dan mencari penyesuaian jalur yang dapat diterima bersama",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menghentikan proyek dan memindahkannya ke desa lain yang lebih mudah",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan manfaat jalan bagi perekonomian desa sampai warga bersedia menerima penebangan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta tetua desa memimpin upacara sebelum pohon itu dipindahkan ke tempat lain yang tidak terkena proyek",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menebang pohon itu pada malam hari supaya tidak menimbulkan keributan",
+          "points": 2
+        }
+      ],
+      "explanation": "Dialog dan penyesuaian jalur menghormati keyakinan warga sekaligus melanjutkan pembangunan. Upacara menunjukkan penghormatan, tetapi keputusannya seolah-olah sudah ditetapkan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p4-4",
+      "stem": "Anak Anda bercerita bahwa temannya diejek karena warna kulitnya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menasihatinya agar tidak ikut mengejek teman yang warna kulitnya berbeda",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Memintanya tidak ikut campur dalam urusan teman-temannya di sekolah",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Memuji kepeduliannya dan memintanya tetap berteman dengan anak itu",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan bahwa saling mengejek adalah hal biasa pada anak-anak",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengajarinya membela temannya dengan baik dan membicarakan hal itu dengan guru",
+          "points": 5
+        }
+      ],
+      "explanation": "Membela korban dan melibatkan guru menghentikan perundungan sekaligus mendidik anak. Sekadar tidak ikut mengejek membiarkan perundungan berlanjut."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p4-5",
+      "stem": "Rekan Anda yang baru datang dari luar pulau selalu makan siang seorang diri. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberitahukan kepadanya tempat makan yang menyediakan masakan khas dari daerah asalnya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menganggapnya orang yang memang lebih suka menyendiri",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyapanya dan menanyakan kabarnya setiap kali bertemu di kantin",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menunggu sampai ia merasa siap bergabung dengan rekan-rekan yang lain",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengajaknya makan bersama dan mengenalkannya kepada rekan-rekan yang lain",
+          "points": 5
+        }
+      ],
+      "explanation": "Ajakan langsung membantu orang baru merasa diterima. Sapaan membuka hubungan, tetapi belum mengajaknya masuk ke dalam pergaulan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p4-6",
+      "stem": "Pada acara keluarga, seorang kerabat menjelek-jelekkan suku pasangan sepupu Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan dengan tenang bahwa ucapan itu tidak adil dan mengajak menilai orang dari sikapnya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menghibur sepupu Anda dan pasangannya setelah acara keluarga itu selesai",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengubah topik pembicaraan agar suasana acara keluarga tidak rusak",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengajak kerabat itu berbicara berdua dan meminta ia menghargai pasangan sepupu Anda",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Diam karena ia lebih tua dan tidak pantas dibantah",
+          "points": 1
+        }
+      ],
+      "explanation": "Teguran yang tenang di tempat kejadian menunjukkan bahwa prasangka tidak dibenarkan oleh keluarga. Berbicara berdua juga baik, tetapi orang yang direndahkan tidak mengetahui bahwa ia dibela."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p4-7",
+      "stem": "Desa Anda menerima mahasiswa asing yang kebiasaannya berbeda dengan norma setempat, misalnya dalam berpakaian. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakluminya karena ia berasal dari negara yang budayanya berbeda",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menegurnya di depan warga agar ia segera menyesuaikan diri",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Memberinya buku panduan tentang kebiasaan masyarakat setempat pada hari pertama",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan norma setempat dengan ramah beserta alasannya dan membantunya menyesuaikan diri",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta dosen pendampingnya menyampaikan aturan berpakaian yang berlaku di desa agar Anda tidak menyinggung perasaannya",
+          "points": 3
+        }
+      ],
+      "explanation": "Penjelasan ramah membuatnya memahami alasan di balik norma. Memakluminya tanpa memberi tahu dapat menimbulkan ketegangan dengan warga di kemudian hari."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p4-8",
+      "stem": "Menurut Anda, sikap yang paling merusak kerukunan dalam masyarakat majemuk adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mempertahankan bahasa dan kesenian daerah asalnya",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyebarkan prasangka tentang kelompok lain di media sosial",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Tidak mengetahui kebiasaan dan adat istiadat kelompok lain",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Merasa kelompok sendiri paling benar dan memaksakannya kepada kelompok lain",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Enggan bergaul dengan orang yang berasal dari kelompok yang berbeda",
+          "points": 3
+        }
+      ],
+      "explanation": "Pemaksaan kehendak langsung merampas hak orang lain dan memicu pertentangan. Prasangka merusak secara perlahan, sedangkan mempertahankan budaya sendiri tidak merusak kerukunan."
+    }
+  ]
+}

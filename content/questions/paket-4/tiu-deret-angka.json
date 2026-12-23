@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Deret Angka",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-deret-angka-p4-1",
+      "stem": "3, 5, 9, 15, 23, 33, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "44",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "43",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "45",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "41",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "47",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisihnya +2, +4, +6, +8, +10, jadi berikutnya +12: 33 + 12 = 45."
+    },
+    {
+      "slug": "tiu-deret-angka-p4-2",
+      "stem": "256, 128, 64, 32, 16, ... Angka kedua setelah 16 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "4",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "8",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "6",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "2",
+          "points": 0
+        }
+      ],
+      "explanation": "Setiap suku dibagi 2. Setelah 16 adalah 8, lalu 4. Yang ditanyakan suku kedua setelah 16."
+    },
+    {
+      "slug": "tiu-deret-angka-p4-3",
+      "stem": "5, 8, 6, 9, 7, 10, 8, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "12",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "11",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "6",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "9",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "5",
+          "points": 0
+        }
+      ],
+      "explanation": "Polanya berselang: tambah 3, lalu kurang 2. Setelah 10 − 2 = 8, langkah berikutnya 8 + 3 = 11."
+    },
+    {
+      "slug": "tiu-deret-angka-p4-4",
+      "stem": "2, 5, 14, 41, 122, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "363",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "243",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "367",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "364",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "365",
+          "points": 5
+        }
+      ],
+      "explanation": "Setiap suku dikali 3 lalu dikurangi 1: 122 × 3 − 1 = 365."
+    }
+  ]
+}

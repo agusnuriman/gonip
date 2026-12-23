@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Anti Radikalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-anti-radikalisme-p5-1",
+      "stem": "Seorang guru mengaji di lingkungan Anda melarang murid berteman dengan anak yang berbeda agama. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menasihati anak Anda agar tidak menceritakan larangan itu",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Membiarkannya karena guru lebih memahami ajaran agama",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Memindahkan anak Anda ke tempat mengaji lain yang mengajarkan sikap saling menghargai",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menemuinya secara pribadi dan meminta ia mengajarkan sikap saling menghormati",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Berbicara dengannya dan pengurus, serta mengusulkan kegiatan bermain bersama bagi semua anak",
+          "points": 5
+        }
+      ],
+      "explanation": "Pembahasan bersama pengurus menjangkau semua murid, dan kegiatan bersama memberi pengalaman yang membantah prasangka. Memindahkan anak hanya melindungi satu anak."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p5-2",
+      "stem": "Rekan mengirimkan materi pelatihan yang memuat ajakan menolak hasil pemilihan umum dengan kekerasan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menanyakan dari mana ia memperoleh materi tersebut sebelum menentukan sikap Anda",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Tidak menyebarkannya dan meminta rekan itu menarik kembali kirimannya",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Tidak menyebarkannya, menegur rekan itu, dan melaporkannya kepada pihak berwenang",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyimpannya untuk dibaca ketika Anda mempunyai waktu luang",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menghapusnya tanpa mengatakan apa pun",
+          "points": 2
+        }
+      ],
+      "explanation": "Ajakan kekerasan mengancam banyak orang, jadi perlu dilaporkan. Meminta penarikan menghentikan penyebaran dari satu orang, tetapi sumbernya tetap aktif."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p5-3",
+      "stem": "Warga menuntut pembubaran kegiatan ibadah kelompok kecil yang sudah memiliki izin. Anda ketua RT. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memenuhi tuntutan warga karena jumlah mereka lebih banyak",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Meminta kelompok itu menunda kegiatannya sampai suasana di lingkungan kembali tenang",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mempertemukan perwakilan warga dan kelompok itu untuk berdialog",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan hak mereka beribadah, meredakan warga, dan berkoordinasi dengan aparat",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta kelompok itu memindahkan kegiatannya ke tempat lain",
+          "points": 2
+        }
+      ],
+      "explanation": "Hak beribadah dijamin UUD dan tidak ditentukan oleh jumlah. Dialog diperlukan, tetapi keamanan ibadah yang sudah berizin harus dijaga lebih dahulu."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p5-4",
+      "stem": "Adik Anda mengagumi pelaku penyerangan yang disebut pahlawan di sebuah forum daring. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajaknya melihat penderitaan para korban dan mendiskusikan mengapa ia mengaguminya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan bahwa pelaku itu melanggar hukum dan ajaran agama",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memblokir forum itu dari jaringan internet di rumah",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Memarahinya agar ia takut mengulangi perbuatannya",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Memintanya keluar dari forum tersebut dan mencari kegiatan lain yang lebih bermanfaat",
+          "points": 3
+        }
+      ],
+      "explanation": "Melihat sisi korban membangkitkan empati, dan diskusi membuka kebutuhan yang membuatnya kagum. Pemblokiran mudah disiasati dan tidak mengubah pandangannya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p5-5",
+      "stem": "Organisasi mahasiswa di kampus Anda mewajibkan sumpah setia yang melebihi kesetiaan kepada negara. Anda diminta bergabung. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak, mengingatkan teman-teman, dan menyampaikannya kepada pihak kampus",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menolak dan memilih organisasi lain yang kegiatannya terbuka",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta penjelasan tertulis tentang isi dan tujuan sumpah itu sebelum memutuskan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Bergabung karena banyak teman Anda sudah menjadi anggotanya",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Bergabung, tetapi tidak mengucapkan sumpahnya dengan sungguh-sungguh",
+          "points": 2
+        }
+      ],
+      "explanation": "Sumpah semacam itu bertentangan dengan kesetiaan kepada negara. Memberi tahu pihak kampus melindungi mahasiswa lain yang mungkin belum menyadarinya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p5-6",
+      "stem": "Seorang tokoh yang Anda hormati menyampaikan pernyataan yang membenarkan kekerasan terhadap kelompok tertentu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencari tahu apakah pernyataannya dikutip secara lengkap sebelum menentukan sikap Anda",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Diam karena jasanya lebih besar daripada kesalahannya",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Tidak menyebarkan pernyataannya dan mencari pandangan tokoh lain",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mendukungnya karena tokoh itu pasti memiliki alasan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Tidak membenarkan pernyataannya dan menyampaikan ketidaksetujuan Anda dengan santun",
+          "points": 5
+        }
+      ],
+      "explanation": "Rasa hormat tidak mengharuskan kita membenarkan kekerasan. Memeriksa kutipan memang perlu, tetapi sikap terhadap kekerasan sendiri harus jelas."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p5-7",
+      "stem": "Menurut Anda, peran terpenting keluarga dalam mencegah radikalisme adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengawasi pertemanan dan kegiatan anak di media sosial secara teratur setiap hari",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Melarang anak membicarakan agama dan politik di rumah",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Memilihkan sekolah dengan aturan yang paling ketat",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Membangun kedekatan sehingga anak merasa aman membicarakan apa pun",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengajarkan nilai agama yang penuh kasih sayang sejak anak masih kecil",
+          "points": 4
+        }
+      ],
+      "explanation": "Anak yang merasa didengar tidak mencari penerimaan dari kelompok berbahaya. Nilai agama yang menyejukkan memperkuatnya, sedangkan larangan berbicara menutup pintu dialog."
+    }
+  ]
+}

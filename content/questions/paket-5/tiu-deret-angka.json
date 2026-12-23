@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Deret Angka",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-deret-angka-p5-1",
+      "stem": "1, 8, 27, 64, 125, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "225",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "250",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "216",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "196",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "150",
+          "points": 0
+        }
+      ],
+      "explanation": "Suku-sukunya bilangan pangkat tiga: 1³, 2³, 3³, 4³, 5³. Berikutnya 6³ = 216."
+    },
+    {
+      "slug": "tiu-deret-angka-p5-2",
+      "stem": "90, 88, 84, 78, 70, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "64",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "58",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "62",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "60",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "66",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisihnya −2, −4, −6, −8, jadi berikutnya −10: 70 − 10 = 60."
+    },
+    {
+      "slug": "tiu-deret-angka-p5-3",
+      "stem": "2, 9, 4, 18, 8, 27, 16, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "24",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "32",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "36",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "54",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "45",
+          "points": 0
+        }
+      ],
+      "explanation": "Ada dua pola berselang. Suku ganjil 2, 4, 8, 16 dikali 2. Suku genap 9, 18, 27 ditambah 9, jadi berikutnya 36."
+    },
+    {
+      "slug": "tiu-deret-angka-p5-4",
+      "stem": "3, 4, 7, 11, 18, 29, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "43",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "47",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "40",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "46",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "58",
+          "points": 0
+        }
+      ],
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya: 18 + 29 = 47."
+    }
+  ]
+}

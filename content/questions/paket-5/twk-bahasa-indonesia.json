@@ -1,0 +1,199 @@
+{
+  "section": "TWK",
+  "topic": "Bahasa Indonesia",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-bahasa-indonesia-p5-1",
+      "stem": "Penulisan gelar dan nama yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dr. Siti Aminah, S.H., M.Hum.",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "DR. Siti Aminah, SH., M.Hum.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "dr Siti Aminah, S.H., M.Hum",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Dr. Siti Aminah S.H, M.Hum",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Dr Siti Aminah, SH, MHum.",
+          "points": 0
+        }
+      ],
+      "explanation": "Singkatan gelar diakhiri tanda titik, dan gelar di belakang nama dipisahkan dengan koma. Penulisan \"Dr.\" dipakai untuk gelar doktor, sedangkan \"dr.\" untuk dokter."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p5-2",
+      "stem": "Kalimat yang menggunakan kata \"acuh\" sesuai dengan makna bakunya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ia acuh terhadap kebersihan sehingga selalu memungut sampah yang dilihatnya.",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Ia acuh terhadap kebersihan sehingga membuang sampah di mana saja sesukanya.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Karena acuh, ia tidak mendengarkan penjelasan guru sampai pelajaran berakhir.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Ia berjalan dengan acuh tanpa menoleh kepada orang yang memanggilnya.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Sikapnya yang acuh membuat tugas kelompok terbengkalai selama berminggu-minggu.",
+          "points": 0
+        }
+      ],
+      "explanation": "Menurut KBBI, acuh berarti peduli atau mengindahkan. Makna \"tidak peduli\" dinyatakan dengan \"tidak acuh\" atau \"acuh tak acuh\"."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p5-3",
+      "stem": "Kalimat dengan struktur sejajar (paralel) adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tugasnya meliputi pencatatan surat, menyusun arsip, dan melayani tamu.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Tugasnya meliputi surat dicatat, menyusun arsip, dan pelayanan tamu.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Tugasnya meliputi pencatatan surat, arsip disusun, dan pelayanan tamu.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Tugasnya meliputi mencatat surat, menyusun arsip, dan melayani tamu.",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Tugasnya meliputi mencatat surat, penyusunan arsip, serta tamu dilayani.",
+          "points": 0
+        }
+      ],
+      "explanation": "Rincian yang sejajar memakai bentuk kata yang sama. Pada kalimat pertama semuanya berupa kata kerja berawalan \"me-\": mencatat, menyusun, melayani."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p5-4",
+      "stem": "Bacalah paragraf berikut.\n\nKota X menanam 10.000 pohon pada tahun lalu. Pemerintah kota menyatakan program itu berhasil. Namun, pemeriksaan setahun kemudian menemukan hanya 3.800 pohon yang masih hidup. Sebagian besar pohon mati karena tidak disiram pada musim kemarau.\n\nKritik yang paling tepat terhadap pernyataan pemerintah kota adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jumlah pohon yang ditanam pemerintah kota sebenarnya hanya 3.800 batang",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Pemeriksaan sebaiknya tidak dilakukan karena membuat program terlihat gagal",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Pemerintah kota seharusnya menanam pohon lebih banyak lagi pada musim kemarau berikutnya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Pohon tidak dapat tumbuh di kota yang mengalami musim kemarau setiap tahunnya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Keberhasilan seharusnya diukur dari pohon yang bertahan hidup, bukan yang ditanam",
+          "points": 5
+        }
+      ],
+      "explanation": "Kurang dari separuh pohon bertahan, jadi jumlah yang ditanam bukan ukuran keberhasilan yang memadai. Teks tidak menyatakan bahwa pohon mustahil tumbuh atau bahwa yang ditanam hanya 3.800."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p5-5",
+      "stem": "Bacalah kutipan surat berikut.\n\n\"Sehubungan dengan perbaikan jaringan listrik, layanan loket pada Jumat, 12 Mei, ditiadakan. Permohonan yang masuk sebelum tanggal tersebut tetap diproses. Untuk keperluan mendesak, warga dapat menghubungi petugas jaga.\"\n\nPernyataan yang sesuai dengan isi surat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Warga tidak dapat memperoleh bantuan apa pun pada tanggal 12 Mei",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua layanan dihentikan sampai perbaikan jaringan listrik selesai seluruhnya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Loket tetap dibuka pada 12 Mei khusus untuk warga yang memiliki keperluan mendesak",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Permohonan yang diserahkan pada 11 Mei tetap diproses",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Permohonan yang masuk sebelum 12 Mei harus diserahkan kembali oleh warga",
+          "points": 0
+        }
+      ],
+      "explanation": "Tanggal 11 Mei termasuk \"sebelum tanggal tersebut\". Loket tutup hanya pada 12 Mei, dan keperluan mendesak dilayani melalui petugas jaga, bukan loket."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p5-6",
+      "stem": "Bacalah teks berikut.\n\n\"Orang tua sering menyalahkan gawai ketika anak malas membaca. Padahal, di banyak rumah tidak ada satu pun buku. Anak meniru apa yang dilihatnya. Bila orang tua sendiri tidak pernah membaca, larangan memakai gawai tidak akan banyak membantu.\"\n\nSikap penulis dalam teks tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bersikap netral dan hanya menyajikan data tentang kebiasaan membaca",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mendukung orang tua yang melarang anak memakai gawai pada setiap kesempatan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menyalahkan sekolah karena tidak menyediakan cukup banyak buku bacaan bagi anak",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menganggap gawai sebagai satu-satunya penyebab anak menjadi malas membaca buku",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mengkritik orang tua yang menyalahkan gawai tanpa memberi teladan membaca",
+          "points": 5
+        }
+      ],
+      "explanation": "Kata \"padahal\" dan pernyataan bahwa larangan tidak banyak membantu menunjukkan kritik kepada orang tua yang tidak memberi teladan. Sekolah tidak disebut dalam teks."
+    }
+  ]
+}

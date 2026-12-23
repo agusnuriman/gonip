@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Deret Angka",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-deret-angka-p2-1",
+      "stem": "5, 11, 23, 47, 95, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "190",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "191",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "143",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "189",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "181",
+          "points": 0
+        }
+      ],
+      "explanation": "Setiap suku dikali 2 lalu ditambah 1: 95 × 2 + 1 = 191."
+    },
+    {
+      "slug": "tiu-deret-angka-p2-2",
+      "stem": "4, 7, 12, 19, 28, 39, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "48",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "50",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "52",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "54",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "51",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisihnya +3, +5, +7, +9, +11, jadi berikutnya +13: 39 + 13 = 52."
+    },
+    {
+      "slug": "tiu-deret-angka-p2-3",
+      "stem": "3, 40, 6, 35, 12, 30, 24, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "20",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "48",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "36",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "25",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "28",
+          "points": 0
+        }
+      ],
+      "explanation": "Ada dua pola berselang. Suku ganjil 3, 6, 12, 24 dikali 2. Suku genap 40, 35, 30 dikurangi 5, jadi berikutnya 25."
+    },
+    {
+      "slug": "tiu-deret-angka-p2-4",
+      "stem": "2, 3, 5, 9, 17, 33, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "66",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "64",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "65",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "49",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "57",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisihnya +1, +2, +4, +8, +16, yaitu selalu dua kali lipat. Berikutnya +32: 33 + 32 = 65."
+    }
+  ]
+}

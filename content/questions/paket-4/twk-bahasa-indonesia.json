@@ -1,0 +1,199 @@
+{
+  "section": "TWK",
+  "topic": "Bahasa Indonesia",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-bahasa-indonesia-p4-1",
+      "stem": "Pemakaian tanda koma yang tepat terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Karena hujan deras, upacara dipindahkan ke aula.",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Upacara, dipindahkan ke aula karena hujan deras.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Upacara dipindahkan ke aula, karena hujan deras.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Karena, hujan deras upacara dipindahkan ke aula.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Karena hujan deras upacara, dipindahkan ke aula.",
+          "points": 0
+        }
+      ],
+      "explanation": "Anak kalimat yang mendahului induk kalimat dipisahkan dengan koma. Bila anak kalimat mengikuti induk kalimat, koma tidak dipakai."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p4-2",
+      "stem": "Kata bentukan yang tepat untuk melengkapi kalimat \"Petugas ... data penduduk sebelum bantuan disalurkan\" adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memverifikasikan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "memverifikasi",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "menverifikasi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "meverifikasi",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "memperverifikasi",
+          "points": 0
+        }
+      ],
+      "explanation": "Awalan \"me-\" menjadi \"mem-\" di depan huruf v, sehingga bentuknya memverifikasi. Akhiran \"-kan\" tidak diperlukan karena objeknya langsung menyusul."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p4-3",
+      "stem": "Hubungan makna antara kalimat \"Harga pupuk naik tajam\" dan \"Petani mengurangi luas tanam\" paling tepat dinyatakan dengan kata hubung ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meskipun",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "sebelum",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "sehingga",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "padahal",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "seolah-olah",
+          "points": 0
+        }
+      ],
+      "explanation": "Kalimat kedua merupakan akibat dari kalimat pertama, jadi kata hubungnya \"sehingga\". \"Meskipun\" dan \"padahal\" menyatakan pertentangan."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p4-4",
+      "stem": "Bacalah paragraf berikut.\n\nBanyak orang mengira tidur larut hanya menyebabkan kantuk. Penelitian pada 300 pekerja menunjukkan bahwa mereka yang tidur kurang dari enam jam membuat kesalahan kerja dua kali lebih banyak. Kesalahan itu tetap terjadi meskipun mereka mengaku tidak mengantuk.\n\nSimpulan yang sesuai dengan paragraf tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pekerja yang tidak mengantuk pasti bekerja dengan teliti sepanjang hari kerjanya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Rasa kantuk adalah penyebab tunggal kesalahan kerja pada 300 pekerja",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Kurang tidur dapat menurunkan ketelitian meskipun orang itu tidak merasa mengantuk",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Tidur lebih dari enam jam membuat pekerja tidak pernah melakukan kesalahan sama sekali",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua pekerja yang tidur larut malam akan kehilangan pekerjaannya karena kesalahan",
+          "points": 0
+        }
+      ],
+      "explanation": "Data menunjukkan kesalahan meningkat pada orang yang kurang tidur, termasuk yang tidak mengantuk. Pilihan lain memakai kata mutlak yang tidak didukung teks."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p4-5",
+      "stem": "Bacalah kalimat-kalimat berikut.\n\n(1) Akibatnya, air hujan tidak lagi terserap ke dalam tanah.\n(2) Lahan resapan di hulu banyak berubah menjadi permukiman.\n(3) Kini, warga di hilir mengalami banjir setiap musim hujan.\n(4) Air itu kemudian mengalir deras menuju sungai.\n\nUrutan yang membentuk paragraf padu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "(1), (2), (3), (4)",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "(2), (4), (1), (3)",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "(2), (1), (4), (3)",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "(3), (1), (2), (4)",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "(4), (2), (1), (3)",
+          "points": 0
+        }
+      ],
+      "explanation": "Perubahan lahan (2) menjadi sebab, \"akibatnya\" air tidak terserap (1), \"air itu kemudian\" mengalir ke sungai (4), lalu warga di hilir kebanjiran (3)."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p4-6",
+      "stem": "Bacalah dua pendapat berikut.\n\nPendapat A: Jam sekolah sebaiknya dimulai pukul 08.00 agar siswa cukup tidur.\nPendapat B: Jam sekolah sebaiknya tetap pukul 07.00 karena orang tua harus berangkat kerja pagi.\n\nPerbedaan pokok kedua pendapat itu terletak pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pengakuan bahwa siswa memerlukan tidur yang cukup pada malam hari sebelum sekolah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "jumlah jam pelajaran yang harus diikuti oleh siswa dalam satu minggu sekolah",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kepentingan yang diutamakan, yaitu istirahat siswa atau jadwal kerja orang tua",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "pihak yang berwenang menetapkan jam masuk sekolah di suatu daerah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "keinginan untuk mengurangi kemacetan pada pagi hari",
+          "points": 0
+        }
+      ],
+      "explanation": "Pendapat A berpijak pada kebutuhan tidur siswa dan pendapat B pada jadwal orang tua. Pendapat B tidak menyangkal kebutuhan tidur, dan keduanya tidak membahas jumlah jam atau kemacetan."
+    }
+  ]
+}

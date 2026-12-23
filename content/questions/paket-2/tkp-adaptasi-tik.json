@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Adaptasi terhadap Perkembangan TIK",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-adaptasi-tik-p2-1",
+      "stem": "Kantor Anda akan memakai tanda tangan elektronik. Sebagian rekan senior khawatir tidak bisa mengikutinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mempelajarinya lebih dahulu, lalu mendampingi mereka mencoba dengan dokumen latihan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mendukung mereka tetap memakai tanda tangan basah",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan pelatihan resmi kepada bagian kepegawaian",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Membuat panduan singkat bergambar dan membagikannya kepada semua rekan agar dapat dipelajari sendiri sebelum aplikasi dipakai",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menandatangankan dokumen mereka agar pekerjaan cepat selesai",
+          "points": 2
+        }
+      ],
+      "explanation": "Pendampingan langsung membuat rekan mampu melakukannya sendiri. Menandatangankan dokumen orang lain melanggar keabsahan tanda tangan elektronik."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p2-2",
+      "stem": "Aplikasi baru membuat pekerjaan Anda lebih cepat, tetapi laporannya kadang memuat angka yang tidak wajar. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memeriksa ulang seluruh laporan secara manual sebelum dikirim, meskipun waktu yang dihemat aplikasi menjadi berkurang banyak",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Kembali memakai cara lama sampai aplikasi sempurna",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengirimnya langsung karena aplikasi sudah resmi",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengirim laporan dengan catatan bahwa angkanya berasal dari aplikasi",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Memeriksa angka yang janggal, memperbaikinya, dan melaporkan pola kesalahannya kepada pengelola aplikasi",
+          "points": 5
+        }
+      ],
+      "explanation": "Memakai teknologi secara bijak berarti memanfaatkan kecepatannya sambil memeriksa hasilnya. Laporan pola kesalahan membantu perbaikan bagi semua pengguna."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p2-3",
+      "stem": "Atasan meminta Anda membuat kanal media sosial untuk layanan kantor, sedangkan Anda belum berpengalaman. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta rekan yang lebih muda mengajari Anda lebih dahulu",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mempelajari contoh kanal instansi lain, menyusun rencana konten, dan meminta masukan sebelum memulai",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menolak karena bukan bidang Anda",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyerahkan tugas itu kepada rekan yang sudah terbiasa",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Memulai dengan konten sederhana sambil belajar dari tanggapan warga, lalu memperbaiki isi dan tampilannya sedikit demi sedikit",
+          "points": 4
+        }
+      ],
+      "explanation": "Belajar dari contoh dan menyusun rencana menunjukkan kesiapan beradaptasi dengan hasil yang terarah. Menyerahkan atau menolak tugas menutup kesempatan belajar."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p2-4",
+      "stem": "Anda mengetahui rekan menyalin tulisan dari internet untuk laporan resmi tanpa menyebut sumbernya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meniru caranya agar pekerjaan lebih cepat",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memberi tahu atasan agar laporan itu diperiksa",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Diam karena laporan itu tanggung jawabnya",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan ia menulis ulang bagian tersebut dengan kalimat sendiri",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkannya secara pribadi dan menunjukkan cara mencantumkan sumber",
+          "points": 5
+        }
+      ],
+      "explanation": "Mengingatkan sambil menunjukkan caranya memperbaiki laporan dan membangun etika digital. Menulis ulang tanpa menyebut sumber belum menyelesaikan persoalan etikanya."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p2-5",
+      "stem": "Sistem absensi daring sering gagal di kantor Anda karena jaringan lemah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta rekan di lokasi lain mengisikan absensi Anda",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Melaporkan gangguan kepada bagian teknologi informasi setiap kali terjadi dan menunggu petunjuk mereka",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mencoba lagi beberapa menit kemudian",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengabaikan absensi karena sistemnya yang salah",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mencatat waktu gangguan, melaporkannya, dan mengusulkan cara cadangan yang disepakati bersama",
+          "points": 5
+        }
+      ],
+      "explanation": "Catatan gangguan memudahkan perbaikan, dan cara cadangan menjaga ketertiban selama sistem belum stabil. Menitip absensi melanggar kejujuran."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p2-6",
+      "stem": "Warga mengirim pertanyaan melalui aplikasi pesan kantor pada malam hari. Anda melihatnya di rumah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjawabnya langsung dari ingatan tanpa memeriksa aturan",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menunggu warga itu datang ke kantor",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mematikan pemberitahuan aplikasi pesan kantor",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Membalas singkat bahwa pertanyaan diterima dan akan dijawab pada jam kerja, lalu menindaklanjutinya",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menjawabnya keesokan pagi sebagai pekerjaan pertama, tanpa memberi kabar kepada warga itu bahwa pertanyaannya sudah Anda baca malam sebelumnya",
+          "points": 4
+        }
+      ],
+      "explanation": "Balasan singkat memberi kepastian tanpa mengorbankan ketepatan jawaban. Menjawab dari ingatan cepat, tetapi berisiko menyesatkan warga."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p2-7",
+      "stem": "Menurut Anda, pegawai yang adaptif terhadap teknologi adalah pegawai yang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu orang lain mencoba sebelum ikut memakai",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Selalu memiliki perangkat keluaran terbaru",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Aktif mengikuti pelatihan teknologi baru yang diselenggarakan kantor maupun pihak lain, lalu membagikan materinya kepada rekan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mau belajar, memilih teknologi yang sesuai kebutuhan, dan memakainya secara bertanggung jawab",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mampu mengoperasikan aplikasi yang diwajibkan kantor",
+          "points": 3
+        }
+      ],
+      "explanation": "Adaptif mencakup kemauan belajar, ketepatan memilih, dan tanggung jawab saat memakai. Memiliki perangkat baru tidak menjamin pemakaiannya tepat."
+    }
+  ]
+}

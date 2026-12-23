@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Deret Angka",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-deret-angka-p3-1",
+      "stem": "7, 10, 20, 23, 46, 49, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "101",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "95",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "92",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "98",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "52",
+          "points": 0
+        }
+      ],
+      "explanation": "Polanya berselang: tambah 3, lalu kali 2. Setelah 46 + 3 = 49, langkah berikutnya 49 × 2 = 98."
+    },
+    {
+      "slug": "tiu-deret-angka-p3-2",
+      "stem": "120, 60, 20, 5, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "2",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "2,5",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "4",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "1",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "0",
+          "points": 0
+        }
+      ],
+      "explanation": "Pembaginya bertambah satu: 120 ÷ 2 = 60, 60 ÷ 3 = 20, 20 ÷ 4 = 5. Berikutnya 5 ÷ 5 = 1."
+    },
+    {
+      "slug": "tiu-deret-angka-p3-3",
+      "stem": "2, 6, 12, 20, 30, 42, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "58",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "54",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "52",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "56",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "50",
+          "points": 0
+        }
+      ],
+      "explanation": "Suku-sukunya 1×2, 2×3, 3×4, 4×5, 5×6, 6×7. Berikutnya 7 × 8 = 56."
+    },
+    {
+      "slug": "tiu-deret-angka-p3-4",
+      "stem": "1, 4, 5, 9, 14, 23, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "32",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "37",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "36",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "46",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "28",
+          "points": 0
+        }
+      ],
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya: 14 + 23 = 37."
+    }
+  ]
+}

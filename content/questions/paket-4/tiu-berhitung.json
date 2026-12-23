@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Berhitung",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-berhitung-p4-1",
+      "stem": "Hasil dari 45% × 80 + 2/5 × 35 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "54",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "71",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "36",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "50",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "46",
+          "points": 0
+        }
+      ],
+      "explanation": "45% × 80 = 36 dan 2/5 × 35 = 14. Jumlahnya 36 + 14 = 50."
+    },
+    {
+      "slug": "tiu-berhitung-p4-2",
+      "stem": "Hasil dari (−12) + 8 × (−3) − (−20) adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "−4",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "16",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "−16",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "−56",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "32",
+          "points": 0
+        }
+      ],
+      "explanation": "Kerjakan perkalian dulu: 8 × (−3) = −24. Lalu −12 − 24 + 20 = −16."
+    },
+    {
+      "slug": "tiu-berhitung-p4-3",
+      "stem": "Bilangan yang nilainya 0,625 bila ditulis sebagai pecahan paling sederhana adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "7/8",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "6/8",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "3/5",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "5/8",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "5/9",
+          "points": 0
+        }
+      ],
+      "explanation": "0,625 = 625/1000. Pembilang dan penyebut dibagi 125 menjadi 5/8."
+    },
+    {
+      "slug": "tiu-berhitung-p4-4",
+      "stem": "Jika a = 7 dan b = 3, maka nilai a² − b² adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "40",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "58",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "8",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "16",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "42",
+          "points": 0
+        }
+      ],
+      "explanation": "a² − b² = 49 − 9 = 40. Cara lain: (a − b)(a + b) = 4 × 10 = 40."
+    }
+  ]
+}

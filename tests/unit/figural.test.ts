@@ -1,10 +1,9 @@
-import { readFileSync } from "node:fs";
-import path from "node:path";
 import { describe, expect, it } from "vitest";
-import type { QuestionFile } from "@/lib/exam/question";
+import { loadQuestionFiles } from "@/lib/exam/content";
 
-const load = (name: string) =>
-  JSON.parse(readFileSync(path.resolve(process.cwd(), "content/questions/paket-1", name), "utf8")) as QuestionFile;
+const files = loadQuestionFiles();
+const PAKET = [...new Set(files.map((f) => f.paket))];
+const load = (paket: string, name: string) => files.find((f) => f.paket === paket && f.file === name)!.data;
 
 const ATTRS = ["shape", "count", "fill", "rot"] as const;
 type Cell = Partial<Record<(typeof ATTRS)[number], string>>;
@@ -60,8 +59,8 @@ function analogy(A: Cell, B: Cell, C: Cell): Cell {
   return out;
 }
 
-function verify(name: string, solve: (grid: Cell[]) => Cell) {
-  const file = load(name);
+function verify(paket: string, name: string, solve: (grid: Cell[]) => Cell) {
+  const file = load(paket, name);
   expect(file.questions).toHaveLength(3);
   for (const q of file.questions) {
     const grid = cells(q.figureSvg!);
@@ -76,14 +75,14 @@ function verify(name: string, solve: (grid: Cell[]) => Cell) {
   }
 }
 
-describe("TIU Figural bergambar: tepat satu opsi memenuhi aturan", () => {
+describe.each(PAKET)("TIU Figural bergambar %s: tepat satu opsi memenuhi aturan", (paket) => {
   it("Figural Serial: empat gambar berurutan, cari gambar kelima", () =>
-    verify("tiu-figural-serial.json", (g) => {
+    verify(paket, "tiu-figural-serial.json", (g) => {
       expect(g).toHaveLength(4);
       return nextInSeries(g);
     }));
   it("Figural Analogi: A : B = C : ?", () =>
-    verify("tiu-figural-analogi.json", (g) => {
+    verify(paket, "tiu-figural-analogi.json", (g) => {
       expect(g).toHaveLength(3);
       return analogy(g[0]!, g[1]!, g[2]!);
     }));

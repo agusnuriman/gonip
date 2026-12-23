@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Induktif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-induktif-p4-1",
+      "stem": "Dalam sepuluh kali percobaan, tanaman yang disiram air cucian beras tumbuh lebih tinggi daripada yang disiram air biasa. Semua percobaan memakai cabai. Generalisasi yang paling berhati-hati adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Air cucian beras membuat semua jenis tanaman tumbuh lebih tinggi daripada biasanya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Air biasa menghambat pertumbuhan tanaman cabai pada setiap percobaan yang dilakukan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Tanaman cabai tidak dapat tumbuh tanpa disiram air cucian beras",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Air cucian beras tampaknya membantu pertumbuhan tanaman cabai",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Petani cabai harus mengganti seluruh pupuknya dengan air cucian beras mulai sekarang",
+          "points": 0
+        }
+      ],
+      "explanation": "Percobaan hanya memakai cabai, jadi simpulannya terbatas pada cabai. Kata \"tampaknya\" sesuai dengan kekuatan bukti sepuluh percobaan."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p4-2",
+      "stem": "Angka kecelakaan di sebuah persimpangan turun setelah kamera pengawas dipasang. Pada bulan yang sama, jalan utama menuju persimpangan itu ditutup untuk perbaikan. Penilaian yang tepat terhadap klaim \"kamera menurunkan kecelakaan\" adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Klaim itu terbukti karena penurunan terjadi pada bulan yang sama dengan pemasangan kamera",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Klaim itu pasti salah karena kamera tidak dapat menghentikan kendaraan yang melaju cepat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Klaim itu belum kuat karena berkurangnya kendaraan juga dapat menjelaskan penurunan itu",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Klaim itu pasti benar karena kamera dipasang sebelum angka kecelakaan mengalami penurunan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Klaim itu tidak dapat diuji karena kecelakaan selalu terjadi secara kebetulan",
+          "points": 0
+        }
+      ],
+      "explanation": "Dua perubahan terjadi bersamaan, jadi penyebabnya belum dapat dipastikan. Klaim itu belum terbukti, tetapi juga belum tentu salah."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p4-3",
+      "stem": "Empat kali berturut-turut, harga cabai naik dua minggu setelah hujan lebat di daerah penghasil. Pekan ini terjadi hujan lebat di daerah itu. Persiapan yang paling masuk akal bagi pemilik warung makan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menaikkan harga semua menu hari ini juga karena harga cabai sudah pasti naik",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menghapus semua makanan pedas dari menu warungnya untuk selama-lamanya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "membeli cabai segar untuk persediaan satu tahun penuh sebelum harganya naik",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mengabaikannya karena hujan lebat tidak pernah memengaruhi harga cabai",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mencari pemasok cadangan atau menyimpan cabai olahan dalam beberapa hari ini",
+          "points": 5
+        }
+      ],
+      "explanation": "Pola empat kali kejadian memberi alasan bersiap, tetapi tidak menjamin. Langkah yang sebanding dengan tingkat kepastiannya adalah persiapan sederhana, bukan tindakan ekstrem."
+    }
+  ]
+}

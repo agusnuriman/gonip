@@ -66,7 +66,8 @@ describe("paket soal content/questions", () => {
   it("tidak ada stem kembar", () => {
     const normalize = (text: string) =>
       text.replace(/\s+/g, " ").trim().toLowerCase();
-    const stems = allQuestions.map((question) => normalize(question.stem));
+    // Soal figural boleh memakai kalimat yang sama asalkan gambarnya berbeda.
+    const stems = allQuestions.map((question) => normalize(question.stem) + (question.figureSvg ?? ""));
     const dupes = stems.filter((stem, index) => stems.indexOf(stem) !== index);
     expect(dupes, `stem kembar: ${[...new Set(dupes)].join(" | ")}`).toEqual(
       [],
@@ -106,7 +107,7 @@ describe("paket soal content/questions", () => {
     for (const q of wajib) expect(q.reference?.trim(), `${q.slug}: reference wajib diisi`).toBeTruthy();
   });
 
-  it.each(PAKET)("%s: posisi kunci TWK dan TIU tersebar, tidak ada huruf melebihi 35%%", (paket) => {
+  it.each(PAKET)("%s: posisi kunci TWK dan TIU tersebar, tidak ada huruf melebihi 35 persen", (paket) => {
     const scored = allQuestions.filter((q) => q.paket === paket && q.section !== "TKP");
     expect(scored.length).toBe(65);
     const limit = Math.ceil(scored.length * 0.35);
@@ -114,5 +115,15 @@ describe("paket soal content/questions", () => {
       const count = scored.filter((q) => correctKey(q) === key).length;
       expect(count, `kunci ${key} dipakai ${count} kali, batas ${limit}`).toBeLessThanOrEqual(limit);
     }
+  });
+
+  // Paket-1 ditulis sebelum aturan ini ada, jadi belum diperiksa.
+  it.each(PAKET.filter((p) => p !== "paket-1"))("%s: jawaban terbaik tidak bisa ditebak dari panjangnya", (paket) => {
+    const naratif = allQuestions.filter((q) => q.paket === paket && q.section !== "TIU");
+    const terpanjang = naratif.filter((q) => {
+      const kunci = q.options.find((o) => o.points === 5)!;
+      return q.options.every((o) => o === kunci || o.text.length < kunci.text.length);
+    });
+    expect(terpanjang.length / naratif.length).toBeLessThanOrEqual(0.4);
   });
 });

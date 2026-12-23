@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Profesionalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-profesionalisme-p5-1",
+      "stem": "Anda menemukan bahwa rekan yang akan segera dipromosikan pernah memalsukan laporan perjalanan. Anda memiliki buktinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikannya secara lisan kepada atasan tanpa menunjukkan bukti yang Anda miliki",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menyimpannya sampai diperlukan untuk kepentingan Anda",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyebarkannya agar promosinya dibatalkan",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memintanya mengaku lebih dahulu dan melapor bila ia menolak",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Melaporkannya melalui saluran resmi berdasarkan bukti, tanpa menyebarkannya",
+          "points": 5
+        }
+      ],
+      "explanation": "Saluran resmi menjamin pemeriksaan yang adil bagi semua pihak. Memberi kesempatan mengaku itu manusiawi, tetapi berisiko memberi waktu untuk menghilangkan jejak."
+    },
+    {
+      "slug": "tkp-profesionalisme-p5-2",
+      "stem": "Atasan baru mengubah banyak kebiasaan kerja yang menurut Anda sudah baik. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menanyakan tujuan perubahan itu agar dapat menyesuaikan diri dengan lebih mudah",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mencoba cara baru dengan sungguh-sungguh dan memberi masukan berdasarkan hasilnya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengajak rekan-rekan meminta atasan mempertahankan cara lama",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Tetap memakai cara lama selama tidak ditegur",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengikuti perubahan tersebut sambil berharap kebiasaan lama suatu saat dipakai lagi",
+          "points": 3
+        }
+      ],
+      "explanation": "Masukan yang didasarkan pada pengalaman mencoba lebih adil dan berguna. Bertanya tentang tujuan juga menunjukkan keterbukaan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p5-3",
+      "stem": "Anda melakukan perjalanan dinas dan urusannya selesai sehari lebih cepat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap di sana untuk menyusun laporan perjalanan dan kembali sesuai jadwal semula",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Kembali lebih awal dan mengembalikan sisa uang perjalanan sesuai aturan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Memakai sisa hari untuk berwisata karena jadwalnya sudah disetujui",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Melaporkan perjalanan tetap penuh meskipun Anda sudah pulang",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Memakai sisa waktu untuk pertemuan lain yang bermanfaat setelah mendapat persetujuan atasan",
+          "points": 4
+        }
+      ],
+      "explanation": "Uang negara dipakai sesuai kebutuhan sebenarnya. Mengisi waktu dengan pertemuan lain dapat dibenarkan bila disetujui, sedangkan laporan palsu adalah pelanggaran."
+    },
+    {
+      "slug": "tkp-profesionalisme-p5-4",
+      "stem": "Pimpinan menawarkan proyek besar yang dapat menaikkan karier Anda, tetapi jadwalnya tidak realistis. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerimanya dan bekerja lembur setiap hari agar target waktunya dapat tercapai",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menerimanya dengan syarat memperoleh tambahan anggota tim",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyatakan minat Anda dan menunjukkan perhitungan jadwal yang lebih masuk akal",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menerimanya dan menyalahkan jadwal bila nanti gagal",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menolaknya karena risikonya terlalu besar bagi reputasi Anda",
+          "points": 2
+        }
+      ],
+      "explanation": "Kejujuran tentang jadwal melindungi pimpinan dan hasil proyek. Tambahan tim dapat menjadi jalan keluar, asalkan perhitungannya jelas."
+    },
+    {
+      "slug": "tkp-profesionalisme-p5-5",
+      "stem": "Rekan yang duduk di sebelah Anda sering menelepon urusan pribadi dengan suara keras. Anda sulit berkonsentrasi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakai penyumbat telinga dan tetap melanjutkan pekerjaan Anda",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Membalas dengan menelepon lebih keras daripada dirinya",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikannya dengan sopan dan menyarankan tempat yang lebih nyaman untuk menelepon",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta atasan mengingatkan semua pegawai tentang ketertiban di ruang kerja bersama",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Pindah meja tanpa menjelaskan alasannya kepada rekan itu",
+          "points": 2
+        }
+      ],
+      "explanation": "Percakapan sopan menyelesaikan masalah tanpa melibatkan orang lain. Penyumbat telinga menghindari pertengkaran, tetapi rekan yang lain tetap terganggu."
+    },
+    {
+      "slug": "tkp-profesionalisme-p5-6",
+      "stem": "Anda diminta menilai kinerja bawahan yang juga teman dekat Anda. Kinerjanya menurun tahun ini. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi nilai sesuai bukti dan membahas rencana perbaikan bersamanya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memberi nilai baik sambil mengingatkannya secara pribadi",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta pejabat lain memberikan penilaian agar Anda tidak dianggap memihak kepadanya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Memberi nilai sangat baik agar pertemanan tetap terjaga",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Memberi nilai sesuai bukti dan menjelaskan alasannya melalui surat",
+          "points": 4
+        }
+      ],
+      "explanation": "Penilaian yang jujur disertai dukungan membantunya berkembang. Menyerahkan penilaian kepada orang lain menghindari konflik kepentingan, tetapi Anda tetap bertanggung jawab membinanya."
+    },
+    {
+      "slug": "tkp-profesionalisme-p5-7",
+      "stem": "Menurut Anda, kebanggaan sejati terhadap pekerjaan muncul dari ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hasil yang bermanfaat bagi orang lain dan dicapai dengan cara yang benar",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Penghargaan yang diberikan pimpinan atas kerja keras selama bertahun-tahun",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Jabatan yang lebih tinggi daripada teman seangkatan",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Kemampuan menyelesaikan tugas yang sulit dengan baik",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Penghasilan yang lebih besar daripada rekan-rekan",
+          "points": 1
+        }
+      ],
+      "explanation": "Manfaat dan cara yang benar memberi makna yang tidak bergantung pada pengakuan orang. Kemampuan mengatasi tugas sulit juga membanggakan, tetapi nilainya bergantung pada tujuannya."
+    }
+  ]
+}

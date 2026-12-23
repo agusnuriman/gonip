@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Berhitung",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-berhitung-p5-1",
+      "stem": "Hasil dari 7/8 × 64 − 0,4 × 90 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "24",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "18",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "14",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "20",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "56",
+          "points": 0
+        }
+      ],
+      "explanation": "7/8 × 64 = 56 dan 0,4 × 90 = 36. Jadi 56 − 36 = 20."
+    },
+    {
+      "slug": "tiu-berhitung-p5-2",
+      "stem": "Jika 40% dari a sama dengan 30% dari 240, maka nilai a adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "180",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "96",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "168",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "120",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "320",
+          "points": 0
+        }
+      ],
+      "explanation": "30% × 240 = 72. Karena 40% × a = 72, maka a = 72 ÷ 0,4 = 180."
+    },
+    {
+      "slug": "tiu-berhitung-p5-3",
+      "stem": "Hasil dari 52² − 48² adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "16",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "200",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "400",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "416",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "384",
+          "points": 0
+        }
+      ],
+      "explanation": "Gunakan selisih kuadrat: (52 − 48)(52 + 48) = 4 × 100 = 400."
+    },
+    {
+      "slug": "tiu-berhitung-p5-4",
+      "stem": "Hasil dari 6 + 18 ÷ (3 × 2) − 1 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "17",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "20",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "11",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "3",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "8",
+          "points": 5
+        }
+      ],
+      "explanation": "Kerjakan dalam kurung dulu: 3 × 2 = 6. Lalu 18 ÷ 6 = 3, sehingga 6 + 3 − 1 = 8."
+    }
+  ]
+}

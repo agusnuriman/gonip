@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Pelayanan Publik",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-pelayanan-publik-p4-1",
+      "stem": "Warga menelepon kantor dan marah karena sudah empat kali dialihkan ke bagian yang berbeda. Anda yang menerima telepon kelima. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengalihkannya sekali lagi karena persoalan itu memang bukan tugas bagian Anda",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memberikan nomor bagian yang berwenang agar ia dapat menghubunginya sendiri kapan saja",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memintanya datang ke kantor karena persoalan seperti itu sulit dijelaskan melalui telepon",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Meminta maaf dan menyambungkannya langsung kepada orang yang tepat sambil memastikan ia terhubung",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mencatat persoalannya, mencari jawabannya sendiri, dan menghubungi kembali pada waktu yang dijanjikan",
+          "points": 5
+        }
+      ],
+      "explanation": "Warga sudah lelah dialihkan, jadi mengambil tanggung jawab sampai tuntas memulihkan kepercayaan. Menyambungkan dengan pendampingan juga baik, tetapi tetap berupa pengalihan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p4-2",
+      "stem": "Kantor Anda melayani desa yang jauh. Banyak warga lansia tidak sanggup datang untuk memperbarui data. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan layanan keliling dengan jadwal tetap dan mendata warga yang membutuhkannya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta keluarga mereka mewakili dengan membawa surat kuasa yang bermeterai",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Memperpanjang batas waktu pembaruan data khusus bagi warga yang sudah berusia lanjut",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta perangkat desa mengumpulkan berkas mereka secara kolektif",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menunggu sampai mereka memiliki kesempatan untuk datang sendiri ke kantor",
+          "points": 1
+        }
+      ],
+      "explanation": "Layanan yang mendatangi warga menghilangkan hambatan jarak. Pengumpulan kolektif membantu, tetapi warga yang datanya bermasalah tetap sulit terlayani."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p4-3",
+      "stem": "Anda melihat calo menawarkan jasa kepada warga di halaman kantor. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memasang papan peringatan tentang bahaya memakai jasa calo di pintu masuk halaman",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengajak warga langsung ke loket resmi dan melaporkan calo itu kepada petugas keamanan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya karena halaman kantor bukan tanggung jawab bagian Anda",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memperingatkan calo itu agar segera meninggalkan halaman kantor dan tidak kembali lagi",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkan warga dari kejauhan agar berhati-hati terhadap penipuan",
+          "points": 2
+        }
+      ],
+      "explanation": "Warga terlindungi saat itu juga dan calo ditangani petugas yang berwenang. Papan peringatan bersifat pencegahan jangka panjang, bukan jawaban atas kejadian yang sedang berlangsung."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p4-4",
+      "stem": "Seorang warga meminta penjelasan yang sama untuk kelima kalinya karena sulit memahami, sedangkan antrean masih panjang. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengulang penjelasan yang sama dengan suara yang lebih keras dan lebih perlahan",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan mendampinginya di meja lain agar antrean tetap berjalan",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskannya dengan cara berbeda, misalnya memakai gambar atau contoh berkas yang sudah terisi",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan bahwa Anda sudah menjelaskannya lima kali dan meminta ia lebih memperhatikan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menuliskan langkah-langkahnya di kertas, lalu mempersilakan ia membacanya di rumah",
+          "points": 3
+        }
+      ],
+      "explanation": "Penjelasan yang tidak dipahami perlu diganti caranya, bukan diulang. Pendampingan rekan juga menyelesaikan masalah dan menjaga antrean."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p4-5",
+      "stem": "Anda mengetahui prosedur di kantor Anda mewajibkan fotokopi dokumen yang sebenarnya sudah ada di sistem. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencetak sendiri dokumen itu dari sistem supaya warga tidak perlu memfotokopi",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menyediakan mesin fotokopi gratis di ruang tunggu untuk memudahkan warga",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyarankan warga mengeluhkannya sendiri melalui kotak saran yang tersedia",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Tetap memintanya karena syarat itu tertulis dalam prosedur yang masih berlaku",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan penghapusan syarat itu kepada pimpinan disertai data waktu dan biaya warga",
+          "points": 5
+        }
+      ],
+      "explanation": "Menghapus syarat yang tidak perlu memperbaiki layanan bagi semua orang. Mencetak sendiri menolong warga hari itu, tetapi prosedurnya tetap boros."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p4-6",
+      "stem": "Bencana banjir membuat kantor Anda tutup, padahal warga memerlukan surat pengantar untuk memperoleh bantuan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membuka layanan sementara di pengungsian setelah berkoordinasi dengan pimpinan dan posko",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengumumkan melalui media sosial bahwa layanan akan dibuka kembali setelah banjir surut",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Membantu membersihkan kantor agar dapat segera dipakai untuk melayani warga",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menunggu perintah resmi karena kantor sedang dinyatakan tutup",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Melayani warga yang menghubungi Anda secara pribadi melalui telepon",
+          "points": 4
+        }
+      ],
+      "explanation": "Layanan darurat di tempat warga berada menjawab kebutuhan paling mendesak. Melayani secara pribadi berniat baik, tetapi jangkauannya terbatas dan kurang tertib."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p4-7",
+      "stem": "Warga mengunggah pujian untuk Anda karena layanan yang cepat, padahal pekerjaan itu hasil kerja satu tim. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berterima kasih dan menjelaskan bahwa pelayanan itu hasil kerja seluruh tim",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Berterima kasih dengan singkat tanpa menyebut siapa saja yang terlibat dalam pekerjaan itu",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mendiamkannya karena khawatir rekan-rekan yang lain merasa tersinggung",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Meneruskan pujian itu kepada tim sebagai penyemangat bersama",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Membagikan pujian itu agar atasan mengetahui bahwa Anda bekerja dengan baik",
+          "points": 1
+        }
+      ],
+      "explanation": "Mengakui kerja tim secara terbuka menunjukkan ketulusan dan menguatkan rekan-rekan. Meneruskan pujian juga baik, tetapi publik tetap menganggapnya hasil kerja Anda seorang."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p4-8",
+      "stem": "Menurut Anda, keluhan warga terhadap pelayanan sebaiknya dipandang sebagai ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gangguan yang menghambat pekerjaan utama petugas di loket",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Hak warga yang harus ditanggapi dalam batas waktu tertentu",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Petunjuk berharga tentang bagian layanan yang perlu diperbaiki",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Hal yang wajar karena tidak semua orang dapat dipuaskan sekaligus",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Tanda bahwa warga belum memahami beratnya tugas para petugas pelayanan",
+          "points": 2
+        }
+      ],
+      "explanation": "Keluhan menunjukkan letak masalah dari sudut pandang pengguna. Menanggapinya tepat waktu memang kewajiban, tetapi nilainya baru penuh bila dipakai untuk perbaikan."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Pelayanan Publik",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-pelayanan-publik-p3-1",
+      "stem": "Sistem layanan mati tepat ketika ruang tunggu penuh. Teknisi memperkirakan perbaikan memakan waktu dua jam. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menutup loket sampai teknisi selesai tanpa memberi pengumuman kepada warga",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengumumkan keadaan, menerima berkas secara manual, dan memberi pilihan untuk kembali lain waktu",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta semua warga pulang dan datang lagi besok pagi setelah sistem diperbaiki",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengumumkan perkiraan waktu perbaikan dan meminta warga menunggu di ruangan yang tersedia sampai sistem menyala",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Melayani warga yang berkasnya tidak memerlukan sistem, sedangkan yang lain diminta menunggu tanpa kepastian",
+          "points": 3
+        }
+      ],
+      "explanation": "Kejelasan informasi, layanan pengganti, dan pilihan bagi warga mengurangi kerugian mereka. Menunggu tanpa jalan lain masih lebih baik daripada menutup loket tanpa penjelasan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p3-2",
+      "stem": "Warga yang sama datang untuk ketiga kalinya karena selalu ada syarat baru yang diminta petugas berbeda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya menemui petugas yang melayaninya pada kedatangan sebelumnya",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menuliskan semua syarat yang masih kurang agar ia tidak perlu datang berkali-kali lagi",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memeriksa seluruh berkasnya sekaligus, menuntaskan yang kurang, dan mengusulkan daftar syarat baku",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan ia membaca syarat dengan lebih teliti sebelum datang",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta maaf dan memproses berkasnya hari itu juga meskipun masih ada satu syarat yang belum lengkap",
+          "points": 4
+        }
+      ],
+      "explanation": "Warga dirugikan oleh informasi yang tidak seragam. Menuntaskan berkasnya dan membakukan syarat mencegah orang lain mengalaminya. Memproses berkas yang belum lengkap berisiko melanggar aturan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p3-3",
+      "stem": "Seorang ibu yang membawa bayi menangis menunggu di antrean nomor 40, sedangkan yang dilayani baru nomor 12. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya tetap menunggu karena semua pengunjung harus diperlakukan sama tanpa pengecualian",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan ia pulang dan datang kembali tanpa membawa bayinya",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta izin kepada pengunjung nomor 13 agar ibu itu dapat dilayani lebih dahulu",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menawarkan loket prioritas sesuai ketentuan dan menjelaskannya kepada pengunjung lain",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mempersilakannya menunggu di ruang laktasi dan memanggilnya ketika gilirannya tiba",
+          "points": 4
+        }
+      ],
+      "explanation": "Layanan prioritas bagi kelompok rentan adalah bentuk kesetaraan, asalkan dijelaskan secara terbuka. Memperlakukan semua orang persis sama mengabaikan kebutuhan yang berbeda."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p3-4",
+      "stem": "Anda menerima ucapan terima kasih berupa sekotak kue dari warga setelah urusannya selesai. Kantor Anda melarang menerima pemberian. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima karena nilainya kecil dan urusannya sudah selesai",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menolak dengan halus sambil menyampaikan bahwa ucapan terima kasihnya sudah cukup",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menolak dan menunjukkan papan aturan tentang larangan menerima pemberian yang terpasang di loket",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menerima dan membagikannya kepada pengunjung lain di ruang tunggu",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menerima agar ia tidak tersinggung, lalu melaporkannya kepada unit pengendalian gratifikasi",
+          "points": 3
+        }
+      ],
+      "explanation": "Penolakan yang ramah menjaga aturan sekaligus perasaan warga. Menerima lalu melapor masih bertanggung jawab, tetapi pemberian itu sebenarnya dapat ditolak sejak awal."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p3-5",
+      "stem": "Hasil survei menunjukkan warga puas dengan keramahan petugas, tetapi menilai prosesnya lama. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencatat waktu setiap tahap layanan dan mengusulkan penyederhanaan pada tahap yang paling lama",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan penambahan petugas pada jam-jam yang paling ramai agar antrean lebih cepat berkurang",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan kepada warga bahwa prosesnya memang membutuhkan waktu",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Meningkatkan keramahan agar warga tidak merasa bosan selama menunggu proses yang lama",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengabaikan hasil survei karena sebagian besar warga sudah puas",
+          "points": 1
+        }
+      ],
+      "explanation": "Perbaikan perlu didasarkan pada letak hambatan yang sebenarnya. Menambah petugas dapat membantu, tetapi belum tentu mengenai tahap yang lambat."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p3-6",
+      "stem": "Warga meminta Anda mempercepat surat keterangan karena anaknya harus mendaftar sekolah sore ini. Biasanya surat selesai dalam dua hari. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memeriksa kemungkinan layanan mendesak sesuai aturan dan berkoordinasi dengan pejabat yang menandatangani",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menerima berkasnya dan memprosesnya sesuai urutan biasa tanpa menjelaskan apa pun",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menghubungi pihak sekolah untuk menanyakan apakah surat itu dapat disusulkan setelah pendaftaran ditutup sore ini",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membuatkan surat tanpa tanda tangan pejabat agar ia dapat segera mendaftar",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan bahwa surat selesai dalam dua hari dan menyarankan ia meminta kelonggaran kepada sekolah",
+          "points": 3
+        }
+      ],
+      "explanation": "Anda mencari jalan yang sah untuk membantu kebutuhan mendesak. Membuat surat tanpa pengesahan terlihat menolong, tetapi melanggar aturan dan dapat merugikan warga."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p3-7",
+      "stem": "Sebuah keluhan tentang kantor Anda ramai di media sosial. Sebagian isinya benar, sebagian keliru. Sebagai petugas humas, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu sampai pembicaraan mereda karena warganet cepat berganti topik",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menghubungi pengunggahnya secara pribadi, meminta penjelasan lengkap, dan menawarkan bantuan penyelesaian",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta unggahan itu dihapus karena merusak nama baik kantor",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengakui bagian yang benar, meluruskan bagian yang keliru dengan data, dan menyampaikan langkah perbaikan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menerbitkan bantahan resmi atas bagian yang keliru dan tidak membahas bagian yang benar",
+          "points": 3
+        }
+      ],
+      "explanation": "Kejujuran atas kekurangan dan data atas kekeliruan membangun kepercayaan publik. Menghubungi pengunggah menyelesaikan satu kasus, tetapi publik tetap menunggu penjelasan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p3-8",
+      "stem": "Menurut Anda, sikap terbaik petugas terhadap warga yang belum memahami prosedur adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengerjakan semua langkah untuknya agar urusannya cepat selesai dan antrean tidak menumpuk",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengarahkannya kepada petugas keamanan yang biasa membantu pengunjung",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Memintanya memahami prosedur lebih dahulu sebelum meminta layanan",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan dengan sabar sampai ia dapat menyelesaikan urusannya sendiri",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memberikan lembar panduan dan mempersilakannya bertanya bila masih bingung setelah membacanya",
+          "points": 3
+        }
+      ],
+      "explanation": "Penjelasan yang sabar menyelesaikan urusan sekaligus memampukan warga. Mengerjakan semuanya cepat, tetapi warga akan kesulitan lagi pada kesempatan berikutnya."
+    }
+  ]
+}

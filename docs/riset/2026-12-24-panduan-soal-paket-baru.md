@@ -1,0 +1,35 @@
+# Panduan soal paket-2 sampai paket-5
+
+Ditulis 24 Desember 2026. Melengkapi [perbandingan kisi-kisi](2026-12-23-kisi-kisi-skd-2026.md).
+
+## Sumber
+
+| Sumber | Dipakai untuk | Cara diperiksa |
+| --- | --- | --- |
+| KepmenPANRB 674/2026 | subtopik dan tujuannya | naskah, lihat dokumen kisi-kisi |
+| UUD NRI Tahun 1945 (hasil amendemen) | Empat Konsensus, Nasionalisme, Bela Negara | teks di [Wikisource](https://id.wikisource.org/wiki/Undang-Undang_Dasar_Negara_Republik_Indonesia_Tahun_1945); nomor ayat tidak tampil di sana, jadi diurutkan dari susunan ayatnya |
+| UU 20/2023 tentang ASN | Integritas | [PDF peraturan.go.id](https://peraturan.go.id/files/uu-no-20-tahun-2023.pdf), Pasal 3, 4, dan 24 dibaca |
+| UU 23/2019 tentang PSDN | Bela Negara | [PDF BPK](https://peraturan.bpk.go.id/Home/Download/114482/UU%20Nomor%2023%20Tahun%202019.pdf), Pasal 7 dibaca |
+| UU 20/2001 (perubahan UU 31/1999) | gratifikasi | [PDF peraturan.go.id](https://peraturan.go.id/files/uu20-2001.pdf), Pasal 12B dan penjelasannya dibaca; batas 30 hari kerja di Pasal 12C dicek lewat [Hukumonline](https://www.hukumonline.com/klinik/a/gratifikasi-wajib-dilaporkan--ini-batas-waktunya-lt5d753c2c19a69/) |
+| UU 28/1999 | korupsi, kolusi, nepotisme | [PDF peraturan.go.id](https://peraturan.go.id/files/uu28-1999.pdf), Pasal 1, 3, dan 5 dibaca |
+
+Peristiwa sejarah (Budi Utomo, Sumpah Pemuda, sidang PPKI, Deklarasi Djuanda, kembali ke negara kesatuan) serta kaidah EYD dan KBBI ditulis dari pengetahuan umum dan belum dicocokkan dengan sumber primer.
+
+Situs latihan soal hanya dilihat untuk mengenali bentuk soal yang lazim, misalnya silogisme berkuantor, penempatan jadwal, dan dilema kerja TKP. Tidak ada soal yang disalin.
+
+## Aturan penulisan
+
+1. Setiap soal TWK selain Bahasa Indonesia wajib punya `reference`.
+2. Pembahasan menyebut isi jawaban, bukan hurufnya, karena posisi opsi diacak saat berkas dibuat.
+3. Jawaban terbaik tidak boleh mudah ditebak dari panjangnya. Di TWK dan TKP, kunci boleh menjadi opsi terpanjang di paling banyak 40% soal per paket.
+4. Setiap soal silogisme, analitis, dan numerik punya rumus di `tests/fixtures/logika-soal.json`. Tes mencoba semua kemungkinan dan menolak soal yang jawabannya tidak tunggal.
+5. Soal figural dibuat oleh `scripts/generate-figural.ts` dari tabel aturan, lalu diperiksa tes yang menurunkan jawabannya sendiri dari gambar.
+6. Bobot TKP adalah perkiraan penyusun. Tidak ada kunci resmi untuk dibandingkan.
+
+## Menerbitkan paket
+
+Paket baru berstatus `draft`. Setelah ditinjau, ubah `status` di berkas paket itu menjadi `published`, termasuk `status` paket yang sama di `scripts/generate-figural.ts`, lalu jalankan `pnpm prod:seed`.
+
+## Belum dikerjakan
+
+Paket-1 ditulis sebelum aturan 3 ada. Di sana kunci menjadi opsi terpanjang pada 61 dari 75 soal TWK dan TKP.

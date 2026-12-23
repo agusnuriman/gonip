@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Empat Konsensus Kebangsaan",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p4-1",
+      "stem": "Sebuah undang-undang dinilai seorang warga merugikan hak konstitusionalnya. Jalan yang sesuai dengan UUD NRI Tahun 1945 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meminta Presiden membatalkannya melalui keputusan presiden",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mengajukan pengujian undang-undang kepada Mahkamah Konstitusi",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "mengajukan kasasi kepada Mahkamah Agung",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "meminta gubernur menunda pemberlakuannya di provinsinya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mengabaikannya karena merasa dirugikan",
+          "points": 0
+        }
+      ],
+      "explanation": "Menguji undang-undang terhadap UUD adalah wewenang Mahkamah Konstitusi. Mahkamah Agung menguji peraturan di bawah undang-undang terhadap undang-undang.",
+      "reference": "UUD NRI Tahun 1945 Pasal 24A ayat (1) dan Pasal 24C ayat (1)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p4-2",
+      "stem": "Rapat desa memutuskan membangun jalan, tetapi seorang warga yang kalah suara menolak membayar iuran yang telah disepakati. Dari sudut sila keempat, sikap warga itu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kurang tepat karena keputusan musyawarah perlu dihormati dan dilaksanakan bersama",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "dapat dibenarkan karena iuran warga hanya boleh diputuskan oleh pemerintah pusat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kurang tepat karena seharusnya ia tidak menghadiri rapat bila tidak setuju",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "tepat karena suara terbanyak tidak dikenal dalam demokrasi Pancasila",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "dapat dibenarkan karena setiap orang bebas menolak keputusan yang tidak ia setujui",
+          "points": 0
+        }
+      ],
+      "explanation": "Setelah musyawarah menghasilkan keputusan, semua pihak melaksanakannya dengan tanggung jawab. Perbedaan pendapat disampaikan di dalam musyawarah, bukan dengan menolak hasilnya.",
+      "reference": "Pembukaan UUD NRI Tahun 1945 alinea keempat (rumusan Pancasila)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p4-3",
+      "stem": "Pemerintah menyediakan layanan kesehatan bagi warga miskin dan jaminan sosial bagi pekerja informal. Kebijakan itu merupakan pelaksanaan UUD NRI Tahun 1945 tentang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tanggung jawab negara atas jaminan sosial dan fasilitas kesehatan yang layak",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "kebebasan warga memilih pekerjaan dan tempat tinggal di wilayah negara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "pembagian kewenangan antara pemerintah pusat dan pemerintah daerah provinsi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "penguasaan negara atas bumi, air, dan kekayaan alam yang terkandung di dalamnya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "kewajiban warga mengikuti pendidikan dasar yang dibiayai pemerintah",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 34 ayat (2) dan (3) mewajibkan negara mengembangkan jaminan sosial dan menyediakan fasilitas kesehatan yang layak. Pilihan lain diatur pada pasal yang berbeda.",
+      "reference": "UUD NRI Tahun 1945 Pasal 34 ayat (2) dan (3)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p4-4",
+      "stem": "Semboyan Bhinneka Tunggal Ika berasal dari kakawin yang menggambarkan kerukunan antarpenganut agama pada masa Majapahit. Nilai yang paling relevan untuk masa kini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "semua keyakinan perlu disatukan menjadi satu ajaran agar perselisihan tidak terjadi",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "keyakinan yang dianut paling banyak orang berhak mengatur kehidupan kelompok lain",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "perbedaan keyakinan sebaiknya tidak dibicarakan karena melemahkan negara",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kerukunan hanya dapat terwujud apabila negara dipimpin oleh seorang raja yang kuat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "perbedaan keyakinan tidak menghalangi masyarakat hidup sebagai satu kesatuan",
+          "points": 5
+        }
+      ],
+      "explanation": "Kakawin Sutasoma menunjukkan bahwa perbedaan dapat bersatu tanpa dilebur. Maknanya adalah hidup bersama dalam perbedaan, bukan menyeragamkan keyakinan.",
+      "reference": "Kakawin Sutasoma karya Mpu Tantular; UUD NRI Tahun 1945 Pasal 36A."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p4-5",
+      "stem": "Presiden mengusulkan agar masa jabatannya diperpanjang tanpa pemilihan umum karena keadaan ekonomi. Usul itu bertentangan dengan UUD NRI Tahun 1945 karena Presiden ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "wajib berhenti ketika pertumbuhan ekonomi berada di bawah target pemerintah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "hanya dapat diganti apabila rakyat mengajukan permohonan kepada Mahkamah Agung",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "memegang jabatan selama lima tahun dan hanya dapat dipilih kembali untuk satu kali masa jabatan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "memegang jabatan seumur hidup selama tidak melakukan pelanggaran hukum",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "diangkat oleh DPR sehingga perpanjangan masa jabatannya harus disetujui DPR lebih dahulu",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 7 membatasi masa jabatan, dan Pasal 6A ayat (1) menetapkan pemilihan langsung oleh rakyat. Keadaan ekonomi tidak menjadi dasar perpanjangan.",
+      "reference": "UUD NRI Tahun 1945 Pasal 7 dan Pasal 6A ayat (1)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p4-6",
+      "stem": "Dua provinsi berselisih mengenai batas laut dan masing-masing mengancam menutup wilayahnya bagi warga provinsi lain. Dalam kerangka NKRI, ancaman itu tidak tepat karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "sengketa antarprovinsi harus diselesaikan melalui pengadilan internasional",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "provinsi adalah bagian dari satu negara dan setiap warga bebas bertempat tinggal di wilayahnya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "laut di Indonesia tidak termasuk wilayah negara sehingga tidak dapat diperselisihkan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "hanya provinsi yang penduduknya lebih banyak yang berhak menentukan batas lautnya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "batas laut antarprovinsi baru berlaku setelah diakui oleh negara-negara tetangga",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 18 ayat (1) menempatkan provinsi sebagai bagian NKRI, dan Pasal 28E ayat (1) menjamin kebebasan memilih tempat tinggal di wilayah negara. Sengketa batas diselesaikan di dalam negeri.",
+      "reference": "UUD NRI Tahun 1945 Pasal 18 ayat (1) dan Pasal 28E ayat (1)."
+    }
+  ]
+}

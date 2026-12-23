@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Induktif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-induktif-p3-1",
+      "stem": "Sebuah toko mencatat penjualan payung naik setiap kali prakiraan cuaca mengumumkan hujan, termasuk pada hari yang akhirnya cerah. Penjelasan yang paling mungkin adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pembeli lebih menyukai payung daripada jas hujan pada hari yang cerah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Hujan selalu turun pada hari ketika penjualan payung di toko itu meningkat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Pembeli bertindak berdasarkan prakiraan cuaca, bukan berdasarkan hujan yang terjadi",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Toko itu menurunkan harga payung setiap kali cuaca sedang cerah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Prakiraan cuaca dibuat berdasarkan jumlah payung yang terjual sehari sebelumnya",
+          "points": 0
+        }
+      ],
+      "explanation": "Penjualan tetap naik meskipun hari itu cerah, jadi pemicunya adalah pengumuman, bukan hujannya. Pilihan lain bertentangan dengan data atau menambah keterangan yang tidak ada."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p3-2",
+      "stem": "Tiga desa memasang lampu jalan tenaga surya. Di dua desa, angka pencurian malam turun. Di desa ketiga, angkanya tetap dan banyak lampunya rusak setelah sebulan. Dugaan yang paling kuat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "semua desa di Indonesia akan aman bila memasang lampu tenaga surya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "lampu tenaga surya tidak ada hubungannya dengan pencurian pada malam hari",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "penerangan yang berfungsi baik membantu menurunkan pencurian pada malam hari",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "desa ketiga memiliki lebih banyak pencuri daripada kedua desa yang lain",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "lampu jalan rusak karena sengaja dirusak oleh para pencuri di desa itu",
+          "points": 0
+        }
+      ],
+      "explanation": "Desa yang lampunya berfungsi mengalami penurunan, sedangkan desa yang lampunya rusak tidak. Pola itu mendukung peran penerangan yang berfungsi. Pilihan lain melampaui data."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p3-3",
+      "stem": "Pengamatan pada 200 pohon di sebuah kebun menunjukkan bahwa pohon di dekat sungai berbuah lebih banyak. Pemilik menyimpulkan bahwa jarak ke sungai menentukan jumlah buah. Fakta yang paling melemahkan simpulan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kebun lain di tepi sungai juga menghasilkan buah lebih banyak",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Pohon di dekat sungai mendapat air lebih banyak daripada pohon yang lain",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Jumlah pohon yang diamati cukup banyak untuk ukuran sebuah kebun",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Pengamatan dilakukan selama dua musim berturut-turut oleh petugas yang sama",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Pohon di dekat sungai lebih tua dan ditanam dari bibit yang berbeda",
+          "points": 5
+        }
+      ],
+      "explanation": "Umur dan bibit yang berbeda memberi penjelasan lain bagi banyaknya buah, sehingga pengaruh sungai belum terbukti. Pilihan lain justru mendukung atau tidak mengubah simpulan."
+    }
+  ]
+}

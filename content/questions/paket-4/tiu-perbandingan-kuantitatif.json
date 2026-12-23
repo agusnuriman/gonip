@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Perbandingan Kuantitatif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p4-1",
+      "stem": "P = jarak yang ditempuh dalam 45 menit dengan kecepatan 60 km/jam dan Q = jarak yang ditempuh dalam 40 menit dengan kecepatan 66 km/jam. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "P = Q − 1",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P < Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P = Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "P = 2Q",
+          "points": 0
+        }
+      ],
+      "explanation": "P = 60 × 45/60 = 45 km dan Q = 66 × 40/60 = 44 km. Jadi P lebih besar daripada Q."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p4-2",
+      "stem": "Diketahui x bilangan bulat dari 2 sampai 9, P = x/2, dan Q = x/3. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P = Q + 1",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P < Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P > Q",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "P = Q",
+          "points": 0
+        }
+      ],
+      "explanation": "Untuk bilangan positif, membagi dengan 2 menghasilkan nilai lebih besar daripada membagi dengan 3. Jadi P > Q untuk setiap x."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p4-3",
+      "stem": "P = 0,3², Q = 1/11, dan R = 9,5%. Urutan dari yang terbesar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Q, R, P",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P, Q, R",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P, R, Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "R, P, Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "R, Q, P",
+          "points": 5
+        }
+      ],
+      "explanation": "P = 0,09, Q ≈ 0,0909, dan R = 0,095. Urutan dari yang terbesar adalah R, Q, P."
+    }
+  ]
+}

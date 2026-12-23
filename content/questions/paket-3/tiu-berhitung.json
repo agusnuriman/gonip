@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Berhitung",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-berhitung-p3-1",
+      "stem": "Hasil dari 1/2 ÷ 0,125 + 2,5 × 1,2 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "3",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "4,3",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "7",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "6",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "8",
+          "points": 0
+        }
+      ],
+      "explanation": "1/2 ÷ 0,125 = 4 dan 2,5 × 1,2 = 3. Jumlahnya 4 + 3 = 7."
+    },
+    {
+      "slug": "tiu-berhitung-p3-2",
+      "stem": "Hasil dari 999 × 47 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "47.047",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "46.953",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "46.053",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "46.943",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "46.853",
+          "points": 0
+        }
+      ],
+      "explanation": "Gunakan 999 = 1.000 − 1: 47.000 − 47 = 46.953."
+    },
+    {
+      "slug": "tiu-berhitung-p3-3",
+      "stem": "Jika 3/8 dari suatu bilangan sama dengan 27, maka 5/6 dari bilangan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "64",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "45",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "72",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "60",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "54",
+          "points": 0
+        }
+      ],
+      "explanation": "Bilangan itu 27 × 8/3 = 72. Jadi 5/6 × 72 = 60."
+    },
+    {
+      "slug": "tiu-berhitung-p3-4",
+      "stem": "Hasil dari √196 + 6² ÷ 4 − 5 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "18",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "28",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "20",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "7,5",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "14",
+          "points": 0
+        }
+      ],
+      "explanation": "√196 = 14 dan 6² ÷ 4 = 36 ÷ 4 = 9. Jadi 14 + 9 − 5 = 18."
+    }
+  ]
+}

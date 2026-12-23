@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Anti Radikalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-anti-radikalisme-p4-1",
+      "stem": "Saudara Anda berhenti kuliah karena diyakinkan kelompoknya bahwa ilmu di kampus sesat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghubungi pihak kampus untuk meminta keringanan agar ia dapat kembali kuliah",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Membujuknya kembali kuliah dengan mengingatkan harapan orang tua kepadanya dan biaya yang sudah dikeluarkan",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menjauhinya agar anggota keluarga yang lain tidak terpengaruh",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Melarangnya bertemu kelompok itu dan menyita ponselnya untuk sementara waktu",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mendengarkannya, menjaga hubungan, dan mengajak tokoh agama tepercaya berdialog dengannya",
+          "points": 5
+        }
+      ],
+      "explanation": "Hubungan yang terjaga membuka jalan kembali, dan tokoh tepercaya dapat menjawab persoalan keyakinannya. Menjauhinya membuat ia makin bergantung pada kelompok itu."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p4-2",
+      "stem": "Dalam diskusi kantor, seorang rekan menyatakan demokrasi harus diganti karena bertentangan dengan keyakinannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak menanggapi karena setiap orang bebas berpendapat",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mendukungnya agar diskusi berlangsung lebih menarik",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan alasannya dan menunjukkan bahwa demokrasi menjamin kebebasan berkeyakinan bagi semua pemeluk agama",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta diskusi dihentikan karena topiknya tidak berkaitan dengan pekerjaan kantor",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menanggapi dengan tenang bahwa Pancasila adalah kesepakatan bangsa dan pegawai wajib setia kepadanya",
+          "points": 5
+        }
+      ],
+      "explanation": "Tanggapan tenang yang menegaskan dasar negara meluruskan tanpa memicu pertengkaran. Berdialog tentang manfaat demokrasi juga baik, tetapi kewajiban pegawai perlu ditegaskan."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p4-3",
+      "stem": "Seorang remaja di masjid tempat Anda mengurus kegiatan sering mengutip ajakan membenci pemeluk agama lain. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengingatkannya agar tidak menyampaikan kutipan itu di lingkungan masjid lagi",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengajaknya berdiskusi dan melibatkannya dalam kegiatan sosial lintas agama",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengeluarkannya dari kegiatan agar remaja lain tidak terpengaruh",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memintanya menemui ustaz untuk membahas kutipan-kutipan tersebut",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengamatinya dari jauh sambil menunggu perkembangan",
+          "points": 2
+        }
+      ],
+      "explanation": "Pengalaman bekerja sama dengan pemeluk agama lain mengikis kebencian lebih kuat daripada larangan. Mengeluarkannya membuat ia mencari kelompok yang membenarkan pandangannya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p4-4",
+      "stem": "Anda diminta mengisi survei daring yang pertanyaannya menggiring ke arah mendukung kekerasan atas nama agama. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengisinya dengan jawaban yang menolak kekerasan agar hasil surveinya seimbang",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengisinya sekadar untuk mengetahui pertanyaan berikutnya",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menghapus pesan survei itu dari ponsel Anda",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Tidak mengisinya, menyimpan buktinya, dan melaporkannya kepada pihak berwenang",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Tidak mengisinya dan memperingatkan teman-teman yang juga menerimanya",
+          "points": 4
+        }
+      ],
+      "explanation": "Survei semacam itu dapat dipakai untuk mencari sasaran perekrutan. Laporan dengan bukti memungkinkan penelusuran, sedangkan mengisinya memberikan data Anda kepada penyelenggaranya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p4-5",
+      "stem": "Tetangga Anda dituduh teroris oleh warga hanya karena jarang bergaul. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menemui tetangga itu dan menyarankannya lebih sering bergaul dengan warga agar kecurigaan mereka berkurang sedikit demi sedikit",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta ketua RT menanyakan kegiatan tetangga itu secara resmi kepadanya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Ikut mengawasi rumahnya bersama warga yang curiga",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menenangkan warga, mengajak mereka menemui tetangga itu, dan menyerahkan dugaan kepada aparat",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan warga tidak membicarakannya terlalu keras",
+          "points": 2
+        }
+      ],
+      "explanation": "Tuduhan tanpa bukti dapat merusak hidup seseorang. Mempertemukan warga menghilangkan prasangka, dan aparat menangani dugaan yang memang berdasar."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p4-6",
+      "stem": "Kegiatan sekolah mengundang pembicara yang ternyata pernah menolak lagu kebangsaan. Acara tinggal dua hari. Sebagai panitia, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melanjutkan acara karena undangan sudah disebarkan kepada siswa",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikannya kepada kepala sekolah dan menyiapkan pembicara pengganti",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menghubungi pembicara itu untuk menanyakan pandangannya sekarang",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Tetap mengundangnya, tetapi membatasi waktu bicaranya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta naskah materinya dan memastikan isinya sesuai dengan tema kegiatan sekolah",
+          "points": 3
+        }
+      ],
+      "explanation": "Pimpinan sekolah berhak memutuskan dengan informasi lengkap, dan pengganti menjaga acara tetap berjalan. Klarifikasi itu adil bagi pembicara, tetapi waktunya sangat terbatas."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p4-7",
+      "stem": "Menurut Anda, seseorang paling mudah terpengaruh paham kekerasan ketika ia ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tinggal di lingkungan yang penduduknya sangat beragam",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Merasa terasing dan menemukan kelompok yang memberinya penerimaan serta musuh bersama",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Memiliki minat besar untuk mempelajari ajaran agamanya",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Hanya memperoleh informasi dari satu sumber yang tidak pernah dipertanyakan",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Sedang mengalami kesulitan ekonomi dalam waktu yang cukup lama",
+          "points": 3
+        }
+      ],
+      "explanation": "Kebutuhan diterima sering dimanfaatkan perekrut. Sumber informasi yang sempit memperkuat pengaruh itu, sedangkan mempelajari agama atau hidup dalam keberagaman bukan penyebabnya."
+    }
+  ]
+}

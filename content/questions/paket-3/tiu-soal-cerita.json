@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Soal Cerita",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-soal-cerita-p3-1",
+      "stem": "Perbandingan pegawai laki-laki dan perempuan di sebuah kantor adalah 5 : 3. Setelah 6 pegawai perempuan bergabung, jumlah laki-laki dan perempuan menjadi sama, yaitu masing-masing 15 orang. Jumlah pegawai semula adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 orang",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "32 orang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "21 orang",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "27 orang",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "24 orang",
+          "points": 5
+        }
+      ],
+      "explanation": "Laki-laki 15 orang, jadi satu bagian bernilai 3. Perempuan semula 3 × 3 = 9 orang, dan 9 + 6 = 15. Jumlah semula 15 + 9 = 24 orang."
+    },
+    {
+      "slug": "tiu-soal-cerita-p3-2",
+      "stem": "Seorang pedagang membeli 40 kg beras seharga Rp480.000 dan menjual semuanya dengan laba 25%. Harga jual per kilogram adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp14.500",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp16.000",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp18.000",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp15.000",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Rp12.000",
+          "points": 0
+        }
+      ],
+      "explanation": "Harga beli per kilogram Rp480.000 ÷ 40 = Rp12.000. Ditambah laba 25%, harga jualnya Rp15.000."
+    },
+    {
+      "slug": "tiu-soal-cerita-p3-3",
+      "stem": "Pekerjaan direncanakan selesai oleh 10 orang dalam 18 hari. Setelah 6 hari, 2 orang berhenti. Dengan kecepatan yang sama, sisa pekerjaan selesai dalam ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "12 hari",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "14 hari",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "15 hari",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "16 hari",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "21 hari",
+          "points": 0
+        }
+      ],
+      "explanation": "Total kerja 10 × 18 = 180 orang-hari dan sudah dikerjakan 60. Sisa 120 dikerjakan 8 orang selama 120 ÷ 8 = 15 hari."
+    },
+    {
+      "slug": "tiu-soal-cerita-p3-4",
+      "stem": "Umur ayah sekarang empat kali umur anaknya. Enam tahun lagi, umur ayah menjadi tiga kali umur anaknya. Umur ayah sekarang adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "44 tahun",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "40 tahun",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "48 tahun",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "54 tahun",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "36 tahun",
+          "points": 0
+        }
+      ],
+      "explanation": "Misalkan umur anak a. Maka 4a + 6 = 3(a + 6), sehingga a = 12. Umur ayah 4 × 12 = 48 tahun."
+    }
+  ]
+}

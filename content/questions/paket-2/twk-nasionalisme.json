@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Nasionalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-nasionalisme-p2-1",
+      "stem": "Sebuah perusahaan rintisan di Bandung mengganti seluruh nama produknya ke bahasa asing karena menganggap nama lokal kurang bergengsi. Penilaian yang paling sejalan dengan semangat nasionalisme adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pilihan itu tidak perlu dinilai karena identitas bangsa tidak berkaitan dengan kegiatan ekonomi",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Pilihan itu patut dicontoh karena memakai nama asing membuktikan bangsa Indonesia sudah maju dan produknya siap bersaing dengan produk dari negara lain di pasar dunia",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Pilihan itu tepat karena nasionalisme hanya berlaku dalam urusan politik dan pertahanan negara",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Pilihan itu sah secara bisnis, tetapi anggapan bahwa nama lokal kurang bergengsi mencerminkan lunturnya kebanggaan pada identitas bangsa",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Pilihan itu harus dilarang karena semua produk Indonesia wajib memakai bahasa daerah tempat perusahaan berdiri",
+          "points": 0
+        }
+      ],
+      "explanation": "Nasionalisme yang sehat tidak menolak pergaulan global, tetapi tetap bangga pada identitas sendiri. Yang dipersoalkan adalah alasannya, yaitu menganggap nama lokal lebih rendah, bukan pemakaian bahasa asing itu sendiri.",
+      "reference": "UUD NRI Tahun 1945 Pasal 32 ayat (1)."
+    },
+    {
+      "slug": "twk-nasionalisme-p2-2",
+      "stem": "Pada 28 Oktober 1928, para pemuda dari berbagai organisasi kedaerahan menyatakan bertanah air satu, berbangsa satu, dan menjunjung bahasa persatuan. Makna peristiwa itu bagi perjuangan bangsa adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "para pemuda mengambil alih pemerintahan dari tangan pemerintah kolonial",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "bahasa daerah tidak boleh lagi dipakai dalam kehidupan sehari-hari masyarakat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "organisasi kedaerahan dibubarkan karena dianggap mengkhianati perjuangan bangsa",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "perjuangan yang semula terpisah menurut daerah diarahkan pada satu identitas kebangsaan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "perjuangan bersenjata resmi menggantikan perjuangan melalui organisasi",
+          "points": 0
+        }
+      ],
+      "explanation": "Sumpah Pemuda menyatukan arah perjuangan yang sebelumnya bersifat kedaerahan. Rumusannya \"menjunjung bahasa persatuan\", jadi bahasa daerah tetap hidup, dan peristiwa itu bukan pengambilalihan kekuasaan.",
+      "reference": "Putusan Kongres Pemuda Kedua, Jakarta, 28 Oktober 1928."
+    },
+    {
+      "slug": "twk-nasionalisme-p2-3",
+      "stem": "Rini bekerja di luar negeri. Rekannya menyebarkan berita bohong yang menjelekkan Indonesia. Tindakan Rini yang paling mencerminkan nasionalisme adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengabaikannya karena ia sedang tidak berada di Indonesia",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "meluruskan berita itu dengan data yang benar dan tetap menjaga sikap santun",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "meminta semua warga Indonesia di sana memutus hubungan dengan rekannya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "membalas dengan menyebarkan keburukan negara asal rekannya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "membenarkan berita itu agar hubungan kerjanya tetap baik",
+          "points": 0
+        }
+      ],
+      "explanation": "Membela nama baik bangsa dilakukan dengan fakta dan cara yang santun. Membalas dengan kebencian termasuk chauvinisme, sedangkan diam atau membenarkan kabar bohong membiarkan kekeliruan itu.",
+      "reference": "UUD NRI Tahun 1945 Pasal 27 ayat (3)."
+    },
+    {
+      "slug": "twk-nasionalisme-p2-4",
+      "stem": "Seorang kepala desa menolak menerima keluarga pengungsi bencana dari provinsi lain dengan alasan bukan warga asli. Sikap tersebut bertentangan dengan nilai nasionalisme karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menghambat perpindahan ibu kota provinsi yang terkena bencana",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "melanggar hak pengungsi untuk memperoleh jabatan di desa itu",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "mengabaikan kewenangan pemerintah pusat dalam menetapkan batas desa",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mengurangi jumlah penduduk yang membayar pajak di desa tersebut",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mendahulukan ikatan kedaerahan di atas persaudaraan sebangsa",
+          "points": 5
+        }
+      ],
+      "explanation": "Nasionalisme memandang sesama warga sebagai satu bangsa tanpa membedakan asal daerah. Penolakan karena \"bukan warga asli\" adalah sikap kedaerahan yang mengalahkan persaudaraan sebangsa.",
+      "reference": "UUD NRI Tahun 1945 Pasal 27 ayat (1)."
+    },
+    {
+      "slug": "twk-nasionalisme-p2-5",
+      "stem": "Pernyataan yang membedakan nasionalisme dari chauvinisme adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nasionalisme menolak kerja sama internasional, sedangkan chauvinisme menerimanya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Nasionalisme tumbuh setelah merdeka, sedangkan chauvinisme tumbuh pada masa penjajahan sebagai bentuk perlawanan rakyat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Nasionalisme bersumber dari agama, sedangkan chauvinisme bersumber dari adat istiadat",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Nasionalisme hanya dimiliki aparatur negara, sedangkan chauvinisme dimiliki seluruh rakyat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Nasionalisme mencintai bangsa sendiri sambil menghormati bangsa lain, sedangkan chauvinisme merendahkan bangsa lain",
+          "points": 5
+        }
+      ],
+      "explanation": "Keduanya sama-sama menunjukkan kecintaan pada bangsa. Bedanya, chauvinisme berlebihan sampai menganggap bangsa sendiri lebih unggul dan merendahkan bangsa lain.",
+      "reference": "Pembukaan UUD NRI Tahun 1945 alinea pertama dan keempat."
+    },
+    {
+      "slug": "twk-nasionalisme-p2-6",
+      "stem": "Pemerintah kota mewajibkan pertunjukan seni daerah di setiap acara resmi, tetapi pengunjung muda sedikit. Usul yang paling efektif menumbuhkan kecintaan pada budaya bangsa adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mewajibkan pelajar hadir dan memberi hukuman bagi yang tidak datang",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mempertahankan acara seperti semula karena budaya tidak boleh berubah",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "membatasi pertunjukan hanya untuk tamu yang memahami budaya daerah itu",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "melibatkan anak muda sebagai pengisi acara dan mengemas pertunjukan sesuai minat mereka",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "menghapus pertunjukan seni daerah dan menggantinya dengan konser musik asing",
+          "points": 0
+        }
+      ],
+      "explanation": "Kecintaan tumbuh dari keterlibatan. Paksaan hanya menghasilkan kehadiran, sedangkan mengganti atau membatasi pertunjukan menjauhkan anak muda dari budayanya.",
+      "reference": "UUD NRI Tahun 1945 Pasal 32 ayat (1)."
+    }
+  ]
+}

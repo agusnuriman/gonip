@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Pelayanan Publik",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-pelayanan-publik-p2-1",
+      "stem": "Seorang lansia kesulitan memakai mesin antrean, sementara antrean di belakangnya mulai panjang. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya menunggu sampai antrean sepi",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyuruhnya kembali bersama anggota keluarga",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengambilkan nomor antrean untuknya agar antrean segera bergerak, lalu mempersilakannya duduk di kursi prioritas sampai dipanggil",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan cara memakai mesin dari balik meja Anda",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mendampinginya mengambil nomor sambil meminta rekan membuka jalur bantuan untuk pengunjung lain",
+          "points": 5
+        }
+      ],
+      "explanation": "Pilihan terbaik melayani lansia sekaligus menjaga antrean tetap lancar. Mengambilkan nomor juga cepat, tetapi tidak mengatasi antrean yang sudah panjang. Menunda atau menyuruhnya pulang membebani orang yang butuh bantuan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p2-2",
+      "stem": "Warga memprotes karena berkasnya hilang di kantor Anda. Berkas itu diterima oleh petugas lain. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta maaf dan langsung membantu membuatkan berkas pengganti tanpa menelusuri lebih dahulu di mana berkas lama",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengantarnya kepada petugas yang dahulu menerima berkas",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta maaf atas nama kantor, menelusuri berkas, dan memberi kepastian kapan ia dikabari",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan bahwa kehilangan itu bukan kesalahan Anda",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Memintanya mengisi formulir pengaduan, lalu menunggu panggilan",
+          "points": 2
+        }
+      ],
+      "explanation": "Bagi warga, Anda mewakili kantor. Meminta maaf, menelusuri, dan memberi kepastian menyelesaikan masalah sekaligus memulihkan kepercayaan. Menekankan bahwa itu bukan kesalahan Anda tidak membantu warga."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p2-3",
+      "stem": "Kotak saran di kantor Anda penuh dengan keluhan yang sama tentang ruang tunggu yang panas. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Merangkum keluhan, mengusulkan perbaikan kepada pimpinan, dan menyiapkan solusi sementara",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menunggu anggaran tahun depan karena perbaikan membutuhkan biaya",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Memasang pemberitahuan bahwa keluhan sedang diproses",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan jumlah keluhan kepada pimpinan dalam rapat berikutnya dan menunggu keputusan pimpinan tentang perbaikannya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengosongkan kotak saran agar dapat dipakai lagi",
+          "points": 1
+        }
+      ],
+      "explanation": "Keluhan berulang menandakan masalah nyata. Mengolahnya menjadi usulan sambil menyediakan solusi sementara menunjukkan perbaikan layanan terus-menerus."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p2-4",
+      "stem": "Seorang warga menawarkan uang agar permohonannya didahulukan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak dengan sopan dan menjelaskan bahwa semua permohonan diproses sesuai urutan tanpa biaya tambahan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan lain yang menangani permohonannya",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menolak, lalu menyarankan ia datang lebih pagi lain kali",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menerima karena warga itu memberi dengan ikhlas",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menolak dan meminta warga tersebut kembali ke antrean sambil mengingatkan bahwa pemberian uang kepada petugas dapat berakibat hukum baginya",
+          "points": 4
+        }
+      ],
+      "explanation": "Menolak sambil menjelaskan aturan melindungi keadilan dan mendidik warga. Menolak tanpa penjelasan sudah benar, tetapi kurang membantu warga memahami alasannya."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p2-5",
+      "stem": "Formulir layanan di kantor Anda memakai istilah hukum yang sering membingungkan warga. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan istilahnya kepada setiap warga yang bertanya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan formulir dengan bahasa sederhana dan menyediakan contoh pengisian sambil menunggu persetujuan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya karena formulir sudah ditetapkan",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Membuat contoh pengisian dan menempelkannya di meja layanan agar warga dapat menirunya tanpa perlu bertanya kepada petugas satu per satu",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan warga mencari arti istilah itu di internet",
+          "points": 2
+        }
+      ],
+      "explanation": "Mengusulkan perubahan formulir menyelesaikan sumber masalah, dan contoh pengisian membantu warga selama menunggu. Menjelaskan satu per satu membantu, tetapi masalahnya akan terus berulang."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p2-6",
+      "stem": "Penyandang tunarungu datang ke loket, sedangkan tidak ada petugas yang menguasai bahasa isyarat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berkomunikasi lewat gerak tubuh sambil menunjukkan contoh dokumen",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Melayani pengunjung berikutnya lebih dahulu",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mencari pengunjung lain yang dapat membantu menerjemahkan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Berkomunikasi lewat tulisan dan memastikan ia memahami setiap langkah",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memintanya datang lagi bersama pendamping",
+          "points": 2
+        }
+      ],
+      "explanation": "Tulisan memungkinkan komunikasi langsung dan jelas tanpa menunda layanan. Meminta pendamping atau mendahulukan orang lain membuat ia tidak memperoleh layanan yang setara."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p2-7",
+      "stem": "Anda baru menyadari bahwa informasi yang Anda berikan kepada seorang warga kemarin keliru. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencatatnya sebagai pelajaran agar tidak terulang",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menunggu ia datang, lalu menjelaskan informasi yang benar",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan menghubunginya karena Anda sedang banyak pekerjaan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mendiamkannya karena warga tersebut belum mengeluh",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Segera menghubunginya, meminta maaf, dan memberikan informasi yang benar",
+          "points": 5
+        }
+      ],
+      "explanation": "Menghubungi warga secepatnya mencegah kerugian akibat informasi keliru. Menunggu atau diam membuat warga menanggung akibat kesalahan Anda."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p2-8",
+      "stem": "Menurut Anda, ukuran utama keberhasilan sebuah layanan publik adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jumlah warga yang dilayani setiap hari meningkat",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Seluruh prosedur dijalankan tanpa kesalahan administrasi",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Petugas dapat pulang tepat waktu",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Warga menyatakan puas setelah dilayani",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Kebutuhan warga terpenuhi secara tepat, mudah, dan setara",
+          "points": 5
+        }
+      ],
+      "explanation": "Layanan ada untuk memenuhi kebutuhan warga secara tepat dan setara. Kepuasan dan ketertiban prosedur mendukung tujuan itu, sedangkan jumlah layanan belum tentu menunjukkan mutunya."
+    }
+  ]
+}

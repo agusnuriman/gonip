@@ -1,0 +1,199 @@
+{
+  "section": "TWK",
+  "topic": "Bahasa Indonesia",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-bahasa-indonesia-p2-1",
+      "stem": "Kalimat yang seluruh katanya ditulis dalam bentuk baku adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apoteker itu menasehati pasien agar minum obat secara teratur.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Jadual apoteker itu ditempel di dekat pintu masuk.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Praktek apoteker itu buka setiap hari kecuali Minggu.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Ijin apoteker itu diperpanjang oleh dinas kesehatan.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Apoteker itu menasihati pasien agar minum obat secara teratur.",
+          "points": 5
+        }
+      ],
+      "explanation": "Bentuk baku menurut KBBI adalah menasihati, praktik, izin, dan jadwal. Hanya kalimat dengan kata \"menasihati\" yang semua katanya baku."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p2-2",
+      "stem": "Penulisan kata depan dan awalan yang benar terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Surat itu di kirim kekantor, lalu di simpan di lemari arsip.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Surat itu dikirim kekantor, lalu disimpan di lemari arsip.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Surat itu dikirim ke kantor, lalu di simpan dilemari arsip.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Surat itu di kirim ke kantor, lalu disimpan di lemari arsip.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Surat itu dikirim ke kantor, lalu disimpan di lemari arsip.",
+          "points": 5
+        }
+      ],
+      "explanation": "Awalan \"di-\" pada kata kerja ditulis serangkai (dikirim, disimpan), sedangkan kata depan \"di\" dan \"ke\" ditulis terpisah (di lemari, ke kantor)."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p2-3",
+      "stem": "Kalimat yang paling efektif adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rapat itu membahas anggaran dan jadwal kegiatan.",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Rapat itu adalah merupakan pembahasan anggaran dan jadwal kegiatan.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Rapat itu membahas tentang mengenai anggaran serta jadwal kegiatan.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Di dalam rapat itu membahas tentang anggaran dan jadwal kegiatan.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Dalam rapat itu membicarakan anggaran dan jadwal daripada kegiatan.",
+          "points": 0
+        }
+      ],
+      "explanation": "Kalimat efektif bersubjek jelas dan hemat kata. Pilihan lain kehilangan subjek karena diawali kata depan, atau memakai kata berlebihan seperti \"tentang mengenai\" dan \"adalah merupakan\"."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p2-4",
+      "stem": "Bacalah paragraf berikut.\n\nPemerintah desa membuka kelas komputer gratis setiap akhir pekan. Pada bulan pertama, pesertanya hanya dua belas orang. Setelah jadwalnya dipindah ke malam hari, jumlah peserta naik menjadi empat puluh orang. Sebagian besar peserta baru adalah petani dan pedagang yang bekerja pada siang hari.\n\nSimpulan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jadwal semula kurang cocok bagi warga yang bekerja pada siang hari",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Kelas komputer menjadi berbayar setelah jadwalnya dipindah",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua petani di desa itu sudah mengikuti kelas komputer",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Petani dan pedagang lebih pandai daripada peserta lama",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Warga desa tidak tertarik mempelajari komputer",
+          "points": 0
+        }
+      ],
+      "explanation": "Peserta naik setelah jadwal pindah ke malam, dan peserta barunya bekerja pada siang hari. Kedua fakta itu mendukung simpulan bahwa jadwal semula kurang cocok. Pilihan lain tidak didukung atau bertentangan dengan teks."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p2-5",
+      "stem": "Bacalah paragraf berikut.\n\nSampah plastik di sungai kota berkurang sejak bank sampah dibuka. Warga dapat menukar botol bekas dengan sembako. Program ini juga memberi penghasilan tambahan bagi pengumpul. Namun, sampah popok dan kemasan berlapis masih menumpuk karena belum ada yang mau menampungnya.\n\nGagasan utama paragraf tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sungai kota sudah bersih dari segala jenis sampah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Pengumpul botol bekas memperoleh penghasilan tetap sehingga sampah plastik di sungai kota berkurang sangat cepat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Warga lebih menyukai sembako daripada uang tunai",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Bank sampah berhasil mengurangi sampah plastik, tetapi belum menjangkau semua jenis sampah",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Sampah popok merupakan penyebab utama banjir di kota",
+          "points": 0
+        }
+      ],
+      "explanation": "Tiga kalimat pertama menyatakan keberhasilan, dan kalimat terakhir menyatakan keterbatasannya. Gagasan utama harus mencakup keduanya."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p2-6",
+      "stem": "Bacalah teks berikut.\n\n(1) Kabupaten itu memiliki tiga puluh dua puskesmas. (2) Dua puluh di antaranya sudah memakai rekam medis elektronik. (3) Sistem itu sangat memudahkan dan pasti disukai semua pasien. (4) Sisanya dijadwalkan beralih tahun depan. (5) Pelatihan petugas dimulai pada bulan Maret.\n\nKalimat yang memuat pendapat, bukan fakta, adalah kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "(1)",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "(2)",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "(3)",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "(4)",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "(5)",
+          "points": 0
+        }
+      ],
+      "explanation": "Kalimat (3) memakai penilaian \"sangat memudahkan\" dan \"pasti disukai semua pasien\" yang tidak disertai data. Kalimat lain memuat jumlah, jadwal, dan rencana yang dapat diperiksa."
+    }
+  ]
+}

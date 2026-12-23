@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Bela Negara",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-bela-negara-p5-1",
+      "stem": "Pernyataan \"Saya sudah membayar pajak, jadi tidak perlu ikut memikirkan keamanan lingkungan\" kurang tepat karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bela negara hanya dapat dilakukan oleh warga yang tidak bekerja",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "warga yang rajin menjaga keamanan lingkungan dibebaskan dari kewajiban membayar pajak",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "bela negara mencakup berbagai hak dan kewajiban yang tidak saling menggantikan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "keamanan lingkungan sepenuhnya merupakan kewajiban warga, bukan kewajiban kepolisian",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pembayaran pajak tidak memiliki hubungan apa pun dengan kepentingan negara dan masyarakat",
+          "points": 0
+        }
+      ],
+      "explanation": "Membayar pajak dan menjaga keamanan sama-sama bagian dari tanggung jawab warga. Melaksanakan yang satu tidak menghapus yang lain, dan keamanan dijaga bersama aparat.",
+      "reference": "UUD NRI Tahun 1945 Pasal 30 ayat (1)."
+    },
+    {
+      "slug": "twk-bela-negara-p5-2",
+      "stem": "Tentara Nasional Indonesia menurut UUD NRI Tahun 1945 bertugas ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyusun undang-undang tentang pertahanan bersama Dewan Perwakilan Rakyat",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan negara",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "mengawasi penggunaan anggaran pertahanan oleh pemerintah daerah",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menyelidiki tindak pidana serta mengatur lalu lintas di jalan raya dan jalan umum",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mengadili pelanggaran hukum yang dilakukan warga di daerah perbatasan negara",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 30 ayat (3) menetapkan tugas itu bagi Angkatan Darat, Laut, dan Udara. Penegakan hukum dan ketertiban masyarakat merupakan tugas Polri menurut ayat (4).",
+      "reference": "UUD NRI Tahun 1945 Pasal 30 ayat (3)."
+    },
+    {
+      "slug": "twk-bela-negara-p5-3",
+      "stem": "Produk batik tiruan dari luar negeri membanjiri pasar. Seorang perajin muda ingin melakukan bela negara lewat pekerjaannya. Tindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meningkatkan mutu batik tulisnya dan memperkenalkan cerita di balik motifnya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "memberi label \"buatan luar negeri\" agar batiknya terlihat lebih mewah",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menjual batik tiruan yang sama karena keuntungannya jauh lebih besar dan cepat",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mengajak perajin lain merusak toko-toko yang menjual batik tiruan dari luar negeri",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "berhenti membatik sampai pemerintah melarang seluruh produk tekstil dari luar negeri",
+          "points": 0
+        }
+      ],
+      "explanation": "Menjaga dan mengembangkan warisan budaya lewat keahlian adalah bentuk cinta tanah air. Perusakan melanggar hukum, sedangkan label palsu menipu pembeli.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf a."
+    },
+    {
+      "slug": "twk-bela-negara-p5-4",
+      "stem": "Kegiatan siaga kebakaran hutan di sebuah desa melibatkan petani, pelajar, dan pemilik warung. Prinsip yang paling tercermin dari kegiatan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pemilik warung wajib menyediakan makanan gratis selama musim kemarau berlangsung",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "petugas pemadam kebakaran sudah tidak diperlukan lagi oleh masyarakat di desa itu",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kebakaran hutan merupakan ancaman militer yang dihadapi oleh rakyat",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "setiap warga dapat ikut menjaga negara sesuai kemampuan dan perannya",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "pelajar harus mendahulukan kegiatan desa daripada kegiatan belajar di sekolahnya",
+          "points": 0
+        }
+      ],
+      "explanation": "Bencana adalah ancaman nonmiliter yang dihadapi bersama. Peran warga melengkapi petugas, bukan menggantikannya.",
+      "reference": "UUD NRI Tahun 1945 Pasal 30 ayat (1) dan (2)."
+    },
+    {
+      "slug": "twk-bela-negara-p5-5",
+      "stem": "Seorang pemuda berkata bahwa bela negara tidak relevan karena Indonesia tidak sedang berperang. Tanggapan yang paling kuat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bela negara diperlukan untuk memperluas wilayah Indonesia ke negara-negara tetangga",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "setiap negara wajib berperang sekurang-kurangnya satu kali dalam satu generasi",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "perang pasti akan terjadi dalam waktu dekat sehingga semua pemuda harus bersiap diri",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "ancaman masa kini juga berupa serangan siber, narkoba, dan perpecahan sosial",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "pemuda yang tidak ikut bela negara kehilangan kewarganegaraannya",
+          "points": 0
+        }
+      ],
+      "explanation": "Bela negara menghadapi semua bentuk ancaman, bukan hanya perang. Pilihan lain keliru secara fakta atau bertentangan dengan tujuan menjaga perdamaian dunia.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3)."
+    },
+    {
+      "slug": "twk-bela-negara-p5-6",
+      "stem": "Perilaku pegawai yang menunjukkan nilai \"cinta tanah air\" di tempat kerja adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menganggap semua hasil karya bangsa lain bermutu rendah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menolak bekerja sama dengan mitra asing dalam kegiatan apa pun yang diadakan oleh kantornya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menjaga lingkungan kantor dan mengutamakan produk dalam negeri yang mutunya memenuhi syarat",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "memakai pakaian daerah setiap hari meskipun tidak sesuai dengan ketentuan kantor",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "memasang bendera berukuran paling besar di meja kerjanya sepanjang tahun tanpa pernah diganti",
+          "points": 0
+        }
+      ],
+      "explanation": "Cinta tanah air tampak pada tindakan yang bermanfaat bagi lingkungan dan ekonomi bangsa. Menolak kerja sama atau merendahkan bangsa lain adalah sikap berlebihan.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf a."
+    }
+  ]
+}

@@ -36,6 +36,19 @@ describe("gambar SVG soal adalah XML yang sah", () => {
   });
 });
 
+describe("isian setengah", () => {
+  it("setiap bentuk punya potongan sendiri, bukan satu potongan untuk seluruh sel", () => {
+    let diperiksa = 0;
+    for (const [nama, svg] of svgs) {
+      for (const [, count, isi] of svg.matchAll(/<g data-cell="1"[^>]*data-count="(\d)" data-fill="setengah"[^>]*>(.*?)<\/g>/g)) {
+        diperiksa++;
+        expect(isi!.match(/<clipPath /g), nama).toHaveLength(Number(count));
+      }
+    }
+    expect(diperiksa).toBeGreaterThan(0);
+  });
+});
+
 describe("pemeriksa XML menolak contoh rusak", () => {
   it("atribut tanpa nilai", () => expect(xmlProblems('<svg a="1"><g data-cell></g></svg>')).not.toEqual([]));
   it("tag tidak ditutup", () => expect(xmlProblems('<svg a="1"><g></svg>')).not.toEqual([]));

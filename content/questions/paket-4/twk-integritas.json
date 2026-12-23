@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Integritas",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-integritas-p4-1",
+      "stem": "Kepala unit meminta Anda membuat dua kuitansi berbeda untuk satu pembelian \"agar administrasinya mudah\". Tindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menolak dan menyampaikan bahwa kuitansi harus sesuai dengan pembelian yang sebenarnya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "membuatnya, tetapi menyimpan salinan sebagai bukti bila suatu hari diperiksa oleh auditor",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "meminta rekan lain yang membuatnya agar nama Anda tidak tercantum pada kuitansi itu",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menunda pembuatannya sampai kepala unit melupakan permintaan tersebut",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "membuatnya karena kepala unit yang akan menanggung seluruh akibat hukumnya nanti",
+          "points": 0
+        }
+      ],
+      "explanation": "Dua kuitansi untuk satu pembelian adalah pemalsuan. Menyimpan bukti atau mengalihkan tugas tetap membuat Anda ikut serta atau membiarkan pelanggaran.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b."
+    },
+    {
+      "slug": "twk-integritas-p4-2",
+      "stem": "Gratifikasi yang wajib dilaporkan harus disampaikan kepada KPK paling lambat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "7 hari kalender sejak diterima",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "14 hari kerja sejak diterima",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "30 hari kerja sejak diterima",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "60 hari kalender sejak diterima",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "1 tahun sejak diterima",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 12C ayat (2) menetapkan batas 30 hari kerja sejak tanggal gratifikasi diterima. Pelaporan dalam batas itu membuat ketentuan Pasal 12B ayat (1) tidak berlaku.",
+      "reference": "UU Nomor 31 Tahun 1999 jo. UU Nomor 20 Tahun 2001 Pasal 12C ayat (1) dan (2)."
+    },
+    {
+      "slug": "twk-integritas-p4-3",
+      "stem": "Hendra dikenal jujur dalam urusan uang, tetapi sering mengaku sakit padahal berlibur. Penilaian yang tepat tentang integritas Hendra adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "sudah utuh karena kejujuran dalam urusan uang adalah ukuran integritas yang paling penting",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "sudah utuh karena izin sakit termasuk urusan pribadi yang tidak merugikan keuangan negara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "belum utuh karena integritas menuntut kejujuran yang konsisten dalam segala hal",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "belum utuh karena seharusnya ia mengajak rekannya berlibur bersama-sama",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "tidak dapat dinilai sebelum atasan memberikan sanksi kepadanya",
+          "points": 0
+        }
+      ],
+      "explanation": "Integritas adalah keselarasan yang konsisten antara perkataan dan tindakan. Jujur pada satu hal tidak menghapus kebohongan pada hal lain yang juga merugikan kantor.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 1."
+    },
+    {
+      "slug": "twk-integritas-p4-4",
+      "stem": "Seorang bupati meminta anaknya diterima sebagai pegawai kontrak tanpa melalui tes. Panitia menolak. Alasan penolakan yang paling kuat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "jumlah pegawai kontrak di kabupaten itu sudah melebihi kebutuhan setiap kantor",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "anak bupati kemungkinan besar tidak mampu mengerjakan tugas sebagai pegawai kontrak",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "bupati seharusnya menyampaikan permintaannya melalui surat resmi kepada panitia",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "setiap pelamar berhak memperoleh kesempatan yang sama melalui proses yang adil",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "gaji pegawai kontrak terlalu kecil untuk ukuran keluarga seorang bupati",
+          "points": 0
+        }
+      ],
+      "explanation": "Permintaan itu adalah nepotisme yang merampas kesempatan pelamar lain. Penolakannya didasarkan pada keadilan proses, bukan pada dugaan tentang kemampuan anak bupati.",
+      "reference": "UUD NRI Tahun 1945 Pasal 28D ayat (3)."
+    },
+    {
+      "slug": "twk-integritas-p4-5",
+      "stem": "Seorang auditor menemukan selisih kecil pada laporan kantor yang dipimpin sahabatnya. Agar tetap berintegritas, auditor itu sebaiknya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membesar-besarkan temuan itu agar tidak dituduh memihak kepada sahabatnya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mencantumkan temuan itu dalam laporan dan memberi sahabatnya kesempatan menjelaskan secara resmi",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "memberi tahu sahabatnya secara pribadi agar selisih itu ditutup sebelum laporan dibuat",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mengabaikannya karena nilainya kecil dan tidak memengaruhi kesimpulan pemeriksaan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "meminta sahabatnya mengundurkan diri sebelum temuan itu diketahui umum",
+          "points": 0
+        }
+      ],
+      "explanation": "Temuan dilaporkan apa adanya, dan pihak yang diperiksa diberi hak menjelaskan. Memperingatkan diam-diam atau membesar-besarkan sama-sama menyimpang dari objektivitas.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 3."
+    },
+    {
+      "slug": "twk-integritas-p4-6",
+      "stem": "Pernyataan yang menunjukkan perbedaan antara kepatuhan dan integritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Orang patuh selalu berbuat benar, sedangkan orang berintegritas boleh melanggar aturan yang tidak ia setujui",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Kepatuhan berlaku bagi bawahan, sedangkan integritas hanya diperlukan oleh para pimpinan instansi",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Orang patuh bekerja untuk atasan, sedangkan orang berintegritas bekerja hanya untuk kepentingan dirinya sendiri",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Orang patuh menaati aturan karena diwajibkan, sedangkan orang berintegritas tetap benar meskipun tidak diawasi",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Kepatuhan dapat dipelajari, sedangkan integritas adalah bawaan lahir yang tidak dapat ditumbuhkan",
+          "points": 0
+        }
+      ],
+      "explanation": "Kepatuhan dapat muncul karena takut sanksi. Integritas bersumber dari nilai yang diyakini, jadi perilakunya sama ketika ada maupun tidak ada pengawasan.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b."
+    }
+  ]
+}

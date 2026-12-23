@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Jejaring Kerja",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-jejaring-kerja-p2-1",
+      "stem": "Data yang Anda perlukan dikelola instansi lain yang lambat membalas surat. Tenggat Anda tinggal seminggu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakai data tahun lalu tanpa memberi keterangan",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menghubungi penanggung jawabnya, menjelaskan kebutuhan dan tenggat, serta menawarkan bantuan mengolah data",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengirim surat susulan dan menelepon untuk menanyakan perkembangannya setiap hari sampai data yang Anda minta itu dikirimkan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta atasan menghubungi pimpinan instansi tersebut",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menunggu balasan karena surat sudah dikirim",
+          "points": 1
+        }
+      ],
+      "explanation": "Komunikasi langsung yang disertai tawaran bantuan memecahkan hambatan bersama. Meminta atasan turun tangan sebaiknya menjadi langkah berikutnya, dan memakai data lama tanpa keterangan menyesatkan."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p2-2",
+      "stem": "Dalam tim gabungan, anggota dari instansi lain memakai cara kerja yang berbeda dari kebiasaan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mempelajari cara kerja mereka dan menyesuaikan diri sepenuhnya agar pekerjaan tim tidak terhambat oleh perbedaan kebiasaan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta mereka mengikuti cara kerja instansi Anda",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Tetap memakai cara Anda, asalkan hasilnya sama",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengajak tim menyepakati cara kerja bersama dengan mengambil kelebihan masing-masing",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakan bagian Anda tanpa berhubungan dengan mereka",
+          "points": 1
+        }
+      ],
+      "explanation": "Kesepakatan bersama membuat tim bekerja searah dan setiap pihak dihargai. Menyesuaikan diri sepihak sudah baik, tetapi tidak memanfaatkan kelebihan semua anggota."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p2-3",
+      "stem": "Rekan satu tim mengambil pujian atas pekerjaan yang Anda kerjakan bersama. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak bekerja sama dengannya lagi",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengeluhkannya kepada anggota tim yang lain",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan kontribusi semua anggota dengan santun pada rapat berikutnya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membiarkannya karena yang penting pekerjaan selesai",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Membicarakannya secara pribadi dan mengusulkan agar kontribusi tiap anggota dicatat",
+          "points": 5
+        }
+      ],
+      "explanation": "Percakapan pribadi menjaga hubungan, dan pencatatan kontribusi mencegah hal serupa terulang. Mengeluh di belakang atau memutus kerja sama merusak tim."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p2-4",
+      "stem": "Mitra dari komunitas warga sering datang terlambat ke pertemuan karena bekerja pada siang hari. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menegur mereka agar menghargai waktu petugas",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mencari mitra lain yang lebih disiplin",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Memulai pertemuan tepat waktu dan mempersilakan mereka menyusul",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengirim ringkasan hasil pertemuan kepada mereka setiap kali selesai",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menawarkan jadwal atau cara pertemuan lain yang dapat diikuti kedua pihak",
+          "points": 5
+        }
+      ],
+      "explanation": "Keterlambatan itu ada sebabnya, jadi menyesuaikan jadwal bersama mengatasi masalahnya. Ringkasan membantu, tetapi mitra tetap kehilangan kesempatan ikut memutuskan."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p2-5",
+      "stem": "Anda diminta memimpin tim yang anggotanya lebih senior daripada Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan semua keputusan kepada anggota paling senior",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Membagi tugas secara merata sesuai arahan atasan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengajak mereka menyusun rencana bersama dan membagi peran sesuai pengalaman",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta atasan menunjuk pemimpin lain",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta masukan mereka sebelum mengambil keputusan yang berpengaruh besar pada pekerjaan tim",
+          "points": 4
+        }
+      ],
+      "explanation": "Menyusun rencana bersama menghargai pengalaman anggota tanpa melepaskan tanggung jawab memimpin. Menyerahkan semua keputusan atau menolak tugas berarti tidak menjalankan peran."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p2-6",
+      "stem": "Dua instansi mengadakan program serupa di desa yang sama pada bulan yang sama. Sebagai panitia di salah satunya, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memindahkan program Anda ke bulan berikutnya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mempercepat program agar instansi Anda lebih dahulu dikenal",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Memberi tahu instansi lain agar jadwalnya tidak bertabrakan, lalu menjalankan program masing-masing seperti rencana semula",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Tetap berjalan karena anggaran sudah disetujui",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan pertemuan kedua instansi untuk menggabungkan atau membagi sasaran program",
+          "points": 5
+        }
+      ],
+      "explanation": "Penggabungan atau pembagian sasaran memberi manfaat terbesar bagi warga dan menghemat sumber daya. Mengatur jadwal hanya menghindari benturan, bukan membangun kerja sama."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p2-7",
+      "stem": "Seorang rekan baru tampak canggung dan jarang berbicara dalam rapat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menganggapnya tidak tertarik pada pekerjaan tim",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengajaknya berbincang di luar rapat dan memberinya kesempatan menyampaikan pendapat",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyarankan atasan memberinya tugas yang tidak perlu rapat",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menunggunya terbiasa dengan suasana kantor",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan pendapatnya secara langsung saat rapat berlangsung agar ia terbiasa berbicara di depan rekan lain",
+          "points": 4
+        }
+      ],
+      "explanation": "Membangun kenyamanan lebih dahulu membuat rekan baru lebih mudah terlibat. Bertanya langsung saat rapat juga melibatkannya, tetapi bisa membuatnya makin tertekan."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p2-8",
+      "stem": "Usulan instansi mitra lebih baik daripada usulan tim Anda, tetapi rekan-rekan Anda enggan mengakuinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan kelebihan usulan mitra kepada tim Anda dan membujuk mereka menerimanya meskipun sebagian rekan masih merasa keberatan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mempertahankan usulan tim demi nama baik unit",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan pemungutan suara di antara tim Anda",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengajak tim membandingkan kedua usulan dengan kriteria yang sama, lalu mendukung yang terbaik",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Diam agar tidak berselisih dengan rekan sendiri",
+          "points": 2
+        }
+      ],
+      "explanation": "Kriteria yang sama mengalihkan pembahasan dari gengsi ke mutu, sehingga keputusan mudah diterima. Bertahan demi nama baik merugikan tujuan bersama."
+    }
+  ]
+}

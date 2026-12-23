@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Jejaring Kerja",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-jejaring-kerja-p5-1",
+      "stem": "Rekan dari unit lain meminta data yang Anda kelola, tetapi permintaannya tidak jelas untuk keperluan apa. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menanyakan keperluannya dan memberikan data yang sesuai menurut aturan berbagi data",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menolaknya karena permintaan yang tidak jelas membuang waktu Anda",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Memberikan ringkasannya saja sambil menunggu penjelasan yang lebih lengkap darinya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Memintanya mengirim permintaan resmi agar pemakaian datanya tercatat dengan baik",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Memberikan seluruh data agar ia dapat memilih sendiri yang diperlukan",
+          "points": 2
+        }
+      ],
+      "explanation": "Bertanya mempercepat kerja sama sekaligus menjaga aturan data. Permintaan resmi tertib, tetapi memperlambat hal yang dapat diperjelas lewat satu percakapan."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p5-2",
+      "stem": "Anda ditunjuk menjadi penghubung antara kantor dan kelompok nelayan yang pernah kecewa oleh janji kantor. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta maaf atas nama kantor dan menjelaskan mengapa janji dahulu tidak terlaksana",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mencari kelompok nelayan lain yang belum pernah kecewa",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan program baru yang lebih baik agar mereka melupakan kekecewaan yang lama",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mendengarkan kekecewaan mereka dan memulai dengan satu janji kecil yang pasti ditepati",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta tokoh nelayan membujuk anggota kelompoknya agar mau bekerja sama kembali",
+          "points": 2
+        }
+      ],
+      "explanation": "Kepercayaan yang rusak dipulihkan melalui bukti, bukan kata-kata. Permintaan maaf penting, tetapi mereka menunggu janji yang benar-benar ditepati."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p5-3",
+      "stem": "Tim Anda selalu menyetujui pendapat ketua tanpa pernah membahasnya. Hasilnya sering kurang matang. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengeluhkan kebiasaan itu kepada anggota lain setelah rapat selesai",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Berbicara dengan ketua secara pribadi mengenai mutu keputusan yang selama ini diambil oleh tim",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Ikut menyetujui karena ketua yang bertanggung jawab atas hasilnya",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan pendapat Anda yang berbeda secara santun pada rapat berikutnya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan setiap anggota menuliskan satu kelebihan dan satu risiko sebelum keputusan diambil",
+          "points": 5
+        }
+      ],
+      "explanation": "Cara kerja yang mengundang pendapat membuat semua anggota berani berbicara. Pendapat Anda seorang diri juga berguna, tetapi kebiasaan tim belum berubah."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p5-4",
+      "stem": "Kerja sama dengan media lokal terganggu karena seorang wartawan salah mengutip ucapan pimpinan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengirim hak jawab resmi kepada redaksi disertai rekaman ucapan pimpinan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Membuat klarifikasi di media sosial kantor tanpa menghubungi wartawan tersebut",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Tidak lagi mengundang media itu pada acara-acara kantor",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menghubunginya, menunjukkan kutipan yang benar, dan meminta ralat dengan baik",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta pimpinan lebih berhati-hati ketika berbicara di depan wartawan",
+          "points": 2
+        }
+      ],
+      "explanation": "Komunikasi langsung menyelesaikan kesalahan dengan cepat dan menjaga hubungan. Hak jawab resmi menjadi langkah berikutnya bila permintaan ralat tidak ditanggapi."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p5-5",
+      "stem": "Anda memiliki dua rekan yang keahliannya saling melengkapi, tetapi mereka tidak pernah bekerja bersama. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memanfaatkan keahlian keduanya secara terpisah untuk pekerjaan Anda",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengenalkan keduanya dan mengusulkan satu pekerjaan kecil yang memerlukan keahlian mereka",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya karena keduanya pasti sudah saling mengenal",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan kepada atasan agar keduanya ditempatkan di unit yang sama pada tahun depan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menceritakan kepada masing-masing tentang keahlian yang dimiliki rekan yang satunya",
+          "points": 4
+        }
+      ],
+      "explanation": "Pekerjaan kecil yang nyata menjadi awal kerja sama yang wajar. Bercerita tentang keahlian memberi informasi, tetapi belum mempertemukan mereka."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p5-6",
+      "stem": "Rekan Anda meminta pendapat jujur tentang presentasinya yang menurut Anda membosankan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengatakan presentasinya sudah bagus supaya ia tidak berkecil hati",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan bahwa presentasinya perlu lebih singkat dan memakai lebih banyak contoh",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memintanya menonton contoh presentasi yang bagus agar dapat membandingkannya sendiri",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengatakan dengan terus terang bahwa presentasinya membosankan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyebutkan bagian yang sudah baik dan memberi saran khusus untuk memperbaiki yang lain",
+          "points": 5
+        }
+      ],
+      "explanation": "Masukan yang seimbang dan khusus membantu tanpa menjatuhkan. Memuji secara palsu terasa menyenangkan, tetapi merugikan rekan yang meminta kejujuran."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p5-7",
+      "stem": "Sebuah komunitas menawarkan bantuan sukarelawan, tetapi kantor belum pernah bekerja dengan sukarelawan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun pembagian peran yang jelas bersama mereka dan memulainya pada satu kegiatan percobaan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta mereka mengirim surat penawaran resmi agar dapat dipertimbangkan oleh pimpinan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengajukan usul kepada atasan disertai manfaat dan risiko melibatkan sukarelawan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menolak karena belum ada aturan yang mengatur sukarelawan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menerima tawaran itu dan membiarkan mereka menentukan sendiri kegiatannya",
+          "points": 2
+        }
+      ],
+      "explanation": "Percobaan kecil dengan peran jelas membuka kerja sama secara terkendali. Meminta persetujuan atasan perlu, dan akan lebih kuat bila disertai rancangan yang dapat dicoba."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p5-8",
+      "stem": "Menurut Anda, seorang anggota tim yang baik adalah orang yang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyelesaikan bagiannya tepat waktu tanpa perlu diingatkan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Tidak pernah menanyakan pekerjaan anggota yang lain",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menuntaskan bagiannya dan membantu orang lain berhasil",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memiliki pendapat yang sama dengan sebagian besar anggota tim",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Selalu hadir dalam setiap rapat dan kegiatan yang diadakan tim",
+          "points": 3
+        }
+      ],
+      "explanation": "Keberhasilan tim bergantung pada tanggung jawab pribadi dan kepedulian. Menyelesaikan bagian sendiri adalah dasar, tetapi tim yang kuat saling menopang."
+    }
+  ]
+}

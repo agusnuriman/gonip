@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Perbandingan Kuantitatif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p3-1",
+      "stem": "P = luas persegi dengan sisi 12 cm dan Q = luas persegi panjang berukuran 16 cm × 9 cm. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P < Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P = Q",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "P = Q + 12",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "P = Q − 12",
+          "points": 0
+        }
+      ],
+      "explanation": "P = 12 × 12 = 144 cm² dan Q = 16 × 9 = 144 cm², jadi luasnya sama."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p3-2",
+      "stem": "Diketahui x bilangan bulat dari −3 sampai 3, P = x², dan Q = x + 2. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P ≥ Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P = Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P < Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 5
+        }
+      ],
+      "explanation": "Untuk x = 0, P = 0 dan Q = 2, jadi P lebih kecil. Untuk x = 3, P = 9 dan Q = 5, jadi P lebih besar. Hubungannya bergantung pada x."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p3-3",
+      "stem": "Harga beli P = Rp48.000 untuk 3 kg, Q = Rp85.000 untuk 5 kg, dan R = Rp31.000 untuk 2 kg. Urutan harga per kilogram dari yang termurah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P, Q, R",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Q, P, R",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "R, P, Q",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "P, R, Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "R, Q, P",
+          "points": 0
+        }
+      ],
+      "explanation": "Harga per kilogram P Rp16.000, Q Rp17.000, dan R Rp15.500. Urutan termurah adalah R, P, Q."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Silogisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-silogisme-p4-1",
+      "stem": "Tidak ada kendaraan dinas yang boleh dipakai mudik. Sebagian mobil di halaman kantor adalah kendaraan dinas. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua kendaraan dinas berada di halaman kantor",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian mobil di halaman kantor tidak boleh dipakai mudik",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Semua yang tidak boleh dipakai mudik adalah kendaraan dinas",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian mobil di halaman kantor boleh dipakai mudik",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua mobil di halaman kantor tidak boleh dipakai mudik",
+          "points": 0
+        }
+      ],
+      "explanation": "Mobil di halaman yang merupakan kendaraan dinas pasti tidak boleh dipakai mudik. Mobil lainnya tidak diketahui statusnya."
+    },
+    {
+      "slug": "tiu-silogisme-p4-2",
+      "stem": "Semua anggota tim audit bersertifikat. Semua yang bersertifikat pernah lulus ujian. Pak Hasan tidak pernah lulus ujian. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pak Hasan bukan anggota tim audit dan tidak bersertifikat",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Pak Hasan bersertifikat atau anggota tim audit",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Pak Hasan bersertifikat, tetapi bukan anggota tim audit",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Pak Hasan anggota tim audit yang belum bersertifikat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Pak Hasan sedang mengikuti ujian sertifikasi",
+          "points": 0
+        }
+      ],
+      "explanation": "Tidak lulus ujian berarti tidak bersertifikat, dan tidak bersertifikat berarti bukan anggota tim audit. Keduanya diperoleh dengan penalaran mundur."
+    },
+    {
+      "slug": "tiu-silogisme-p4-3",
+      "stem": "Sebagian novel adalah karya terjemahan. Semua karya terjemahan mencantumkan nama penerjemah. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian novel mencantumkan nama penerjemah",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Sebagian novel tidak mencantumkan nama penerjemah",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua yang mencantumkan nama penerjemah adalah novel",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada novel yang bukan karya terjemahan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua novel mencantumkan nama penerjemah",
+          "points": 0
+        }
+      ],
+      "explanation": "Novel yang merupakan terjemahan pasti mencantumkan nama penerjemah. Novel lain bisa saja mencantumkannya atau tidak, jadi pernyataan \"sebagian tidak\" juga belum pasti."
+    },
+    {
+      "slug": "tiu-silogisme-p4-4",
+      "stem": "Rapat ditunda jika ketua sakit atau ruangan dipakai. Rapat tidak ditunda. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ketua sakit dan ruangan dipakai",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Ketua tidak sakit dan ruangan tidak dipakai",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Ketua tidak sakit, tetapi ruangan dipakai",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Ketua sakit atau ruangan dipakai",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Ketua sakit, tetapi ruangan tidak dipakai",
+          "points": 0
+        }
+      ],
+      "explanation": "Salah satu dari kedua keadaan itu cukup untuk menunda rapat. Karena rapat tidak ditunda, keduanya pasti tidak terjadi."
+    }
+  ]
+}

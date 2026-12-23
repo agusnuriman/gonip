@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Adaptasi terhadap Perkembangan TIK",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-adaptasi-tik-p4-1",
+      "stem": "Aplikasi pelayanan yang baru membuat petugas loket senior merasa tidak dibutuhkan lagi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajarinya memakai aplikasi itu setiap hari setelah jam pelayanan berakhir",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Membiarkannya menyesuaikan diri karena perubahan memang tidak dapat dihindari",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Meyakinkannya bahwa aplikasi itu tidak akan menggantikan pekerjaannya di kantor",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan kepada atasan agar ia dipindahkan ke bagian yang tidak memakai aplikasi sama sekali",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Melibatkannya sebagai pendamping warga karena pengalamannya, sambil membantunya belajar aplikasi",
+          "points": 5
+        }
+      ],
+      "explanation": "Pengalaman melayani tetap berharga, dan peran baru membuatnya belajar dengan percaya diri. Pelatihan saja membantu keterampilannya, tetapi belum menjawab perasaan tidak dibutuhkan."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p4-2",
+      "stem": "Anda diminta memilih antara dua aplikasi rapat. Yang satu populer, yang lain lebih sederhana dan sesuai aturan keamanan kantor. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakai aplikasi yang sudah terpasang di ponsel Anda agar lebih praktis",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menanyakan pilihan rekan-rekan dan mengikuti suara yang paling banyak dipilih",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memilih yang sesuai aturan keamanan dan menyiapkan panduan singkat bagi peserta",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mencoba keduanya dalam rapat kecil sebelum menentukan pilihan",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Memilih yang populer karena sebagian besar peserta sudah terbiasa memakainya",
+          "points": 2
+        }
+      ],
+      "explanation": "Keamanan data kantor menjadi syarat utama, dan panduan mengatasi kesulitan peserta. Mencoba keduanya cukup baik, asalkan aturan keamanan tetap dipenuhi."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p4-3",
+      "stem": "Koneksi internet di lokasi tugas Anda sangat terbatas, sedangkan laporan harus diunggah setiap hari. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta kelonggaran agar laporan dapat diunggah sekaligus pada setiap akhir pekan",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan di kantor membuatkan laporan berdasarkan perkiraan Anda",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyusun laporan tanpa jaringan dan mengunggahnya pada waktu tertentu ketika sinyal tersedia",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Tidak melapor sampai jaringan internet di lokasi tugas diperbaiki",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengirim ringkasan melalui pesan singkat, lalu mengunggah laporan lengkapnya kemudian setelah Anda kembali ke kota",
+          "points": 4
+        }
+      ],
+      "explanation": "Cara kerja disesuaikan dengan keadaan tanpa mengurangi ketertiban. Laporan berdasarkan perkiraan mengorbankan kebenaran data."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p4-4",
+      "stem": "Rekan Anda membagikan foto rapat internal yang memperlihatkan layar berisi data warga. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya mengaburkan bagian layar pada foto-foto rapat yang akan datang",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Memintanya segera menghapus foto itu dan menjelaskan risiko bagi pemilik data",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyukai unggahan itu sebagai dukungan kepada rekan kerja",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memperbesar foto itu untuk memastikan apakah data warganya dapat terbaca atau tidak",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Memberitahukannya kepada pengelola data agar dampaknya dapat segera diperiksa",
+          "points": 4
+        }
+      ],
+      "explanation": "Penghapusan segera membatasi kerugian, dan penjelasan mencegah kejadian berikutnya. Melapor kepada pengelola data menjadi langkah lanjutan yang juga penting."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p4-5",
+      "stem": "Kantor Anda menghapus surat cetak dan beralih sepenuhnya ke dokumen digital. Sebagian warga masih meminta surat cetak. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan cara memperoleh dan menunjukkan dokumen digital melalui ponsel",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mencetakkan surat untuk setiap warga yang meminta agar mereka puas dengan pelayanan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyarankan warga mencetaknya sendiri di tempat fotokopi terdekat",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menolak permintaan itu karena surat cetak sudah tidak berlaku lagi",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Membantu warga mengakses dokumen digitalnya dan mencetakkannya bila benar-benar diperlukan",
+          "points": 5
+        }
+      ],
+      "explanation": "Pendampingan membantu warga beralih tanpa meninggalkan yang belum mampu. Mencetakkan untuk semua orang membuat peralihan tidak pernah terjadi."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p4-6",
+      "stem": "Anda memakai kecerdasan buatan untuk merangkum masukan warga. Rangkumannya menghilangkan keluhan yang jumlahnya sedikit, tetapi serius. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak memakai kecerdasan buatan lagi untuk pekerjaan apa pun",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyerahkan rangkuman itu bersama seluruh masukan asli agar pimpinan dapat memeriksanya sendiri",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memeriksa masukan aslinya dan menambahkan keluhan serius itu ke dalam rangkuman",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memakai rangkuman itu karena sudah mewakili sebagian besar pendapat warga",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengubah perintahnya agar keluhan yang jarang muncul ikut dirangkum pada pengolahan masukan berikutnya",
+          "points": 4
+        }
+      ],
+      "explanation": "Tanggung jawab atas isi laporan tetap pada manusia. Memperbaiki perintah berguna, tetapi hasilnya tetap harus diperiksa terhadap masukan asli."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p4-7",
+      "stem": "Menurut Anda, manfaat terbesar teknologi bagi instansi pemerintah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memudahkan pimpinan mengawasi kehadiran serta kinerja para pegawai setiap hari",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Membuat instansi terlihat modern di mata masyarakat dan instansi lain",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengurangi waktu dan biaya pekerjaan administrasi",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membuat layanan lebih mudah dijangkau, cepat, dan dapat dipertanggungjawabkan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengurangi kesempatan warga bertemu langsung dengan petugas",
+          "points": 1
+        }
+      ],
+      "explanation": "Teknologi adalah alat untuk memperbaiki layanan dan keterbukaan. Penghematan merupakan manfaat penting, tetapi bukan tujuan akhirnya."
+    }
+  ]
+}

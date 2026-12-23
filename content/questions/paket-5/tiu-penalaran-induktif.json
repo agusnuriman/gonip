@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Induktif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-induktif-p5-1",
+      "stem": "Sebuah survei tentang kepuasan transportasi umum dilakukan di dalam bus pada jam kerja. Hasilnya, 85% responden puas. Kelemahan utama bila hasil itu dipakai untuk seluruh warga kota adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "jumlah responden yang merasa puas terlalu besar sehingga hasilnya sulit dipercaya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "survei seharusnya dilakukan oleh perusahaan bus supaya hasilnya lebih teliti",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "responden hanya orang yang sudah memakai bus, bukan warga secara keseluruhan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "pertanyaan tentang kepuasan tidak dapat dijawab dengan angka atau persentase",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "transportasi umum terlalu sering berubah sehingga tidak dapat disurvei",
+          "points": 0
+        }
+      ],
+      "explanation": "Orang yang tidak puas mungkin sudah berhenti naik bus dan tidak tercatat. Sampel yang tidak mewakili seluruh warga membuat generalisasinya lemah."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p5-2",
+      "stem": "Semua toko di Jalan Melati yang memasang lampu terang ramai pada malam hari. Toko Pak Amir di jalan yang sama baru memasang lampu terang. Perkiraan yang paling didukung informasi itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toko Pak Amir akan sepi karena pembeli sudah terbiasa berbelanja di toko yang lain",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Toko di jalan lain tidak akan pernah ramai apabila tidak memasang lampu yang terang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Toko Pak Amir berpeluang lebih ramai pada malam hari",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Toko Pak Amir dahulu sepi karena harga barangnya mahal",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Toko Pak Amir akan menjadi toko paling ramai di seluruh kota dalam waktu singkat",
+          "points": 0
+        }
+      ],
+      "explanation": "Pola pada toko-toko serupa di jalan yang sama mendukung perkiraan yang serupa. Kata \"berpeluang\" menjaga kehati-hatian, sedangkan pilihan lain tidak didukung informasi."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p5-3",
+      "stem": "Desa P dan Q memiliki penduduk, iklim, dan mata pencaharian yang mirip. Desa P mengadakan penyuluhan cuci tangan, sedangkan desa Q tidak. Setelah enam bulan, kasus diare di desa P turun separuh, sedangkan di desa Q tetap. Penjelasan yang paling mungkin adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "penduduk desa Q sengaja tidak mencuci tangan karena tidak menyukai penduduk desa P",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "penyuluhan itu mendorong perubahan kebiasaan yang menurunkan kasus diare",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "iklim di desa P berubah menjadi lebih sejuk selama enam bulan pelaksanaan penyuluhan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kasus diare di semua desa akan turun separuh setelah enam bulan berlalu",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "penyuluhan tidak berpengaruh karena masih ada kasus diare di desa P",
+          "points": 0
+        }
+      ],
+      "explanation": "Kedua desa mirip kecuali dalam penyuluhan, jadi penyuluhan adalah penjelasan terkuat bagi perbedaan hasilnya. Masih adanya kasus tidak meniadakan penurunan separuh."
+    }
+  ]
+}

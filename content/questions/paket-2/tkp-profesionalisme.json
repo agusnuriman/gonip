@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Profesionalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-profesionalisme-p2-1",
+      "stem": "Atasan memberi dua tugas dengan tenggat sama dan keduanya mendesak. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun prioritas, lalu menyampaikan rencana dan risikonya kepada atasan untuk disepakati",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Bekerja lembur agar keduanya selesai",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengerjakan yang dampaknya paling besar lebih dahulu, kemudian menyusul yang lain",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Memilih satu tugas dan membiarkan yang lain terlambat",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakan yang lebih mudah agar cepat berkurang",
+          "points": 2
+        }
+      ],
+      "explanation": "Menyepakati prioritas dengan atasan membuat risiko diketahui sejak awal. Lembur menunjukkan komitmen, tetapi belum tentu menjamin mutu keduanya."
+    },
+    {
+      "slug": "tkp-profesionalisme-p2-2",
+      "stem": "Anda menemukan kesalahan kecil pada laporan yang sudah dikirim kepada pimpinan. Tidak ada yang menyadarinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Segera memberitahukannya dan mengirimkan laporan yang sudah diperbaiki",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menunggu sampai ada yang menemukannya",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mencatatnya untuk diperbaiki pada laporan berikutnya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menghapus catatan yang menunjukkan kesalahan itu",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Memperbaiki berkasnya dan menyampaikannya bila pimpinan bertanya",
+          "points": 4
+        }
+      ],
+      "explanation": "Akuntabilitas berarti mengakui dan memperbaiki kesalahan tanpa menunggu ditegur. Menghapus jejaknya mengubah kekeliruan menjadi ketidakjujuran."
+    },
+    {
+      "slug": "tkp-profesionalisme-p2-3",
+      "stem": "Rekan meminta bantuan mengerjakan tugasnya, sedangkan tugas Anda sendiri belum selesai. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunjukkan cara mengerjakannya agar ia dapat melanjutkan sendiri, kemudian kembali ke tugas Anda",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menolak karena setiap orang memiliki tugas masing-masing",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyelesaikan tugas Anda lebih dahulu dan menyepakati waktu untuk membantunya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengerjakan tugasnya dan menunda tugas Anda",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Membantunya sebentar, lalu kembali ke tugas Anda",
+          "points": 3
+        }
+      ],
+      "explanation": "Tanggung jawab utama diselesaikan dahulu, dan bantuan tetap diberikan pada waktu yang jelas. Menunda tugas sendiri merugikan pekerjaan yang menjadi kewajiban Anda."
+    },
+    {
+      "slug": "tkp-profesionalisme-p2-4",
+      "stem": "Anda dikritik keras oleh atasan di depan rekan-rekan karena hasil kerja yang memang kurang baik. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan alasan hasil kerja Anda kurang baik saat itu juga",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Membalas kritik itu dengan menyebut kesalahan atasan",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mendengarkan dan berjanji memperbaiki pekerjaan sebelum akhir hari, tanpa menanyakan bagian yang dianggap kurang",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Diam, lalu mengeluh kepada rekan setelah atasan pergi",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menerima isi kritiknya, memperbaiki pekerjaan, lalu meminta arahan secara pribadi",
+          "points": 5
+        }
+      ],
+      "explanation": "Orang profesional memisahkan isi kritik dari cara penyampaiannya. Memperbaiki hasil kerja dan meminta arahan menunjukkan tanggung jawab."
+    },
+    {
+      "slug": "tkp-profesionalisme-p2-5",
+      "stem": "Anda ditawari pekerjaan sampingan oleh perusahaan yang sering mengurus izin di kantor Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak karena menimbulkan konflik kepentingan dan memberitahukannya kepada atasan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menerima, asalkan dikerjakan di luar jam kantor",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menerima dan membantu memperlancar izinnya",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menolak dengan sopan kepada perusahaan itu",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan aturannya kepada bagian kepegawaian sebelum menjawab tawaran tersebut agar tidak salah langkah",
+          "points": 3
+        }
+      ],
+      "explanation": "Perusahaan itu berkepentingan dengan kantor Anda, jadi menerima pekerjaan darinya menimbulkan konflik kepentingan meskipun dikerjakan di luar jam kantor. Memberi tahu atasan menjaga keterbukaan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p2-6",
+      "stem": "Pelatihan wajib di kantor membahas materi yang sudah Anda kuasai. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengikutinya sambil menyelesaikan pekerjaan lain",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengikutinya untuk menyegarkan pengetahuan dan membandingkan materinya dengan cara yang selama ini Anda pakai di kantor",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Datang hanya untuk mengisi daftar hadir",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Tidak datang karena sudah menguasai materinya",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengikutinya dengan sungguh-sungguh dan membagikan pengalaman kepada peserta lain",
+          "points": 5
+        }
+      ],
+      "explanation": "Membagikan pengalaman membuat pelatihan bermanfaat bagi semua orang. Datang sekadar mengisi daftar hadir menyia-nyiakan waktu dan anggaran."
+    },
+    {
+      "slug": "tkp-profesionalisme-p2-7",
+      "stem": "Menurut Anda, pegawai yang bertanggung jawab akan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menuntaskan tugas sesuai mutu yang dijanjikan dan menjelaskan hambatannya sejak awal",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyerahkan tugas yang sulit kepada rekan",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengerjakan tugas bila diawasi",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengerjakan semua perintah atasan tanpa bertanya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyelesaikan tugas sebelum tenggat dan segera menerima tugas berikutnya agar pekerjaan unit tidak pernah menumpuk",
+          "points": 4
+        }
+      ],
+      "explanation": "Tanggung jawab mencakup hasil, mutu, dan keterbukaan soal hambatan. Selesai sebelum tenggat itu baik, tetapi belum tentu memenuhi mutu."
+    }
+  ]
+}

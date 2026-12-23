@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Bela Negara",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-bela-negara-p4-1",
+      "stem": "Seorang guru di pulau terluar tetap mengajar meskipun fasilitasnya sangat terbatas. Pengabdiannya termasuk bela negara karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengajar di daerah terpencil menghasilkan tunjangan yang lebih besar daripada di kota",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "setiap guru di pulau terluar otomatis menjadi anggota komponen cadangan pertahanan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "pendidikan di pulau terluar merupakan bagian dari operasi militer",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "pulau terluar hanya boleh dihuni oleh pegawai yang ditugaskan pemerintah pusat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mencerdaskan warga di perbatasan ikut memperkuat ketahanan bangsa",
+          "points": 5
+        }
+      ],
+      "explanation": "Bela negara dilakukan sesuai peran masing-masing. Pendidikan memperkuat kesadaran berbangsa warga di perbatasan tanpa harus menjadi bagian dari kekuatan militer.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3)."
+    },
+    {
+      "slug": "twk-bela-negara-p4-2",
+      "stem": "Ketika terjadi kelangkaan pangan, sebagian warga menimbun beras dan menyebarkan kepanikan. Tindakan itu berlawanan dengan nilai bela negara karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyimpan beras di rumah hanya diperbolehkan bagi petani yang menanamnya sendiri",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "beras tidak dapat disimpan dalam waktu lama sehingga akhirnya terbuang percuma",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "warga yang menimbun beras tidak memiliki izin usaha perdagangan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "melemahkan ketahanan nasional dan mendahulukan kepentingan pribadi pada masa sulit",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "harga beras seharusnya selalu ditetapkan oleh rapat warga di setiap kelurahan",
+          "points": 0
+        }
+      ],
+      "explanation": "Kelangkaan yang diperparah penimbunan mengancam ketahanan pangan. Rela berkorban menuntut pengendalian diri demi kepentingan bersama.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf d."
+    },
+    {
+      "slug": "twk-bela-negara-p4-3",
+      "stem": "Dalam UUD NRI Tahun 1945, ketentuan tentang bela negara dan tentang pertahanan negara diatur pada pasal yang berbeda. Pasangan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pasal 26 ayat (1) dan Pasal 29 ayat (1)",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Pasal 27 ayat (3) dan Pasal 30 ayat (1)",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Pasal 28 dan Pasal 31 ayat (1)",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Pasal 30 ayat (1) dan Pasal 33 ayat (1)",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Pasal 27 ayat (1) dan Pasal 34 ayat (1)",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 27 ayat (3) mengatur upaya pembelaan negara, sedangkan Pasal 30 ayat (1) mengatur usaha pertahanan dan keamanan negara. Pasal 27 ayat (1) mengatur persamaan kedudukan di dalam hukum.",
+      "reference": "UUD NRI Tahun 1945 Pasal 27 ayat (3) dan Pasal 30 ayat (1)."
+    },
+    {
+      "slug": "twk-bela-negara-p4-4",
+      "stem": "Perusahaan tempat Anda bekerja diminta melibatkan karyawan dalam Pembinaan Kesadaran Bela Negara. Lingkup pembinaan yang sesuai adalah lingkup ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pendidikan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "masyarakat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "pekerjaan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "keluarga",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "keagamaan",
+          "points": 0
+        }
+      ],
+      "explanation": "Pembinaan bagi karyawan di tempat kerja termasuk lingkup pekerjaan. Keluarga dan keagamaan tidak disebut sebagai lingkup tersendiri dalam Pasal 7 ayat (2).",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (2)."
+    },
+    {
+      "slug": "twk-bela-negara-p4-5",
+      "stem": "Mahasiswa Indonesia di luar negeri diminta teman asingnya menyerahkan data peta wilayah perbatasan dari kantor tempatnya magang. Sikap yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memberikannya dengan syarat data itu hanya dipakai untuk keperluan tugas kuliah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "memberikannya karena peta wilayah dapat ditemukan siapa saja melalui internet sekarang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menolak secara halus tanpa memberi tahu siapa pun tentang permintaan tersebut",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "memberikan sebagian data yang menurutnya tidak terlalu penting",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menolak dan melaporkan permintaan itu kepada pembimbing serta perwakilan Indonesia",
+          "points": 5
+        }
+      ],
+      "explanation": "Data perbatasan berkaitan dengan keamanan negara. Melaporkannya membantu mencegah upaya serupa, sedangkan menolak diam-diam hanya menghentikan satu permintaan.",
+      "reference": "UUD NRI Tahun 1945 Pasal 27 ayat (3)."
+    },
+    {
+      "slug": "twk-bela-negara-p4-6",
+      "stem": "Upaya yang paling tepat untuk menumbuhkan nilai setia pada Pancasila di kalangan remaja adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengadakan lomba pidato Pancasila satu kali pada setiap akhir tahun pelajaran",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "melarang remaja membaca buku atau menonton film yang berasal dari negara lain",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "memberi hadiah uang kepada remaja yang hafal kelima sila",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "membiasakan musyawarah, tolong-menolong, dan sikap adil dalam kegiatan sehari-hari",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "mewajibkan remaja menghafal seluruh pasal undang-undang tentang pertahanan negara",
+          "points": 0
+        }
+      ],
+      "explanation": "Kesetiaan tumbuh dari nilai yang dipraktikkan. Hafalan dan lomba membantu mengenalkan Pancasila, tetapi belum membentuk kebiasaan.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf c."
+    }
+  ]
+}

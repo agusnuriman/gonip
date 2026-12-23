@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Empat Konsensus Kebangsaan",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p2-1",
+      "stem": "Sebuah perusahaan melarang karyawannya beribadah pada jam istirahat agar produksi tidak terganggu. Kebijakan itu bertentangan terutama dengan Pancasila sila pertama karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengurangi pendapatan karyawan yang rajin beribadah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mengutamakan karyawan dari agama tertentu",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menghalangi kebebasan setiap orang menjalankan ibadah menurut agamanya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "dibuat tanpa persetujuan pemerintah daerah yang berwenang mengatur jam istirahat pekerja",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menghambat persatuan antarperusahaan",
+          "points": 0
+        }
+      ],
+      "explanation": "Sila Ketuhanan Yang Maha Esa menuntut penghormatan pada kebebasan beribadah, yang juga dijamin UUD. Larangan itu berlaku untuk semua karyawan, jadi masalahnya bukan keberpihakan pada satu agama.",
+      "reference": "UUD NRI Tahun 1945 Pasal 29 ayat (2)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p2-2",
+      "stem": "Dalam sidang PPKI 18 Agustus 1945, rumusan sila pertama dalam Piagam Jakarta diubah menjadi \"Ketuhanan Yang Maha Esa\". Perubahan itu menunjukkan bahwa para pendiri bangsa ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menghapus peran agama dari kehidupan bernegara",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menunda penetapan dasar negara sampai pemilihan umum",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "mengutamakan persatuan dengan memilih rumusan yang dapat diterima semua golongan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "mendahulukan kepentingan golongan yang jumlahnya paling besar",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mengikuti rancangan dasar negara yang dibuat pemerintah Jepang agar kemerdekaan segera diakui",
+          "points": 0
+        }
+      ],
+      "explanation": "Rumusan baru dipilih agar diterima semua golongan sehingga persatuan terjaga. Unsur ketuhanan tetap menjadi sila pertama, jadi agama tidak dihapus dari kehidupan bernegara.",
+      "reference": "Risalah Sidang PPKI, 18 Agustus 1945."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p2-3",
+      "stem": "Menurut UUD NRI Tahun 1945, usul perubahan pasal-pasal UUD dapat diagendakan dalam sidang MPR apabila diajukan oleh sekurang-kurangnya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "separuh dari jumlah anggota DPR",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "sepertiga dari jumlah anggota MPR",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "dua pertiga dari jumlah anggota MPR",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "seluruh anggota DPD",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "separuh dari jumlah provinsi",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 37 ayat (1) mensyaratkan pengusul minimal 1/3 anggota MPR. Angka 2/3 adalah syarat kehadiran sidang untuk mengubah pasal menurut ayat (3).",
+      "reference": "UUD NRI Tahun 1945 Pasal 37 ayat (1) dan (3)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p2-4",
+      "stem": "Masyarakat hukum adat di suatu daerah mengelola hutan dengan aturan turun-temurun. Menurut UUD NRI Tahun 1945, negara mengakui hak tradisional mereka dengan syarat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "jumlah anggotanya melebihi jumlah pendatang",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "masih hidup serta sesuai dengan perkembangan masyarakat dan prinsip NKRI",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "seluruh anggotanya menetap di wilayah hutan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menyerahkan pengelolaan hutan kepada pemerintah pusat dan hanya mengambil hasilnya untuk keperluan adat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "aturannya sama dengan peraturan daerah setempat",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 18B ayat (2) mengakui dan menghormati masyarakat hukum adat beserta hak tradisionalnya sepanjang masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip NKRI.",
+      "reference": "UUD NRI Tahun 1945 Pasal 18B ayat (2)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p2-5",
+      "stem": "Dua kelompok warga berselisih karena rencana kegiatan budaya mereka jatuh pada hari dan lapangan yang sama. Penyelesaian yang paling mencerminkan Bhinneka Tunggal Ika adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mempertemukan keduanya untuk menyusun jadwal bersama atau menggabungkan acara",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "memindahkan salah satu acara tanpa membicarakannya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "mempersilakan kelompok yang anggotanya lebih banyak",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "melarang kedua acara agar tidak menimbulkan kecemburuan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mengutamakan kelompok yang lebih dahulu tinggal di wilayah itu karena lebih memahami adat setempat",
+          "points": 0
+        }
+      ],
+      "explanation": "Bhinneka Tunggal Ika mengakui perbedaan sekaligus mencari ruang bersama. Mendahulukan penduduk lama atau kelompok besar mengistimewakan satu pihak, sedangkan melarang keduanya menghapus keragaman.",
+      "reference": "UUD NRI Tahun 1945 Pasal 36A."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p2-6",
+      "stem": "Seorang tokoh menyebut dirinya kebal hukum karena jasanya kepada negara. Pernyataan itu bertentangan dengan prinsip UUD NRI Tahun 1945 bahwa ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "jasa kepada negara harus disahkan dengan undang-undang sebelum seseorang memperoleh perlakuan khusus di pengadilan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "kedaulatan negara dijalankan oleh tokoh masyarakat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "hanya pejabat negara yang wajib menaati hukum",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "setiap orang berhak memperoleh penghargaan atas jasanya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Indonesia adalah negara hukum dan setiap warga negara bersamaan kedudukannya di dalam hukum",
+          "points": 5
+        }
+      ],
+      "explanation": "Pasal 1 ayat (3) menegaskan negara hukum dan Pasal 27 ayat (1) menegaskan persamaan kedudukan di dalam hukum tanpa kecuali. Jasa seseorang tidak membebaskannya dari hukum.",
+      "reference": "UUD NRI Tahun 1945 Pasal 1 ayat (3) dan Pasal 27 ayat (1)."
+    }
+  ]
+}

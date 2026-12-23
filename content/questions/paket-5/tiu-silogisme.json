@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Silogisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-silogisme-p5-1",
+      "stem": "Semua bus malam dilengkapi sabuk pengaman. Sebagian bus milik perusahaan Maju tidak dilengkapi sabuk pengaman. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak ada bus malam yang dimiliki perusahaan Maju",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua bus yang dilengkapi sabuk pengaman adalah bus malam",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebagian bus milik perusahaan Maju bukan bus malam",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Sebagian bus milik perusahaan Maju adalah bus malam",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua bus milik perusahaan Maju bukan bus malam",
+          "points": 0
+        }
+      ],
+      "explanation": "Bus Maju yang tidak bersabuk pengaman pasti bukan bus malam. Bus Maju yang lain bisa saja bus malam, jadi simpulannya hanya \"sebagian\"."
+    },
+    {
+      "slug": "tiu-silogisme-p5-2",
+      "stem": "Jika hujan turun, maka pertandingan dibatalkan. Jika pertandingan dibatalkan, maka uang tiket dikembalikan. Hujan turun atau stadion rusak. Stadion tidak rusak. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pertandingan dibatalkan, tetapi uang tiket tidak dikembalikan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Uang tiket tidak dikembalikan karena stadion tidak rusak",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Pertandingan tetap dilaksanakan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Uang tiket dikembalikan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Hujan tidak turun, tetapi pertandingan dibatalkan",
+          "points": 0
+        }
+      ],
+      "explanation": "Stadion tidak rusak, jadi hujan turun. Hujan membatalkan pertandingan, dan pembatalan membuat uang tiket dikembalikan."
+    },
+    {
+      "slug": "tiu-silogisme-p5-3",
+      "stem": "Tidak ada pegawai teladan yang pernah terlambat. Semua penerima bonus adalah pegawai teladan. Sebagian penjaga malam pernah terlambat. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua penjaga malam bukan penerima bonus",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian penerima bonus pernah terlambat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebagian penjaga malam adalah pegawai teladan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua pegawai teladan adalah penerima bonus",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian penjaga malam bukan penerima bonus",
+          "points": 5
+        }
+      ],
+      "explanation": "Penjaga malam yang pernah terlambat bukan pegawai teladan, sehingga bukan penerima bonus. Penjaga malam lainnya tidak diketahui."
+    },
+    {
+      "slug": "tiu-silogisme-p5-4",
+      "stem": "Dewi memilih kereta atau pesawat, tetapi tidak keduanya. Jika Dewi memilih pesawat, maka ia berangkat siang. Dewi tidak berangkat siang. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dewi memilih pesawat dan berangkat pagi",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Dewi memilih kereta",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Dewi memilih pesawat",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Dewi memilih kereta dan pesawat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Dewi tidak memilih kereta maupun pesawat",
+          "points": 0
+        }
+      ],
+      "explanation": "Tidak berangkat siang berarti tidak memilih pesawat. Karena harus memilih salah satu, Dewi memilih kereta."
+    }
+  ]
+}

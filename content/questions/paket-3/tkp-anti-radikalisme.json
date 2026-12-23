@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Anti Radikalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-anti-radikalisme-p3-1",
+      "stem": "Seorang penceramah di lingkungan Anda menyebut orang yang berbeda keyakinan tidak pantas dijadikan tetangga. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diam karena khawatir dianggap menentang tokoh agama",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Tidak menghadiri ceramahnya lagi dan menyarankan keluarga Anda melakukan hal yang sama",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan keberatan secara santun kepada penceramah itu setelah acaranya selesai",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membicarakannya dengan pengurus dan mengusulkan ceramah yang menyejukkan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyebarkan rekaman ceramahnya agar ia dikecam orang banyak",
+          "points": 1
+        }
+      ],
+      "explanation": "Membahasnya dengan pengurus memperbaiki isi ceramah bagi semua jemaah. Berhenti hadir hanya melindungi diri sendiri, sedangkan menyebarkan rekaman memperkeruh suasana."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p3-2",
+      "stem": "Teman kuliah Anda membagikan tautan pengumpulan dana untuk kelompok bersenjata di luar negeri dengan alasan kemanusiaan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menanyakan kepadanya ke mana uang itu akan disalurkan sebelum mengambil keputusan",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengabaikan tautan itu tanpa mengatakan apa pun",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyumbang sedikit karena niatnya membantu sesama",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Tidak menyumbang, mengingatkannya tentang bahayanya, dan melaporkan tautan itu",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Tidak menyumbang dan menyarankan lembaga kemanusiaan resmi yang dapat dipertanggungjawabkan",
+          "points": 4
+        }
+      ],
+      "explanation": "Mendanai kelompok bersenjata dapat mendukung kekerasan. Mengingatkan dan melapor mencegah orang lain ikut terjebak, sedangkan menyarankan lembaga resmi menyalurkan niat baik dengan benar."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p3-3",
+      "stem": "Siswa di sekolah tempat Anda mengajar menolak menghormati bendera karena ajakan akun media sosial. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberinya hukuman agar siswa lain tidak meniru",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan kepadanya makna penghormatan kepada bendera seusai pelajaran di ruang guru",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya karena siswa bebas menentukan sikapnya",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyerahkannya kepada guru bimbingan konseling agar ditangani sesuai prosedur sekolah",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengajaknya berdialog, melibatkan orang tua, dan membahas makna bendera di kelas",
+          "points": 5
+        }
+      ],
+      "explanation": "Dialog bersama orang tua menyentuh sumber pengaruhnya, dan pembahasan di kelas menguatkan siswa lain. Hukuman menghentikan perilaku sementara tanpa mengubah pandangan."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p3-4",
+      "stem": "Rekan Anda membela tindakan main hakim sendiri terhadap kelompok yang ia anggap sesat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyetujuinya sebagian karena kelompok itu memang meresahkan",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengatakan bahwa Anda tidak sependapat, lalu mengganti topik pembicaraan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengajaknya membayangkan bila keluarganya sendiri diperlakukan sewenang-wenang seperti itu",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mendengarkan tanpa menanggapi agar hubungan tetap baik",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menegaskan bahwa kekerasan tidak dibenarkan dan perbedaan diselesaikan melalui hukum",
+          "points": 5
+        }
+      ],
+      "explanation": "Penolakan yang tegas terhadap kekerasan disertai jalan yang benar tidak menyisakan pembenaran. Mengajak berempati dapat menyentuh perasaan, tetapi belum menegaskan aturan hukumnya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p3-5",
+      "stem": "Buku yang memuat ajakan mengganti dasar negara ditemukan di perpustakaan kantor. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memindahkannya ke rak lain yang jarang dikunjungi",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Membacanya lebih dahulu untuk mengetahui seberapa berbahaya isi buku tersebut",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyerahkannya kepada petugas perpustakaan dan memintanya menarik buku itu dari rak",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membuangnya tanpa memberi tahu siapa pun",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengamankannya dan melaporkannya kepada pengelola untuk ditelusuri asalnya",
+          "points": 5
+        }
+      ],
+      "explanation": "Laporan memungkinkan pengelola menelusuri asalnya dan memeriksa koleksi lain. Membuangnya diam-diam menghilangkan jejak yang diperlukan."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p3-6",
+      "stem": "Warga curiga kepada penghuni kos baru hanya karena penampilannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajak warga mengenalnya dan mengingatkan agar tidak menilai dari penampilan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyapa penghuni kos itu dan memperkenalkannya kepada beberapa tetangga terdekat",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta pemilik kos menunjukkan data diri penghuni barunya kepada ketua RT setempat",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Ikut mengawasi gerak-geriknya dari kejauhan",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan agar ia diminta pindah demi keamanan",
+          "points": 1
+        }
+      ],
+      "explanation": "Kewaspadaan harus berdasar perilaku, bukan penampilan. Mengenalnya menghilangkan kecurigaan dan membuat ia merasa diterima."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p3-7",
+      "stem": "Menurut Anda, moderasi dalam beragama paling tepat diartikan sebagai ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghindari pembahasan agama di ruang umum agar tidak terjadi perselisihan antarwarga",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengurangi kegiatan ibadah agar tidak terlihat berlebihan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Tidak memaksakan keyakinan kepada orang lain dalam keadaan apa pun dan di mana pun",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menjalankan keyakinan sendiri dengan teguh sambil menghormati keyakinan orang lain",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menganggap semua ajaran agama sama sehingga dapat dicampur",
+          "points": 1
+        }
+      ],
+      "explanation": "Moderasi tidak mengurangi keteguhan beragama dan tidak mencampuradukkan ajaran. Intinya menjalankan keyakinan sendiri sambil menghormati orang lain."
+    }
+  ]
+}

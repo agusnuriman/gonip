@@ -1,5 +1,6 @@
 /**
- * Generator TIU Figural: Serial (3), Analogi (3), Matriks (3), semuanya bergambar.
+ * Generator TIU Figural untuk semua paket: Serial (3), Analogi (3), Matriks (3) per paket.
+ * Paket-1 ditulis satu per satu; paket berikutnya diturunkan dari tabel aturan di PAKET_BARU.
  * Tiap sel ditandai data-* agar tes bisa menurunkan jawaban sendiri.
  * Tepat satu opsi memenuhi aturan.
  * Jalankan: node node_modules\tsx\dist\cli.mjs scripts/generate-figural.ts
@@ -7,7 +8,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 
-const OUT = path.resolve(process.cwd(), "content/questions/paket-1");
+const OUT = path.resolve(process.cwd(), "content/questions");
 const KEYS = ["A", "B", "C", "D", "E"] as const;
 
 type Option = { key: string; text: string; figureSvg: string; points: number };
@@ -21,15 +22,25 @@ type Question = {
 type File = {
   section: "TIU";
   topic: string;
-  status: "published";
+  status: "draft" | "published";
   questions: Question[];
 };
 
 // ---- Sel bergambar bersama untuk Serial, Analogi, dan Matriks ----
 // Tiap sel ditandai data-* agar tes bisa menurunkan jawaban tanpa membaca generator.
-type Cell = { shape: "lingkaran" | "segitiga" | "persegi" | "panah"; count: 1 | 2 | 3; fill: "kosong" | "setengah" | "penuh"; rot: 0 | 90 | 180 | 270 };
+type Cell = { shape: "lingkaran" | "segitiga" | "persegi" | "panah" | "bintang" | "segienam" | "belahketupat"; count: 1 | 2 | 3; fill: "kosong" | "setengah" | "penuh"; rot: 0 | 90 | 180 | 270 };
 const INK = "#2C40A7";
 const CELL = 96;
+
+/** Titik-titik poligon beraturan (atau bintang bila dalam < 1), puncak di atas. */
+function polygon(cx: number, cy: number, r: number, n: number, dalam = 1): string {
+  const total = dalam < 1 ? n * 2 : n;
+  return Array.from({ length: total }, (_, i) => {
+    const a = (i / total) * Math.PI * 2 - Math.PI / 2;
+    const k = dalam < 1 && i % 2 ? r * dalam : r;
+    return `${(cx + Math.cos(a) * k).toFixed(1)},${(cy + Math.sin(a) * k).toFixed(1)}`;
+  }).join(" ");
+}
 
 function shapeSvg(cell: Cell, cx: number, cy: number, s: number, clipId: string): string {
   const fill = cell.fill === "penuh" ? INK : "none";
@@ -41,6 +52,12 @@ function shapeSvg(cell: Cell, cx: number, cy: number, s: number, clipId: string)
         ? `<rect x="${cx - s * 0.86}" y="${cy - s * 0.86}" width="${s * 1.72}" height="${s * 1.72}" ${attrs}/>`
         : cell.shape === "segitiga"
           ? `<path d="M${cx} ${cy - s}L${cx + s * 0.95} ${cy + s * 0.7}L${cx - s * 0.95} ${cy + s * 0.7}Z" ${attrs}/>`
+          : cell.shape === "bintang"
+            ? `<polygon points="${polygon(cx, cy, s * 1.1, 5, 0.45)}" ${attrs}/>`
+            : cell.shape === "segienam"
+              ? `<polygon points="${polygon(cx, cy, s, 6)}" ${attrs}/>`
+              : cell.shape === "belahketupat"
+                ? `<polygon points="${cx},${cy - s} ${cx + s * 0.7},${cy} ${cx},${cy + s} ${cx - s * 0.7},${cy}" ${attrs}/>`
           : `<path d="M${cx} ${cy - s}L${cx + s * 0.8} ${cy - s * 0.1}H${cx + s * 0.3}V${cy + s}H${cx - s * 0.3}V${cy - s * 0.1}H${cx - s * 0.8}Z" transform="rotate(${cell.rot} ${cx} ${cy})" ${attrs}/>`;
   const outline = draw(`fill="${fill}" stroke="${INK}" stroke-width="4" stroke-linejoin="round"`);
   return cell.fill === "setengah" ? `${outline}${draw(`fill="${INK}"${half}`)}` : outline;
@@ -52,8 +69,15 @@ function cellSvg(cell: Cell, x: number, y: number, id: string): string {
   const step = s * 2 + 7;
   const first = x + CELL / 2 - ((cell.count - 1) * step) / 2;
   let shapes = "";
-  for (let i = 0; i < cell.count; i++) shapes += shapeSvg(cell, first + i * step, y + CELL / 2, s, id);
-  const clip = cell.fill === "setengah" ? `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${CELL / 2}" height="${CELL}"/></clipPath>` : "";
+  for (let i = 0; i < cell.count; i++) shapes += shapeSvg(cell, first + i * step, y + CELL / 2, s, `${id}-${i}`);
+  // Setengah kiri tiap bentuk, jadi dua atau tiga bentuk sama-sama tampak terisi setengah.
+  const clip =
+    cell.fill === "setengah"
+      ? Array.from({ length: cell.count }, (_, i) => {
+          const cx = first + i * step;
+          return `<clipPath id="${id}-${i}"><rect x="${cx - s * 1.2}" y="${y}" width="${s * 1.2}" height="${CELL}"/></clipPath>`;
+        }).join("")
+      : "";
   const attrs = (["shape", "count", "fill", "rot"] as const).map((k) => ` data-${k}="${cell[k]}"`).join("");
   return `<g data-cell="1"${attrs}>${clip}<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="8" fill="#fff" stroke="#E6DCC8" stroke-width="2"/>${shapes}</g>`;
 }
@@ -301,16 +325,240 @@ const FILE_NAMES: Record<string, string> = {
   "Figural Matriks": "tiu-figural-matriks.json",
 };
 
-async function main() {
-  await mkdir(OUT, { recursive: true });
-  for (const file of files) {
-    const name = FILE_NAMES[file.topic]!;
-    await writeFile(
-      path.join(OUT, name),
-      `${JSON.stringify(file, null, 2)}\n`,
-      "utf8",
+// ---- Paket baru: soal diturunkan dari aturan, jadi kunci dan pengecoh dihitung kode ----
+type Attr = keyof Cell;
+type Nilai = Cell[Attr];
+/** Baris: tetap per baris. Kolom: tetap per kolom. Latin/Latin2: tiap baris memuat ketiga nilai sekali. */
+type Mode = "baris" | "kolom" | "latin" | "latin2";
+type Aturan = Partial<Record<Attr, readonly Nilai[]>>;
+type PaketFigural = {
+  status: File["status"];
+  /** Nilai berulang per langkah; rot memakai [awal, putaran per langkah]. */
+  serial: { tetap?: Partial<Cell>; ulang: Aturan; putar?: [number, number] }[];
+  analogi: { A: Partial<Cell>; B: Partial<Cell>; C: Partial<Cell> }[];
+  matriks: { tetap?: Partial<Cell>; pola: Partial<Record<Attr, [Mode, readonly [Nilai, Nilai, Nilai]]>> }[];
+};
+
+const NAMA: Record<string, string> = {
+  lingkaran: "lingkaran", segitiga: "segitiga", persegi: "persegi", panah: "panah", bintang: "bintang",
+  segienam: "segi enam", belahketupat: "belah ketupat", kosong: "kosong", setengah: "terisi setengah", penuh: "terisi penuh",
+};
+const ANGKA = ["", "satu", "dua", "tiga"];
+const ARAH: Record<number, string> = { 0: "atas", 90: "kanan", 180: "bawah", 270: "kiri" };
+const sebut = (attr: Attr, v: Nilai) =>
+  attr === "count" ? ANGKA[v as number]! : attr === "rot" ? `arah ${ARAH[v as number]}` : NAMA[v as string]!;
+const daftar = (kata: string[]) => (kata.length < 2 ? kata.join("") : `${kata.slice(0, -1).join(", ")} dan ${kata.at(-1)}`);
+const LABEL: Record<Attr, string> = { shape: "Bentuk", count: "Jumlah", fill: "Isian", rot: "Arah panah" };
+const lukis = (x: Cell) =>
+  `${ANGKA[x.count]} ${NAMA[x.shape]} ${NAMA[x.fill]}${x.shape === "panah" ? ` yang menunjuk ${sebut("rot", x.rot)}` : ""}`;
+const putaran = (n: number) => (((n % 360) + 360) % 360) as Cell["rot"];
+
+const SEMUA: { [K in Attr]: readonly Cell[K][] } = {
+  shape: ["lingkaran", "bintang", "persegi", "segienam", "segitiga", "belahketupat"],
+  count: [1, 2, 3],
+  fill: ["kosong", "setengah", "penuh"],
+  rot: [0, 90, 180, 270],
+};
+
+/** Empat pengecoh: jawaban dengan satu sifat diganti, bergilir antarsifat yang memang diuji. */
+function pengecoh(answer: Cell, diuji: Attr[], muncul: Cell[]): Cell[] {
+  const attrs = [...diuji, ...(["fill", "count"] as Attr[]).filter((a) => !diuji.includes(a))];
+  const pilihan = attrs.map((attr) => {
+    const ada = SEMUA[attr].filter((v) => muncul.some((m) => m[attr] === v));
+    const sisa = attr === "shape" ? [] : SEMUA[attr].filter((v) => !ada.includes(v as never));
+    return [...ada, ...sisa].filter((v) => v !== answer[attr]).map((v) => ({ ...answer, [attr]: v }) as Cell);
+  });
+  const hasil: Cell[] = [];
+  for (let i = 0; hasil.length < 4 && i < 6; i++) for (const p of pilihan) if (p[i] && hasil.length < 4) hasil.push(p[i]!);
+  if (hasil.length !== 4) throw new Error("pengecoh kurang dari empat");
+  return hasil;
+}
+
+const STEM = {
+  serial: [
+    "Perhatikan urutan gambar di atas. Gambar mana yang tepat untuk kotak bertanda tanya?",
+    "Urutan gambar di atas mengikuti lebih dari satu pola. Gambar mana yang melanjutkannya?",
+    "Tentukan gambar yang melengkapi urutan di atas.",
+  ],
+  analogi: [
+    "Perubahan dari gambar pertama ke gambar kedua diterapkan pada gambar ketiga. Gambar mana hasilnya?",
+    "Pasangan gambar pertama dan pasangan gambar kedua memiliki hubungan yang sama. Gambar mana yang melengkapinya?",
+    "Gambar mana yang tepat mengisi kotak bertanda tanya sehingga kedua pasangan setara?",
+  ],
+  matriks: [
+    "Perhatikan pola menurut baris dan menurut kolom pada matriks di atas. Gambar mana yang mengisi kotak bertanda tanya?",
+    "Beberapa sifat gambar pada matriks di atas berubah dengan aturan yang berbeda. Gambar mana yang melengkapinya?",
+    "Tentukan gambar yang tepat untuk melengkapi matriks di atas.",
+  ],
+};
+
+function buatPaket(n: number, p: PaketFigural): File[] {
+  const shift = (jenis: number, i: number) => n + jenis * 2 + i * 3;
+  const file = (topic: string, questions: Question[]): File => ({ section: "TIU", topic, status: p.status, questions });
+
+  const serial = p.serial.map(({ tetap = {}, ulang, putar }, i): Question => {
+    const sel = [0, 1, 2, 3, 4].map((k) => {
+      const berubah = Object.fromEntries(Object.entries(ulang).map(([a, v]) => [a, v![k % v!.length]]));
+      return c({ ...tetap, ...berubah, ...(putar ? { shape: "panah", rot: putaran(putar[0] + putar[1] * k) } : {}) } as Partial<Cell>);
+    });
+    const answer = sel[4]!;
+    const diuji = [...(putar ? (["rot"] as Attr[]) : []), ...(Object.keys(ulang) as Attr[])];
+    const alasan = [
+      ...(putar
+        ? [`Panah berputar ${Math.abs(putar[1])} derajat ${Math.abs(putar[1]) === 180 ? "" : putar[1] > 0 ? "searah jarum jam " : "berlawanan arah jarum jam "}di setiap langkah, jadi berikutnya menunjuk ${sebut("rot", answer.rot)}.`]
+        : []),
+      ...Object.entries(ulang).map(([a, v]) => `${LABEL[a as Attr]} berulang dengan urutan ${v!.map((x) => sebut(a as Attr, x!)).join(", ")}, jadi berikutnya ${sebut(a as Attr, answer[a as Attr])}.`),
+    ];
+    return {
+      slug: `tiu-figural-serial-p${n}-${i + 1}`,
+      stem: STEM.serial[i]!,
+      figureSvg: rowSvg([...sel.slice(0, 4), null]),
+      explanation: `${alasan.join(" ")} Jawabannya ${lukis(answer)}.`,
+      options: cellOptions(answer, pengecoh(answer, diuji, sel), shift(0, i)),
+    };
+  });
+
+  const analogi = p.analogi.map((spec, i): Question => {
+    const [A, B, C] = [c(spec.A), c({ ...spec.A, ...spec.B }), c({ ...spec.A, ...spec.C })];
+    const diuji = (Object.keys(spec.B) as Attr[]).filter((a) => A[a] !== B[a]);
+    const answer = { ...C } as Cell;
+    const alasan = diuji.map((a) => {
+      if (a === "count") {
+        const d = B.count - A.count;
+        answer.count = (C.count + d) as Cell["count"];
+        return `jumlahnya ${d > 0 ? "bertambah" : "berkurang"} ${ANGKA[Math.abs(d)]}`;
+      }
+      if (a === "rot") {
+        const d = putaran(B.rot - A.rot);
+        answer.rot = putaran(C.rot + d);
+        return `arahnya berputar ${d === 270 ? "90 derajat berlawanan arah jarum jam" : d === 180 ? "180 derajat" : "90 derajat searah jarum jam"}`;
+      }
+      Object.assign(answer, { [a]: B[a] });
+      return `${LABEL[a].toLowerCase()}nya berubah dari ${sebut(a, A[a])} menjadi ${sebut(a, B[a])}`;
+    });
+    return {
+      slug: `tiu-figural-analogi-p${n}-${i + 1}`,
+      stem: STEM.analogi[i]!,
+      figureSvg: rowSvg([A, B, C, null], [":", "=", ":"]),
+      explanation: `Dari gambar pertama ke gambar kedua, ${daftar(alasan)}. Perubahan yang sama pada gambar ketiga menghasilkan ${lukis(answer)}.`,
+      options: cellOptions(answer, pengecoh(answer, diuji, [A, B, C]), shift(1, i)),
+    };
+  });
+
+  const matriks = p.matriks.map(({ tetap = {}, pola }, i): Question => {
+    const indeks: Record<Mode, (r: number, k: number) => number> = {
+      baris: (r) => r,
+      kolom: (_, k) => k,
+      latin: (r, k) => (r + k) % 3,
+      latin2: (r, k) => (r + 2 * k) % 3,
+    };
+    const aturan = Object.entries(pola) as [Attr, [Mode, readonly Nilai[]]][];
+    const grid = [0, 1, 2].flatMap((r) =>
+      [0, 1, 2].map((k) => c({ ...tetap, ...Object.fromEntries(aturan.map(([a, [m, v]]) => [a, v[indeks[m](r, k)]])) } as Partial<Cell>)),
     );
-    console.log(`${name}: ${file.questions.length} soal`);
+    const answer = grid[8]!;
+    const alasan = aturan.map(([a, [m, v]]) => {
+      const x = sebut(a, answer[a]);
+      if (m === "baris") return `${LABEL[a]} tetap dalam satu baris, dan baris ketiga memakai ${x}.`;
+      if (m === "kolom") return `${LABEL[a]} mengikuti kolom, dan kolom kanan memakai ${x}.`;
+      return `${LABEL[a]} dalam setiap baris memuat ${daftar(v.map((y) => sebut(a, y)))} masing-masing sekali, dan baris ketiga belum memuat ${x}.`;
+    });
+    return {
+      slug: `tiu-figural-matriks-p${n}-${i + 1}`,
+      stem: STEM.matriks[i]!,
+      figureSvg: matrixSvg(grid),
+      explanation: `${alasan.join(" ")} Jawabannya ${lukis(answer)}.`,
+      options: cellOptions(answer, pengecoh(answer, aturan.map(([a]) => a), grid), shift(2, i)),
+    };
+  });
+
+  return [file("Figural Serial", serial), file("Figural Analogi", analogi), file("Figural Matriks", matriks)];
+}
+
+const PAKET_BARU: Record<number, PaketFigural> = {
+  2: {
+    status: "draft",
+    serial: [
+      { ulang: { shape: ["bintang", "segienam", "belahketupat"], fill: ["penuh", "kosong"] } },
+      { putar: [0, -90], ulang: { fill: ["kosong", "setengah", "penuh"] } },
+      { tetap: { count: 3 }, ulang: { shape: ["persegi", "segitiga"], fill: ["setengah", "penuh", "kosong"] } },
+    ],
+    analogi: [
+      { A: { shape: "panah" }, B: { rot: 180, fill: "penuh" }, C: { rot: 90 } },
+      { A: { shape: "bintang", fill: "setengah" }, B: { count: 2, fill: "penuh" }, C: { shape: "segienam", count: 2 } },
+      { A: { shape: "persegi" }, B: { shape: "belahketupat", fill: "penuh" }, C: { count: 3 } },
+    ],
+    matriks: [
+      { pola: { shape: ["latin", ["bintang", "lingkaran", "segienam"]], count: ["baris", [1, 2, 3]] } },
+      { tetap: { shape: "panah" }, pola: { rot: ["kolom", [0, 90, 270]], fill: ["latin", ["kosong", "penuh", "setengah"]] } },
+      { pola: { shape: ["baris", ["belahketupat", "bintang", "persegi"]], fill: ["latin", ["penuh", "setengah", "kosong"]], count: ["kolom", [3, 2, 1]] } },
+    ],
+  },
+  3: {
+    status: "draft",
+    serial: [
+      { putar: [0, 180], ulang: { fill: ["penuh", "setengah", "kosong"] } },
+      { tetap: { count: 2 }, ulang: { shape: ["segitiga", "bintang", "lingkaran"], fill: ["setengah", "kosong"] } },
+      { tetap: { count: 2 }, putar: [90, 90], ulang: { fill: ["penuh", "setengah"] } },
+    ],
+    analogi: [
+      { A: { shape: "panah" }, B: { rot: 270, count: 2 }, C: { rot: 180, count: 2 } },
+      { A: { shape: "segienam", count: 3, fill: "penuh" }, B: { count: 1, fill: "kosong" }, C: { shape: "bintang" } },
+      { A: { shape: "lingkaran", fill: "setengah" }, B: { shape: "bintang", count: 2 }, C: { count: 2, fill: "penuh" } },
+    ],
+    matriks: [
+      { tetap: { fill: "penuh" }, pola: { shape: ["kolom", ["segitiga", "segienam", "bintang"]], count: ["latin", [1, 3, 2]] } },
+      { tetap: { shape: "panah" }, pola: { rot: ["latin", [0, 90, 180]], count: ["kolom", [1, 2, 3]] } },
+      { pola: { shape: ["latin", ["persegi", "bintang", "belahketupat"]], fill: ["latin2", ["kosong", "setengah", "penuh"]] } },
+    ],
+  },
+  4: {
+    status: "draft",
+    serial: [
+      { ulang: { shape: ["segienam", "bintang"], fill: ["penuh", "setengah", "kosong"] } },
+      { putar: [180, -90], ulang: { fill: ["setengah", "penuh"] } },
+      { tetap: { count: 2 }, ulang: { shape: ["belahketupat", "persegi", "segienam"], fill: ["setengah", "penuh"] } },
+    ],
+    analogi: [
+      { A: { shape: "panah", rot: 180, fill: "setengah" }, B: { rot: 270, fill: "kosong" }, C: { rot: 270 } },
+      { A: { shape: "segitiga", count: 3 }, B: { shape: "segienam", count: 2 }, C: { count: 2, fill: "penuh" } },
+      { A: { shape: "belahketupat" }, B: { count: 3, fill: "setengah" }, C: { shape: "persegi" } },
+    ],
+    matriks: [
+      { tetap: { shape: "bintang" }, pola: { count: ["latin", [2, 1, 3]], fill: ["baris", ["kosong", "penuh", "setengah"]] } },
+      { pola: { shape: ["latin", ["lingkaran", "belahketupat", "segienam"]], count: ["latin2", [1, 2, 3]] } },
+      { tetap: { shape: "panah" }, pola: { rot: ["baris", [90, 0, 180]], fill: ["kolom", ["penuh", "kosong", "setengah"]], count: ["latin", [1, 2, 3]] } },
+    ],
+  },
+  5: {
+    status: "draft",
+    serial: [
+      { tetap: { count: 3 }, putar: [270, 90], ulang: { fill: ["penuh", "kosong", "setengah"] } },
+      { tetap: { count: 3 }, ulang: { shape: ["lingkaran", "belahketupat", "bintang"], fill: ["kosong", "setengah"] } },
+      { tetap: { count: 2 }, putar: [90, 180], ulang: { fill: ["setengah", "penuh", "kosong"] } },
+    ],
+    analogi: [
+      { A: { shape: "panah", rot: 90, count: 3, fill: "penuh" }, B: { rot: 270, count: 2 }, C: { rot: 0, count: 2 } },
+      { A: { shape: "bintang", count: 2, fill: "penuh" }, B: { shape: "persegi", fill: "setengah" }, C: { count: 1 } },
+      { A: { shape: "segienam", fill: "penuh" }, B: { count: 2, fill: "kosong" }, C: { shape: "lingkaran", count: 2 } },
+    ],
+    matriks: [
+      { pola: { shape: ["latin", ["segitiga", "segienam", "lingkaran"]], count: ["latin2", [3, 1, 2]], fill: ["kolom", ["setengah", "kosong", "penuh"]] } },
+      { tetap: { shape: "panah", count: 2 }, pola: { rot: ["latin", [90, 180, 270]], fill: ["baris", ["penuh", "setengah", "kosong"]] } },
+      { pola: { shape: ["baris", ["bintang", "belahketupat", "segienam"]], count: ["latin", [2, 3, 1]], fill: ["latin2", ["penuh", "kosong", "setengah"]] } },
+    ],
+  },
+};
+
+async function main() {
+  const semua: [number, File[]][] = [[1, files], ...Object.entries(PAKET_BARU).map(([n, p]) => [Number(n), buatPaket(Number(n), p)] as [number, File[]])];
+  for (const [n, isi] of semua) {
+    const dir = path.join(OUT, `paket-${n}`);
+    await mkdir(dir, { recursive: true });
+    for (const file of isi) {
+      await writeFile(path.join(dir, FILE_NAMES[file.topic]!), `${JSON.stringify(file, null, 2)}\n`, "utf8");
+    }
+    console.log(`paket-${n}: ${isi.reduce((t, f) => t + f.questions.length, 0)} soal figural`);
   }
 }
 

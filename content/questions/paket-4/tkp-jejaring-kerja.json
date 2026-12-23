@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Jejaring Kerja",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-jejaring-kerja-p4-1",
+      "stem": "Dalam proyek bersama, kontribusi unit Anda lebih besar, tetapi pembagian kredit disamaratakan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menuntut unit lain mengakui di depan umum bahwa Anda bekerja paling banyak",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengurangi kontribusi unit Anda pada tahap akhir proyek supaya seimbang",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Membicarakannya dengan atasan Anda agar menjadi catatan bagi kerja sama selanjutnya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan agar laporan mencantumkan peran setiap unit secara jelas dan adil",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menerima pembagian itu dan mengusulkan aturan yang lebih jelas pada proyek berikutnya",
+          "points": 4
+        }
+      ],
+      "explanation": "Pencantuman peran yang jelas bersifat adil dan tidak menyerang siapa pun. Menerima sambil memperbaiki aturan berikutnya juga dewasa, meskipun laporan yang sekarang tetap kurang tepat."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p4-2",
+      "stem": "Anda baru pindah unit dan belum mengenal siapa pun, sedangkan pekerjaan menuntut banyak koordinasi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta atasan memperkenalkan Anda dalam rapat unit yang terdekat",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Memperkenalkan diri kepada setiap rekan terkait dan mempelajari alur kerja mereka",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengerjakan semuanya sendiri sampai rekan-rekan mengenal Anda",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mempelajari bagan organisasi dan daftar tugas unit sampai Anda benar-benar memahaminya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menghubungi rekan hanya ketika pekerjaan Anda sudah tertahan",
+          "points": 2
+        }
+      ],
+      "explanation": "Berkenalan sambil memahami alur kerja membangun hubungan sekaligus memperlancar koordinasi. Bagan organisasi memberi pengetahuan, tetapi belum membangun hubungan."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p4-3",
+      "stem": "Mitra kerja melanggar kesepakatan kecil, yaitu mengirim data tanpa pemeriksaan. Akibatnya, Anda harus mengulang pekerjaan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengirim surat teguran resmi dengan tembusan kepada pimpinan kedua instansi",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Membalas dengan mengirim data yang juga belum diperiksa",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Memeriksa sendiri setiap data mereka mulai sekarang tanpa membicarakannya dengan mitra",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan dampaknya secara terbuka dan menyepakati langkah pemeriksaan sebelum data dikirim",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memperbaiki datanya dan mengirim daftar kesalahan agar mitra dapat belajar darinya",
+          "points": 4
+        }
+      ],
+      "explanation": "Membicarakan dampak dan menyepakati langkah baru mencegah kejadian serupa. Memeriksa diam-diam membebani Anda, sedangkan teguran resmi berlebihan untuk pelanggaran kecil."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p4-4",
+      "stem": "Atasan meminta Anda bekerja sama dengan rekan yang pernah berselisih dengan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta atasan menggantinya dengan rekan yang lebih cocok dengan Anda",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memulai percakapan dengannya, menyepakati tujuan, dan memisahkan urusan lama dari pekerjaan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Bekerja sama secara profesional dan membatasi pembicaraan pada urusan tugas",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan ketiga menjadi penghubung agar komunikasi kalian berdua berjalan lebih lancar",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Membagi tugas sedemikian rupa sehingga kalian berdua tidak perlu bertemu sama sekali",
+          "points": 2
+        }
+      ],
+      "explanation": "Membuka percakapan memperbaiki hubungan dan kerja sama sekaligus. Menjaga profesionalitas tanpa memperbaiki hubungan masih memadai, tetapi rapuh."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p4-5",
+      "stem": "Tim Anda memerlukan keahlian desain, tetapi tidak ada anggota yang menguasainya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mempelajari dasar-dasar desain agar kebutuhan tim tetap terpenuhi",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan kepada atasan agar menyewa jasa desain dari luar kantor",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mencari rekan di unit lain yang ahli dan menawarkan pertukaran bantuan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memakai desain seadanya karena yang terpenting adalah isi pekerjaannya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengurangi bagian pekerjaan yang memerlukan keahlian desain",
+          "points": 1
+        }
+      ],
+      "explanation": "Pertukaran bantuan memenuhi kebutuhan dan membangun jejaring antarunit. Belajar sendiri menunjukkan inisiatif, tetapi hasilnya belum tentu tepat waktu."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p4-6",
+      "stem": "Seorang relawan komunitas mengkritik program kantor Anda dengan keras dalam pertemuan terbuka. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya menyampaikan kritik secara tertulis agar dapat dipelajari lebih saksama oleh pimpinan",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengalihkan pembicaraan kepada keberhasilan program yang lain",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Tidak mengundangnya lagi pada pertemuan-pertemuan berikutnya",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Berterima kasih atas kritiknya dan menjelaskan keterbatasan yang dihadapi kantor",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mencatat kritiknya, menanggapi yang dapat dijawab, dan mengajaknya merancang perbaikan",
+          "points": 5
+        }
+      ],
+      "explanation": "Mengajak pengkritik terlibat mengubahnya menjadi mitra. Penjelasan tentang keterbatasan itu jujur, tetapi belum membuka kerja sama."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p4-7",
+      "stem": "Informasi dari pimpinan sampai kepada anggota tim Anda dalam versi yang berbeda-beda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengumpulkan anggota tim untuk mencocokkan versi yang mereka terima",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menanyakan maksudnya kepada pimpinan dan membagikan ringkasan tertulis kepada semua anggota",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Bekerja menurut versi yang Anda dengar sendiri",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti versi yang disampaikan oleh anggota tim yang paling dekat dengan pimpinan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menunggu sampai pimpinan menyadari adanya perbedaan itu dan menjelaskannya kembali",
+          "points": 2
+        }
+      ],
+      "explanation": "Klarifikasi dari sumbernya menghilangkan kebingungan, dan catatan tertulis mencegahnya terulang. Mencocokkan versi membantu, tetapi belum tentu menghasilkan versi yang benar."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p4-8",
+      "stem": "Menurut Anda, cara terbaik memelihara hubungan dengan mitra setelah proyek selesai adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghadiri acara mitra apabila menerima undangan resmi",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menyimpan nomor kontaknya untuk dipakai bila suatu saat diperlukan lagi",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengakhiri komunikasi karena tujuan kerja sama sudah tercapai",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan ucapan terima kasih dan laporan hasil akhir proyek",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Tetap berbagi perkembangan dan membuka peluang kerja sama berikutnya",
+          "points": 5
+        }
+      ],
+      "explanation": "Hubungan yang dirawat memudahkan kerja sama baru. Ucapan terima kasih menutup proyek dengan baik, tetapi hubungan memudar bila berhenti di sana."
+    }
+  ]
+}

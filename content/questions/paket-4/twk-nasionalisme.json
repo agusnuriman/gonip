@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Nasionalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-nasionalisme-p4-1",
+      "stem": "Seorang pembuat konten memparodikan lagu kebangsaan dengan lirik ejekan demi menambah penonton. Tanggapan yang paling tepat dari warga yang nasionalis adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membuat parodi lagu kebangsaan negara lain sebagai bentuk balasan yang setimpal",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menyampaikan keberatan secara santun dan menjelaskan makna lagu kebangsaan sebagai simbol negara",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "membagikan parodi itu seluas-luasnya supaya pembuatnya dipermalukan oleh orang banyak",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mendatangi rumahnya beramai-ramai supaya ia segera menghapus video tersebut",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menganggapnya kreativitas yang tidak perlu ditanggapi oleh siapa pun",
+          "points": 0
+        }
+      ],
+      "explanation": "Lagu kebangsaan adalah simbol negara yang ditetapkan UUD. Teguran yang santun membela simbol itu tanpa melanggar hukum, sedangkan mendatangi rumahnya berisiko menjadi intimidasi.",
+      "reference": "UUD NRI Tahun 1945 Pasal 36B."
+    },
+    {
+      "slug": "twk-nasionalisme-p4-2",
+      "stem": "Alinea pertama Pembukaan UUD NRI Tahun 1945 menyatakan bahwa kemerdekaan ialah hak segala bangsa. Sikap nasionalisme yang sesuai dengan pernyataan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memutus hubungan dengan semua negara yang pernah menjajah bangsa lain pada masa lalu",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mencintai bangsa sendiri sekaligus menolak penjajahan atas bangsa mana pun",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "mengutamakan kemerdekaan bangsa sendiri dan membiarkan nasib bangsa lain yang dijajah",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "membantu bangsa lain merdeka hanya bila menguntungkan perdagangan kita",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menganggap bangsa yang belum merdeka sebagai bangsa yang belum mampu mengatur dirinya",
+          "points": 0
+        }
+      ],
+      "explanation": "Pernyataan itu berlaku untuk \"segala bangsa\", jadi nasionalisme Indonesia berdampingan dengan kemanusiaan. Memusuhi negara karena masa lalunya tidak sesuai dengan tujuan ikut menjaga perdamaian dunia.",
+      "reference": "Pembukaan UUD NRI Tahun 1945 alinea pertama."
+    },
+    {
+      "slug": "twk-nasionalisme-p4-3",
+      "stem": "Sebuah pabrik memindahkan produksinya ke luar negeri karena mutu komponen lokal rendah. Kebijakan yang paling menumbuhkan kemandirian bangsa dalam jangka panjang adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menurunkan standar mutu produk agar sesuai dengan komponen lokal yang tersedia",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "melarang semua barang impor masuk agar pabrik terpaksa membeli komponen lokal",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "membiarkannya pindah karena pasar bebas tidak dapat dicampuri siapa pun",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "memberikan uang tunai kepada pabrik supaya bersedia tetap berproduksi di dalam negeri",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "membina pemasok lokal agar mutunya memenuhi standar yang diperlukan pabrik",
+          "points": 5
+        }
+      ],
+      "explanation": "Penyebabnya mutu komponen, jadi yang perlu diperbaiki adalah kemampuan pemasok. Larangan impor atau penurunan standar tidak meningkatkan kemampuan bangsa.",
+      "reference": "UUD NRI Tahun 1945 Pasal 33 ayat (4)."
+    },
+    {
+      "slug": "twk-nasionalisme-p4-4",
+      "stem": "Bahasa Indonesia berkembang dari bahasa Melayu, bukan dari bahasa daerah dengan penutur terbanyak. Alasan yang paling mencerminkan semangat persatuan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pemerintah kolonial mewajibkan penduduk memakai bahasa Melayu di rumah masing-masing",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "bahasa daerah yang lain belum mempunyai tata bahasa ataupun aksara sendiri",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "bahasa Melayu memiliki jumlah penutur asli yang paling besar di seluruh Nusantara",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "bahasa Melayu dianggap lebih tinggi derajatnya daripada bahasa-bahasa daerah yang lain",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "bahasa Melayu sudah dipakai sebagai bahasa perhubungan antarsuku di berbagai pelabuhan",
+          "points": 5
+        }
+      ],
+      "explanation": "Bahasa Melayu telah menghubungkan berbagai suku, sehingga tidak ada suku yang merasa diistimewakan. Pemilihannya bukan karena jumlah penutur asli atau derajat bahasa.",
+      "reference": "UUD NRI Tahun 1945 Pasal 36."
+    },
+    {
+      "slug": "twk-nasionalisme-p4-5",
+      "stem": "Seorang pejabat hanya menempatkan orang sesuku dalam jabatan penting dengan alasan mudah berkomunikasi. Praktik itu merusak nasionalisme terutama karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membuat rapat pimpinan lebih sering dilaksanakan dalam bahasa daerah tertentu",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mempercepat pergantian pejabat pada setiap akhir tahun anggaran",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menumbuhkan ketidakpercayaan antarkelompok dan mengikis rasa senasib sebagai satu bangsa",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "menyulitkan masyarakat mengenali nama-nama pejabat yang baru diangkat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mengurangi anggaran perjalanan dinas pejabat yang berasal dari daerah lain",
+          "points": 0
+        }
+      ],
+      "explanation": "Keistimewaan bagi satu suku membuat kelompok lain merasa bukan bagian yang setara. UUD menjamin setiap warga memperoleh kesempatan yang sama dalam pemerintahan.",
+      "reference": "UUD NRI Tahun 1945 Pasal 28D ayat (3)."
+    },
+    {
+      "slug": "twk-nasionalisme-p4-6",
+      "stem": "Pada peringatan kemerdekaan, warga hanya ingin mengadakan pesta, sedangkan sebagian pemuda mengusulkan kegiatan yang lebih bermakna. Jalan tengah terbaik adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyerahkan seluruh acara kepada perusahaan penyelenggara acara profesional",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mengikuti keinginan warga karena jumlah mereka lebih banyak daripada para pemuda",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menggabungkan hiburan dengan kegiatan sosial dan pengenalan kisah pejuang setempat",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "mengadakan dua acara terpisah pada waktu yang bersamaan di lapangan yang berbeda",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "membatalkan pesta karena kemerdekaan harus diperingati dengan suasana khidmat saja",
+          "points": 0
+        }
+      ],
+      "explanation": "Penggabungan menjaga kegembiraan sekaligus makna peringatan. Memisahkan acara pada waktu yang sama justru membagi warga.",
+      "reference": "UUD NRI Tahun 1945 Pasal 32 ayat (1)."
+    }
+  ]
+}

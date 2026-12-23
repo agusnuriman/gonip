@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Soal Cerita",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-soal-cerita-p4-1",
+      "stem": "Harga tiket dewasa Rp25.000 dan tiket anak Rp15.000. Terjual 60 tiket dengan pendapatan Rp1.180.000. Banyaknya tiket anak yang terjual adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "28",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "32",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "24",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "30",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "36",
+          "points": 0
+        }
+      ],
+      "explanation": "Bila semuanya tiket dewasa, pendapatannya Rp1.500.000. Selisihnya Rp320.000, dan setiap tiket anak mengurangi Rp10.000. Jadi tiket anak 32 lembar."
+    },
+    {
+      "slug": "tiu-soal-cerita-p4-2",
+      "stem": "Sebuah tangki berisi 3/4 bagian. Setelah dipakai 30 liter, isinya tinggal 1/2 bagian. Kapasitas penuh tangki itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "150 liter",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "100 liter",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "120 liter",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "90 liter",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "60 liter",
+          "points": 0
+        }
+      ],
+      "explanation": "Yang dipakai 3/4 − 1/2 = 1/4 bagian, yaitu 30 liter. Kapasitas penuhnya 4 × 30 = 120 liter."
+    },
+    {
+      "slug": "tiu-soal-cerita-p4-3",
+      "stem": "Dari 80 pegawai, 45 orang mengikuti senam, 38 orang mengikuti paduan suara, dan 12 orang tidak mengikuti keduanya. Banyaknya pegawai yang mengikuti kedua kegiatan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "15",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "12",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "27",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "23",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "3",
+          "points": 0
+        }
+      ],
+      "explanation": "Yang mengikuti minimal satu kegiatan 80 − 12 = 68 orang. Yang mengikuti keduanya 45 + 38 − 68 = 15 orang."
+    },
+    {
+      "slug": "tiu-soal-cerita-p4-4",
+      "stem": "Modal Rp8.000.000 disimpan dengan bunga tunggal 6% per tahun. Jumlah tabungan setelah 9 bulan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp8.360.000",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Rp8.480.000",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp8.432.000",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp8.240.000",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp8.048.000",
+          "points": 0
+        }
+      ],
+      "explanation": "Bunga setahun 6% × Rp8.000.000 = Rp480.000. Untuk 9 bulan 9/12 × Rp480.000 = Rp360.000. Jumlahnya Rp8.360.000."
+    }
+  ]
+}

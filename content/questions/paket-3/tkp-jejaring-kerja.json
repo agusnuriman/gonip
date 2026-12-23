@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Jejaring Kerja",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-jejaring-kerja-p3-1",
+      "stem": "Laporan gabungan tertunda karena satu unit belum mengirim bagiannya. Kepala unit itu dikenal mudah tersinggung. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menemuinya, menanyakan kendalanya, dan menyepakati waktu serta bantuan yang diperlukan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyusun bagian unit itu sendiri berdasarkan laporan tahun lalu agar laporan cepat selesai",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengirim pengingat tertulis yang sopan dengan tembusan kepada seluruh anggota tim penyusun laporan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengirim laporan tanpa bagian itu dan mencantumkan nama unit yang terlambat",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta rekan yang dekat dengannya untuk menyampaikan bahwa laporannya sudah ditunggu",
+          "points": 3
+        }
+      ],
+      "explanation": "Percakapan langsung yang menanyakan kendala menjaga hubungan dan mempercepat penyelesaian. Tembusan kepada semua orang dapat dirasakan sebagai teguran terbuka."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p3-2",
+      "stem": "Anda diundang bergabung dalam forum antarinstansi yang manfaatnya belum terasa bagi unit Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta notulen setiap pertemuan agar dapat mengetahui perkembangannya tanpa harus datang",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Hadir secara rutin dan melaporkan isi pembahasannya kepada unit Anda setelah setiap pertemuan",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Hadir, mengenali kebutuhan anggota lain, dan menawarkan hal yang dapat dikerjakan bersama",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menolak undangan sampai forum itu menunjukkan manfaat yang jelas",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengirim pegawai baru untuk mewakili unit karena pembahasannya belum terlalu penting",
+          "points": 2
+        }
+      ],
+      "explanation": "Jejaring tumbuh dari sumbangan, bukan hanya kehadiran. Menawarkan kerja sama menciptakan manfaat yang semula belum terlihat."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p3-3",
+      "stem": "Rekan Anda selalu mengerjakan tugas kelompok seorang diri karena tidak percaya pada hasil orang lain. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan pembagian tugas dengan standar mutu yang disepakati dan saling memeriksa hasilnya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memujinya di depan rekan lain agar ia lebih terbuka terhadap bantuan anggota kelompok",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menawarkan diri mengerjakan satu bagian dan menunjukkan kepadanya bahwa hasilnya dapat diandalkan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membiarkannya karena hasil kerja kelompok tetap baik dan selesai tepat waktu",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Memberi tahu atasan bahwa ia tidak dapat bekerja sama dalam kelompok",
+          "points": 1
+        }
+      ],
+      "explanation": "Standar bersama menjawab kekhawatirannya tentang mutu, dan saling memeriksa membangun kepercayaan. Membuktikan diri pada satu bagian juga membantu, tetapi hanya untuk Anda sendiri."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p3-4",
+      "stem": "Kerja sama dengan universitas terhambat karena tujuan peneliti berbeda dengan kebutuhan kantor Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengakhiri kerja sama karena tujuan kedua pihak sudah berbeda sejak awal",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Meminta peneliti menyesuaikan penelitiannya dengan kebutuhan kantor Anda sepenuhnya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyediakan data yang diminta peneliti dan berharap sebagian hasilnya dapat dipakai oleh kantor Anda",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mencari pertanyaan penelitian yang menjawab kebutuhan kedua pihak dan menuliskannya dalam kesepakatan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Melanjutkan kerja sama sekadar untuk memenuhi target jumlah mitra tahun ini",
+          "points": 2
+        }
+      ],
+      "explanation": "Kerja sama bertahan bila kedua pihak memperoleh manfaat. Kesepakatan tertulis mencegah salah paham mengenai tujuan dan pemakaian hasilnya."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p3-5",
+      "stem": "Seorang anggota tim lintas daerah jarang menanggapi pesan karena sinyal di tempatnya buruk. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengirim rangkuman pembahasan melalui pesan singkat agar dapat ia baca ketika sinyalnya membaik",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Memberinya tugas yang tidak memerlukan komunikasi dengan anggota tim yang lain",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan perkembangannya setiap beberapa hari melalui rekan yang berada di daerah yang sama",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyepakati waktu komunikasi tetap dan memakai cara yang paling mungkin ia akses",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengeluarkannya dari grup agar pembahasan tim tidak terhambat",
+          "points": 1
+        }
+      ],
+      "explanation": "Menyesuaikan waktu dan cara komunikasi membuatnya tetap terlibat dalam keputusan. Rangkuman membantu, tetapi komunikasinya hanya satu arah."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p3-6",
+      "stem": "Unit lain meniru program Anda dan memperoleh penghargaan tanpa menyebut unit Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengucapkan selamat, lalu mengajak mereka mengembangkan program itu bersama-sama",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Berhenti membagikan gagasan kepada unit lain",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Merasa senang karena program itu bermanfaat bagi lebih banyak orang, tanpa menanggapi apa pun",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengucapkan selamat dan menyampaikan secara santun bahwa gagasan awalnya berasal dari unit Anda",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta panitia penghargaan meninjau kembali keputusannya",
+          "points": 2
+        }
+      ],
+      "explanation": "Kerja sama lanjutan memperluas manfaat dan membuka pengakuan yang wajar bagi kedua unit. Menutup diri setelah kecewa merugikan jejaring yang sudah terbangun."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p3-7",
+      "stem": "Dalam diskusi daring, dua rekan mulai saling menyindir. Anda bukan pemimpin rapat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajak kembali ke pokok bahasan dan merangkum titik yang sudah disepakati keduanya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengirim pesan kepada pemimpin rapat agar segera menengahi perdebatan kedua rekan itu",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mematikan suara dan menunggu sampai perdebatan mereka selesai",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengirim pesan pribadi kepada keduanya agar melanjutkan perdebatan di luar rapat",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mendukung rekan yang pendapatnya sama dengan pendapat Anda",
+          "points": 1
+        }
+      ],
+      "explanation": "Merangkum kesepakatan mengalihkan perhatian dari sindiran ke pekerjaan tanpa mempermalukan siapa pun. Setiap anggota ikut bertanggung jawab atas suasana diskusi."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p3-8",
+      "stem": "Menurut Anda, kepercayaan dalam sebuah tim paling cepat rusak ketika anggotanya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memiliki latar belakang pendidikan yang sangat berbeda satu dengan yang lain",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengingkari janji yang sudah disepakati bersama tanpa memberi penjelasan kepada anggota lain",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Bekerja dari tempat yang berjauhan dan jarang bertatap muka",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Berbeda pendapat secara tajam di dalam rapat tentang cara menyelesaikan suatu pekerjaan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Tidak jujur tentang kesulitan sampai akhirnya merugikan seluruh tim",
+          "points": 5
+        }
+      ],
+      "explanation": "Menyembunyikan kesulitan menghilangkan kesempatan tim untuk membantu, dan dampaknya ditanggung bersama. Perbedaan pendapat atau jarak dapat dikelola selama anggotanya saling jujur."
+    }
+  ]
+}

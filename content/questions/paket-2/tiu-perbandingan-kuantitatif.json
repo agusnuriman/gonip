@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Perbandingan Kuantitatif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p2-1",
+      "stem": "P = 25% dari 360 dan Q = 45% dari 200. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P = Q",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "2P = Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P = 2Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "P < Q",
+          "points": 0
+        }
+      ],
+      "explanation": "P = 25% × 360 = 90 dan Q = 45% × 200 = 90, jadi keduanya sama."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p2-2",
+      "stem": "Diketahui x bilangan bulat dari 1 sampai 5, P = 3x + 2, dan Q = 3(x + 1). Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P = Q + 1",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P = Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P < Q",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 0
+        }
+      ],
+      "explanation": "Q = 3x + 3, selalu satu lebih besar daripada P = 3x + 2. Jadi P < Q untuk setiap nilai x."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p2-3",
+      "stem": "P = 3/5, Q = 0,58, dan R = 62%. Urutan dari yang terkecil adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "R, P, Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P, R, Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Q, P, R",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Q, R, P",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "P, Q, R",
+          "points": 0
+        }
+      ],
+      "explanation": "Ubah semuanya menjadi desimal: P = 0,60, Q = 0,58, R = 0,62. Urutannya Q, P, R."
+    }
+  ]
+}

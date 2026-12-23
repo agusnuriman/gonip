@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Integritas",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-integritas-p2-1",
+      "stem": "Andi, pejabat pengadaan, menerima parsel senilai Rp3.000.000 dari perusahaan yang sedang mengikuti tender di kantornya. Tindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menerima karena nilainya masih di bawah Rp10.000.000",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menerima dan tetap menilai tender secara objektif",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menolak parsel itu, atau melaporkannya kepada KPK bila terlanjur diterima",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "menyimpannya sampai proses tender selesai, lalu mengembalikannya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menerima lalu membagikannya kepada seluruh pegawai kantor",
+          "points": 0
+        }
+      ],
+      "explanation": "Pemberian itu berhubungan dengan jabatan Andi, jadi berisiko dianggap suap berapa pun nilainya. Batas Rp10.000.000 hanya mengatur siapa yang harus membuktikan. Gratifikasi yang terlanjur diterima wajib dilaporkan kepada KPK paling lambat 30 hari kerja.",
+      "reference": "UU Nomor 31 Tahun 1999 jo. UU Nomor 20 Tahun 2001 Pasal 12B ayat (1) dan Pasal 12C."
+    },
+    {
+      "slug": "twk-integritas-p2-2",
+      "stem": "Seorang pegawai menemukan bahwa laporan perjalanan dinas atasannya mencantumkan hotel yang tidak pernah ditempati. Sikap berintegritas yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menanyakan kebenarannya, lalu melapor melalui saluran pengaduan resmi disertai bukti bila terbukti",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "meniru cara tersebut karena atasan sudah memberi contoh",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menyebarkan temuan itu di grup percakapan kantor agar atasan malu",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mendiamkannya karena bawahan tidak berhak menilai atasan dan urusan keuangan sudah diperiksa oleh bagian yang berwenang",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "meminta sebagian uang perjalanan sebagai imbalan tutup mulut",
+          "points": 0
+        }
+      ],
+      "explanation": "Integritas menuntut keberanian bertindak dengan cara yang benar: memastikan fakta dulu, lalu memakai saluran resmi. Menyebarkannya merusak proses, sedangkan diam atau ikut serta berarti membiarkan pelanggaran.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b."
+    },
+    {
+      "slug": "twk-integritas-p2-3",
+      "stem": "Dalam UU Nomor 28 Tahun 1999, asas yang menghendaki setiap kegiatan penyelenggara negara dapat dipertanggungjawabkan kepada masyarakat adalah asas ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tertib penyelenggaraan negara",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "proporsionalitas",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "keterbukaan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kepastian hukum",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "akuntabilitas",
+          "points": 5
+        }
+      ],
+      "explanation": "Akuntabilitas berarti setiap kegiatan dan hasil akhirnya dapat dipertanggungjawabkan kepada masyarakat. Keterbukaan berkaitan dengan hak masyarakat memperoleh informasi, sedangkan proporsionalitas menekankan keseimbangan hak dan kewajiban.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 3."
+    },
+    {
+      "slug": "twk-integritas-p2-4",
+      "stem": "Sari memakai mobil dinas untuk mengantar anaknya sekolah setiap pagi. Alasannya, sekolah itu searah dengan kantor. Penilaian yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tindakan itu tidak berintegritas karena barang milik negara dipakai untuk kepentingan pribadi secara rutin",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "tindakan itu wajar karena mobil dinas adalah hak pribadi pejabat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "tindakan itu dapat diterima selama Sari membayar bahan bakarnya sendiri dan mobil tiba di kantor tepat waktu",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "tindakan itu hanya salah bila dilakukan di luar jam kerja",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "tindakan itu dapat diterima karena tidak menambah jarak tempuh secara berarti",
+          "points": 0
+        }
+      ],
+      "explanation": "Kendaraan dinas adalah barang milik negara yang harus digunakan secara bertanggung jawab untuk tugas. Alasan searah atau mengganti bahan bakar tidak mengubah tujuan pemakaiannya.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 2."
+    },
+    {
+      "slug": "twk-integritas-p2-5",
+      "stem": "Seorang petugas loket menolak uang terima kasih dari warga, tetapi kepada rekannya ia berkata akan menerimanya bila tidak ada kamera pengawas. Dari sudut integritas, petugas itu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tidak dapat dinilai karena niat bukan bagian dari integritas",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "belum berintegritas karena seharusnya ia menerima dan melaporkannya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "belum berintegritas karena perbuatannya bergantung pada pengawasan, bukan pada nilai yang diyakini",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "sudah berintegritas karena pada kenyataannya uang tersebut ditolak, sedangkan ucapannya kepada rekan hanya gurauan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "sudah berintegritas karena ia jujur mengungkapkan pikirannya kepada rekan",
+          "points": 0
+        }
+      ],
+      "explanation": "Integritas adalah keselarasan antara pikiran, perkataan, dan tindakan. Penolakan yang hanya terjadi karena ada kamera menunjukkan ketiganya belum selaras.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 1."
+    },
+    {
+      "slug": "twk-integritas-p2-6",
+      "stem": "Panitia seleksi menerima titipan nama dari pejabat berpengaruh. Agar keputusan tetap berintegritas, langkah terbaik panitia adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meluluskan peserta titipan bila nilainya hanya terpaut sedikit dari peserta lain agar hubungan kerja terjaga",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "membatalkan seluruh seleksi tanpa memberi penjelasan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "meminta pejabat tersebut ikut menilai agar hasilnya adil",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menambah satu formasi khusus untuk peserta titipan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menilai semua peserta dengan kriteria yang sama dan mendokumentasikan adanya titipan",
+          "points": 5
+        }
+      ],
+      "explanation": "Perlakuan sama menjaga keadilan bagi semua peserta, dan pencatatan titipan membuat prosesnya dapat dipertanggungjawabkan. Pilihan lain memberi keistimewaan atau merugikan peserta yang jujur.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 3."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Sosial Budaya",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-sosial-budaya-p2-1",
+      "stem": "Anda bertugas di daerah yang warganya terbiasa memulai pertemuan dengan jamuan panjang, sedangkan jadwal Anda padat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengikuti jamuan sebentar, lalu menjelaskan keterbatasan waktu dengan santun",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengirim perwakilan agar Anda dapat menghadiri kegiatan lain",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta jamuan dilakukan setelah pembahasan selesai agar pertemuan berakhir tepat waktu dan jadwal lain tidak terganggu",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Langsung membuka pembahasan karena waktu terbatas",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengikuti jamuan dengan hormat dan mengatur jadwal agar cukup longgar pada kunjungan berikutnya",
+          "points": 5
+        }
+      ],
+      "explanation": "Jamuan adalah cara warga membangun kepercayaan. Mengikutinya dan menyesuaikan jadwal menunjukkan penghargaan, sedangkan melewatinya dapat merusak hubungan sebelum pembahasan dimulai."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p2-2",
+      "stem": "Rekan kerja Anda bercanda dengan menirukan logat daerah rekan lain yang tampak tidak nyaman. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menganggapnya biasa karena hanya bercanda",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengalihkan pembicaraan, lalu mengingatkan rekan itu secara pribadi bahwa candaannya menyinggung",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Ikut tertawa agar suasana tetap cair",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menegurnya saat itu juga dengan nada santai",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan kepada rekan yang ditiru apakah ia tersinggung, lalu menegur rekan yang bercanda bila ternyata ia keberatan",
+          "points": 3
+        }
+      ],
+      "explanation": "Mengalihkan pembicaraan menghentikan candaan tanpa mempermalukan siapa pun, dan teguran pribadi mencegahnya terulang. Ikut tertawa berarti membenarkannya."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p2-3",
+      "stem": "Kantor Anda akan mengadakan makan bersama. Beberapa rekan memiliki pantangan makanan karena agama atau kesehatan. Sebagai panitia, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendata pantangan setiap orang dan memilih menu yang dapat dinikmati semua",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyediakan menu khusus bagi rekan yang memiliki pantangan",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memberi tahu menu lebih awal agar mereka dapat membawa bekal sendiri bila tidak cocok dengan menunya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mempersilakan mereka tidak mengikuti acara",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Memilih menu yang disukai sebagian besar rekan",
+          "points": 2
+        }
+      ],
+      "explanation": "Mendata lebih dahulu membuat semua orang dapat makan bersama tanpa merasa dibedakan. Menu khusus juga membantu, meskipun menonjolkan perbedaannya."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p2-4",
+      "stem": "Di lingkungan Anda, warga pendatang jarang diajak dalam kegiatan kampung. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajak warga lama dan pendatang bersama-sama merencanakan kegiatan berikutnya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengundang warga pendatang secara langsung ke kegiatan berikutnya dan memperkenalkan mereka kepada warga lama",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menunggu warga pendatang berinisiatif bergabung",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Memaklumi karena pendatang belum tentu menetap lama",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan kepada ketua RT agar pendatang diberi tahu",
+          "points": 3
+        }
+      ],
+      "explanation": "Merencanakan bersama menjadikan pendatang bagian dari warga, bukan sekadar tamu. Mengundang sudah baik, tetapi perannya masih terbatas sebagai peserta."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p2-5",
+      "stem": "Seorang warga menolak program imunisasi karena kepercayaan yang berkembang di kampungnya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memperingatkan bahwa ia akan mendapat sanksi",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mencatat penolakannya dan melanjutkan ke rumah lain",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Memberikan brosur dan mempersilakan ia mempertimbangkannya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mendengarkan alasannya, lalu menggandeng tokoh setempat untuk menjelaskan manfaat dan keamanannya",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan manfaat imunisasi dengan bahasa yang mudah dipahami dan memberi contoh anak-anak yang sehat karena imunisasi",
+          "points": 4
+        }
+      ],
+      "explanation": "Kepercayaan masyarakat lebih mudah berubah melalui orang yang mereka percaya dan dialog yang menghargai. Ancaman justru memperkuat penolakan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p2-6",
+      "stem": "Anda dipindahkan ke tim yang mayoritas anggotanya berbahasa daerah yang tidak Anda pahami. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta mereka memakai bahasa Indonesia ketika Anda hadir supaya Anda dapat mengikuti pembicaraan dengan baik",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta seorang rekan menerjemahkan bila diperlukan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Berbicara hanya dengan rekan yang berbahasa Indonesia",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengajukan kepindahan ke tim lain",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mempelajari ungkapan sehari-hari mereka dan menyepakati bahasa Indonesia untuk urusan kerja",
+          "points": 5
+        }
+      ],
+      "explanation": "Belajar bahasa setempat menunjukkan penghargaan, dan kesepakatan memakai bahasa Indonesia menjaga kelancaran kerja. Membatasi pergaulan membuat Anda terpisah dari tim."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p2-7",
+      "stem": "Tetangga Anda mengadakan perayaan keagamaan dan jalan depan rumah Anda dipakai parkir tamu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memaklumi dan menawarkan halaman Anda sebagai tempat parkir tambahan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengeluhkannya kepada ketua RT setelah acara selesai",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta kendaraan tamu segera dipindahkan",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memaklumi dan mengatur kendaraan Anda agar tidak menghalangi",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta panitia menyisakan jalan untuk kendaraan Anda",
+          "points": 3
+        }
+      ],
+      "explanation": "Membantu kelancaran perayaan tetangga mempererat hubungan antarumat beragama. Meminta akses jalan masih wajar, tetapi menegur tamu di tengah acara merusak kerukunan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p2-8",
+      "stem": "Menurut Anda, cara terbaik menghadapi prasangka terhadap kelompok lain adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memperbanyak perjumpaan dan kerja sama nyata antarkelompok",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memberikan pendidikan tentang keberagaman",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menunggu prasangka itu hilang dengan sendirinya",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menghindari pembicaraan yang menyinggung kelompok lain",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Memisahkan kelompok yang berpotensi berselisih",
+          "points": 1
+        }
+      ],
+      "explanation": "Prasangka luntur ketika orang mengenal kelompok lain secara langsung. Pendidikan mendukung perubahan itu, sedangkan pemisahan justru memperkuat prasangka."
+    }
+  ]
+}
