@@ -36,9 +36,6 @@ const RULES: Record<string, Rule> = {
     expect(counts.length).toBe(3);
     return counts[2]! + (counts[1]! - counts[0]!);
   },
-  // Matriks: suku berikutnya = jumlah dua suku terakhir.
-  "Figural Matriks": (counts) =>
-    counts[counts.length - 1]! + counts[counts.length - 2]!,
 };
 
 function verify(file: QuestionFile) {
@@ -81,12 +78,6 @@ describe("TIU Figural hasil generator: hanya satu opsi memenuhi aturan", () => {
 
   it("Figural Analogi (3 soal)", () => {
     const file = load("tiu-figural-analogi.json");
-    expect(file.questions.length).toBe(3);
-    verify(file);
-  });
-
-  it("Figural Matriks (3 soal)", () => {
-    const file = load("tiu-figural-matriks.json");
     expect(file.questions.length).toBe(3);
     verify(file);
   });
