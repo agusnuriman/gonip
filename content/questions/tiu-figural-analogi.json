@@ -1,0 +1,121 @@
+{
+  "section": "TIU",
+  "topic": "Figural Analogi",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-figural-analogi-1",
+      "stem": "Gambar berisi 2 titik berbanding gambar berisi 5 titik, sebagaimana gambar berisi 3 titik berbanding ...",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"468\" height=\"80\" viewBox=\"0 0 468 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"164\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"188\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"212\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"236\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"260\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"316\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"340\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"364\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+      "explanation": "Hubungan gambar pertama ke kedua adalah bertambah 3 titik (2 → 5). Diterapkan pada gambar ketiga (3), hasilnya 3 + 3 = 6 titik.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"168\" height=\"80\" viewBox=\"0 0 168 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"144\" height=\"80\" viewBox=\"0 0 144 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"192\" height=\"80\" viewBox=\"0 0 192 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"216\" height=\"80\" viewBox=\"0 0 216 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"80\" viewBox=\"0 0 120 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-figural-analogi-2",
+      "stem": "Gambar berisi 1 titik berbanding gambar berisi 4 titik, sebagaimana gambar berisi 6 titik berbanding ...",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"80\" viewBox=\"0 0 540 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"188\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"212\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"236\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"260\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"364\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"388\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"412\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"436\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"460\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"484\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+      "explanation": "Gambar pertama ke kedua bertambah 3 titik (1 → 4). Diterapkan pada gambar ketiga (6), hasilnya 6 + 3 = 9 titik.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"216\" height=\"80\" viewBox=\"0 0 216 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"240\" height=\"80\" viewBox=\"0 0 240 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"264\" height=\"80\" viewBox=\"0 0 264 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"192\" height=\"80\" viewBox=\"0 0 192 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"288\" height=\"80\" viewBox=\"0 0 288 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"252\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-figural-analogi-3",
+      "stem": "Gambar berisi 3 titik berbanding gambar berisi 7 titik, sebagaimana gambar berisi 2 titik berbanding ...",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"612\" height=\"80\" viewBox=\"0 0 612 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"212\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"236\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"260\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"284\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"308\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"332\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"356\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"412\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"436\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+      "explanation": "Gambar pertama ke kedua bertambah 4 titik (3 → 7). Diterapkan pada gambar ketiga (2), hasilnya 2 + 4 = 6 titik.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"144\" height=\"80\" viewBox=\"0 0 144 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"192\" height=\"80\" viewBox=\"0 0 192 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"168\" height=\"80\" viewBox=\"0 0 168 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"216\" height=\"80\" viewBox=\"0 0 216 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"240\" height=\"80\" viewBox=\"0 0 240 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        }
+      ]
+    }
+  ]
+}

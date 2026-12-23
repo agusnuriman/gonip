@@ -1,0 +1,83 @@
+{
+  "section": "TIU",
+  "topic": "Silogisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-silogisme-1",
+      "stem": "Jika hari hujan, maka jalanan basah. Hari ini jalanan tidak basah. Simpulan yang tepat adalah ...",
+      "options": [
+        { "key": "A", "text": "Hari ini hujan", "points": 0 },
+        { "key": "B", "text": "Jalanan basah", "points": 0 },
+        { "key": "C", "text": "Hari ini tidak hujan", "points": 5 },
+        { "key": "D", "text": "Hari ini hujan dan jalanan basah", "points": 0 },
+        {
+          "key": "E",
+          "text": "Hari ini tidak hujan tetapi jalanan basah",
+          "points": 0
+        }
+      ],
+      "explanation": "Bentuk modus tollens: jika p maka q, dan tidak q, sehingga simpulannya tidak p. Karena jalanan tidak basah, maka hari ini tidak hujan."
+    },
+    {
+      "slug": "tiu-silogisme-2",
+      "stem": "Jika saya rajin belajar, maka saya lulus ujian. Jika saya lulus ujian, maka saya mendapat hadiah. Simpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jika saya rajin belajar, maka saya mendapat hadiah",
+          "points": 5
+        },
+        { "key": "B", "text": "Saya lulus ujian", "points": 0 },
+        { "key": "C", "text": "Saya mendapat hadiah", "points": 0 },
+        { "key": "D", "text": "Saya tidak rajin belajar", "points": 0 },
+        {
+          "key": "E",
+          "text": "Saya rajin belajar dan mendapat hadiah",
+          "points": 0
+        }
+      ],
+      "explanation": "Silogisme hipotetik: jika p maka q dan jika q maka r menghasilkan jika p maka r. Jadi jika rajin belajar maka mendapat hadiah."
+    },
+    {
+      "slug": "tiu-silogisme-3",
+      "stem": "Jika lampu mati, maka ruangan gelap. Lampu mati. Simpulan yang tepat adalah ...",
+      "options": [
+        { "key": "A", "text": "Ruangan tidak gelap", "points": 0 },
+        { "key": "B", "text": "Lampu tidak mati", "points": 0 },
+        {
+          "key": "C",
+          "text": "Jika lampu mati, maka ruangan tidak gelap",
+          "points": 0
+        },
+        { "key": "D", "text": "Ruangan gelap", "points": 5 },
+        {
+          "key": "E",
+          "text": "Lampu mati dan ruangan tidak gelap",
+          "points": 0
+        }
+      ],
+      "explanation": "Bentuk modus ponens: jika p maka q, dan p benar, sehingga q benar. Karena lampu mati, ruangan gelap."
+    },
+    {
+      "slug": "tiu-silogisme-4",
+      "stem": "Budi berada di kantor atau di rumah. Budi tidak berada di rumah. Simpulan yang tepat adalah ...",
+      "options": [
+        { "key": "A", "text": "Budi berada di rumah", "points": 0 },
+        { "key": "B", "text": "Budi berada di kantor", "points": 5 },
+        { "key": "C", "text": "Budi tidak berada di kantor", "points": 0 },
+        {
+          "key": "D",
+          "text": "Budi berada di kantor dan di rumah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Budi tidak berada di kantor maupun di rumah",
+          "points": 0
+        }
+      ],
+      "explanation": "Silogisme disjungtif: p atau q, dan tidak q, maka p. Karena Budi tidak di rumah, ia berada di kantor."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "section": "TWK",
+  "topic": "Nasionalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-nasionalisme-1",
+      "stem": "Sikap nasionalisme yang paling tepat ditunjukkan dengan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengutamakan kepentingan daerah sendiri di atas kepentingan nasional",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Menolak segala bentuk kerja sama dengan negara lain",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Mendahulukan kepentingan bangsa dan negara di atas kepentingan pribadi atau golongan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Membanggakan budaya daerah sendiri sambil merendahkan budaya lain",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Menghindari kewajiban membayar pajak",
+          "points": 0
+        }
+      ],
+      "explanation": "Nasionalisme menempatkan kepentingan bangsa dan negara di atas kepentingan pribadi maupun golongan, tanpa merendahkan pihak lain."
+    },
+    {
+      "slug": "twk-nasionalisme-2",
+      "stem": "Menggunakan produk dalam negeri merupakan wujud nasionalisme karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membantu menggerakkan perekonomian bangsa sendiri",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Produk luar negeri selalu berkualitas buruk",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Dilarang oleh peraturan perundang-undangan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Menutup diri dari perdagangan internasional",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Produk dalam negeri tidak memiliki pesaing",
+          "points": 0
+        }
+      ],
+      "explanation": "Memakai produk dalam negeri menumbuhkan industri nasional dan memperkuat ekonomi bangsa, yang merupakan wujud cinta tanah air."
+    },
+    {
+      "slug": "twk-nasionalisme-3",
+      "stem": "Sikap nasionalisme yang tepat dalam menghadapi pengaruh budaya asing di era globalisasi adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak seluruh budaya asing tanpa terkecuali",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Menerima semua budaya asing agar terlihat modern",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Mengganti budaya nasional dengan budaya asing",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Menyaring budaya asing sesuai nilai-nilai Pancasila",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Melarang masyarakat mengakses informasi dari luar negeri",
+          "points": 0
+        }
+      ],
+      "explanation": "Nasionalisme di era global bersifat terbuka namun selektif: budaya asing disaring agar tetap sesuai jati diri dan nilai Pancasila."
+    },
+    {
+      "slug": "twk-nasionalisme-4",
+      "stem": "Contoh tindakan nasionalisme seorang ASN di lingkungan kerja adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memprioritaskan kepentingan kelompoknya dalam pelayanan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Melaksanakan tugas dengan penuh tanggung jawab demi kemajuan instansi dan negara",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyebarkan informasi internal demi keuntungan pribadi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Mengabaikan pelayanan kepada masyarakat yang berbeda pilihan politik",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Menolak penugasan di daerah terpencil tanpa alasan yang sah",
+          "points": 0
+        }
+      ],
+      "explanation": "Bagi ASN, nasionalisme diwujudkan melalui pengabdian dan tanggung jawab dalam memberikan pelayanan terbaik bagi masyarakat dan negara."
+    },
+    {
+      "slug": "twk-nasionalisme-5",
+      "stem": "Menjaga nama baik bangsa ketika berada di luar negeri merupakan ...",
+      "options": [
+        { "key": "A", "text": "Kewajiban pihak kedutaan saja", "points": 0 },
+        {
+          "key": "B",
+          "text": "Tindakan yang tidak berkaitan dengan nasionalisme",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Bentuk mencari pujian dari negara lain",
+          "points": 0
+        },
+        { "key": "D", "text": "Urusan pribadi masing-masing", "points": 0 },
+        {
+          "key": "E",
+          "text": "Wujud nyata sikap nasionalisme setiap warga negara",
+          "points": 5
+        }
+      ],
+      "explanation": "Setiap warga negara mewakili bangsanya di luar negeri, sehingga menjaga sikap dan nama baik bangsa adalah wujud nasionalisme."
+    },
+    {
+      "slug": "twk-nasionalisme-6",
+      "stem": "Perilaku berikut yang bertentangan dengan nilai nasionalisme adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyebarkan ujaran kebencian yang memecah belah persatuan bangsa",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengikuti upacara bendera dengan khidmat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Menjaga kerukunan antarumat beragama",
+          "points": 0
+        },
+        { "key": "D", "text": "Membayar pajak tepat waktu", "points": 0 },
+        { "key": "E", "text": "Melestarikan budaya daerah", "points": 0 }
+      ],
+      "explanation": "Ujaran kebencian merusak persatuan dan kesatuan bangsa sehingga bertentangan dengan nasionalisme, berbeda dengan pilihan lain yang justru menguatkannya."
+    }
+  ]
+}

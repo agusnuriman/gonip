@@ -1,0 +1,195 @@
+{
+  "section": "TWK",
+  "topic": "Integritas",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-integritas-1",
+      "stem": "Integritas seorang penyelenggara negara berarti ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjalankan tugas hanya ketika diawasi atasan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Kesesuaian antara ucapan dan tindakan dengan menjunjung kejujuran serta nilai moral",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mementingkan hasil akhir meskipun melanggar aturan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Menyesuaikan prinsip dengan kepentingan pihak yang membayar",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Menjaga citra tanpa memedulikan kebenaran",
+          "points": 0
+        }
+      ],
+      "explanation": "Integritas adalah keselarasan antara perkataan dan perbuatan berdasarkan kejujuran serta nilai moral, bukan sekadar pencitraan."
+    },
+    {
+      "slug": "twk-integritas-2",
+      "stem": "Rekan kerja mengajak Anda memanipulasi data laporan keuangan. Sikap berintegritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyetujui agar hubungan kerja tetap harmonis",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Diam saja karena bukan tanggung jawab Anda",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Ikut memanipulasi dengan syarat tidak ketahuan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Menolak dengan tegas dan melaporkannya melalui saluran yang berlaku",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyerahkan keputusan kepada rekan yang lain",
+          "points": 0
+        }
+      ],
+      "explanation": "Integritas menuntut penolakan terhadap kecurangan dan keberanian melaporkannya melalui mekanisme yang sah."
+    },
+    {
+      "slug": "twk-integritas-3",
+      "stem": "Menerima gratifikasi yang berhubungan dengan jabatan dan berlawanan dengan kewajiban merupakan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Perilaku koruptif yang melanggar integritas",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Hal yang wajar sebagai bentuk penghargaan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Hak pejabat atas jasa yang telah diberikan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Tradisi yang tidak perlu dipersoalkan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Bukti relasi baik dengan mitra kerja",
+          "points": 0
+        }
+      ],
+      "explanation": "Gratifikasi terkait jabatan berpotensi memengaruhi objektivitas dan termasuk praktik korupsi yang merusak integritas."
+    },
+    {
+      "slug": "twk-integritas-4",
+      "stem": "Contoh perilaku integritas dalam kehidupan sehari-hari adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyontek saat ujian agar memperoleh nilai tinggi",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Membuang sampah sembarangan saat tidak ada orang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Mengembalikan kelebihan uang kembalian kepada penjual",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menggunakan fasilitas kantor untuk keperluan pribadi",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Membocorkan rahasia perusahaan kepada pesaing",
+          "points": 0
+        }
+      ],
+      "explanation": "Mengembalikan kelebihan uang mencerminkan kejujuran sebagai inti integritas, meski tidak ada yang mengawasi."
+    },
+    {
+      "slug": "twk-integritas-5",
+      "stem": "Upaya menumbuhkan integritas di lingkungan kerja dapat dilakukan dengan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi hadiah kepada penilai kinerja",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Menutupi kesalahan rekan agar tidak dihukum",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Mengutamakan target meski melanggar prosedur",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Membedakan pelayanan berdasarkan kedekatan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Menegakkan kode etik dan memberi teladan kejujuran",
+          "points": 5
+        }
+      ],
+      "explanation": "Integritas dibangun melalui penegakan kode etik dan keteladanan, bukan melalui kompromi terhadap pelanggaran."
+    },
+    {
+      "slug": "twk-integritas-6",
+      "stem": "Konsekuensi bagi ASN yang tidak berintegritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendapat promosi karena berani mengambil risiko",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Dipercaya menangani anggaran yang lebih besar",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Tidak berdampak apa pun selama hasil kerja baik",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Kehilangan kepercayaan publik serta dapat dikenai sanksi",
+          "points": 5
+        },
+        { "key": "E", "text": "Dianggap fleksibel dalam bekerja", "points": 0 }
+      ],
+      "explanation": "Pelanggaran integritas merusak kepercayaan publik dan dapat berujung pada sanksi administratif hingga pidana."
+    }
+  ]
+}

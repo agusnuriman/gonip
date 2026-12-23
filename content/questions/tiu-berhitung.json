@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Berhitung",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-berhitung-1",
+      "stem": "Hasil dari 0,75 × 8 − 2 adalah ...",
+      "explanation": "0,75 × 8 = 6, kemudian 6 − 2 = 4.",
+      "options": [
+        {
+          "key": "A",
+          "text": "4",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "3",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "5",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "6",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "2",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-berhitung-2",
+      "stem": "15% dari 240 adalah ...",
+      "explanation": "15% × 240 = (15 × 240) / 100 = 3600 / 100 = 36.",
+      "options": [
+        {
+          "key": "A",
+          "text": "30",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "36",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "32",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "40",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "35",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-berhitung-3",
+      "stem": "Hasil dari 2^5 − 3^3 adalah ...",
+      "explanation": "2^5 = 32 dan 3^3 = 27, sehingga 32 − 27 = 5.",
+      "options": [
+        {
+          "key": "A",
+          "text": "4",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "6",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "5",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "7",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "3",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-berhitung-4",
+      "stem": "120 ÷ 6 + 4 × 3 = ...",
+      "explanation": "Kerjakan pembagian dan perkalian lebih dulu: 120 ÷ 6 = 20 dan 4 × 3 = 12, lalu 20 + 12 = 32.",
+      "options": [
+        {
+          "key": "A",
+          "text": "28",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "30",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "26",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "32",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "24",
+          "points": 0
+        }
+      ]
+    }
+  ]
+}

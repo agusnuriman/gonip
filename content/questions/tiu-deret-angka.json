@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Deret Angka",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-deret-1",
+      "stem": "2, 4, 8, 16, ... Angka selanjutnya adalah",
+      "explanation": "Setiap suku dikali 2, jadi 16 × 2 = 32.",
+      "options": [
+        {
+          "key": "A",
+          "text": "24",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "32",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "30",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "28",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "20",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-deret-2",
+      "stem": "3, 6, 11, 18, 27, ... Angka selanjutnya adalah",
+      "explanation": "Selisih antar suku bertambah 2 tiap langkah (+3, +5, +7, +9), jadi berikut +11: 27 + 11 = 38.",
+      "options": [
+        {
+          "key": "A",
+          "text": "36",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "40",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "38",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "35",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "42",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-deret-3",
+      "stem": "100, 95, 85, 70, ... Angka selanjutnya adalah",
+      "explanation": "Selisih menurun bertambah 5 tiap langkah (−5, −10, −15), jadi berikut −20: 70 − 20 = 50.",
+      "options": [
+        {
+          "key": "A",
+          "text": "55",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "60",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "65",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "50",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "45",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-deret-4",
+      "stem": "1, 1, 2, 3, 5, 8, ... Angka selanjutnya adalah",
+      "explanation": "Deret Fibonacci: setiap suku adalah jumlah dua suku sebelumnya, jadi 5 + 8 = 13.",
+      "options": [
+        {
+          "key": "A",
+          "text": "11",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "12",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "15",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "10",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "13",
+          "points": 5
+        }
+      ]
+    }
+  ]
+}

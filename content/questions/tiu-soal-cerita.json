@@ -1,0 +1,55 @@
+{
+  "section": "TIU",
+  "topic": "Soal Cerita",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-cerita-1",
+      "stem": "Sebuah mobil menempuh 180 km dalam 3 jam. Jika kecepatannya tetap, jarak yang ditempuh dalam 5 jam adalah ...",
+      "options": [
+        { "key": "A", "text": "250 km", "points": 0 },
+        { "key": "B", "text": "300 km", "points": 5 },
+        { "key": "C", "text": "320 km", "points": 0 },
+        { "key": "D", "text": "350 km", "points": 0 },
+        { "key": "E", "text": "280 km", "points": 0 }
+      ],
+      "explanation": "Kecepatan = 180 km / 3 jam = 60 km/jam. Dalam 5 jam jarak = 60 × 5 = 300 km."
+    },
+    {
+      "slug": "tiu-cerita-2",
+      "stem": "Budi membeli 5 buku seharga Rp3.000 per buku dan membayar dengan selembar uang Rp20.000. Kembalian yang diterima Budi adalah ...",
+      "options": [
+        { "key": "A", "text": "Rp2.000", "points": 0 },
+        { "key": "B", "text": "Rp3.000", "points": 0 },
+        { "key": "C", "text": "Rp4.000", "points": 0 },
+        { "key": "D", "text": "Rp5.000", "points": 5 },
+        { "key": "E", "text": "Rp6.000", "points": 0 }
+      ],
+      "explanation": "Total belanja = 5 × Rp3.000 = Rp15.000. Kembalian = Rp20.000 − Rp15.000 = Rp5.000."
+    },
+    {
+      "slug": "tiu-cerita-3",
+      "stem": "Sebuah pekerjaan dapat diselesaikan oleh 6 pekerja dalam 12 hari. Dengan kecepatan kerja yang sama, jika dikerjakan oleh 8 pekerja, pekerjaan tersebut selesai dalam ...",
+      "options": [
+        { "key": "A", "text": "9 hari", "points": 5 },
+        { "key": "B", "text": "8 hari", "points": 0 },
+        { "key": "C", "text": "10 hari", "points": 0 },
+        { "key": "D", "text": "11 hari", "points": 0 },
+        { "key": "E", "text": "7 hari", "points": 0 }
+      ],
+      "explanation": "Beban kerja total = 6 × 12 = 72 orang-hari. Dengan 8 pekerja, waktu = 72 / 8 = 9 hari."
+    },
+    {
+      "slug": "tiu-cerita-4",
+      "stem": "Sebuah barang seharga Rp200.000 mendapat diskon 15%. Harga yang harus dibayar adalah ...",
+      "options": [
+        { "key": "A", "text": "Rp160.000", "points": 0 },
+        { "key": "B", "text": "Rp165.000", "points": 0 },
+        { "key": "C", "text": "Rp170.000", "points": 5 },
+        { "key": "D", "text": "Rp175.000", "points": 0 },
+        { "key": "E", "text": "Rp180.000", "points": 0 }
+      ],
+      "explanation": "Diskon = 15% × Rp200.000 = Rp30.000. Harga bayar = Rp200.000 − Rp30.000 = Rp170.000."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Induktif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-induktif-1",
+      "stem": "Dalam sebuah survei, 90 dari 100 responden di kota X menyatakan memilih angkutan umum sebagai moda transportasi utama. Pernyataan yang paling didukung oleh data tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian besar responden di kota X memilih angkutan umum sebagai moda utama",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Semua warga kota X menggunakan angkutan umum",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Angkutan umum di kota X adalah yang termurah",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Responden yang tidak memilih angkutan umum pasti memiliki mobil",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Warga di luar kota X semuanya memakai angkutan umum",
+          "points": 0
+        }
+      ],
+      "explanation": "Data hanya mendukung pernyataan sebatas sampel: 90 dari 100 responden berarti sebagian besar responden memilih angkutan umum. Pilihan lain melampaui data (generalisasi berlebihan atau sebab yang tidak diukur)."
+    },
+    {
+      "slug": "tiu-induktif-2",
+      "stem": "Selama enam bulan terakhir, setiap kali pabrik Y menambah jam kerja lembur, jumlah produk cacat yang dihasilkan juga meningkat. Simpulan yang paling mungkin benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jam kerja lembur pasti membuat pekerja menjadi ceroboh",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Produk cacat hanya terjadi di pabrik Y",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Terdapat hubungan antara penambahan jam lembur dan jumlah produk cacat di pabrik Y",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengurangi jam lembur akan menghilangkan seluruh produk cacat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Pabrik lain tidak pernah menghasilkan produk cacat",
+          "points": 0
+        }
+      ],
+      "explanation": "Pengamatan berulang menunjukkan korelasi, sehingga simpulan paling aman adalah ada hubungan antara jam lembur dan produk cacat. Menyatakan sebab pasti atau hasil ekstrem melampaui bukti yang ada."
+    },
+    {
+      "slug": "tiu-induktif-3",
+      "stem": "Di sebuah taman, semua bunga mawar yang diamati selama musim hujan berbunga lebih lebat daripada saat musim kemarau. Pernyataan yang paling tepat berdasarkan pengamatan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua mawar di dunia berbunga lebat saat musim hujan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Mawar di taman tersebut cenderung berbunga lebih lebat pada musim hujan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mawar tidak dapat hidup pada musim kemarau",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Curah hujan adalah satu-satunya faktor yang membuat bunga lebat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Mawar di taman lain pasti berperilaku sama",
+          "points": 0
+        }
+      ],
+      "explanation": "Pengamatan terbatas pada mawar di taman itu, sehingga simpulan yang tepat bersifat terbatas pula: mawar di taman tersebut cenderung berbunga lebih lebat saat hujan. Pilihan lain menggeneralisasi ke semua mawar atau mengklaim sebab tunggal."
+    }
+  ]
+}

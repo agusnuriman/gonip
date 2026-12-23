@@ -1,0 +1,109 @@
+{
+  "section": "TWK",
+  "topic": "Konsensus Kebangsaan",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-konsensus-1",
+      "stem": "Empat konsensus dasar bangsa Indonesia yang harus dijaga oleh setiap warga negara adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pancasila, UUD NRI 1945, NKRI, dan Bhinneka Tunggal Ika",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Pancasila, GBHN, NKRI, dan Sumpah Pemuda",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "UUD 1945, Ketetapan MPR, NKRI, dan Bhinneka Tunggal Ika",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Pancasila, UUD NRI 1945, negara serikat, dan Bhinneka Tunggal Ika",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Pancasila, Proklamasi, NKRI, dan Sumpah Pemuda",
+          "points": 0
+        }
+      ],
+      "explanation": "Empat konsensus dasar bangsa adalah Pancasila, UUD NRI Tahun 1945, NKRI, dan Bhinneka Tunggal Ika.",
+      "reference": "Modul Wawasan Kebangsaan, Lemhannas RI; diakses 23 Des 2026."
+    },
+    {
+      "slug": "twk-konsensus-2",
+      "stem": "Semboyan Bhinneka Tunggal Ika diambil dari kitab ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Negarakertagama karya Mpu Prapanca",
+          "points": 0
+        },
+        { "key": "B", "text": "Arjunawiwaha karya Mpu Kanwa", "points": 0 },
+        { "key": "C", "text": "Bharatayudha karya Mpu Sedah", "points": 0 },
+        { "key": "D", "text": "Sutasoma karya Mpu Tantular", "points": 5 },
+        { "key": "E", "text": "Ramayana karya Mpu Valmiki", "points": 0 }
+      ],
+      "explanation": "Bhinneka Tunggal Ika berasal dari kitab Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit.",
+      "reference": "Kitab Sutasoma karya Mpu Tantular (Majapahit); diakses 23 Des 2026."
+    },
+    {
+      "slug": "twk-konsensus-3",
+      "stem": "Pancasila disahkan sebagai dasar negara Republik Indonesia pada tanggal ...",
+      "options": [
+        { "key": "A", "text": "1 Juni 1945", "points": 0 },
+        { "key": "B", "text": "18 Agustus 1945", "points": 5 },
+        { "key": "C", "text": "17 Agustus 1945", "points": 0 },
+        { "key": "D", "text": "28 Oktober 1928", "points": 0 },
+        { "key": "E", "text": "20 Mei 1908", "points": 0 }
+      ],
+      "explanation": "PPKI mengesahkan Pancasila sebagai dasar negara pada 18 Agustus 1945, sehari setelah proklamasi. Adapun 1 Juni 1945 diperingati sebagai Hari Lahir Pancasila.",
+      "reference": "Risalah Sidang PPKI 18 Agustus 1945, mpr.go.id; diakses 23 Des 2026."
+    },
+    {
+      "slug": "twk-konsensus-4",
+      "stem": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Ketentuan ini terdapat dalam ...",
+      "options": [
+        { "key": "A", "text": "UUD NRI 1945 Pasal 1 ayat (1)", "points": 0 },
+        { "key": "B", "text": "UUD NRI 1945 Pasal 2 ayat (1)", "points": 0 },
+        { "key": "C", "text": "UUD NRI 1945 Pasal 6A", "points": 0 },
+        { "key": "D", "text": "UUD NRI 1945 Pasal 37", "points": 0 },
+        { "key": "E", "text": "UUD NRI 1945 Pasal 1 ayat (2)", "points": 5 }
+      ],
+      "explanation": "Pasal 1 ayat (2) UUD NRI 1945 menyatakan kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.",
+      "reference": "UUD NRI Tahun 1945 Pasal 1 ayat (2), mpr.go.id; diakses 23 Des 2026."
+    },
+    {
+      "slug": "twk-konsensus-5",
+      "stem": "Sumpah Pemuda yang menjadi tonggak persatuan bangsa Indonesia diikrarkan pada ...",
+      "options": [
+        { "key": "A", "text": "20 Mei 1908", "points": 0 },
+        { "key": "B", "text": "17 Agustus 1945", "points": 0 },
+        { "key": "C", "text": "28 Oktober 1928", "points": 5 },
+        { "key": "D", "text": "1 Juni 1945", "points": 0 },
+        { "key": "E", "text": "18 Agustus 1945", "points": 0 }
+      ],
+      "explanation": "Sumpah Pemuda diikrarkan pada penutupan Kongres Pemuda II, 28 Oktober 1928, yang menegaskan satu tanah air, satu bangsa, dan satu bahasa.",
+      "reference": "Kongres Pemuda II, 28 Oktober 1928, kemdikbud.go.id; diakses 23 Des 2026."
+    },
+    {
+      "slug": "twk-konsensus-6",
+      "stem": "Bentuk negara Indonesia menurut Pasal 1 ayat (1) UUD NRI 1945 adalah ...",
+      "options": [
+        { "key": "A", "text": "Negara Kesatuan", "points": 5 },
+        { "key": "B", "text": "Negara Serikat", "points": 0 },
+        { "key": "C", "text": "Negara Federal", "points": 0 },
+        { "key": "D", "text": "Negara Konfederasi", "points": 0 },
+        { "key": "E", "text": "Negara Monarki", "points": 0 }
+      ],
+      "explanation": "Pasal 1 ayat (1) UUD NRI 1945 menyatakan Negara Indonesia ialah Negara Kesatuan yang berbentuk Republik.",
+      "reference": "UUD NRI Tahun 1945 Pasal 1 ayat (1), mpr.go.id; diakses 23 Des 2026."
+    }
+  ]
+}

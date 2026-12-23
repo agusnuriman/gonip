@@ -1,0 +1,115 @@
+{
+  "section": "TWK",
+  "topic": "Bahasa Indonesia",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-bahasa-1",
+      "stem": "Penulisan kata baku yang tepat terdapat pada kata ...",
+      "options": [
+        { "key": "A", "text": "analisa", "points": 0 },
+        { "key": "B", "text": "resiko", "points": 0 },
+        { "key": "C", "text": "kualitas", "points": 5 },
+        { "key": "D", "text": "praktek", "points": 0 },
+        { "key": "E", "text": "nasehat", "points": 0 }
+      ],
+      "explanation": "Bentuk baku menurut KBBI adalah kualitas, sedangkan bentuk tidak bakunya antara lain analisa (analisis), resiko (risiko), praktek (praktik), dan nasehat (nasihat)."
+    },
+    {
+      "slug": "twk-bahasa-2",
+      "stem": "Kalimat yang menggunakan kata baku dengan tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pemerintah memperbaiki sistim administrasi desa.",
+          "points": 0
+        },
+        { "key": "B", "text": "Apotik itu menjual obat generik.", "points": 0 },
+        {
+          "key": "C",
+          "text": "Ia memberi nasehat kepada adiknya.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Pemerintah memperbaiki sistem administrasi desa.",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Kegiatan itu membutuhkan analisa yang mendalam.",
+          "points": 0
+        }
+      ],
+      "explanation": "Kata baku yang benar adalah sistem (bukan sistim), apotek (bukan apotik), nasihat (bukan nasehat), dan analisis (bukan analisa)."
+    },
+    {
+      "slug": "twk-bahasa-3",
+      "stem": "Kalimat efektif di bawah ini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Para peserta diharapkan hadir tepat waktu.",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Bagi para peserta diharap hadir tepat waktu.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Peserta-peserta diharapkan agar hadir tepat waktu.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Para peserta diharapkan agar supaya hadir tepat waktu.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Untuk para peserta diharapkan hadir tepat waktu.",
+          "points": 0
+        }
+      ],
+      "explanation": "Kalimat efektif harus hemat dan jelas subjeknya. Pilihan lain mengandung ketidakjelasan (bagi/untuk) atau pemborosan kata (agar supaya, peserta-peserta)."
+    },
+    {
+      "slug": "twk-bahasa-4",
+      "stem": "Penulisan huruf kapital yang tepat terdapat pada kalimat ...",
+      "options": [
+        { "key": "A", "text": "Ia lahir di Pulau jawa.", "points": 0 },
+        { "key": "B", "text": "Ia lahir di pulau Jawa.", "points": 0 },
+        { "key": "C", "text": "ia lahir di Pulau Jawa.", "points": 0 },
+        { "key": "D", "text": "Ia Lahir Di Pulau Jawa.", "points": 0 },
+        { "key": "E", "text": "Ia lahir di Pulau Jawa.", "points": 5 }
+      ],
+      "explanation": "Unsur geografi yang diikuti nama diri ditulis dengan huruf kapital (Pulau Jawa), dan huruf pertama kalimat juga kapital."
+    },
+    {
+      "slug": "twk-bahasa-5",
+      "stem": "Sinonim kata evolusi dalam kalimat 'Perubahan itu berlangsung secara evolusi' adalah ...",
+      "options": [
+        { "key": "A", "text": "perubahan mendadak", "points": 0 },
+        { "key": "B", "text": "perubahan berangsur-angsur", "points": 5 },
+        { "key": "C", "text": "perubahan karena paksaan", "points": 0 },
+        { "key": "D", "text": "perubahan sementara", "points": 0 },
+        { "key": "E", "text": "perubahan yang direncanakan", "points": 0 }
+      ],
+      "explanation": "Evolusi berarti perubahan yang terjadi secara berangsur-angsur dan perlahan, berlawanan dengan revolusi yang berarti perubahan cepat."
+    },
+    {
+      "slug": "twk-bahasa-6",
+      "stem": "Lawan kata (antonim) dari mayoritas adalah ...",
+      "options": [
+        { "key": "A", "text": "mayor", "points": 0 },
+        { "key": "B", "text": "pluralitas", "points": 0 },
+        { "key": "C", "text": "kuantitas", "points": 0 },
+        { "key": "D", "text": "minoritas", "points": 5 },
+        { "key": "E", "text": "kualitas", "points": 0 }
+      ],
+      "explanation": "Mayoritas berarti jumlah terbanyak, sehingga lawannya adalah minoritas yang berarti jumlah lebih sedikit."
+    }
+  ]
+}

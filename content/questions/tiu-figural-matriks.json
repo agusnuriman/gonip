@@ -1,0 +1,121 @@
+{
+  "section": "TIU",
+  "topic": "Figural Matriks",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-figural-matriks-1",
+      "stem": "Perhatikan pola jumlah titik 1, 2, 3, 5, dan seterusnya. Gambar yang tepat untuk melanjutkan adalah ...",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"80\" viewBox=\"0 0 620 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"164\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"188\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"316\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"340\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"364\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"468\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"492\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"516\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"540\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"564\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+      "explanation": "Jumlah titik tiap langkah adalah jumlah dua langkah sebelumnya (1, 2, 3, 5), jadi berikutnya 3 + 5 = 8 titik.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"216\" height=\"80\" viewBox=\"0 0 216 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"192\" height=\"80\" viewBox=\"0 0 192 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"240\" height=\"80\" viewBox=\"0 0 240 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"264\" height=\"80\" viewBox=\"0 0 264 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"168\" height=\"80\" viewBox=\"0 0 168 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-figural-matriks-2",
+      "stem": "Perhatikan pola jumlah titik 2, 3, 5, 8, dan seterusnya. Gambar yang tepat untuk melanjutkan adalah ...",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"908\" height=\"80\" viewBox=\"0 0 908 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"236\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"260\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"284\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"460\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"484\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"508\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"532\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"556\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"684\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"708\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"732\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"756\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"780\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"804\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"828\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"852\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+      "explanation": "Pola jumlah dua langkah sebelumnya (2, 3, 5, 8), jadi berikutnya 5 + 8 = 13 titik.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"288\" height=\"80\" viewBox=\"0 0 288 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"252\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"336\" height=\"80\" viewBox=\"0 0 336 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"252\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"276\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"300\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"312\" height=\"80\" viewBox=\"0 0 312 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"252\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"276\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"384\" height=\"80\" viewBox=\"0 0 384 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"252\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"276\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"300\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"324\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"348\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"264\" height=\"80\" viewBox=\"0 0 264 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-figural-matriks-3",
+      "stem": "Perhatikan pola jumlah titik 1, 3, 4, 7, dan seterusnya. Gambar yang tepat untuk melanjutkan adalah ...",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"812\" height=\"80\" viewBox=\"0 0 812 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"212\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"236\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"260\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"412\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"436\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"460\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"484\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g><g><circle cx=\"612\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"636\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"660\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"684\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"708\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"732\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"756\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+      "explanation": "Pola jumlah dua langkah sebelumnya (1, 3, 4, 7), jadi berikutnya 4 + 7 = 11 titik.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"264\" height=\"80\" viewBox=\"0 0 264 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"312\" height=\"80\" viewBox=\"0 0 312 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"252\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"276\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"288\" height=\"80\" viewBox=\"0 0 288 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"252\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"80\" viewBox=\"0 0 360 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"228\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"252\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"276\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"300\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"324\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"240\" height=\"80\" viewBox=\"0 0 240 80\"><g><circle cx=\"12\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"36\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"108\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"132\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"156\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/><circle cx=\"204\" cy=\"40\" r=\"7\" fill=\"#2C40A7\"/></g></svg>",
+          "points": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "section": "TKP",
+  "topic": "Sosial Budaya",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-sosbud-1",
+      "stem": "Anda ditempatkan di daerah dengan budaya dan kebiasaan yang asing bagi Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak menyesuaikan karena tidak terbiasa",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menghormati dan mempelajari budaya setempat serta menyesuaikan diri",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menjalankan tugas tanpa memedulikan lingkungan",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Bergaul hanya dengan sesama perantau",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengamati lebih dulu sebelum perlahan menyesuaikan",
+          "points": 4
+        }
+      ],
+      "explanation": "Menghormati dan mempelajari budaya setempat (B,5) paling adaptif; mengamati lalu menyesuaikan (E,4) baik; bergaul dengan sesama perantau (D,3) terbatas; fokus tugas tanpa peduli lingkungan (C,2) kurang peka; menolak menyesuaikan (A,1) terburuk. Bobot poin merupakan perkiraan penyusun, bukan kunci resmi."
+    },
+    {
+      "slug": "tkp-sosbud-2",
+      "stem": "Rekan kerja yang berbeda agama hendak beribadah pada jam kerja. Sikap Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi kesempatan beribadah dan membantu menutupi tugasnya sementara",
+          "points": 5
+        },
+        { "key": "B", "text": "Membiarkan tanpa menghalangi", "points": 4 },
+        {
+          "key": "C",
+          "text": "Menyarankan beribadah sebelum atau sesudah jam kerja",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Merasa terganggu namun tidak menegur",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Melarang karena sedang banyak pekerjaan",
+          "points": 1
+        }
+      ],
+      "explanation": "Memberi kesempatan sekaligus membantu (A,5) paling toleran; membiarkan tanpa menghalangi (B,4) baik; menyarankan di luar jam (C,3) agak membatasi; merasa terganggu (D,2) tidak terbuka; melarang (E,1) melanggar kebebasan beribadah."
+    },
+    {
+      "slug": "tkp-sosbud-3",
+      "stem": "Warga dari kelompok minoritas mengeluh mendapat perlakuan berbeda dalam pelayanan. Anda ...",
+      "options": [
+        { "key": "A", "text": "Menganggap keluhannya berlebihan", "points": 1 },
+        {
+          "key": "B",
+          "text": "Menjamin perlakuan setara dan menindaklanjuti keluhan sesuai prosedur",
+          "points": 5
+        },
+        { "key": "C", "text": "Meneruskan keluhan kepada atasan", "points": 3 },
+        {
+          "key": "D",
+          "text": "Menenangkan warga tanpa tindakan lanjut",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Memeriksa terlebih dahulu apakah benar terjadi perbedaan perlakuan",
+          "points": 4
+        }
+      ],
+      "explanation": "Menjamin kesetaraan dan menindaklanjuti (B,5) paling adil; memeriksa fakta lebih dulu (E,4) objektif; meneruskan ke atasan (C,3) cukup; menenangkan tanpa tindak lanjut (D,2) kosong; menganggap berlebihan (A,1) diskriminatif."
+    },
+    {
+      "slug": "tkp-sosbud-4",
+      "stem": "Di lingkungan kantor terdapat rekan dari berbagai suku dan bahasa. Sikap Anda ...",
+      "options": [
+        { "key": "A", "text": "Bergaul hanya dengan yang sesuku", "points": 1 },
+        {
+          "key": "B",
+          "text": "Mengutamakan bahasa daerah agar lebih akrab",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Bergaul dengan semua rekan tanpa membedakan latar belakang",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menghargai perbedaan hanya saat bekerja",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menjaga sopan santun kepada siapa pun",
+          "points": 4
+        }
+      ],
+      "explanation": "Bergaul tanpa membedakan latar belakang (C,5) paling inklusif; menjaga sopan santun kepada semua (E,4) baik; menghargai hanya saat bekerja (D,3) terbatas; mengutamakan bahasa daerah tertentu (B,2) dapat mengucilkan; bergaul hanya dengan sesuku (A,1) terburuk."
+    },
+    {
+      "slug": "tkp-sosbud-5",
+      "stem": "Ada kegiatan sosial di lingkungan tempat tinggal Anda yang bertepatan dengan waktu istirahat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak ikut karena butuh istirahat",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Ikut berpartisipasi sesuai kemampuan",
+          "points": 5
+        },
+        { "key": "C", "text": "Menyumbang dana tanpa hadir", "points": 3 },
+        { "key": "D", "text": "Hadir sebentar lalu pulang", "points": 4 },
+        { "key": "E", "text": "Mengabaikan undangan kegiatan", "points": 1 }
+      ],
+      "explanation": "Berpartisipasi sesuai kemampuan (B,5) paling menunjukkan kepedulian sosial; hadir sebentar (D,4) tetap menunjukkan kehadiran; menyumbang tanpa hadir (C,3) cukup; tidak ikut karena istirahat (A,2) wajar tetapi kurang peka; mengabaikan undangan (E,1) terburuk."
+    },
+    {
+      "slug": "tkp-sosbud-6",
+      "stem": "Rekan kerja sedang mengalami musibah keluarga. Sikap Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan duka dan menawarkan bantuan yang dibutuhkan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Tidak mencampuri urusan pribadinya",
+          "points": 2
+        },
+        { "key": "C", "text": "Menanyakan kabar seperlunya", "points": 3 },
+        {
+          "key": "D",
+          "text": "Memberi dukungan moral kepada rekan",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Biasa saja karena bukan kenalan dekat",
+          "points": 1
+        }
+      ],
+      "explanation": "Menyampaikan duka dan menawarkan bantuan nyata (A,5) paling empatik; memberi dukungan moral (D,4) baik; menanyakan kabar (C,3) cukup; tidak mencampuri (B,2) berjarak; bersikap biasa saja (E,1) paling tidak peka."
+    },
+    {
+      "slug": "tkp-sosbud-7",
+      "stem": "Menurut Anda, keberagaman budaya di Indonesia seharusnya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diseragamkan agar tidak terjadi konflik",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Dihormati dan menjadi kekuatan persatuan",
+          "points": 5
+        },
+        { "key": "C", "text": "Dibiarkan tanpa perlu dipahami", "points": 2 },
+        { "key": "D", "text": "Dijaga hanya oleh pemerintah", "points": 3 },
+        {
+          "key": "E",
+          "text": "Diperkenalkan melalui pendidikan dan kegiatan bersama",
+          "points": 4
+        }
+      ],
+      "explanation": "Menghormati keberagaman sebagai kekuatan (B,5) paling sesuai Bhinneka Tunggal Ika; memperkenalkannya lewat pendidikan (E,4) baik; menyerahkan hanya kepada pemerintah (D,3) kurang partisipatif; membiarkan tanpa dipahami (C,2) pasif; menyeragamkan (A,1) bertentangan dengan keberagaman."
+    },
+    {
+      "slug": "tkp-sosbud-8",
+      "stem": "Masyarakat sekitar kantor menolak sebuah program karena merasa tidak dilibatkan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memaksakan program karena sudah ditetapkan",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Melibatkan masyarakat dalam musyawarah untuk memahami keberatan dan mencari solusi",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan manfaat program kepada warga",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menunda program sampai situasi mereda",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Melaporkan penolakan kepada atasan",
+          "points": 2
+        }
+      ],
+      "explanation": "Melibatkan masyarakat dalam musyawarah (B,5) paling partisipatif; menjelaskan manfaat (C,4) baik; menunda sampai reda (D,3) menghindari akar masalah; melapor ke atasan (E,2) pasif; memaksakan program (A,1) terburuk."
+    }
+  ]
+}

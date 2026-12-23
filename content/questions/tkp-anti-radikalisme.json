@@ -1,0 +1,175 @@
+{
+  "section": "TKP",
+  "topic": "Anti Radikalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-antiradikal-1",
+      "stem": "Anda menemukan akun media sosial yang menyebarkan ajakan kekerasan terhadap kelompok tertentu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut menyebarkan agar menjadi perhatian banyak orang",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Melaporkan konten tersebut ke pihak berwenang atau platform",
+          "points": 5
+        },
+        { "key": "C", "text": "Mengabaikan saja", "points": 3 },
+        {
+          "key": "D",
+          "text": "Menyimpannya sebagai arsip pribadi",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkan pembuat konten secara baik",
+          "points": 4
+        }
+      ],
+      "explanation": "Melaporkan ke pihak berwenang atau platform (B,5) paling tepat; mengingatkan pembuatnya secara baik (E,4) baik; mengabaikan (C,3) pasif; menyimpan untuk arsip pribadi (D,2) tidak menyelesaikan; ikut menyebarkan (A,1) memperluas ujaran kekerasan. Bobot poin merupakan perkiraan penyusun, bukan kunci resmi."
+    },
+    {
+      "slug": "tkp-antiradikal-2",
+      "stem": "Rekan kerja mengajak Anda bergabung dengan kelompok yang menentang dasar negara. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak tegas dan melaporkannya kepada pihak berwenang",
+          "points": 5
+        },
+        { "key": "B", "text": "Menolak tetapi tidak melapor", "points": 4 },
+        {
+          "key": "C",
+          "text": "Mendengarkan dulu penjelasan mereka",
+          "points": 2
+        },
+        { "key": "D", "text": "Mengiyakan agar tidak dimusuhi", "points": 1 },
+        { "key": "E", "text": "Menghindar tanpa mengambil sikap", "points": 3 }
+      ],
+      "explanation": "Menolak dan melapor (A,5) paling bertanggung jawab; menolak tanpa melapor (B,4) aman tetapi membiarkan ancaman; menghindar tanpa sikap (E,3) pasif; mendengarkan penjelasan (C,2) membuka celah paparan; mengiyakan (D,1) terburuk."
+    },
+    {
+      "slug": "tkp-antiradikal-3",
+      "stem": "Di lingkungan Anda muncul ujaran kebencian terhadap kelompok agama lain. Sikap Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendiamkan karena takut terjadi konflik",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Melerai, mendorong dialog, dan melapor bila berpotensi kekerasan",
+          "points": 5
+        },
+        { "key": "C", "text": "Ikut menentang kelompok tersebut", "points": 1 },
+        {
+          "key": "D",
+          "text": "Menyebarkan informasi itu kepada sebanyak mungkin orang",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menenangkan kedua pihak secara pribadi",
+          "points": 4
+        }
+      ],
+      "explanation": "Melerai, mendorong dialog, dan melapor bila perlu (B,5) paling tepat; menenangkan kedua pihak (E,4) baik; menyebarluaskan informasi (D,3) memperbesar masalah; mendiamkan karena takut (A,2) membiarkan; ikut menentang (C,1) menambah kebencian."
+    },
+    {
+      "slug": "tkp-antiradikal-4",
+      "stem": "Menurut Anda, radikalisme paling tepat dicegah melalui ...",
+      "options": [
+        { "key": "A", "text": "Penindakan hukum semata", "points": 3 },
+        {
+          "key": "B",
+          "text": "Pendidikan, penguatan moderasi, dan keadilan sosial",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Pengawasan ketat terhadap kelompok tertentu",
+          "points": 2
+        },
+        { "key": "D", "text": "Pembatasan kebebasan berpendapat", "points": 1 },
+        { "key": "E", "text": "Dialog antar tokoh masyarakat", "points": 4 }
+      ],
+      "explanation": "Pendidikan, moderasi, dan keadilan sosial (B,5) mengatasi akar masalah; dialog antar tokoh (E,4) penting; penegakan hukum semata (A,3) tidak menyentuh penyebab; pengawasan kelompok tertentu (C,2) berisiko diskriminatif; pembatasan berpendapat (D,1) melanggar hak."
+    },
+    {
+      "slug": "tkp-antiradikal-5",
+      "stem": "Salah satu anggota keluarga Anda terpapar paham yang menolak Pancasila. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkan karena itu hak pribadinya",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengajak berdialog secara persuasif dan mencari bantuan yang tepat",
+          "points": 5
+        },
+        { "key": "C", "text": "Memutuskan hubungan keluarga", "points": 2 },
+        {
+          "key": "D",
+          "text": "Melaporkan ke pihak berwenang tanpa dialog",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkan dengan keras agar segera kembali",
+          "points": 4
+        }
+      ],
+      "explanation": "Dialog persuasif dan mencari bantuan tepat (B,5) paling konstruktif; mengingatkan dengan keras (E,4) peduli tetapi bisa menutup komunikasi; melapor tanpa dialog (D,3) tergesa; memutus hubungan (C,2) menghilangkan peluang pemulihan; membiarkan (A,1) terburuk."
+    },
+    {
+      "slug": "tkp-antiradikal-6",
+      "stem": "Anda menerima pesan berantai yang mengadu domba antar suku. Anda ...",
+      "options": [
+        { "key": "A", "text": "Meneruskannya ke grup lain", "points": 1 },
+        {
+          "key": "B",
+          "text": "Tidak meneruskan dan memverifikasi kebenarannya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menghapus pesan tanpa memeriksanya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mempercayai karena banyak yang mengirim",
+          "points": 2
+        },
+        { "key": "E", "text": "Menegur pengirimnya agar berhenti", "points": 4 }
+      ],
+      "explanation": "Tidak meneruskan dan memverifikasi (B,5) paling bijak; menegur pengirim (E,4) baik; menghapus tanpa memeriksa (C,3) cukup; mempercayai karena ramai (D,2) mudah terprovokasi; meneruskan (A,1) memperluas adu domba."
+    },
+    {
+      "slug": "tkp-antiradikal-7",
+      "stem": "Seorang calon rekan kerja diketahui aktif menyebarkan konten intoleran. Sebagai bagian dari tim seleksi, Anda ...",
+      "options": [
+        { "key": "A", "text": "Meloloskan karena ia kompeten", "points": 1 },
+        {
+          "key": "B",
+          "text": "Menjadikannya pertimbangan serius sesuai ketentuan yang berlaku",
+          "points": 5
+        },
+        { "key": "C", "text": "Menolak tanpa melalui proses", "points": 2 },
+        { "key": "D", "text": "Mengabaikan temuan tersebut", "points": 3 },
+        {
+          "key": "E",
+          "text": "Mendiskusikannya dengan tim seleksi secara objektif",
+          "points": 4
+        }
+      ],
+      "explanation": "Menjadikan pertimbangan serius sesuai ketentuan (B,5) paling tepat; mendiskusikan secara objektif dengan tim (E,4) baik; mengabaikan temuan (D,3) lalai; menolak tanpa proses (C,2) tidak adil; meloloskan demi kompetensi (A,1) mengabaikan risiko radikalisme."
+    }
+  ]
+}

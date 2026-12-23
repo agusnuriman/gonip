@@ -36,12 +36,16 @@ async function loadFiles(): Promise<{ file: string; data: QuestionFile }[]> {
   return loaded;
 }
 
-const loaded = await loadFiles();
-const result = await seedQuestions(
-  db,
-  loaded.map((l) => l.data),
-);
-console.log(
-  `${loaded.length} berkas, ${result.upserted} soal disimpan, ${result.archived} diarsipkan.`,
-);
-await db.$client.end();
+async function main() {
+  const loaded = await loadFiles();
+  const result = await seedQuestions(
+    db,
+    loaded.map((l) => l.data),
+  );
+  console.log(
+    `${loaded.length} berkas, ${result.upserted} soal disimpan, ${result.archived} diarsipkan.`,
+  );
+  await db.$client.end();
+}
+
+void main();

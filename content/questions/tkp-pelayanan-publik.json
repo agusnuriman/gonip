@@ -1,0 +1,247 @@
+{
+  "section": "TKP",
+  "topic": "Pelayanan Publik",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-pelayanan-1",
+      "stem": "Seorang warga datang ke loket pelayanan menjelang jam tutup dan urusannya belum selesai. Sikap Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyelesaikan pelayanan dengan ramah hingga tuntas meski sedikit melewati jam kerja",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta warga kembali esok hari dengan sopan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Melayani sambil membereskan berkas karena sudah waktunya pulang",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyuruh warga mengurus ke loket lain",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan dengan baik bahwa pelayanan sudah tutup",
+          "points": 4
+        }
+      ],
+      "explanation": "Menuntaskan layanan (A,5) paling berorientasi pada masyarakat; penjelasan sopan bahwa loket tutup (E,4) tetap baik; meminta kembali esok hari (B,3) kurang solutif; melayani sambil berkemas (C,2) tidak fokus; melempar ke loket lain (D,1) paling buruk. Bobot poin merupakan perkiraan penyusun, bukan kunci resmi."
+    },
+    {
+      "slug": "tkp-pelayanan-2",
+      "stem": "Atasan meminta Anda mendahulukan kerabatnya dalam antrean pelayanan. Sikap Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak dengan halus dan tetap melayani sesuai nomor antrean",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mendahulukan kerabat atasan karena itu perintah pimpinan",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan aturan antrean kepada atasan dan kerabatnya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta kerabat atasan mengambil nomor antrean seperti yang lain",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mendiamkan dan pura-pura tidak mendengar",
+          "points": 2
+        }
+      ],
+      "explanation": "Menjaga keadilan antrean (A,5) paling tepat; menjelaskan aturan (C,4) juga baik; meminta mengambil nomor (D,3) netral; mendiamkan (E,2) menghindar; mendahulukan karena perintah (B,1) melanggar asas keadilan."
+    },
+    {
+      "slug": "tkp-pelayanan-3",
+      "stem": "Warga mengeluh pelayanan lambat dan marah di depan loket. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap tenang, meminta maaf, lalu menjelaskan solusi dan perkiraan waktu",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Membalas dengan tegas agar tidak diremehkan",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mendengarkan keluhan lalu meneruskannya kepada atasan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengarahkan warga mengisi formulir pengaduan resmi",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengabaikan karena itu sudah prosedur",
+          "points": 2
+        }
+      ],
+      "explanation": "Menenangkan dan memberi solusi (A,5) terbaik; menyalurkan ke pengaduan resmi (D,4) baik; meneruskan ke atasan (C,3) cukup; mengabaikan (E,2) buruk; membalas marah (B,1) paling buruk."
+    },
+    {
+      "slug": "tkp-pelayanan-4",
+      "stem": "Berkas seorang warga kurang satu syarat, padahal ia datang dari desa yang jauh. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak berkas dan meminta melengkapi",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Membantu mengecek serta memberi opsi mengirim kekurangan secara daring",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Memproses apa adanya meski syarat kurang",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan warga kembali lain waktu",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menitipkan berkas ke rekan agar dilengkapi kemudian sesuai prosedur",
+          "points": 4
+        }
+      ],
+      "explanation": "Memberi solusi pengiriman daring (B,5) paling membantu tanpa melanggar aturan; menitipkan sesuai prosedur (E,4) baik; menyuruh kembali (D,3) kurang solutif; menolak mentah (A,2) kaku; memproses tanpa syarat (C,1) melanggar prosedur."
+    },
+    {
+      "slug": "tkp-pelayanan-5",
+      "stem": "Anda melihat rekan memberi pelayanan yang tidak ramah kepada warga. Sikap Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkan karena bukan urusan Anda",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menegur rekan di depan warga agar jera",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengingatkan rekan secara pribadi dan memberi contoh pelayanan ramah",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Melaporkan rekan kepada atasan tanpa konfirmasi",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengambil alih pelayanan warga tersebut dengan ramah",
+          "points": 4
+        }
+      ],
+      "explanation": "Mengingatkan secara pribadi sambil memberi teladan (C,5) paling konstruktif; mengambil alih layanan (E,4) membantu warga; melapor tanpa konfirmasi (D,3) tergesa; menegur di depan warga (B,2) mempermalukan; membiarkan (A,1) terburuk."
+    },
+    {
+      "slug": "tkp-pelayanan-6",
+      "stem": "Sistem pelayanan daring instansi Anda sering mengalami gangguan. Sebagai petugas, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyalahkan tim IT setiap ada keluhan",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mencatat kendala, memberi solusi manual sementara, dan meneruskan laporan ke tim teknis",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyuruh warga mencoba lagi nanti",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menunggu perbaikan tanpa memberi informasi",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Memberi tahu warga bahwa sistem sedang bermasalah",
+          "points": 4
+        }
+      ],
+      "explanation": "Memberi solusi sementara dan meneruskan laporan (B,5) paling bertanggung jawab; mengabari warga (E,4) baik; menunggu tanpa info (D,3) pasif; menyuruh mencoba nanti (C,2) kurang membantu; menyalahkan tim lain (A,1) terburuk."
+    },
+    {
+      "slug": "tkp-pelayanan-7",
+      "stem": "Warga meminta layanan yang ternyata di luar kewenangan unit Anda. Anda ...",
+      "options": [
+        { "key": "A", "text": "Menolak tanpa penjelasan", "points": 1 },
+        {
+          "key": "B",
+          "text": "Mengarahkan ke unit yang berwenang beserta informasi kontak atau lokasinya",
+          "points": 5
+        },
+        { "key": "C", "text": "Menyuruh warga mencari sendiri", "points": 2 },
+        {
+          "key": "D",
+          "text": "Menerima lalu meneruskan ke unit lain tanpa memberi tahu warga",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan bahwa layanan itu bukan kewenangan unit Anda",
+          "points": 4
+        }
+      ],
+      "explanation": "Mengarahkan disertai informasi lengkap (B,5) paling membantu; menjelaskan batas kewenangan (E,4) baik; meneruskan tanpa konfirmasi (D,3) kurang transparan; menyuruh mencari sendiri (C,2) tidak membantu; menolak tanpa penjelasan (A,1) terburuk."
+    },
+    {
+      "slug": "tkp-pelayanan-8",
+      "stem": "Menurut Anda, pelayanan publik yang baik terutama ditandai dengan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kepastian waktu, transparansi biaya, dan kesesuaian dengan prosedur",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Keramahan petugas kepada masyarakat",
+          "points": 4
+        },
+        { "key": "C", "text": "Kecepatan penyelesaian layanan", "points": 3 },
+        { "key": "D", "text": "Kelengkapan fasilitas gedung", "points": 2 },
+        {
+          "key": "E",
+          "text": "Biaya semurah mungkin tanpa memedulikan prosedur",
+          "points": 1
+        }
+      ],
+      "explanation": "Kepastian, transparansi, dan kepatuhan prosedur (A,5) adalah inti pelayanan prima; keramahan (B,4) dan kecepatan (C,3) penting namun pendukung; fasilitas (D,2) pelengkap; murah tetapi menabrak prosedur (E,1) paling buruk."
+    }
+  ]
+}

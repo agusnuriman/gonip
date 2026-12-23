@@ -226,13 +226,13 @@ remainingMs(endsAt: string, serverNow: string, elapsedMs: number): number;
 
 **Interfaces:** Consumes: `questionFileSchema`, `BLUEPRINT`. Semua berkas berstatus `draft`.
 
-- [ ] **Step 1:** Tulis tes yang gagal: jumlah soal tiap berkas sama dengan `BLUEPRINT`; slug unik; tidak ada teks soal kembar; opsi dalam satu soal tidak kembar; setiap soal Konsensus Kebangsaan mempunyai `reference`; posisi kunci TWK dan TIU tersebar, tidak ada huruf yang melebihi 35%.
-- [ ] **Step 2:** Buat Berhitung, Deret Angka, dan Perbandingan Kuantitatif lewat `generate-tiu.ts` dengan seed tetap. Kunci dihitung kode. Tes menghitung ulang jawaban dengan cara terpisah dari generator.
-- [ ] **Step 3:** Buat 9 soal figural lewat `generate-figural.ts` berdasarkan aturan putar, jumlah, dan isi bentuk. Tes memastikan hanya satu opsi memenuhi aturan.
-- [ ] **Step 4:** Tulis Silogisme, Penalaran Induktif, Penalaran Analitis, dan Soal Cerita. Periksa Silogisme dan Penalaran Analitis dengan mencoba semua kemungkinan dalam tes.
-- [ ] **Step 5:** Tulis 30 soal TWK. Cocokkan fakta hukum dan sejarah dengan sumber resmi, lalu isi `reference`.
-- [ ] **Step 6:** Tulis 45 soal TKP. Pembahasan menjelaskan alasan urutan poin 5 sampai 1.
-- [ ] **Step 7:** Run: `pnpm vitest run tests/unit/content.test.ts && pnpm seed`. Expected: PASS, 110 soal masuk sebagai draf. Commit `feat: tambah paket soal pertama`.
+- [x] **Step 1:** Tulis tes yang gagal: jumlah soal tiap berkas sama dengan `BLUEPRINT`; slug unik; tidak ada teks soal kembar; opsi dalam satu soal tidak kembar; setiap soal Konsensus Kebangsaan mempunyai `reference`; posisi kunci TWK dan TIU tersebar, tidak ada huruf yang melebihi 35%.
+- [x] **Step 2:** Buat Berhitung, Deret Angka, dan Perbandingan Kuantitatif lewat `generate-tiu.ts` dengan seed tetap. Kunci dihitung kode. Tes menghitung ulang jawaban dengan cara terpisah dari generator.
+- [x] **Step 3:** Buat 9 soal figural lewat `generate-figural.ts` berdasarkan aturan putar, jumlah, dan isi bentuk. Tes memastikan hanya satu opsi memenuhi aturan.
+- [x] **Step 4:** Tulis Silogisme, Penalaran Induktif, Penalaran Analitis, dan Soal Cerita. Periksa Silogisme dan Penalaran Analitis dengan mencoba semua kemungkinan dalam tes.
+- [x] **Step 5:** Tulis 30 soal TWK. Cocokkan fakta hukum dan sejarah dengan sumber resmi, lalu isi `reference`.
+- [x] **Step 6:** Tulis 45 soal TKP. Pembahasan menjelaskan alasan urutan poin 5 sampai 1.
+- [x] **Step 7:** Run: `pnpm vitest run tests/unit/content.test.ts && pnpm seed`. Expected: PASS, 110 soal masuk sebagai draf. Commit `feat: tambah paket soal pertama`.
 - [ ] **Step 8:** **Berhenti:** pemilik proyek meninjau tiap berkas, mengubah `status` menjadi `published`, lalu menjalankan `pnpm seed`.
 
 ### Task 9: Pemeriksaan akhir

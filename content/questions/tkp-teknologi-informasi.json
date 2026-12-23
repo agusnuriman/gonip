@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Teknologi Informasi",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-ti-1",
+      "stem": "Instansi Anda beralih ke sistem digital baru dan Anda belum terbiasa menggunakannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak perubahan dan tetap memakai cara lama",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Belajar mandiri serta mengikuti pelatihan sistem baru",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan mengerjakan bagian Anda",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengeluh kepada atasan tentang kesulitan Anda",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mempelajari secara bertahap sambil tetap bekerja",
+          "points": 4
+        }
+      ],
+      "explanation": "Belajar dan mengikuti pelatihan (B,5) paling adaptif; belajar bertahap sambil bekerja (E,4) baik; mengeluh ke atasan (D,3) pasif; meminta rekan mengerjakan (C,2) bergantung; menolak perubahan (A,1) terburuk. Bobot poin merupakan perkiraan penyusun, bukan kunci resmi."
+    },
+    {
+      "slug": "tkp-ti-2",
+      "stem": "Anda menemukan indikasi data instansi bocor di internet. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengabaikannya karena bukan tugas Anda",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Segera melaporkan ke tim keamanan informasi dan mengamankan bukti",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyebarkan informasi kebocoran ke banyak rekan",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menunggu arahan atasan tanpa bertindak",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Memeriksa tingkat kebocoran lebih dulu lalu melapor",
+          "points": 4
+        }
+      ],
+      "explanation": "Melapor cepat dan mengamankan bukti (B,5) paling tepat; memeriksa lalu melapor (E,4) baik; menunggu arahan (D,3) lambat; menyebar ke rekan (C,2) memperluas risiko; mengabaikan (A,1) terburuk."
+    },
+    {
+      "slug": "tkp-ti-3",
+      "stem": "Rekan meminta Anda membagikan kata sandi akun sistem milik Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberikannya karena saling percaya",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menolak dan menyarankan prosedur akses resmi",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Memberikan dengan syarat dirahasiakan",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Melaporkan permintaan tersebut kepada atasan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menolak dengan tegas tanpa penjelasan",
+          "points": 4
+        }
+      ],
+      "explanation": "Menolak sambil mengarahkan ke prosedur resmi (B,5) paling profesional; menolak tegas (E,4) aman tetapi kurang edukatif; melapor ke atasan (D,3) berlebihan bila cukup ditolak; memberi dengan syarat (C,2) melanggar keamanan; memberi kata sandi (A,1) terburuk."
+    },
+    {
+      "slug": "tkp-ti-4",
+      "stem": "Menurut Anda, pemanfaatan teknologi informasi di instansi sebaiknya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengikuti tren terbaru apa pun bentuknya",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Meningkatkan efisiensi dan kualitas layanan dengan tetap menjaga keamanan data",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menggantikan seluruh peran pegawai",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Diterapkan bertahap sesuai kebutuhan",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Dipakai untuk keperluan pelaporan saja",
+          "points": 3
+        }
+      ],
+      "explanation": "Meningkatkan efisiensi dan kualitas dengan keamanan terjaga (B,5) paling seimbang; diterapkan bertahap sesuai kebutuhan (D,4) baik; hanya untuk pelaporan (E,3) terbatas; mengikuti tren tanpa arah (A,2) reaktif; menggantikan seluruh peran pegawai (C,1) keliru."
+    },
+    {
+      "slug": "tkp-ti-5",
+      "stem": "Anda menerima email mencurigakan berisi tautan yang mengatasnamakan instansi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengklik tautan untuk memastikan isinya",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengabaikan dan menghapus tanpa melapor",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Melaporkan ke tim IT dan tidak mengklik tautan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meneruskan email ke rekan untuk bertanya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Memverifikasi pengirim melalui kanal resmi lalu melapor",
+          "points": 4
+        }
+      ],
+      "explanation": "Melapor dan tidak mengklik (C,5) paling aman; memverifikasi lalu melapor (E,4) baik; menghapus tanpa melapor (B,3) menghilangkan jejak; meneruskan ke rekan (D,2) menyebarkan risiko; mengklik tautan (A,1) paling berbahaya."
+    },
+    {
+      "slug": "tkp-ti-6",
+      "stem": "Tugas Anda menumpuk, sementara ada aplikasi yang dapat mempercepat pekerjaan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap bekerja manual karena sudah terbiasa",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mempelajari dan memanfaatkan aplikasi tersebut secara bertanggung jawab",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta orang lain yang mengoperasikan aplikasi",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menggunakan aplikasi tanpa memahami risikonya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menunda tugas sampai ada yang mengajari",
+          "points": 1
+        }
+      ],
+      "explanation": "Mempelajari dan memanfaatkan secara bertanggung jawab (B,5) paling produktif; memakai tanpa paham risiko (D,4) cepat tetapi ceroboh; meminta orang lain mengoperasikan (C,3) bergantung; tetap manual (A,2) tertinggal; menunda sampai diajari (E,1) pasif."
+    },
+    {
+      "slug": "tkp-ti-7",
+      "stem": "Data pribadi masyarakat tersimpan di sistem instansi tempat Anda bekerja. Sikap Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menggunakan data untuk keperluan pribadi bila perlu",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menjaga kerahasiaan dan mengakses data hanya sesuai kewenangan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Membagikan data kepada rekan satu tim",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyimpan salinan data di perangkat pribadi untuk cadangan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengakses data hanya saat dibutuhkan untuk tugas",
+          "points": 4
+        }
+      ],
+      "explanation": "Menjaga kerahasiaan dan mengakses sesuai kewenangan (B,5) paling bertanggung jawab; mengakses hanya saat dibutuhkan (E,4) baik; menyimpan salinan pribadi (D,3) berisiko; membagikan ke rekan (C,2) melanggar privasi; memakai untuk kepentingan pribadi (A,1) terburuk."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Jejaring Kerja",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-jejaring-1",
+      "stem": "Unit Anda kekurangan tenaga saat tenggat mendekat, sementara unit lain sedang longgar. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bekerja lembur sendiri tanpa koordinasi",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengajukan permintaan bantuan personel ke unit lain melalui koordinasi resmi",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyerah dan meminta tenggat ditunda",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan satu unit bekerja lebih keras",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengomunikasikan beban kerja kepada atasan untuk dicari solusi bersama",
+          "points": 4
+        }
+      ],
+      "explanation": "Berkoordinasi resmi meminta bantuan (B,5) paling efektif; mengomunikasikan ke atasan (E,4) baik; membebani rekan sendiri (D,3) kurang tepat; lembur tanpa koordinasi (A,2) tidak efisien; menyerah (C,1) terburuk. Bobot poin merupakan perkiraan penyusun, bukan kunci resmi."
+    },
+    {
+      "slug": "tkp-jejaring-2",
+      "stem": "Dalam rapat lintas instansi, usulan Anda ditolak oleh mayoritas peserta. Sikap Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima keputusan bersama dan mendukung pelaksanaannya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Bersikeras mempertahankan usulan dan menolak bekerja sama",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan keberatan secara terbuka lalu mengikuti keputusan bersama",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mencari dukungan di luar forum untuk menekan keputusan",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Diam namun tetap melaksanakan keputusan",
+          "points": 3
+        }
+      ],
+      "explanation": "Menerima dan mendukung keputusan (A,5) paling dewasa; menyampaikan keberatan lalu patuh (C,4) baik; diam tetapi melaksanakan (E,3) cukup; manuver di luar forum (D,2) merusak kepercayaan; bersikeras menolak (B,1) terburuk."
+    },
+    {
+      "slug": "tkp-jejaring-3",
+      "stem": "Rekan kerja dari divisi lain sulit diajak berkomunikasi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghindari kerja sama dengan divisi tersebut",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengeluhkan sikapnya kepada atasan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Membangun komunikasi informal untuk memahami hambatan dan mencari titik temu",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan semua keperluan melalui email resmi saja",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Meminta atasan menengahi komunikasi",
+          "points": 4
+        }
+      ],
+      "explanation": "Membangun komunikasi dan memahami hambatan (C,5) paling solutif; meminta atasan menengahi (E,4) baik; memakai jalur resmi saja (D,3) kaku; mengeluh ke atasan (B,2) pasif; menghindari (A,1) terburuk."
+    },
+    {
+      "slug": "tkp-jejaring-4",
+      "stem": "Anda memiliki informasi penting yang dibutuhkan oleh tim lain. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyimpannya sebagai keunggulan pribadi",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Membagikannya secara proaktif agar pekerjaan bersama lancar",
+          "points": 5
+        },
+        { "key": "C", "text": "Membagikannya hanya jika diminta", "points": 3 },
+        {
+          "key": "D",
+          "text": "Menyampaikannya kepada atasan saja",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Membagikannya melalui forum koordinasi rutin",
+          "points": 4
+        }
+      ],
+      "explanation": "Berbagi proaktif (B,5) paling mendukung kolaborasi; berbagi lewat forum rutin (E,4) baik; berbagi bila diminta (C,3) reaktif; hanya ke atasan (D,2) menghambat; menyimpan untuk diri sendiri (A,1) terburuk."
+    },
+    {
+      "slug": "tkp-jejaring-5",
+      "stem": "Terjadi konflik antar anggota tim Anda. Sebagai anggota senior, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memihak salah satu yang paling dekat dengan Anda",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Membiarkan mereka menyelesaikan sendiri",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menjadi penengah, mendengarkan kedua pihak, dan mencari solusi bersama",
+          "points": 5
+        },
+        { "key": "D", "text": "Melaporkan konflik kepada atasan", "points": 3 },
+        {
+          "key": "E",
+          "text": "Mengingatkan keduanya untuk tetap profesional",
+          "points": 4
+        }
+      ],
+      "explanation": "Menjadi penengah yang mendengarkan (C,5) paling konstruktif; mengingatkan untuk profesional (E,4) baik; melapor ke atasan (D,3) cukup; membiarkan (B,2) lepas tanggung jawab; memihak (A,1) memperburuk."
+    },
+    {
+      "slug": "tkp-jejaring-6",
+      "stem": "Instansi lain mengajak kerja sama yang berada di luar tugas pokok Anda. Anda ...",
+      "options": [
+        { "key": "A", "text": "Menolak karena bukan tugas Anda", "points": 2 },
+        {
+          "key": "B",
+          "text": "Menerima semua ajakan tanpa batas",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Membahas dengan atasan, lalu menerima bila sejalan dengan tujuan instansi dan kapasitas",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meneruskan tawaran kepada atasan untuk diputuskan",
+          "points": 4
+        },
+        { "key": "E", "text": "Menunda karena ragu", "points": 3 }
+      ],
+      "explanation": "Membahas dengan atasan dan menimbang keselarasan (C,5) paling bijak; meneruskan ke atasan (D,4) baik; menunda (E,3) kurang tegas; menolak langsung (A,2) menutup peluang; menerima tanpa batas (B,1) berisiko."
+    },
+    {
+      "slug": "tkp-jejaring-7",
+      "stem": "Menurut Anda, jejaring kerja yang efektif terutama dibangun dengan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Saling percaya, komunikasi terbuka, dan tujuan bersama",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Kedekatan pribadi dengan pimpinan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Banyaknya kenalan di berbagai instansi",
+          "points": 3
+        },
+        { "key": "D", "text": "Keuntungan timbal balik sesaat", "points": 1 },
+        { "key": "E", "text": "Kepatuhan penuh pada satu pihak", "points": 4 }
+      ],
+      "explanation": "Kepercayaan, komunikasi terbuka, dan tujuan bersama (A,5) adalah fondasi jejaring; kepatuhan satu pihak (E,4) kurang setara namun masih berjalan; banyaknya kenalan (C,3) kuantitatif; kedekatan pribadi (B,2) sempit; keuntungan sesaat (D,1) tidak berkelanjutan."
+    },
+    {
+      "slug": "tkp-jejaring-8",
+      "stem": "Target tim tidak tercapai karena satu anggota tidak menyelesaikan bagiannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyalahkan anggota tersebut di depan tim",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Membantu menyelesaikan bagiannya lalu mengevaluasi pembagian tugas",
+          "points": 5
+        },
+        { "key": "C", "text": "Melaporkan kepada atasan", "points": 3 },
+        { "key": "D", "text": "Mengerjakan bagian sendiri saja", "points": 2 },
+        {
+          "key": "E",
+          "text": "Mengingatkan anggota tersebut secara pribadi",
+          "points": 4
+        }
+      ],
+      "explanation": "Membantu menuntaskan lalu mengevaluasi (B,5) paling berorientasi hasil dan tim; mengingatkan secara pribadi (E,4) baik; melapor ke atasan (C,3) cukup; hanya mengerjakan bagian sendiri (D,2) individualistis; menyalahkan di depan umum (A,1) terburuk."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Perbandingan Kuantitatif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-perbandingan-1",
+      "stem": "Diketahui P = 0,4 × 50 dan Q = 18. Hubungan yang benar antara P dan Q adalah ...",
+      "explanation": "P = 0,4 × 50 = 20 dan Q = 18, jadi P lebih besar daripada Q.",
+      "options": [
+        {
+          "key": "A",
+          "text": "P lebih besar daripada Q",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "P lebih kecil daripada Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P sama dengan Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P sama dengan dua kali Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-perbandingan-2",
+      "stem": "Diketahui P = 1 + 2 + 3 + 4 + 5 dan Q = 3 × 5. Hubungan yang benar antara P dan Q adalah ...",
+      "explanation": "P = 15 dan Q = 15, jadi P sama dengan Q.",
+      "options": [
+        {
+          "key": "A",
+          "text": "P lebih besar daripada Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P lebih kecil daripada Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P sama dengan Q",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "P sama dengan dua kali Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-perbandingan-3",
+      "stem": "Diketahui P = 7 × 3 dan Q = 6 × 4. Hubungan yang benar antara P dan Q adalah ...",
+      "explanation": "P = 21 dan Q = 24, jadi P lebih kecil daripada Q.",
+      "options": [
+        {
+          "key": "A",
+          "text": "P lebih besar daripada Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P lebih kecil daripada Q",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "P sama dengan Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P sama dengan dua kali Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 0
+        }
+      ]
+    }
+  ]
+}

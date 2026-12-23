@@ -1,0 +1,55 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Analitis",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-analitis-1",
+      "stem": "Adi, Budi, Candra, dan Doni mengikuti lomba lari. Budi finis sebelum Candra. Doni finis tepat setelah Candra. Adi finis setelah Doni. Urutan finis dari pertama sampai terakhir adalah ...",
+      "options": [
+        { "key": "A", "text": "Budi, Candra, Doni, Adi", "points": 5 },
+        { "key": "B", "text": "Adi, Doni, Candra, Budi", "points": 0 },
+        { "key": "C", "text": "Budi, Doni, Candra, Adi", "points": 0 },
+        { "key": "D", "text": "Candra, Budi, Doni, Adi", "points": 0 },
+        { "key": "E", "text": "Doni, Candra, Budi, Adi", "points": 0 }
+      ],
+      "explanation": "Doni tepat setelah Candra, Budi sebelum Candra, dan Adi setelah Doni. Satu-satunya urutan yang memenuhi semua syarat adalah Budi, Candra, Doni, Adi."
+    },
+    {
+      "slug": "tiu-analitis-2",
+      "stem": "Empat buku — Merah, Biru, Hijau, dan Kuning — disusun berjajar di rak. Hijau tepat di sebelah kiri Biru. Merah tidak berada di ujung. Kuning berada di ujung kanan. Urutan buku dari kiri ke kanan adalah ...",
+      "options": [
+        { "key": "A", "text": "Merah, Hijau, Biru, Kuning", "points": 0 },
+        { "key": "B", "text": "Hijau, Biru, Merah, Kuning", "points": 5 },
+        { "key": "C", "text": "Hijau, Merah, Biru, Kuning", "points": 0 },
+        { "key": "D", "text": "Biru, Hijau, Merah, Kuning", "points": 0 },
+        { "key": "E", "text": "Hijau, Biru, Kuning, Merah", "points": 0 }
+      ],
+      "explanation": "Kuning di posisi 4. Merah bukan di ujung sehingga Merah di posisi 3, dan Hijau tepat di kiri Biru menempati posisi 1 dan 2. Urutannya Hijau, Biru, Merah, Kuning."
+    },
+    {
+      "slug": "tiu-analitis-3",
+      "stem": "Empat rapat A, B, C, dan D dijadwalkan pada Senin, Selasa, Rabu, dan Kamis, satu rapat per hari. Rapat A sebelum rapat B. Rapat C tepat setelah rapat A. Rapat D pada hari Kamis. Urutan rapat dari Senin sampai Kamis adalah ...",
+      "options": [
+        { "key": "A", "text": "A, B, C, D", "points": 0 },
+        { "key": "B", "text": "C, A, B, D", "points": 0 },
+        { "key": "C", "text": "A, C, B, D", "points": 5 },
+        { "key": "D", "text": "A, C, D, B", "points": 0 },
+        { "key": "E", "text": "B, A, C, D", "points": 0 }
+      ],
+      "explanation": "D pada Kamis. C tepat setelah A dan A sebelum B. Satu-satunya susunan yang mungkin: A Senin, C Selasa, B Rabu, D Kamis."
+    },
+    {
+      "slug": "tiu-analitis-4",
+      "stem": "Rina, Sari, Tono, dan Umar diukur tingginya. Rina lebih tinggi dari Sari. Sari lebih tinggi dari Umar. Umar lebih tinggi dari Tono. Urutan dari yang paling tinggi ke paling pendek adalah ...",
+      "options": [
+        { "key": "A", "text": "Rina, Umar, Sari, Tono", "points": 0 },
+        { "key": "B", "text": "Sari, Rina, Umar, Tono", "points": 0 },
+        { "key": "C", "text": "Rina, Sari, Tono, Umar", "points": 0 },
+        { "key": "D", "text": "Rina, Sari, Umar, Tono", "points": 5 },
+        { "key": "E", "text": "Umar, Rina, Sari, Tono", "points": 0 }
+      ],
+      "explanation": "Rantai perbandingan: Rina lebih tinggi dari Sari, Sari dari Umar, dan Umar dari Tono. Jadi urutan tertinggi ke terpendek adalah Rina, Sari, Umar, Tono."
+    }
+  ]
+}
