@@ -41,6 +41,14 @@ html {
   color-scheme: light;
 }
 
+/* Preflight Tailwind memberi margin 0 ke semua elemen, termasuk <dialog>.
+   Dialog modal butuh margin auto supaya berada di tengah layar. */
+@layer base {
+  dialog {
+    margin: auto;
+  }
+}
+
 body {
   background-color: var(--color-paper);
   color: var(--color-ink);

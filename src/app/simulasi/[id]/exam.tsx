@@ -5,8 +5,10 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { AttemptItemView, AttemptView, ItemState } from "@/lib/exam/attempts";
 import { createSaveQueue, type SendResult } from "@/lib/exam/save-queue";
 import type { OptionKey } from "@/lib/exam/question";
+import { SECTIONS, SECTION_NAMES, type Section } from "@/lib/exam/rules";
 import { QuestionNav } from "./question-nav";
 import { Timer } from "./timer";
+import { Logo } from "@/components/logo";
 
 type StatusSimpan = "saved" | "saving" | "offline";
 
@@ -20,11 +22,13 @@ function svgSource(svg: string) {
   return `data:image/svg+xml,${encodeURIComponent(svg)}`;
 }
 
-export function Exam({ attempt }: { attempt: AttemptView }) {
+export function Exam({ attempt, startSection }: { attempt: AttemptView; startSection?: Section }) {
   const router = useRouter();
   const [items, setItems] = useState<AttemptItemView[]>(attempt.items);
   const [waktu, setWaktu] = useState({ endsAt: attempt.endsAt, serverNow: attempt.serverNow });
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(() =>
+    Math.max(0, attempt.items.findIndex((item) => item.section === startSection)),
+  );
   const [status, setStatus] = useState<StatusSimpan>("saved");
   const [pesan, setPesan] = useState<string | null>(null);
   const dialogSelesai = useRef<HTMLDialogElement>(null);
@@ -128,7 +132,7 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
     <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6">
       <header className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-secondary pb-4">
         <div>
-          <p className="font-mono text-xs uppercase tracking-widest text-primary">GoNIP</p>
+          <Logo />
           <h1 className="text-xl font-bold text-secondary">Simulasi SKD</h1>
           <p className="text-sm text-ink-soft">
             Soal {soal.position} dari {items.length} — {soal.section} {soal.topic}
@@ -243,7 +247,37 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
         </section>
 
         <aside className="rounded-lg border-2 border-secondary bg-surface p-4 shadow-riso-sm">
-          <h2 className="text-sm font-bold text-secondary">Navigasi soal</h2>
+          <nav aria-label="Bagian ujian">
+            <ul className="grid grid-cols-3 gap-1.5">
+              {SECTIONS.map((section) => {
+                const positions = items.filter((item) => item.section === section).map((item) => item.position);
+                if (positions.length === 0) return null;
+                const first = positions[0]!;
+                const active = soal.section === section;
+                return (
+                  <li key={section}>
+                    <button
+                      aria-label={`${section}, ${SECTION_NAMES[section]}, soal ${first} sampai ${positions.at(-1)}`}
+                      aria-pressed={active}
+                      className={`min-h-11 w-full rounded-md border-2 px-2 py-1 text-sm font-semibold transition-transform active:translate-x-0.5 active:translate-y-0.5 ${
+                        active
+                          ? "border-primary bg-primary text-white"
+                          : "border-secondary bg-surface text-secondary hover:bg-secondary-soft"
+                      }`}
+                      onClick={() => setIndex(first - 1)}
+                      type="button"
+                    >
+                      {section}
+                      <span className="block font-mono text-xs font-normal">
+                        {first}–{positions.at(-1)}
+                      </span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          </nav>
+          <h2 className="mt-4 text-sm font-bold text-secondary">Navigasi soal</h2>
           <div className="mt-3">
             <QuestionNav
               answered={terjawab}
@@ -258,7 +292,7 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
 
       <dialog
         aria-labelledby="judul-selesai"
-        className="w-full max-w-md rounded-lg border-2 border-secondary bg-surface p-6 shadow-riso backdrop:bg-ink/40"
+        className="w-[calc(100%-2rem)] max-w-md rounded-lg border-2 border-secondary bg-surface p-6 shadow-riso backdrop:bg-ink/40"
         ref={dialogSelesai}
       >
         <h2 className="text-lg font-bold text-secondary" id="judul-selesai">

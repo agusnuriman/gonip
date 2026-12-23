@@ -2,9 +2,9 @@
 
 import { useRouter } from "next/navigation";
 import { useRef, useState } from "react";
-import { FORMATIONS, FORMATION_NAMES, THRESHOLDS, durationMinutes, type Formation } from "@/lib/exam/rules";
+import { FORMATIONS, FORMATION_NAMES, THRESHOLDS, durationMinutes, type Formation, type Section } from "@/lib/exam/rules";
 
-const RINGKASAN = [
+const RINGKASAN: { section: Section; label: string; count: number }[] = [
   { section: "TWK", label: "Tes Wawasan Kebangsaan", count: 30 },
   { section: "TIU", label: "Tes Intelegensia Umum", count: 35 },
   { section: "TKP", label: "Tes Karakteristik Pribadi", count: 45 },
@@ -14,6 +14,7 @@ export function MulaiSimulasi() {
   const router = useRouter();
   const dialog = useRef<HTMLDialogElement>(null);
   const [formation, setFormation] = useState<Formation>("umum");
+  const [startSection, setStartSection] = useState<Section>("TWK");
   const [error, setError] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
 
@@ -45,7 +46,7 @@ export function MulaiSimulasi() {
       return;
     }
     const { id } = (await response.json()) as { id: string };
-    router.push(`/simulasi/${id}`);
+    router.push(`/simulasi/${id}?mulai=${startSection}`);
   }
 
   return (
@@ -107,6 +108,40 @@ export function MulaiSimulasi() {
         </p>
       </fieldset>
 
+      <fieldset className="rounded-lg border-2 border-secondary bg-surface p-5 shadow-riso-sm">
+        <legend className="px-1 text-lg font-bold text-secondary">Mulai dari bagian</legend>
+        <p className="mt-1 text-sm text-ink-soft">
+          Pilih bagian yang ingin dikerjakan lebih dulu. Semua 110 soal tetap ada, dan Anda bisa pindah bagian kapan saja.
+        </p>
+        <div className="mt-3 grid gap-2 sm:grid-cols-3">
+          {RINGKASAN.map((item) => (
+            <label
+              className={`flex items-start gap-2 rounded-md border-2 p-3 text-sm transition-colors ${
+                startSection === item.section
+                  ? "border-primary bg-primary-soft"
+                  : "border-paper-edge bg-surface hover:bg-secondary-soft"
+              }`}
+              key={item.section}
+            >
+              <input
+                checked={startSection === item.section}
+                className="mt-0.5 accent-[#f237a1]"
+                name="startSection"
+                onChange={() => setStartSection(item.section)}
+                type="radio"
+                value={item.section}
+              />
+              <span>
+                <span className="font-semibold text-ink">{item.section}</span>
+                <span className="mt-0.5 block text-ink-soft">
+                  {item.label}, {item.count} soal
+                </span>
+              </span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+
       {error ? (
         <p className="rounded-md border-2 border-danger bg-danger-soft px-3 py-2 text-sm font-medium text-danger" role="alert">
           {error}
@@ -124,7 +159,7 @@ export function MulaiSimulasi() {
 
       <dialog
         aria-labelledby="judul-konfirmasi"
-        className="w-full max-w-md rounded-lg border-2 border-secondary bg-surface p-6 shadow-riso backdrop:bg-ink/40"
+        className="w-[calc(100%-2rem)] max-w-md rounded-lg border-2 border-secondary bg-surface p-6 shadow-riso backdrop:bg-ink/40"
         ref={dialog}
       >
         <h2 className="text-lg font-bold text-secondary" id="judul-konfirmasi">

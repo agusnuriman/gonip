@@ -138,3 +138,48 @@ test("hasil milik pengguna lain dijawab 404", async ({ page, context }) => {
   await lain.goto(`/hasil/${id}`);
   await expect(lain.getByText("404", { exact: false })).toBeVisible();
 });
+
+for (const viewport of [
+  { width: 1280, height: 800 },
+  { width: 375, height: 812 },
+]) {
+  test(`dialog konfirmasi mulai berada di tengah layar ${viewport.width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize(viewport);
+    await daftar(page, emailBaru(`e2e-dialog-${viewport.width}`));
+    await page.getByRole("link", { name: "Mulai simulasi" }).click();
+    await page
+      .getByRole("button", { name: "Mulai simulasi", exact: true })
+      .click();
+
+    const box = await page.getByRole("dialog").boundingBox();
+    if (!box) throw new Error("dialog tidak tampil");
+    expect(Math.abs(box.x + box.width / 2 - viewport.width / 2)).toBeLessThan(2);
+    expect(
+      Math.abs(box.y + box.height / 2 - viewport.height / 2),
+    ).toBeLessThan(2);
+  });
+}
+
+test("mulai dari bagian TIU membuka soal 31, lalu tab TKP pindah ke soal 66", async ({
+  page,
+}) => {
+  await daftar(page, emailBaru("e2e-bagian"));
+  await page.getByRole("link", { name: "Mulai simulasi" }).click();
+  await page
+    .getByRole("group", { name: "Mulai dari bagian" })
+    .getByRole("radio", { name: /^TIU/ })
+    .check();
+  await page
+    .getByRole("button", { name: "Mulai simulasi", exact: true })
+    .click();
+  await page.getByRole("button", { name: "Ya, mulai" }).click();
+
+  await expect(page.getByText(/Soal 31 dari 110 — TIU/)).toBeVisible();
+  await page
+    .getByRole("navigation", { name: "Bagian ujian" })
+    .getByRole("button", { name: /^TKP/ })
+    .click();
+  await expect(page.getByText(/Soal 66 dari 110 — TKP/)).toBeVisible();
+});
