@@ -50,41 +50,45 @@ export function MulaiSimulasi() {
 
   return (
     <div className="mt-6 space-y-6">
-      <section aria-labelledby="ringkasan" className="rounded-lg border border-zinc-200 p-5">
-        <h2 className="text-base font-semibold text-zinc-900" id="ringkasan">
+      <section aria-labelledby="ringkasan" className="rounded-lg border-2 border-secondary bg-surface p-5 shadow-riso-sm">
+        <h2 className="text-lg font-bold text-secondary" id="ringkasan">
           Isi ujian
         </h2>
-        <ul className="mt-2 space-y-1 text-sm text-zinc-700">
+        <ul className="mt-2 space-y-1 text-sm text-ink">
           {RINGKASAN.map((item) => (
             <li key={item.section}>
               {item.label} ({item.section}): {item.count} soal
             </li>
           ))}
         </ul>
-        <p className="mt-2 text-sm text-zinc-600">
+        <p className="mt-2 font-mono text-sm text-ink-soft">
           Waktu pengerjaan: {durationMinutes(formation)} menit, dihitung oleh server.
         </p>
       </section>
 
-      <fieldset className="rounded-lg border border-zinc-200 p-5">
-        <legend className="px-1 text-base font-semibold text-zinc-900">Formasi</legend>
+      <fieldset className="rounded-lg border-2 border-secondary bg-surface p-5 shadow-riso-sm">
+        <legend className="px-1 text-lg font-bold text-secondary">Formasi</legend>
         <div className="mt-2 grid gap-2 sm:grid-cols-2">
           {FORMATIONS.map((value) => (
             <label
-              className="flex items-start gap-2 rounded-md border border-zinc-200 p-3 text-sm hover:bg-zinc-50"
+              className={`flex items-start gap-2 rounded-md border-2 p-3 text-sm transition-colors ${
+                formation === value
+                  ? "border-primary bg-primary-soft"
+                  : "border-paper-edge bg-surface hover:bg-secondary-soft"
+              }`}
               key={value}
             >
               <input
                 checked={formation === value}
-                className="mt-0.5"
+                className="mt-0.5 accent-[#f237a1]"
                 name="formation"
                 onChange={() => setFormation(value)}
                 type="radio"
                 value={value}
               />
               <span>
-                <span className="font-medium text-zinc-900">{FORMATION_NAMES[value]}</span>
-                <span className="mt-0.5 block text-zinc-600">
+                <span className="font-semibold text-ink">{FORMATION_NAMES[value]}</span>
+                <span className="mt-0.5 block text-ink-soft">
                   {Object.entries(THRESHOLDS[value])
                     .map(([label, minimum]) => `${label} ${minimum}`)
                     .join(", ")}
@@ -94,7 +98,7 @@ export function MulaiSimulasi() {
             </label>
           ))}
         </div>
-        <p className="mt-3 text-sm text-zinc-700">
+        <p className="mt-3 text-sm text-ink">
           Ambang batas yang berlaku untuk pilihan Anda:{" "}
           {Object.entries(thresholds)
             .map(([label, minimum]) => `${label} minimal ${minimum}`)
@@ -104,13 +108,13 @@ export function MulaiSimulasi() {
       </fieldset>
 
       {error ? (
-        <p className="rounded-md bg-red-50 px-3 py-2 text-sm text-red-800" role="alert">
+        <p className="rounded-md border-2 border-danger bg-danger-soft px-3 py-2 text-sm font-medium text-danger" role="alert">
           {error}
         </p>
       ) : null}
 
       <button
-        className="rounded-md bg-blue-700 px-4 py-2 font-medium text-white hover:bg-blue-800 disabled:opacity-60"
+        className="min-h-11 rounded-md bg-primary px-5 py-2.5 font-semibold text-white shadow-riso-pink transition-transform hover:brightness-95 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:opacity-60"
         disabled={pending}
         onClick={() => dialog.current?.showModal()}
         type="button"
@@ -120,26 +124,26 @@ export function MulaiSimulasi() {
 
       <dialog
         aria-labelledby="judul-konfirmasi"
-        className="w-full max-w-md rounded-lg border border-zinc-300 p-6 backdrop:bg-zinc-900/40"
+        className="w-full max-w-md rounded-lg border-2 border-secondary bg-surface p-6 shadow-riso backdrop:bg-ink/40"
         ref={dialog}
       >
-        <h2 className="text-lg font-semibold text-zinc-900" id="judul-konfirmasi">
+        <h2 className="text-lg font-bold text-secondary" id="judul-konfirmasi">
           Mulai simulasi sekarang?
         </h2>
-        <p className="mt-2 text-sm text-zinc-700">
+        <p className="mt-2 text-sm text-ink">
           Waktu {durationMinutes(formation)} menit mulai berjalan begitu simulasi dibuka dan tidak bisa dijeda.
           Pastikan koneksi Anda stabil.
         </p>
         <div className="mt-4 flex justify-end gap-3">
           <button
-            className="rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium text-zinc-800 hover:bg-zinc-100"
+            className="min-h-11 rounded-md border-2 border-secondary bg-surface px-4 py-2 text-sm font-semibold text-secondary shadow-riso-press transition-transform hover:bg-secondary-soft active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
             onClick={() => dialog.current?.close()}
             type="button"
           >
             Batal
           </button>
           <button
-            className="rounded-md bg-blue-700 px-3 py-2 text-sm font-medium text-white hover:bg-blue-800 disabled:opacity-60"
+            className="min-h-11 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-white shadow-riso-pink transition-transform hover:brightness-95 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:opacity-60"
             disabled={pending}
             onClick={() => void start()}
             type="button"

@@ -1,8 +1,40 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #18181b;
+/* Arah visual riso: dua warna di atas satu permukaan kertas hangat.
+   Pink fluoresen = pendorong interaksi; biru federal = heading + offset print-shadow. */
+@theme {
+  --color-paper: #fbf7f0;
+  --color-paper-edge: #e6dcc8;
+  --color-surface: #ffffff;
+  --color-ink: #111827;
+  --color-ink-soft: #4b5563;
+  --color-secondary: #2c40a7;
+  --color-secondary-soft: #e4e7f7;
+  --color-primary: #f237a1;
+  --color-primary-soft: #fde3f1;
+  --color-success: #16a34a;
+  --color-success-soft: #dcf5e4;
+  --color-warning: #d97706;
+  --color-warning-soft: #fdeeda;
+  --color-danger: #dc2626;
+  --color-danger-soft: #fde3e3;
+
+  --font-sans: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-mono: var(--font-overpass-mono), ui-monospace, monospace;
+}
+
+/* Offset print-shadow khas risograph: bayangan padat tanpa blur. */
+@utility shadow-riso {
+  box-shadow: 4px 4px 0 var(--color-secondary);
+}
+@utility shadow-riso-sm {
+  box-shadow: 3px 3px 0 var(--color-secondary);
+}
+@utility shadow-riso-pink {
+  box-shadow: 4px 4px 0 var(--color-primary);
+}
+@utility shadow-riso-press {
+  box-shadow: 1px 1px 0 var(--color-secondary);
 }
 
 html {
@@ -10,12 +42,27 @@ html {
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), system-ui, sans-serif;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  /* Tekstur kertas: satu lapisan noise SVG ~5% opacity. */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  body {
+    background-image: none;
+  }
 }
 
 :focus-visible {
-  outline: 2px solid #1d4ed8;
+  outline: 3px solid var(--color-primary);
   outline-offset: 2px;
+}
+
+/* Judul selalu biru federal; pink hanya untuk aksen besar/interaksi. */
+h1,
+h2,
+h3 {
+  color: var(--color-secondary);
 }

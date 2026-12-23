@@ -126,65 +126,70 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
 
   return (
     <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6">
-      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-200 pb-4">
+      <header className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-secondary pb-4">
         <div>
-          <h1 className="text-lg font-semibold text-zinc-900">Simulasi SKD</h1>
-          <p className="text-sm text-zinc-600">
+          <p className="font-mono text-xs uppercase tracking-widest text-primary">GoNIP</p>
+          <h1 className="text-xl font-bold text-secondary">Simulasi SKD</h1>
+          <p className="text-sm text-ink-soft">
             Soal {soal.position} dari {items.length} — {soal.section} {soal.topic}
           </p>
         </div>
         <Timer endsAt={waktu.endsAt} onExpire={keHasil} serverNow={waktu.serverNow} />
       </header>
 
-      <p aria-live="polite" className="mt-2 text-sm text-zinc-700">
+      <p aria-live="polite" className="mt-2 text-sm text-ink-soft">
         {STATUS_TEXT[status]}
       </p>
       {pesan ? (
-        <p className="mt-2 rounded-md bg-amber-50 px-3 py-2 text-sm text-amber-900" role="status">
+        <p className="mt-2 rounded-md border-2 border-warning bg-warning-soft px-3 py-2 text-sm font-medium text-warning" role="status">
           {pesan}
         </p>
       ) : null}
 
       <div className="mt-4 grid gap-6 lg:grid-cols-[1fr_320px]">
-        <section aria-labelledby="judul-soal" className="rounded-lg border border-zinc-200 p-5">
+        <section aria-labelledby="judul-soal" className="rounded-lg border-2 border-secondary bg-surface p-5 shadow-riso-sm">
           <h2 className="sr-only" id="judul-soal">
             Soal nomor {soal.position}
           </h2>
           {soal.figureSvg ? (
             <img
               alt={`Gambar untuk soal nomor ${soal.position}`}
-              className="mb-4 max-w-full rounded-md border border-zinc-200"
+              className="mb-4 max-w-full rounded-md border-2 border-paper-edge"
               src={svgSource(soal.figureSvg)}
             />
           ) : null}
-          <p className="whitespace-pre-line text-base text-zinc-900">{soal.stem}</p>
+          <p className="whitespace-pre-line text-base text-ink">{soal.stem}</p>
 
           <fieldset className="mt-4">
             <legend className="sr-only">Pilihan jawaban</legend>
             <div className="space-y-2">
               {soal.options.map((option) => (
                 <label
-                  className="flex items-start gap-3 rounded-md border border-zinc-200 p-3 hover:bg-zinc-50"
+                  className={`flex items-start gap-3 rounded-md border-2 p-3 transition-colors ${
+                    soal.selectedKey === option.key
+                      ? "border-primary bg-primary-soft"
+                      : "border-paper-edge bg-surface hover:bg-secondary-soft"
+                  }`}
                   key={option.key}
                 >
                   <input
                     checked={soal.selectedKey === option.key}
-                    className="mt-1"
+                    className="mt-1 accent-[#f237a1]"
                     name={`jawaban-${soal.position}`}
                     onChange={() => ubahJawaban(option.key)}
                     type="radio"
                     value={option.key}
                   />
                   <span className="flex-1">
-                    <span className="font-medium text-zinc-900">{option.key}. </span>
+                    <span className="font-mono font-semibold text-secondary">{option.key}. </span>
                     {option.figureSvg ? (
                       <img
                         alt={`Gambar pilihan ${option.key}`}
-                        className="my-1 max-w-full rounded-md border border-zinc-200"
+                        className="my-1 max-w-full rounded-md border-2 border-paper-edge"
                         src={svgSource(option.figureSvg)}
                       />
                     ) : null}
-                    <span className="whitespace-pre-line text-zinc-800">{option.text}</span>
+                    <span className="whitespace-pre-line text-ink">{option.text}</span>
                   </span>
                 </label>
               ))}
@@ -193,7 +198,7 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
 
           <div className="mt-5 flex flex-wrap gap-2">
             <button
-              className="rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium text-zinc-800 hover:bg-zinc-100 disabled:opacity-50"
+              className="min-h-11 rounded-md border-2 border-secondary bg-surface px-4 py-2 text-sm font-semibold text-secondary shadow-riso-press transition-transform hover:bg-secondary-soft active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:opacity-50"
               disabled={index === 0}
               onClick={() => setIndex((i) => i - 1)}
               type="button"
@@ -201,10 +206,10 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
               Sebelumnya
             </button>
             <button
-              className={`rounded-md border px-3 py-2 text-sm font-medium ${
+              className={`min-h-11 rounded-md border-2 px-4 py-2 text-sm font-semibold shadow-riso-press transition-transform active:translate-x-0.5 active:translate-y-0.5 active:shadow-none ${
                 soal.flagged
-                  ? "border-amber-500 bg-amber-50 text-amber-900"
-                  : "border-zinc-300 text-zinc-800 hover:bg-zinc-100"
+                  ? "border-warning bg-warning-soft text-warning"
+                  : "border-secondary bg-surface text-secondary hover:bg-secondary-soft"
               }`}
               onClick={() => ubahJawaban(soal.selectedKey, !soal.flagged)}
               type="button"
@@ -212,7 +217,7 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
               Ragu-ragu
             </button>
             <button
-              className="rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium text-zinc-800 hover:bg-zinc-100 disabled:opacity-50"
+              className="min-h-11 rounded-md border-2 border-secondary bg-surface px-4 py-2 text-sm font-semibold text-secondary shadow-riso-press transition-transform hover:bg-secondary-soft active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:opacity-50"
               disabled={index === items.length - 1}
               onClick={() => setIndex((i) => i + 1)}
               type="button"
@@ -220,7 +225,7 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
               Berikutnya
             </button>
             <button
-              className="rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium text-zinc-800 hover:bg-zinc-100 disabled:opacity-50"
+              className="min-h-11 rounded-md border-2 border-secondary bg-surface px-4 py-2 text-sm font-semibold text-secondary shadow-riso-press transition-transform hover:bg-secondary-soft active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:opacity-50"
               disabled={soal.selectedKey === null}
               onClick={() => ubahJawaban(null)}
               type="button"
@@ -228,7 +233,7 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
               Kosongkan jawaban
             </button>
             <button
-              className="ml-auto rounded-md bg-emerald-700 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-800"
+              className="ml-auto min-h-11 rounded-md bg-primary px-5 py-2 text-sm font-semibold text-white shadow-riso-pink transition-transform hover:brightness-95 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
               onClick={() => dialogSelesai.current?.showModal()}
               type="button"
             >
@@ -237,8 +242,8 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
           </div>
         </section>
 
-        <aside className="rounded-lg border border-zinc-200 p-4">
-          <h2 className="text-sm font-semibold text-zinc-900">Navigasi soal</h2>
+        <aside className="rounded-lg border-2 border-secondary bg-surface p-4 shadow-riso-sm">
+          <h2 className="text-sm font-bold text-secondary">Navigasi soal</h2>
           <div className="mt-3">
             <QuestionNav
               answered={terjawab}
@@ -253,26 +258,26 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
 
       <dialog
         aria-labelledby="judul-selesai"
-        className="w-full max-w-md rounded-lg border border-zinc-300 p-6 backdrop:bg-zinc-900/40"
+        className="w-full max-w-md rounded-lg border-2 border-secondary bg-surface p-6 shadow-riso backdrop:bg-ink/40"
         ref={dialogSelesai}
       >
-        <h2 className="text-lg font-semibold text-zinc-900" id="judul-selesai">
+        <h2 className="text-lg font-bold text-secondary" id="judul-selesai">
           Selesaikan ujian?
         </h2>
-        <p className="mt-2 text-sm text-zinc-700">
+        <p className="mt-2 text-sm text-ink">
           Jawaban kosong: <strong>{jumlahKosong}</strong>. Ditandai ragu-ragu: <strong>{jumlahRagu}</strong>. Setelah
           dikirim, jawaban tidak bisa diubah lagi.
         </p>
         <div className="mt-4 flex justify-end gap-3">
           <button
-            className="rounded-md border border-zinc-300 px-3 py-2 text-sm font-medium text-zinc-800 hover:bg-zinc-100"
+            className="min-h-11 rounded-md border-2 border-secondary bg-surface px-4 py-2 text-sm font-semibold text-secondary shadow-riso-press transition-transform hover:bg-secondary-soft active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
             onClick={() => dialogSelesai.current?.close()}
             type="button"
           >
             Lanjutkan ujian
           </button>
           <button
-            className="rounded-md bg-emerald-700 px-3 py-2 text-sm font-medium text-white hover:bg-emerald-800"
+            className="min-h-11 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-white shadow-riso-pink transition-transform hover:brightness-95 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
             onClick={() => void selesaikan()}
             type="button"
           >

@@ -23,14 +23,14 @@ export function QuestionNav({ total, current, answered, flagged, onJump }: Props
               <button
                 aria-current={isCurrent ? "true" : undefined}
                 aria-label={`Soal ${position}${isAnswered ? ", terjawab" : ", kosong"}${isFlagged ? ", ragu-ragu" : ""}`}
-                className={`h-9 w-full rounded-md border text-sm font-medium ${
+                className={`h-11 w-full rounded-md border-2 font-mono text-sm font-semibold transition-transform active:translate-x-0.5 active:translate-y-0.5 ${
                   isCurrent
-                    ? "border-blue-700 bg-blue-700 text-white"
+                    ? "border-secondary bg-secondary text-white ring-2 ring-primary ring-offset-2 ring-offset-paper"
                     : isFlagged
-                      ? "border-amber-500 bg-amber-50 text-amber-900"
+                      ? "border-warning bg-warning-soft text-warning"
                       : isAnswered
-                        ? "border-emerald-600 bg-emerald-50 text-emerald-900"
-                        : "border-zinc-300 bg-white text-zinc-700 hover:bg-zinc-100"
+                        ? "border-success bg-success-soft text-success"
+                        : "border-paper-edge bg-surface text-ink-soft hover:bg-secondary-soft"
                 }`}
                 onClick={() => onJump(position)}
                 type="button"
@@ -42,17 +42,17 @@ export function QuestionNav({ total, current, answered, flagged, onJump }: Props
           );
         })}
       </ol>
-      <ul className="mt-3 flex flex-wrap gap-3 text-xs text-zinc-700">
+      <ul className="mt-3 flex flex-wrap gap-3 text-xs text-ink-soft">
         <li>
-          <span aria-hidden="true" className="mr-1 inline-block h-3 w-3 rounded-sm border border-emerald-600 bg-emerald-50" />
+          <span aria-hidden="true" className="mr-1 inline-block h-3 w-3 rounded-sm border-2 border-success bg-success-soft" />
           terjawab
         </li>
         <li>
-          <span aria-hidden="true" className="mr-1 inline-block h-3 w-3 rounded-sm border border-amber-500 bg-amber-50" />
+          <span aria-hidden="true" className="mr-1 inline-block h-3 w-3 rounded-sm border-2 border-warning bg-warning-soft" />
           ragu-ragu
         </li>
         <li>
-          <span aria-hidden="true" className="mr-1 inline-block h-3 w-3 rounded-sm border border-zinc-300 bg-white" />
+          <span aria-hidden="true" className="mr-1 inline-block h-3 w-3 rounded-sm border-2 border-paper-edge bg-surface" />
           kosong
         </li>
       </ul>

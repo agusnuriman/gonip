@@ -34,10 +34,10 @@ export function Review({ items }: { items: ResultItemView[] }) {
         {FILTERS.map((value) => (
           <button
             aria-pressed={filter === value}
-            className={`rounded-md border px-3 py-1.5 text-sm font-medium ${
+            className={`min-h-11 rounded-md border-2 px-4 py-1.5 text-sm font-semibold transition-transform active:translate-x-0.5 active:translate-y-0.5 ${
               filter === value
-                ? "border-blue-700 bg-blue-700 text-white"
-                : "border-zinc-300 text-zinc-800 hover:bg-zinc-100"
+                ? "border-primary bg-primary text-white shadow-riso-pink active:shadow-none"
+                : "border-secondary bg-surface text-secondary shadow-riso-press hover:bg-secondary-soft active:shadow-none"
             }`}
             key={value}
             onClick={() => setFilter(value)}
@@ -48,65 +48,67 @@ export function Review({ items }: { items: ResultItemView[] }) {
         ))}
       </div>
 
-      <p className="mt-2 text-sm text-zinc-600">
+      <p className="mt-2 text-sm text-ink-soft">
         Menampilkan {tampil.length} dari {items.length} soal.
       </p>
 
       <ol className="mt-4 space-y-4">
         {tampil.map((item) => (
-          <li className="rounded-lg border border-zinc-200 p-4" key={item.position}>
-            <p className="text-xs uppercase tracking-wide text-zinc-600">
+          <li className="rounded-lg border-2 border-secondary bg-surface p-4 shadow-riso-sm" key={item.position}>
+            <p className="font-mono text-xs uppercase tracking-wide text-primary">
               Nomor {item.position} · {item.section} {item.topic} · {item.points} poin
             </p>
             {item.figureSvg ? (
               <img
                 alt={`Gambar soal nomor ${item.position}`}
-                className="my-2 max-w-full rounded-md border border-zinc-200"
+                className="my-2 max-w-full rounded-md border-2 border-paper-edge"
                 src={svgSource(item.figureSvg)}
               />
             ) : null}
-            <p className="mt-2 whitespace-pre-line text-zinc-900">{item.stem}</p>
+            <p className="mt-2 whitespace-pre-line text-ink">{item.stem}</p>
             <ul className="mt-3 space-y-1 text-sm">
               {item.options.map((option) => {
                 const benar = option.key === item.correctKey;
                 const dipilih = option.key === item.selectedKey;
                 return (
                   <li
-                    className={`rounded-md border px-3 py-2 ${
+                    className={`rounded-md border-2 px-3 py-2 ${
                       benar
-                        ? "border-emerald-600 bg-emerald-50 text-emerald-950"
+                        ? "border-success bg-success-soft text-ink"
                         : dipilih
-                          ? "border-red-500 bg-red-50 text-red-950"
-                          : "border-zinc-200 text-zinc-800"
+                          ? "border-danger bg-danger-soft text-ink"
+                          : "border-paper-edge bg-surface text-ink"
                     }`}
                     key={option.key}
                   >
-                    <span className="font-medium">{option.key}.</span>{" "}
+                    <span className="font-mono font-semibold text-secondary">{option.key}.</span>{" "}
                     {option.figureSvg ? (
                       <img
                         alt={`Gambar pilihan ${option.key}`}
-                        className="my-1 max-w-full rounded border border-zinc-200"
+                        className="my-1 max-w-full rounded border-2 border-paper-edge"
                         src={svgSource(option.figureSvg)}
                       />
                     ) : null}
                     {option.text}
-                    {item.section === "TKP" ? <span className="ml-2 tabular-nums">({option.points} poin)</span> : null}
-                    {benar ? <span className="ml-2 font-medium">· kunci</span> : null}
-                    {dipilih ? <span className="ml-2 font-medium">· jawaban Anda</span> : null}
+                    {item.section === "TKP" ? (
+                      <span className="ml-2 font-mono tabular-nums">({option.points} poin)</span>
+                    ) : null}
+                    {benar ? <span className="ml-2 font-semibold text-success">· kunci</span> : null}
+                    {dipilih ? <span className="ml-2 font-semibold text-danger">· jawaban Anda</span> : null}
                   </li>
                 );
               })}
             </ul>
-            <p className="mt-3 text-sm text-zinc-800">
-              <strong>Pembahasan:</strong> {item.explanation}
+            <p className="mt-3 text-sm text-ink">
+              <strong className="text-secondary">Pembahasan:</strong> {item.explanation}
             </p>
             {item.reference ? (
-              <p className="mt-1 text-sm text-zinc-700">
-                <strong>Rujukan:</strong> {item.reference}
+              <p className="mt-1 text-sm text-ink-soft">
+                <strong className="text-secondary">Rujukan:</strong> {item.reference}
               </p>
             ) : null}
             {item.section === "TKP" ? (
-              <p className="mt-2 text-xs text-zinc-600">
+              <p className="mt-2 text-xs text-ink-soft">
                 Bobot TKP adalah perkiraan penyusun, bukan kunci resmi.
               </p>
             ) : null}

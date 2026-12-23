@@ -44,8 +44,8 @@ export function Timer({ endsAt, serverNow, onExpire }: Props) {
     <div className="flex items-center gap-3">
       <p
         aria-label={`Sisa waktu ${formatClock(sisa)}`}
-        className={`rounded-md px-3 py-1 font-mono text-lg tabular-nums ${
-          sisa <= 300_000 ? "bg-red-100 text-red-900" : "bg-zinc-100 text-zinc-900"
+        className={`rounded-md border-2 px-3 py-1 font-mono text-lg font-semibold tabular-nums ${
+          sisa <= 300_000 ? "border-danger bg-danger-soft text-danger" : "border-secondary bg-surface text-secondary"
         }`}
         role="timer"
       >
