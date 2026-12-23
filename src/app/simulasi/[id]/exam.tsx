@@ -171,7 +171,7 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
             <div className="space-y-2">
               {soal.options.map((option) => (
                 <label
-                  className={`flex items-start gap-3 rounded-md border-2 p-3 transition-colors ${
+                  className={`card-lift flex items-start gap-3 rounded-md border-2 p-3 transition-colors ${
                     soal.selectedKey === option.key
                       ? "border-primary bg-primary-soft shadow-riso-pink"
                       : "border-paper-edge bg-surface hover:border-secondary hover:bg-secondary-soft"

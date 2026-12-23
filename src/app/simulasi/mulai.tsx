@@ -114,7 +114,7 @@ export function MulaiSimulasi() {
       ) : null}
 
       <button
-        className="btn btn-primary"
+        className="btn btn-primary btn-nudge"
         disabled={pending}
         onClick={() => dialog.current?.showModal()}
         type="button"

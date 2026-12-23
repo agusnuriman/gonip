@@ -20,7 +20,7 @@ const LANGKAH = [
   ["Pelajari", "Lihat skor per bagian, apakah memenuhi ambang batas, dan pembahasan tiap soal."],
 ] as const;
 
-const tombolPink = "btn btn-lg btn-primary inline-flex items-center";
+const tombolPink = "btn btn-lg btn-primary btn-nudge inline-flex items-center";
 const tombolBiru = "btn btn-lg btn-secondary inline-flex items-center";
 
 export default async function HomePage() {
@@ -70,7 +70,7 @@ export default async function HomePage() {
         <ul className="mt-4 grid gap-4 sm:grid-cols-3">
           {SUBTES.map((b, i) => (
             <li
-              className="animate-rise overflow-hidden rounded-lg border-2 border-secondary bg-surface shadow-riso-sm"
+              className="animate-rise card-lift overflow-hidden rounded-lg border-2 border-secondary bg-surface shadow-riso-sm hover:shadow-riso"
               key={b.kode}
               style={{ "--delay": `${160 + i * 90}ms` } as React.CSSProperties}
             >

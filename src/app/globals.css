@@ -125,6 +125,51 @@
     border-color: var(--color-ink);
     box-shadow: none;
   }
+  /* Gerak halus saat kursor mendekat dan goyang sesekali. Memakai properti translate/rotate,
+     terpisah dari transform milik GSAP, jadi tidak bentrok dengan efek klik. */
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .btn,
+    .card-lift {
+      transition:
+        translate 0.2s cubic-bezier(0.2, 0.7, 0.2, 1),
+        box-shadow 0.2s,
+        background-color 0.15s;
+    }
+    .btn:hover:not(:disabled) {
+      translate: -1px -2px;
+    }
+    .btn-primary:hover:not(:disabled) {
+      box-shadow: 6px 6px 0 var(--color-secondary);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      box-shadow: 3px 3px 0 var(--color-secondary);
+    }
+    .card-lift:hover {
+      translate: 0 -3px;
+    }
+  }
+  @keyframes nudge {
+    0%,
+    84%,
+    100% {
+      translate: 0 0;
+      rotate: 0deg;
+    }
+    89% {
+      translate: 0 -4px;
+      rotate: -2deg;
+    }
+    94% {
+      translate: 0 0;
+      rotate: 1.5deg;
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .btn-nudge:not(:hover):not(:active):not(:disabled) {
+      animation: nudge 5s ease-in-out 2.5s infinite;
+    }
+  }
+
   /* Tanpa animasi, tekanan tombol tetap terasa lewat CSS. */
   @media (prefers-reduced-motion: reduce) {
     .btn:active:not(:disabled) {
