@@ -68,7 +68,7 @@ Ditunda ke tahap berikutnya: riwayat, latihan, statistik, admin, profil, akun ta
 - [x] **Step 7:** Tulis `schema.ts` sesuai `replica/schema.sql`, termasuk semua check dan indeks. Buat dan jalankan migrasi pada kedua database.
   Run: `pnpm drizzle-kit generate && pnpm drizzle-kit migrate && pnpm vitest run tests/integration/schema.test.ts`. Expected: PASS.
 - [x] **Step 8:** Buat form daftar (nama, email, password minimal 8) dan masuk. Pesan gagal masuk: "Email atau password salah."
-- [ ] **Step 9:** Daftar, keluar, dan masuk lagi di browser. Run: `pnpm tsc --noEmit && pnpm lint && pnpm build`. Expected: tanpa error. — `tsc`, `lint`, `build` sudah lolos 22 Des 2026; klik di browser belum.
+- [x] **Step 9:** Daftar, keluar, dan masuk lagi di browser. Run: `pnpm tsc --noEmit && pnpm lint && pnpm build`. Expected: tanpa error. — `tsc`, `lint`, `build` lolos 22-23 Des 2026; klik di browser diverifikasi 23 Des 2026: daftar akun baru → "Halo, Round Trip", keluar → `/masuk`, masuk lagi dengan kredensial sama → kembali ke beranda; `POST /api/auth/sign-up/email`, `sign-out`, `sign-in/email` semua 200 tanpa error konsol.
 - [x] **Step 10:** Commit `feat: siapkan proyek, database, dan akun`. → `c279a1e`.
 
 ### Task 2: Aturan ujian
