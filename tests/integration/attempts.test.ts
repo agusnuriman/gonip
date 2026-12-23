@@ -186,6 +186,29 @@ describe("saveItem", () => {
   });
 });
 
+describe("kunci jawaban di hasil", () => {
+  it("disembunyikan secara bawaan dan hanya terkirim bila revealKey", async () => {
+    const userId = await createUser("u-key");
+    const { id } = await startSimulation(db, userId, "umum", T0);
+    await submitAttempt(db, userId, id, T0);
+
+    const hidden = await getResult(db, userId, id, T0);
+    expect(hidden).not.toBeNull();
+    for (const item of hidden!.items) {
+      expect(item.correctKey).toBeUndefined();
+      for (const option of item.options) expect(option.points).toBeUndefined();
+      expect(item.explanation.length).toBeGreaterThan(0);
+    }
+    expect(JSON.stringify(hidden)).not.toContain("correctKey");
+
+    const shown = await getResult(db, userId, id, T0, { revealKey: true });
+    for (const item of shown!.items) {
+      expect(item.correctKey).toMatch(/^[A-E]$/);
+      for (const option of item.options) expect(typeof option.points).toBe("number");
+    }
+  });
+});
+
 describe("submitAttempt dan getResult", () => {
   it("dua submit bersamaan menghasilkan satu nilai yang sama", async () => {
     const userId = await createUser("u-10");

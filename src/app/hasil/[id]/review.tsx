@@ -68,7 +68,7 @@ export function Review({ items }: { items: ResultItemView[] }) {
             <p className="mt-2 whitespace-pre-line text-ink">{item.stem}</p>
             <ul className="mt-3 space-y-1 text-sm">
               {item.options.map((option) => {
-                const benar = option.key === item.correctKey;
+                const benar = item.correctKey !== undefined && option.key === item.correctKey;
                 const dipilih = option.key === item.selectedKey;
                 return (
                   <li
@@ -90,10 +90,10 @@ export function Review({ items }: { items: ResultItemView[] }) {
                       />
                     ) : null}
                     {option.text}
-                    {item.section === "TKP" ? (
+                    {item.section === "TKP" && option.points !== undefined ? (
                       <span className="ml-2 font-mono tabular-nums">({option.points} poin)</span>
                     ) : null}
-                    {benar ? <span className="ml-2 font-semibold text-success">· kunci</span> : null}
+                    {benar ? <span className="ml-2 font-semibold text-success">· kunci (superadmin)</span> : null}
                     {dipilih ? <span className="ml-2 font-semibold text-danger">· jawaban Anda</span> : null}
                   </li>
                 );

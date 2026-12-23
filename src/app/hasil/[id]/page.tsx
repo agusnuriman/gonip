@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { db } from "@/db";
 import { getResult } from "@/lib/exam/attempts";
 import { FORMATION_NAMES, SECTION_NAMES } from "@/lib/exam/rules";
-import { requireUser } from "@/lib/session";
+import { isSuperadmin, requireUser } from "@/lib/session";
 import { Review } from "./review";
 
 export const dynamic = "force-dynamic";
@@ -11,7 +11,9 @@ export const dynamic = "force-dynamic";
 export default async function HasilPage({ params }: { params: Promise<{ id: string }> }) {
   const user = await requireUser();
   const { id } = await params;
-  const result = await getResult(db, user.id, id, new Date());
+  const result = await getResult(db, user.id, id, new Date(), {
+    revealKey: isSuperadmin(user.email),
+  });
   if (!result) notFound();
 
   return (

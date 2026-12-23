@@ -14,7 +14,8 @@
     "db:migrate": "drizzle-kit migrate",
     "seed:preview": "tsx --env-file=.env scripts/seed-dev-preview.ts",
     "prod:migrate": "node --env-file=.env.production.local node_modules/drizzle-kit/bin.cjs migrate",
-    "prod:seed": "tsx --env-file=.env.production.local scripts/seed.ts"
+    "prod:seed": "tsx --env-file=.env.production.local scripts/seed.ts",
+    "prod:superadmin": "tsx --env-file=.env.production.local scripts/create-superadmin.ts"
   },
   "dependencies": {
     "@better-auth/drizzle-adapter": "1.7.31",

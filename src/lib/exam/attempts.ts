@@ -44,12 +44,13 @@ export type ResultItemView = {
   selectedKey: OptionKey | null;
   flagged: boolean;
   points: number;
-  correctKey: OptionKey;
+  /** Hanya ada bila pemanggil meminta revealKey (superadmin). */
+  correctKey?: OptionKey;
   options: {
     key: OptionKey;
     text: string;
     figureSvg?: string;
-    points: number;
+    points?: number;
   }[];
   explanation: string;
   reference?: string;
@@ -384,6 +385,7 @@ export async function getResult(
   userId: string,
   id: string,
   now: Date,
+  { revealKey = false }: { revealKey?: boolean } = {},
 ): Promise<ResultView | null> {
   const rows = await db
     .select()
@@ -455,8 +457,10 @@ export async function getResult(
       selectedKey: item.selectedKey,
       flagged: item.flagged,
       points: pointsOf(item.snapshot, item.selectedKey),
-      correctKey: correctKeyOf(item.snapshot),
-      options: item.snapshot.options,
+      ...(revealKey ? { correctKey: correctKeyOf(item.snapshot) } : {}),
+      options: revealKey
+        ? item.snapshot.options
+        : item.snapshot.options.map(({ points: _points, ...rest }) => rest),
       explanation: item.snapshot.explanation,
       ...(item.snapshot.reference
         ? { reference: item.snapshot.reference }
