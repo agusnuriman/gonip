@@ -1,8 +1,7 @@
 /**
- * Generator TIU Figural: Serial (3), Analogi (3), Matriks (3).
- * Serial dan Analogi berbasis jumlah titik; Matriks berupa kisi 3 × 3 bergambar.
- * Serial dan Analogi: Setiap gambar dibungkus <g> agar jumlah titik
- * per langkah bisa dihitung ulang oleh tes. Tepat satu opsi memenuhi aturan.
+ * Generator TIU Figural: Serial (3), Analogi (3), Matriks (3), semuanya bergambar.
+ * Tiap sel ditandai data-* agar tes bisa menurunkan jawaban sendiri.
+ * Tepat satu opsi memenuhi aturan.
  * Jalankan: node node_modules\tsx\dist\cli.mjs scripts/generate-figural.ts
  */
 import { mkdir, writeFile } from "node:fs/promises";
@@ -10,8 +9,6 @@ import path from "node:path";
 
 const OUT = path.resolve(process.cwd(), "content/questions");
 const KEYS = ["A", "B", "C", "D", "E"] as const;
-const GAP = 24;
-const R = 7;
 
 type Option = { key: string; text: string; figureSvg: string; points: number };
 type Question = {
@@ -28,121 +25,9 @@ type File = {
   questions: Question[];
 };
 
-function circles(count: number, xOffset: number): string {
-  let out = "";
-  for (let i = 0; i < count; i++) {
-    out += `<circle cx="${xOffset + 12 + i * GAP}" cy="40" r="${R}" fill="#2C40A7"/>`;
-  }
-  return out;
-}
-
-/** Beberapa langkah berurutan, tiap langkah satu <g>. Lebar blok mengikuti titik terbanyak. */
-function sequenceSvg(counts: number[]): string {
-  const block = Math.max(...counts) * GAP + 32;
-  let inner = "";
-  counts.forEach((count, index) => {
-    inner += `<g>${circles(count, index * block)}</g>`;
-  });
-  const width = counts.length * block + 12;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="80" viewBox="0 0 ${width} 80">${inner}</svg>`;
-}
-
-function singleSvg(count: number): string {
-  const width = count * GAP + 24;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="80" viewBox="0 0 ${width} 80"><g>${circles(count, 0)}</g></svg>`;
-}
-
-/** Susun 5 opsi gambar; tepat satu jumlahnya === expected, dan jumlahnya semua berbeda. */
-function figureOptions(counts: number[], expected: number): Option[] {
-  if (counts.length !== 5 || new Set(counts).size !== 5) {
-    throw new Error(
-      `jumlah opsi figural harus 5 dan unik: ${counts.join(", ")}`,
-    );
-  }
-  if (counts.filter((c) => c === expected).length !== 1) {
-    throw new Error(
-      `harus tepat satu opsi bernilai ${expected}: ${counts.join(", ")}`,
-    );
-  }
-  return counts.map((count, i) => ({
-    key: KEYS[i]! as string,
-    text: `Gambar ${KEYS[i]!}`,
-    figureSvg: singleSvg(count),
-    points: count === expected ? 5 : 0,
-  }));
-}
-
-// ---- Figural Serial: 4 langkah, selisih tetap, cari langkah ke-5 ----
-const serial: Question[] = [
-  {
-    slug: "tiu-figural-serial-1",
-    counts: [1, 2, 3, 4],
-    expected: 5,
-    options: [3, 5, 6, 7, 8],
-    explanation:
-      "Jumlah titik bertambah 1 tiap langkah (1, 2, 3, 4), jadi gambar berikutnya berisi 5 titik.",
-  },
-  {
-    slug: "tiu-figural-serial-2",
-    counts: [2, 4, 6, 8],
-    expected: 10,
-    options: [10, 9, 11, 12, 8],
-    explanation:
-      "Jumlah titik bertambah 2 tiap langkah (2, 4, 6, 8), jadi gambar berikutnya berisi 10 titik.",
-  },
-  {
-    slug: "tiu-figural-serial-3",
-    counts: [1, 3, 5, 7],
-    expected: 9,
-    options: [8, 11, 9, 10, 12],
-    explanation:
-      "Jumlah titik bertambah 2 tiap langkah (1, 3, 5, 7), jadi gambar berikutnya berisi 9 titik.",
-  },
-].map(({ slug, counts, expected, options, explanation }) => ({
-  slug,
-  stem: `Perhatikan rangkaian gambar dengan jumlah titik ${counts.join(", ")}, dan seterusnya. Gambar selanjutnya adalah ...`,
-  figureSvg: sequenceSvg(counts),
-  explanation,
-  options: figureOptions(options, expected),
-}));
-
-// ---- Figural Analogi: A : B :: C : ? dengan selisih tetap (B − A) ----
-const analogi: Question[] = [
-  {
-    slug: "tiu-figural-analogi-1",
-    counts: [2, 5, 3],
-    expected: 6,
-    options: [6, 5, 7, 8, 4],
-    explanation:
-      "Hubungan gambar pertama ke kedua adalah bertambah 3 titik (2 → 5). Diterapkan pada gambar ketiga (3), hasilnya 3 + 3 = 6 titik.",
-  },
-  {
-    slug: "tiu-figural-analogi-2",
-    counts: [1, 4, 6],
-    expected: 9,
-    options: [8, 9, 10, 7, 11],
-    explanation:
-      "Gambar pertama ke kedua bertambah 3 titik (1 → 4). Diterapkan pada gambar ketiga (6), hasilnya 6 + 3 = 9 titik.",
-  },
-  {
-    slug: "tiu-figural-analogi-3",
-    counts: [3, 7, 2],
-    expected: 6,
-    options: [5, 7, 6, 8, 9],
-    explanation:
-      "Gambar pertama ke kedua bertambah 4 titik (3 → 7). Diterapkan pada gambar ketiga (2), hasilnya 2 + 4 = 6 titik.",
-  },
-].map(({ slug, counts, expected, options, explanation }) => ({
-  slug,
-  stem: `Gambar berisi ${counts[0]} titik berbanding gambar berisi ${counts[1]} titik, sebagaimana gambar berisi ${counts[2]} titik berbanding ...`,
-  figureSvg: sequenceSvg(counts),
-  explanation,
-  options: figureOptions(options, expected),
-}));
-
-// ---- Figural Matriks: matriks 3 × 3 bergambar, sel kanan bawah dicari ----
+// ---- Sel bergambar bersama untuk Serial, Analogi, dan Matriks ----
 // Tiap sel ditandai data-* agar tes bisa menurunkan jawaban tanpa membaca generator.
-type Cell = { shape: "lingkaran" | "segitiga" | "persegi" | "panah"; count: 1 | 2 | 3; fill: "kosong" | "setengah" | "penuh"; rot: 0 | 90 | 180 };
+type Cell = { shape: "lingkaran" | "segitiga" | "persegi" | "panah"; count: 1 | 2 | 3; fill: "kosong" | "setengah" | "penuh"; rot: 0 | 90 | 180 | 270 };
 const INK = "#2C40A7";
 const CELL = 96;
 
@@ -170,7 +55,27 @@ function cellSvg(cell: Cell, x: number, y: number, id: string): string {
   for (let i = 0; i < cell.count; i++) shapes += shapeSvg(cell, first + i * step, y + CELL / 2, s, id);
   const clip = cell.fill === "setengah" ? `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${CELL / 2}" height="${CELL}"/></clipPath>` : "";
   const attrs = (["shape", "count", "fill", "rot"] as const).map((k) => ` data-${k}="${cell[k]}"`).join("");
-  return `<g data-cell${attrs}>${clip}<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="8" fill="#fff" stroke="#E6DCC8" stroke-width="2"/>${shapes}</g>`;
+  return `<g data-cell="1"${attrs}>${clip}<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="8" fill="#fff" stroke="#E6DCC8" stroke-width="2"/>${shapes}</g>`;
+}
+
+function blankSvg(x: number, y: number): string {
+  return `<g data-cell="1" data-blank="1"><rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="8" fill="#FDE3F1" stroke="#F237A1" stroke-width="3" stroke-dasharray="8 6"/><text x="${x + CELL / 2}" y="${y + CELL / 2 + 16}" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="700" fill="#F237A1">?</text></g>`;
+}
+
+/** Sel berjajar mendatar; sel null menjadi kotak tanya, seps mengisi celah (misalnya ":"). */
+function rowSvg(row: (Cell | null)[], seps: string[] = []): string {
+  const gap = 34;
+  const width = row.length * CELL + row.length * gap;
+  let inner = "";
+  row.forEach((cell, i) => {
+    const x = gap / 2 + i * (CELL + gap);
+    inner += cell ? cellSvg(cell, x, 8, `h${i}`) : blankSvg(x, 8);
+    const sep = seps[i];
+    if (sep) {
+      inner += `<text x="${x + CELL + gap / 2}" y="${8 + CELL / 2 + 10}" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="${INK}">${sep}</text>`;
+    }
+  });
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${CELL + 16}" viewBox="0 0 ${width} ${CELL + 16}">${inner}</svg>`;
 }
 
 function matrixSvg(grid: Cell[]): string {
@@ -182,7 +87,7 @@ function matrixSvg(grid: Cell[]): string {
     const y = gap + Math.floor(i / 3) * (CELL + gap);
     inner +=
       i === 8
-        ? `<g data-cell data-blank><rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="8" fill="#FDE3F1" stroke="#F237A1" stroke-width="3" stroke-dasharray="8 6"/><text x="${x + CELL / 2}" y="${y + CELL / 2 + 16}" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="700" fill="#F237A1">?</text></g>`
+        ? blankSvg(x, y)
         : cellSvg(grid[i]!, x, y, `h${i}`);
   }
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">${inner}</svg>`;
@@ -210,7 +115,7 @@ const matrixSpecs: MatrixSpec[] = [
     answer: c({ shape: "persegi", count: 3 }),
     distractors: [c({ shape: "persegi", count: 2 }), c({ shape: "segitiga", count: 3 }), c({ shape: "lingkaran", count: 3 }), c({ shape: "persegi", count: 3, fill: "penuh" })],
     explanation:
-      "Setiap baris memakai satu bentuk yang sama (lingkaran, segitiga, persegi), dan dari kiri ke kanan jumlahnya bertambah satu, satu, dua, tiga. Baris ketiga berisi persegi, jadi kotak terakhir berisi tiga persegi kosong.",
+      "Setiap baris memakai satu bentuk yang sama (lingkaran, segitiga, persegi), dan dari kiri ke kanan jumlahnya satu, dua, lalu tiga. Baris ketiga berisi persegi, jadi kotak terakhir berisi tiga persegi kosong.",
   },
   {
     // bentuk berputar seperti bujur sangkar Latin, isian tetap per kolom
@@ -234,23 +139,140 @@ const matrixSpecs: MatrixSpec[] = [
   },
 ];
 
-const matriks: Question[] = matrixSpecs.map(({ slug, stem, grid, answer, distractors, explanation }, n) => {
-  // Posisi kunci digeser per soal supaya tidak selalu di huruf yang sama.
+/** Lima opsi gambar; posisi kunci digeser per soal (shift) supaya tidak selalu di huruf yang sama. */
+function cellOptions(answer: Cell, distractors: Cell[], shift: number): Option[] {
   const order = [...distractors];
-  order.splice((n * 2 + 1) % 5, 0, answer);
-  return {
-    slug,
-    stem,
-    figureSvg: matrixSvg(grid),
-    explanation,
-    options: order.map((cell, i) => ({
-      key: KEYS[i]! as string,
-      text: `Gambar ${KEYS[i]!}`,
-      figureSvg: optionSvg(cell, `o${i}`),
-      points: cell === answer ? 5 : 0,
-    })),
-  };
-});
+  order.splice(shift % 5, 0, answer);
+  return order.map((cell, i) => ({
+    key: KEYS[i]! as string,
+    text: `Gambar ${KEYS[i]!}`,
+    figureSvg: optionSvg(cell, `o${i}`),
+    points: cell === answer ? 5 : 0,
+  }));
+}
+
+const matriks: Question[] = matrixSpecs.map(({ slug, stem, grid, answer, distractors, explanation }, n) => ({
+  slug,
+  stem,
+  figureSvg: matrixSvg(grid),
+  explanation,
+  options: cellOptions(answer, distractors, n * 2 + 1),
+}));
+
+// ---- Figural Serial: empat gambar berurutan, cari gambar kelima ----
+type RowSpec = { slug: string; stem: string; row: Cell[]; answer: Cell; distractors: Cell[]; explanation: string };
+const panah = (rot: Cell["rot"], over: Partial<Cell> = {}) => c({ shape: "panah", rot, ...over });
+
+const serialSpecs: RowSpec[] = [
+  {
+    slug: "tiu-figural-serial-1",
+    stem: "Perhatikan urutan gambar di atas. Gambar mana yang tepat untuk kotak bertanda tanya?",
+    row: [panah(0), panah(90), panah(180), panah(270)],
+    answer: panah(0),
+    distractors: [panah(90), panah(180), panah(270), panah(0, { count: 2 })],
+    explanation:
+      "Panah berputar 90 derajat searah jarum jam di setiap langkah: atas, kanan, bawah, kiri. Langkah berikutnya kembali menunjuk ke atas.",
+  },
+  {
+    slug: "tiu-figural-serial-2",
+    stem: "Gambar-gambar di atas tersusun menurut pola bentuk dan isian. Gambar mana yang melanjutkan urutan itu?",
+    row: [
+      c({ shape: "segitiga" }),
+      c({ shape: "persegi", fill: "penuh" }),
+      c({ shape: "lingkaran" }),
+      c({ shape: "segitiga", fill: "penuh" }),
+    ],
+    answer: c({ shape: "persegi" }),
+    distractors: [
+      c({ shape: "persegi", fill: "penuh" }),
+      c({ shape: "lingkaran" }),
+      c({ shape: "segitiga" }),
+      c({ shape: "persegi", fill: "setengah" }),
+    ],
+    explanation:
+      "Bentuknya berulang segitiga, persegi, lingkaran, lalu kembali ke segitiga, jadi berikutnya persegi. Isiannya berganti kosong dan penuh, jadi berikutnya kosong. Jawabannya persegi kosong.",
+  },
+  {
+    slug: "tiu-figural-serial-3",
+    stem: "Lanjutkan urutan gambar di atas. Gambar mana yang tepat mengisi kotak bertanda tanya?",
+    row: [
+      panah(180, { count: 2, fill: "setengah" }),
+      panah(90, { count: 2, fill: "penuh" }),
+      panah(0, { count: 2, fill: "setengah" }),
+      panah(270, { count: 2, fill: "penuh" }),
+    ],
+    answer: panah(180, { count: 2, fill: "setengah" }),
+    distractors: [
+      panah(180, { count: 2, fill: "penuh" }),
+      panah(90, { count: 2, fill: "setengah" }),
+      panah(0, { count: 2, fill: "setengah" }),
+      panah(180, { count: 1, fill: "setengah" }),
+    ],
+    explanation:
+      "Panah berputar 90 derajat berlawanan arah jarum jam di setiap langkah: bawah, kanan, atas, kiri, lalu kembali ke bawah. Isiannya berganti setengah dan penuh, jadi berikutnya setengah. Jumlahnya tetap dua.",
+  },
+];
+
+const serial: Question[] = serialSpecs.map(({ slug, stem, row, answer, distractors, explanation }, n) => ({
+  slug,
+  stem,
+  figureSvg: rowSvg([...row, null]),
+  explanation,
+  options: cellOptions(answer, distractors, n * 2 + 2),
+}));
+
+// ---- Figural Analogi: A : B = C : ?, perubahan A ke B diterapkan pada C ----
+const analogiSpecs: RowSpec[] = [
+  {
+    slug: "tiu-figural-analogi-1",
+    stem: "Gambar pertama berhubungan dengan gambar kedua. Gambar mana yang berhubungan dengan gambar ketiga dengan cara yang sama?",
+    row: [panah(0), panah(90), panah(180)],
+    answer: panah(270),
+    distractors: [panah(90), panah(0), panah(180), panah(270, { fill: "penuh" })],
+    explanation:
+      "Dari gambar pertama ke kedua, panah berputar 90 derajat searah jarum jam (atas menjadi kanan). Panah ketiga menunjuk ke bawah, jadi setelah diputar ia menunjuk ke kiri.",
+  },
+  {
+    slug: "tiu-figural-analogi-2",
+    stem: "Perhatikan hubungan pasangan gambar di atas. Gambar mana yang melengkapi pasangan kedua?",
+    row: [c({ shape: "lingkaran" }), c({ shape: "lingkaran", count: 2, fill: "penuh" }), c({ shape: "segitiga" })],
+    answer: c({ shape: "segitiga", count: 2, fill: "penuh" }),
+    distractors: [
+      c({ shape: "segitiga", count: 2 }),
+      c({ shape: "segitiga", fill: "penuh" }),
+      c({ shape: "lingkaran", count: 2, fill: "penuh" }),
+      c({ shape: "segitiga", count: 3, fill: "penuh" }),
+    ],
+    explanation:
+      "Lingkaran kosong berubah menjadi dua lingkaran penuh: jumlahnya bertambah satu dan isinya menjadi penuh. Perubahan yang sama pada segitiga kosong menghasilkan dua segitiga penuh.",
+  },
+  {
+    slug: "tiu-figural-analogi-3",
+    stem: "Terapkan hubungan pasangan pertama pada gambar ketiga. Gambar mana yang tepat untuk kotak bertanda tanya?",
+    row: [
+      c({ shape: "persegi", count: 3, fill: "setengah" }),
+      c({ shape: "persegi", fill: "setengah" }),
+      c({ shape: "lingkaran", count: 3, fill: "setengah" }),
+    ],
+    answer: c({ shape: "lingkaran", fill: "setengah" }),
+    distractors: [
+      c({ shape: "lingkaran", count: 2, fill: "setengah" }),
+      c({ shape: "persegi", fill: "setengah" }),
+      c({ shape: "lingkaran", fill: "penuh" }),
+      c({ shape: "lingkaran", count: 3, fill: "setengah" }),
+    ],
+    explanation:
+      "Tiga persegi berubah menjadi satu persegi: jumlahnya berkurang dua, sedangkan bentuk dan isiannya tetap. Tiga lingkaran setengah isi berubah dengan cara yang sama menjadi satu lingkaran setengah isi.",
+  },
+];
+
+const analogi: Question[] = analogiSpecs.map(({ slug, stem, row, answer, distractors, explanation }, n) => ({
+  slug,
+  stem,
+  figureSvg: rowSvg([...row, null], [":", "=", ":"]),
+  explanation,
+  options: cellOptions(answer, distractors, n * 2 + 3),
+}));
 
 const files: File[] = [
   {

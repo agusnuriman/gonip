@@ -3,82 +3,88 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import type { QuestionFile } from "@/lib/exam/question";
 
-const CONTENT_DIR = path.resolve(process.cwd(), "content/questions");
+const load = (name: string) =>
+  JSON.parse(readFileSync(path.resolve(process.cwd(), "content/questions", name), "utf8")) as QuestionFile;
 
-function load(name: string): QuestionFile {
-  return JSON.parse(
-    readFileSync(path.join(CONTENT_DIR, name), "utf8"),
-  ) as QuestionFile;
-}
+const ATTRS = ["shape", "count", "fill", "rot"] as const;
+type Cell = Partial<Record<(typeof ATTRS)[number], string>>;
+const NUMERIC = new Set(["count", "rot"]);
 
-/** Hitung titik per kelompok <g> pada sebuah SVG. */
-function groupCounts(svg: string): number[] {
-  return [...svg.matchAll(/<g>([\s\S]*?)<\/g>/g)].map(
-    (match) => (match[1]!.match(/<circle/g) ?? []).length,
-  );
-}
-
-type Rule = (stemCounts: number[]) => number;
-
-const RULES: Record<string, Rule> = {
-  // Serial: selisih tetap antar langkah, cari langkah berikutnya.
-  "Figural Serial": (counts) => {
-    const delta = counts[1]! - counts[0]!;
-    for (let i = 1; i < counts.length; i++) {
-      expect(counts[i]! - counts[i - 1]!, "selisih serial harus tetap").toBe(
-        delta,
-      );
+/** Atribut tiap sel <g data-cell="1" ...>, urut kiri ke kanan; kotak tanya bernilai null. */
+function cells(svg: string): (Cell | null)[] {
+  return [...svg.matchAll(/<g data-cell="1"([^>]*)>/g)].map(([, attrs]) => {
+    if (attrs!.includes("data-blank")) return null;
+    const cell: Cell = {};
+    for (const a of ATTRS) {
+      const m = new RegExp(`data-${a}="([^"]+)"`).exec(attrs!);
+      if (m) cell[a] = m[1]!;
     }
-    return counts[counts.length - 1]! + delta;
-  },
-  // Analogi: A : B :: C : ? dengan selisih (B − A) diterapkan ke C.
-  "Figural Analogi": (counts) => {
-    expect(counts.length).toBe(3);
-    return counts[2]! + (counts[1]! - counts[0]!);
-  },
-};
+    return cell;
+  });
+}
 
-function verify(file: QuestionFile) {
-  const rule = RULES[file.topic];
-  expect(rule, `aturan untuk topik ${file.topic}`).toBeDefined();
-  for (const question of file.questions) {
-    const stemCounts = groupCounts(question.figureSvg!);
-    const expected = rule(stemCounts);
-    const optionCounts = question.options.map(
-      (option) => groupCounts(option.figureSvg!)[0]!,
-    );
+const norm = (a: string, v: number) => String(a === "rot" ? ((v % 360) + 360) % 360 : v);
 
-    // Tepat satu opsi memenuhi aturan, dan opsinya berbeda semua.
-    expect(
-      new Set(optionCounts).size,
-      `${question.slug}: jumlah titik opsi harus unik`,
-    ).toBe(5);
-    const matching = optionCounts.filter((count) => count === expected);
-    expect(
-      matching.length,
-      `${question.slug}: tepat satu opsi = ${expected} titik`,
-    ).toBe(1);
+/** Serial: angka bertambah tetap (rot memutar), kategori berulang dengan periode terkecil. */
+function nextInSeries(seq: Cell[]): Cell {
+  const out: Cell = {};
+  for (const a of ATTRS) {
+    const vals = seq.map((c) => c[a]);
+    if (vals[0] === undefined) continue;
+    if (NUMERIC.has(a)) {
+      const nums = vals.map(Number);
+      const d = nums[1]! - nums[0]!;
+      nums.forEach((n, i) => i && expect(norm(a, n - nums[i - 1]!), `${a} harus berselisih tetap`).toBe(norm(a, d)));
+      out[a] = norm(a, nums.at(-1)! + d);
+    } else {
+      const p = [1, 2, 3].find((p) => vals.every((v, i) => i < p || v === vals[i - p]));
+      expect(p, `${a} harus berulang`).toBeDefined();
+      out[a] = vals[vals.length - p!];
+    }
+  }
+  return out;
+}
 
-    // Opsi yang memenuhi aturan harus yang berpoin 5; sisanya 0.
-    const matchIndex = optionCounts.indexOf(expected);
-    question.options.forEach((option, index) => {
-      expect(option.points, `${question.slug} opsi ${option.key}`).toBe(
-        index === matchIndex ? 5 : 0,
-      );
-    });
+/** Analogi A : B = C : ?, perubahan A ke B diterapkan pada C. */
+function analogy(A: Cell, B: Cell, C: Cell): Cell {
+  const out: Cell = {};
+  for (const a of ATTRS) {
+    if (A[a] === undefined) continue;
+    if (A[a] === B[a]) out[a] = C[a];
+    else if (NUMERIC.has(a)) out[a] = norm(a, Number(C[a]) + Number(B[a]) - Number(A[a]));
+    else {
+      expect(C[a], `${a}: C harus sama dengan A agar perubahannya bisa diterapkan`).toBe(A[a]);
+      out[a] = B[a];
+    }
+  }
+  return out;
+}
+
+function verify(name: string, solve: (grid: Cell[]) => Cell) {
+  const file = load(name);
+  expect(file.questions).toHaveLength(3);
+  for (const q of file.questions) {
+    const grid = cells(q.figureSvg!);
+    expect(grid.at(-1), `${q.slug}: sel terakhir kotak tanya`).toBeNull();
+    expect(grid.slice(0, -1).every(Boolean)).toBe(true);
+    const want = JSON.stringify(solve(grid.slice(0, -1) as Cell[]));
+    const opts = q.options.map((o) => JSON.stringify(cells(o.figureSvg!)[0]));
+    expect(new Set(opts).size, `${q.slug}: opsi berbeda semua`).toBe(5);
+    expect(opts.filter((o) => o === want), `${q.slug}: tepat satu opsi ${want}`).toHaveLength(1);
+    q.options.forEach((o, i) => expect(o.points).toBe(opts[i] === want ? 5 : 0));
+    expect(q.stem, `${q.slug}: teks soal tidak membocorkan jawaban`).not.toMatch(/\d|titik/);
   }
 }
 
-describe("TIU Figural hasil generator: hanya satu opsi memenuhi aturan", () => {
-  it("Figural Serial (3 soal)", () => {
-    const file = load("tiu-figural-serial.json");
-    expect(file.questions.length).toBe(3);
-    verify(file);
-  });
-
-  it("Figural Analogi (3 soal)", () => {
-    const file = load("tiu-figural-analogi.json");
-    expect(file.questions.length).toBe(3);
-    verify(file);
-  });
+describe("TIU Figural bergambar: tepat satu opsi memenuhi aturan", () => {
+  it("Figural Serial: empat gambar berurutan, cari gambar kelima", () =>
+    verify("tiu-figural-serial.json", (g) => {
+      expect(g).toHaveLength(4);
+      return nextInSeries(g);
+    }));
+  it("Figural Analogi: A : B = C : ?", () =>
+    verify("tiu-figural-analogi.json", (g) => {
+      expect(g).toHaveLength(3);
+      return analogy(g[0]!, g[1]!, g[2]!);
+    }));
 });

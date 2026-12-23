@@ -12,7 +12,7 @@ type Cell = Partial<Record<(typeof ATTRS)[number], string>>;
 
 /** Baca atribut tiap sel <g data-cell ...> dari SVG, berurutan baris demi baris. */
 function cells(svg: string): (Cell | null)[] {
-  return [...svg.matchAll(/<g data-cell([^>]*)>/g)].map(([, attrs]) => {
+  return [...svg.matchAll(/<g data-cell="1"([^>]*)>/g)].map(([, attrs]) => {
     if (attrs!.includes("data-blank")) return null;
     const cell: Cell = {};
     for (const a of ATTRS) {
