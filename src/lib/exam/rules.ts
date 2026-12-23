@@ -26,7 +26,7 @@ export const BLUEPRINT: { section: Section; topic: string; count: number }[] = [
   { section: "TWK", topic: "Nasionalisme", count: 6 },
   { section: "TWK", topic: "Integritas", count: 6 },
   { section: "TWK", topic: "Bela Negara", count: 6 },
-  { section: "TWK", topic: "Konsensus Kebangsaan", count: 6 },
+  { section: "TWK", topic: "Empat Konsensus Kebangsaan", count: 6 },
   { section: "TWK", topic: "Bahasa Indonesia", count: 6 },
   { section: "TIU", topic: "Silogisme", count: 4 },
   { section: "TIU", topic: "Penalaran Induktif", count: 3 },
@@ -41,7 +41,7 @@ export const BLUEPRINT: { section: Section; topic: string; count: number }[] = [
   { section: "TKP", topic: "Pelayanan Publik", count: 8 },
   { section: "TKP", topic: "Jejaring Kerja", count: 8 },
   { section: "TKP", topic: "Sosial Budaya", count: 8 },
-  { section: "TKP", topic: "Teknologi Informasi", count: 7 },
+  { section: "TKP", topic: "Adaptasi terhadap Perkembangan TIK", count: 7 },
   { section: "TKP", topic: "Profesionalisme", count: 7 },
   { section: "TKP", topic: "Anti Radikalisme", count: 7 },
 ];

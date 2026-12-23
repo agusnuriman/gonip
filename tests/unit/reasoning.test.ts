@@ -137,16 +137,31 @@ const ANALITIS: Record<
       (p) => p.D === 4,
     ],
   },
-  // Tinggi: posisi 1 = tertinggi. Rina<Sari<Umar<Tono.
-  "tiu-analitis-4": {
-    entities: ["Rina", "Sari", "Tono", "Umar"],
-    constraints: [
-      (p) => p.Rina! < p.Sari!,
-      (p) => p.Sari! < p.Umar!,
-      (p) => p.Umar! < p.Tono!,
-    ],
-  },
 };
+
+// Kombinasi: pilih 3 dari 5. Eko wajib, Arif dan Bayu tidak bersama, Citra hanya bila ada Dewi.
+const TIM_SYARAT: ((tim: Set<string>) => boolean)[] = [
+  (tim) => tim.size === 3,
+  (tim) => tim.has("Eko"),
+  (tim) => !(tim.has("Arif") && tim.has("Bayu")),
+  (tim) => !tim.has("Citra") || tim.has("Dewi"),
+];
+
+describe("Penalaran Analitis: kombinasi tim bersyarat", () => {
+  it("tiu-analitis-4: tepat satu opsi memenuhi semua syarat dan opsi itu kuncinya", () => {
+    const question = load("tiu-penalaran-analitis.json").questions.find(
+      (q) => q.slug === "tiu-analitis-4",
+    );
+    expect(question).toBeDefined();
+    const valid = question!.options.filter((option) =>
+      TIM_SYARAT.every((syarat) => syarat(new Set(option.text.split(", ")))),
+    );
+    expect(valid).toHaveLength(1);
+    question!.options.forEach((option) => {
+      expect(option.points, `opsi ${option.key}`).toBe(option === valid[0] ? 5 : 0);
+    });
+  });
+});
 
 describe("Silogisme: tepat satu simpulan valid lewat tabel kebenaran", () => {
   const file = load("tiu-silogisme.json");

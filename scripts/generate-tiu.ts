@@ -1,5 +1,5 @@
 /**
- * Generator TIU numerik: Berhitung (4), Deret Angka (4), Perbandingan Kuantitatif (3).
+ * Generator TIU numerik: Berhitung (4), Deret Angka (4), Perbandingan Kuantitatif (3; satu soal tiga data).
  * Kunci dihitung oleh kode (bukan ditulis tangan), lalu berkas JSON ditulis ke content/questions/.
  * Jalankan: node node_modules\tsx\dist\cli.mjs scripts/generate-tiu.ts
  */
@@ -175,19 +175,43 @@ const perbandingan: Question[] = [
     Q: 3 * 5,
     explanation: "P = 15 dan Q = 15, jadi P sama dengan Q.",
   },
-  {
-    slug: "tiu-perbandingan-3",
-    stem: "Diketahui P = 7 × 3 dan Q = 6 × 4. Hubungan yang benar antara P dan Q adalah ...",
-    P: 7 * 3,
-    Q: 6 * 4,
-    explanation: "P = 21 dan Q = 24, jadi P lebih kecil daripada Q.",
-  },
 ].map(({ slug, stem, P, Q, explanation }) => ({
   slug,
   stem,
   explanation,
   options: relationOptions(P, Q).options,
 }));
+
+/** Tiga data (naskah: "dua atau tiga data"): kunci = urutan naik yang dihitung dari nilainya. */
+function orderOptions(values: Record<string, number>, candidates: string[]): Option[] {
+  if (new Set(Object.values(values)).size !== Object.keys(values).length) {
+    throw new Error("nilai harus berbeda agar urutannya tunggal");
+  }
+  const truth = Object.keys(values)
+    .sort((a, b) => values[a]! - values[b]!)
+    .join(" < ");
+  if (candidates.filter((c) => c === truth).length !== 1) {
+    throw new Error(`opsi harus memuat "${truth}" tepat sekali`);
+  }
+  return candidates.map((text, i) => ({
+    key: KEYS[i]! as string,
+    text,
+    points: text === truth ? 5 : 0,
+  }));
+}
+
+perbandingan.push({
+  slug: "tiu-perbandingan-3",
+  stem: "Diketahui P = 7 × 3, Q = 6 × 4, dan R = 45 − 23. Urutan yang benar dari nilai terkecil ke terbesar adalah ...",
+  explanation: "P = 21, Q = 24, dan R = 22. Dari yang terkecil: P (21), R (22), lalu Q (24).",
+  options: orderOptions({ P: 7 * 3, Q: 6 * 4, R: 45 - 23 }, [
+    "Q < P < R",
+    "P < R < Q",
+    "P < Q < R",
+    "R < P < Q",
+    "R < Q < P",
+  ]),
+});
 
 const files: File[] = [
   { section: "TIU", topic: "Berhitung", status: "draft", questions: berhitung },

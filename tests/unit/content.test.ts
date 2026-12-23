@@ -117,9 +117,9 @@ describe("paket soal content/questions", () => {
     }
   });
 
-  it("setiap soal Konsensus Kebangsaan punya reference", () => {
+  it("setiap soal Empat Konsensus Kebangsaan punya reference", () => {
     const konsensus = allQuestions.filter(
-      (question) => question.topic === "Konsensus Kebangsaan",
+      (question) => question.topic === "Empat Konsensus Kebangsaan",
     );
     expect(konsensus.length).toBeGreaterThan(0);
     for (const question of konsensus) {

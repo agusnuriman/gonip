@@ -38,7 +38,7 @@ const DERET: Record<string, string> = {
 const PERBANDINGAN: Record<string, string> = {
   "tiu-perbandingan-1": "P lebih besar daripada Q", // 20 vs 18
   "tiu-perbandingan-2": "P sama dengan Q", // 15 vs 15
-  "tiu-perbandingan-3": "P lebih kecil daripada Q", // 21 vs 24
+  "tiu-perbandingan-3": "P < R < Q", // tiga data: 21, 22, 24
 };
 
 describe("TIU numerik hasil generator", () => {

@@ -69,32 +69,32 @@
     },
     {
       "slug": "tiu-perbandingan-3",
-      "stem": "Diketahui P = 7 × 3 dan Q = 6 × 4. Hubungan yang benar antara P dan Q adalah ...",
-      "explanation": "P = 21 dan Q = 24, jadi P lebih kecil daripada Q.",
+      "stem": "Diketahui P = 7 × 3, Q = 6 × 4, dan R = 45 − 23. Urutan yang benar dari nilai terkecil ke terbesar adalah ...",
+      "explanation": "P = 21, Q = 24, dan R = 22. Dari yang terkecil: P (21), R (22), lalu Q (24).",
       "options": [
         {
           "key": "A",
-          "text": "P lebih besar daripada Q",
+          "text": "Q < P < R",
           "points": 0
         },
         {
           "key": "B",
-          "text": "P lebih kecil daripada Q",
+          "text": "P < R < Q",
           "points": 5
         },
         {
           "key": "C",
-          "text": "P sama dengan Q",
+          "text": "P < Q < R",
           "points": 0
         },
         {
           "key": "D",
-          "text": "P sama dengan dua kali Q",
+          "text": "R < P < Q",
           "points": 0
         },
         {
           "key": "E",
-          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "text": "R < Q < P",
           "points": 0
         }
       ]

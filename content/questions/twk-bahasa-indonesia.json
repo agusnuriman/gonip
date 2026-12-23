@@ -5,15 +5,35 @@
   "questions": [
     {
       "slug": "twk-bahasa-1",
-      "stem": "Penulisan kata baku yang tepat terdapat pada kata ...",
+      "stem": "Bacalah paragraf berikut.\n\nBanyak kantor pelayanan kini menyediakan antrean daring. Warga dapat mengambil nomor dari rumah dan datang mendekati giliran mereka. Waktu tunggu di kantor menjadi lebih singkat, dan ruang tunggu tidak lagi penuh sesak. Meski begitu, sebagian warga lanjut usia masih kesulitan memakai aplikasi sehingga kantor tetap membuka loket antrean langsung.\n\nGagasan utama paragraf tersebut adalah ...",
       "options": [
-        { "key": "A", "text": "analisa", "points": 0 },
-        { "key": "B", "text": "resiko", "points": 0 },
-        { "key": "C", "text": "kualitas", "points": 5 },
-        { "key": "D", "text": "praktek", "points": 0 },
-        { "key": "E", "text": "nasehat", "points": 0 }
+        {
+          "key": "A",
+          "text": "Warga lanjut usia kesulitan memakai aplikasi antrean",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Ruang tunggu kantor pelayanan selalu penuh sesak",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Antrean daring memudahkan pelayanan, tetapi antrean langsung tetap diperlukan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Semua warga wajib memakai aplikasi untuk mendapat layanan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Warga sebaiknya datang lebih awal ke kantor pelayanan",
+          "points": 0
+        }
       ],
-      "explanation": "Bentuk baku menurut KBBI adalah kualitas, sedangkan bentuk tidak bakunya antara lain analisa (analisis), resiko (risiko), praktek (praktik), dan nasehat (nasihat)."
+      "explanation": "Paragraf membahas manfaat antrean daring lalu menambahkan bahwa loket langsung tetap dibuka untuk warga yang kesulitan. Gagasan yang mencakup keduanya adalah C. Pilihan A hanya rincian, B bertentangan dengan isi paragraf, D dan E tidak disebutkan."
     },
     {
       "slug": "twk-bahasa-2",
@@ -24,7 +44,11 @@
           "text": "Pemerintah memperbaiki sistim administrasi desa.",
           "points": 0
         },
-        { "key": "B", "text": "Apotik itu menjual obat generik.", "points": 0 },
+        {
+          "key": "B",
+          "text": "Apotik itu menjual obat generik.",
+          "points": 0
+        },
         {
           "key": "C",
           "text": "Ia memberi nasehat kepada adiknya.",
@@ -79,37 +103,97 @@
       "slug": "twk-bahasa-4",
       "stem": "Penulisan huruf kapital yang tepat terdapat pada kalimat ...",
       "options": [
-        { "key": "A", "text": "Ia lahir di Pulau jawa.", "points": 0 },
-        { "key": "B", "text": "Ia lahir di pulau Jawa.", "points": 0 },
-        { "key": "C", "text": "ia lahir di Pulau Jawa.", "points": 0 },
-        { "key": "D", "text": "Ia Lahir Di Pulau Jawa.", "points": 0 },
-        { "key": "E", "text": "Ia lahir di Pulau Jawa.", "points": 5 }
+        {
+          "key": "A",
+          "text": "Ia lahir di Pulau jawa.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Ia lahir di pulau Jawa.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "ia lahir di Pulau Jawa.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Ia Lahir Di Pulau Jawa.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Ia lahir di Pulau Jawa.",
+          "points": 5
+        }
       ],
       "explanation": "Unsur geografi yang diikuti nama diri ditulis dengan huruf kapital (Pulau Jawa), dan huruf pertama kalimat juga kapital."
     },
     {
       "slug": "twk-bahasa-5",
-      "stem": "Sinonim kata evolusi dalam kalimat 'Perubahan itu berlangsung secara evolusi' adalah ...",
+      "stem": "Bacalah teks berikut.\n\nPerpustakaan daerah mencatat jumlah pengunjung turun selama dua tahun terakhir. Pada periode yang sama, peminjaman buku elektronik melalui aplikasi perpustakaan naik hampir dua kali lipat. Kepala perpustakaan berencana menambah koleksi buku elektronik dan mengadakan kelas literasi digital.\n\nSimpulan yang paling tepat berdasarkan teks tersebut adalah ...",
       "options": [
-        { "key": "A", "text": "perubahan mendadak", "points": 0 },
-        { "key": "B", "text": "perubahan berangsur-angsur", "points": 5 },
-        { "key": "C", "text": "perubahan karena paksaan", "points": 0 },
-        { "key": "D", "text": "perubahan sementara", "points": 0 },
-        { "key": "E", "text": "perubahan yang direncanakan", "points": 0 }
+        {
+          "key": "A",
+          "text": "Minat baca masyarakat menurun selama dua tahun terakhir",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian pembaca beralih dari datang langsung ke meminjam buku elektronik",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Perpustakaan daerah akan segera ditutup",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Buku cetak sudah tidak dibaca lagi oleh masyarakat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Kelas literasi digital menyebabkan jumlah pengunjung turun",
+          "points": 0
+        }
       ],
-      "explanation": "Evolusi berarti perubahan yang terjadi secara berangsur-angsur dan perlahan, berlawanan dengan revolusi yang berarti perubahan cepat."
+      "explanation": "Pengunjung turun sementara peminjaman buku elektronik naik, jadi simpulan yang didukung data adalah sebagian pembaca berpindah cara meminjam (B). Pilihan A bertentangan dengan naiknya peminjaman, C dan D tidak didukung teks, E keliru karena kelas literasi baru direncanakan."
     },
     {
       "slug": "twk-bahasa-6",
-      "stem": "Lawan kata (antonim) dari mayoritas adalah ...",
+      "stem": "Bacalah teks berikut.\n\n(1) Pemerintah kota membangun jalur sepeda sepanjang 12 kilometer tahun ini. (2) Jalur itu menghubungkan kawasan permukiman dengan pusat perkantoran. (3) Data dinas perhubungan mencatat rata-rata 800 pesepeda melintas setiap hari pada bulan pertama. (4) Jalur sepeda ini merupakan kebijakan terbaik yang pernah dibuat pemerintah kota. (5) Pemerintah berencana menambah jalur ke kawasan sekolah tahun depan.\n\nKalimat yang berisi opini adalah ...",
       "options": [
-        { "key": "A", "text": "mayor", "points": 0 },
-        { "key": "B", "text": "pluralitas", "points": 0 },
-        { "key": "C", "text": "kuantitas", "points": 0 },
-        { "key": "D", "text": "minoritas", "points": 5 },
-        { "key": "E", "text": "kualitas", "points": 0 }
+        {
+          "key": "A",
+          "text": "kalimat (1)",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "kalimat (2)",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kalimat (3)",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kalimat (4)",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "kalimat (5)",
+          "points": 0
+        }
       ],
-      "explanation": "Mayoritas berarti jumlah terbanyak, sehingga lawannya adalah minoritas yang berarti jumlah lebih sedikit."
+      "explanation": "Kalimat (4) berisi penilaian pribadi (kebijakan terbaik) yang tidak dapat dibuktikan dengan data. Kalimat lain berisi fakta yang dapat diperiksa: panjang jalur, rute, data pesepeda, dan rencana pemerintah."
     }
   ]
 }

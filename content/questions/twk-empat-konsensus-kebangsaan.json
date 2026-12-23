@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Empat Konsensus Kebangsaan",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-konsensus-1",
+      "stem": "Empat konsensus dasar bangsa Indonesia yang harus dijaga oleh setiap warga negara adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pancasila, UUD NRI 1945, NKRI, dan Bhinneka Tunggal Ika",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Pancasila, GBHN, NKRI, dan Sumpah Pemuda",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "UUD 1945, Ketetapan MPR, NKRI, dan Bhinneka Tunggal Ika",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Pancasila, UUD NRI 1945, negara serikat, dan Bhinneka Tunggal Ika",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Pancasila, Proklamasi, NKRI, dan Sumpah Pemuda",
+          "points": 0
+        }
+      ],
+      "explanation": "Empat konsensus dasar bangsa adalah Pancasila, UUD NRI Tahun 1945, NKRI, dan Bhinneka Tunggal Ika.",
+      "reference": "Modul Wawasan Kebangsaan, Lemhannas RI; diakses 23 Des 2026."
+    },
+    {
+      "slug": "twk-konsensus-2",
+      "stem": "Warga sebuah kelurahan berasal dari berbagai suku dan agama. Mereka akan membentuk panitia peringatan HUT RI. Langkah yang paling mencerminkan nilai Bhinneka Tunggal Ika adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Panitia diisi warga dari suku terbanyak agar keputusan cepat diambil",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Setiap kelompok menyelenggarakan acara sendiri agar tidak terjadi perselisihan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Acara hanya menampilkan budaya daerah setempat karena warga tinggal di daerah itu",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Panitia melibatkan perwakilan setiap kelompok dan acara menampilkan ragam budaya warga dalam satu rangkaian",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Warga pendatang diminta mengikuti keputusan warga asli tanpa ikut menyusun acara",
+          "points": 0
+        }
+      ],
+      "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu. Melibatkan semua kelompok dan menampilkan ragam budaya dalam satu acara (D) menyatukan perbedaan tanpa menghapusnya. Pilihan A dan E meminggirkan kelompok lain, B memecah warga, dan C mengabaikan keragaman warga.",
+      "reference": "UUD NRI Tahun 1945 Pasal 36A dan Pasal 32 ayat (1), mpr.go.id; diakses 23 Des 2026."
+    },
+    {
+      "slug": "twk-konsensus-3",
+      "stem": "Rapat warga tentang besaran iuran keamanan menemui jalan buntu karena pendapat warga terbelah. Sikap yang paling sesuai dengan sila keempat Pancasila adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ketua RT memutuskan sendiri karena rapat tidak menghasilkan kesepakatan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Bermusyawarah dengan mendengar alasan setiap pihak untuk mencapai mufakat; bila tidak tercapai, pemungutan suara dilakukan dan hasilnya dihormati bersama",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Iuran dibatalkan agar tidak ada warga yang merasa dirugikan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Warga yang paling banyak menyumbang diberi hak menentukan besaran iuran",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Keputusan ditunda tanpa batas waktu sampai semua warga setuju dengan sendirinya",
+          "points": 0
+        }
+      ],
+      "explanation": "Sila keempat menekankan kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan. Musyawarah untuk mufakat diutamakan; bila mufakat tidak tercapai, pemungutan suara dapat ditempuh dan hasilnya diterima dengan tanggung jawab (B). Pilihan A mengabaikan musyawarah, D mendasarkan keputusan pada harta, C dan E menghindari keputusan.",
+      "reference": "Pembukaan UUD NRI Tahun 1945 alinea keempat (rumusan Pancasila), mpr.go.id; diakses 23 Des 2026."
+    },
+    {
+      "slug": "twk-konsensus-4",
+      "stem": "Presiden dan wakil presiden dipilih langsung oleh rakyat dalam pemilihan umum setiap lima tahun. Ketentuan ini paling tepat dipahami sebagai wujud prinsip ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "negara hukum, karena pemilihan umum diatur dengan undang-undang",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "negara kesatuan, karena presiden memimpin seluruh wilayah Indonesia",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "pemisahan kekuasaan, karena presiden terpisah dari lembaga legislatif",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "otonomi daerah, karena rakyat di setiap daerah ikut memilih",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "kedaulatan rakyat yang dilaksanakan menurut Undang-Undang Dasar",
+          "points": 5
+        }
+      ],
+      "explanation": "Pasal 1 ayat (2) UUD NRI 1945 menyatakan kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Pasal 6A ayat (1) menjabarkannya: presiden dan wakil presiden dipilih dalam satu pasangan secara langsung oleh rakyat (E). Pilihan lain menyebut prinsip yang ada dalam UUD, tetapi bukan dasar pemilihan langsung.",
+      "reference": "UUD NRI Tahun 1945 Pasal 1 ayat (2) dan Pasal 6A ayat (1), mpr.go.id; diakses 23 Des 2026."
+    },
+    {
+      "slug": "twk-konsensus-5",
+      "stem": "Sekelompok orang mengusulkan perubahan UUD NRI 1945 agar Indonesia menjadi negara federal. Menurut UUD NRI 1945, usulan tersebut ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "dapat dilakukan bila disetujui sekurang-kurangnya dua pertiga anggota MPR",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "dapat dilakukan bila disetujui mayoritas rakyat melalui referendum",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "tidak dapat dilakukan karena bentuk Negara Kesatuan Republik Indonesia tidak dapat diubah",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "dapat dilakukan bila diusulkan oleh presiden kepada DPR",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "dapat dilakukan bila didukung oleh lebih dari separuh pemerintah provinsi",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 37 ayat (5) UUD NRI 1945 menyatakan khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan (C). Tata cara perubahan pasal lain dalam Pasal 37 ayat (1) sampai (4) tidak berlaku untuk bentuk negara.",
+      "reference": "UUD NRI Tahun 1945 Pasal 37 ayat (5), mpr.go.id; diakses 23 Des 2026."
+    },
+    {
+      "slug": "twk-konsensus-6",
+      "stem": "Sebuah pemerintah provinsi ingin mengatur sendiri pengembangan pariwisata di daerahnya. Dilihat dari prinsip NKRI dalam UUD NRI 1945, keinginan itu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "dapat dijalankan sebagai urusan pemerintahan daerah menurut asas otonomi, tetap dalam kerangka NKRI dan peraturan perundang-undangan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "bertentangan dengan NKRI karena semua urusan pemerintahan harus diatur pemerintah pusat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "hanya dapat dijalankan bila provinsi tidak lagi terikat aturan pemerintah pusat",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "hanya dapat dijalankan bila provinsi berubah status menjadi negara bagian",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "tidak dapat dijalankan karena pariwisata termasuk urusan politik luar negeri",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 18 ayat (1) dan (2) UUD NRI 1945 membagi NKRI atas daerah provinsi, kabupaten, dan kota yang mengatur dan mengurus sendiri urusan pemerintahan menurut asas otonomi dan tugas pembantuan. Otonomi dijalankan di dalam NKRI, bukan lepas darinya (A). Pilihan B menyamakan negara kesatuan dengan sentralisasi penuh, C dan D mengarah ke pemisahan, E keliru karena pariwisata bukan urusan politik luar negeri.",
+      "reference": "UUD NRI Tahun 1945 Pasal 18 ayat (1), (2), dan (5), mpr.go.id; diakses 23 Des 2026."
+    }
+  ]
+}

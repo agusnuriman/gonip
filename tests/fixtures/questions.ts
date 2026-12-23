@@ -33,7 +33,7 @@ export function fixtureFiles(): QuestionFile[] {
         stem: `Soal ${topic} nomor ${i + 1}: manakah pernyataan yang paling tepat?`,
         options,
         explanation: `Pilihan ${KEYS[correct]} paling tepat karena ${topic} nomor ${i + 1}.`,
-        ...(topic === "Konsensus Kebangsaan"
+        ...(topic === "Empat Konsensus Kebangsaan"
           ? { reference: "UUD NRI 1945, pasal yang relevan dengan soal." }
           : {}),
       };

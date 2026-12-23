@@ -16,6 +16,25 @@ test("kuota mengikuti format SKD 2026", () => {
   expect([count("TWK"), count("TIU"), count("TKP")]).toEqual([30, 35, 45]);
 });
 
+test("nama subtopik TWK dan TKP memakai istilah KepmenPANRB 674/2026", () => {
+  const topics = (section: Section) => BLUEPRINT.filter((b) => b.section === section).map((b) => b.topic);
+  expect(topics("TWK")).toEqual([
+    "Nasionalisme",
+    "Integritas",
+    "Bela Negara",
+    "Empat Konsensus Kebangsaan",
+    "Bahasa Indonesia",
+  ]);
+  expect(topics("TKP")).toEqual([
+    "Pelayanan Publik",
+    "Jejaring Kerja",
+    "Sosial Budaya",
+    "Adaptasi terhadap Perkembangan TIK",
+    "Profesionalisme",
+    "Anti Radikalisme",
+  ]);
+});
+
 test("durasi lebih panjang hanya untuk disabilitas netra", () => {
   expect(durationMinutes("umum")).toBe(100);
   expect(durationMinutes("disabilitas")).toBe(100);

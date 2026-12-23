@@ -1,6 +1,6 @@
 {
   "section": "TKP",
-  "topic": "Teknologi Informasi",
+  "topic": "Adaptasi terhadap Perkembangan TIK",
   "status": "draft",
   "questions": [
     {
@@ -37,67 +37,67 @@
     },
     {
       "slug": "tkp-ti-2",
-      "stem": "Anda menemukan indikasi data instansi bocor di internet. Anda ...",
+      "stem": "Instansi mewajibkan rapat koordinasi melalui konferensi video, sedangkan Anda terbiasa rapat tatap muka. Anda ...",
       "options": [
         {
           "key": "A",
-          "text": "Mengabaikannya karena bukan tugas Anda",
+          "text": "Meminta rapat tatap muka khusus untuk Anda",
           "points": 1
         },
         {
           "key": "B",
-          "text": "Segera melaporkan ke tim keamanan informasi dan mengamankan bukti",
-          "points": 5
-        },
-        {
-          "key": "C",
-          "text": "Menyebarkan informasi kebocoran ke banyak rekan",
+          "text": "Mengikuti rapat daring dengan kamera mati dan tidak ikut berdiskusi",
           "points": 2
         },
         {
+          "key": "C",
+          "text": "Mengikuti rapat daring dan mencatat hal yang belum dipahami untuk ditanyakan sesudahnya",
+          "points": 4
+        },
+        {
           "key": "D",
-          "text": "Menunggu arahan atasan tanpa bertindak",
-          "points": 3
+          "text": "Mempelajari fitur aplikasi lebih dulu, lalu aktif berdiskusi dalam rapat daring",
+          "points": 5
         },
         {
           "key": "E",
-          "text": "Memeriksa tingkat kebocoran lebih dulu lalu melapor",
-          "points": 4
+          "text": "Menitipkan pertanyaan kepada rekan yang mengikuti rapat",
+          "points": 3
         }
       ],
-      "explanation": "Melapor cepat dan mengamankan bukti (B,5) paling tepat; memeriksa lalu melapor (E,4) baik; menunggu arahan (D,3) lambat; menyebar ke rekan (C,2) memperluas risiko; mengabaikan (A,1) terburuk."
+      "explanation": "Mempelajari aplikasi lalu aktif berdiskusi (D,5) menunjukkan adaptasi penuh; ikut dan mencatat pertanyaan (C,4) baik tetapi kurang aktif; menitipkan pertanyaan (E,3) bergantung pada rekan; hadir tanpa berpartisipasi (B,2) hanya formalitas; meminta perlakuan khusus (A,1) menolak perubahan."
     },
     {
       "slug": "tkp-ti-3",
-      "stem": "Rekan meminta Anda membagikan kata sandi akun sistem milik Anda. Anda ...",
+      "stem": "Anda diminta menyusun laporan, dan tersedia aplikasi kecerdasan buatan yang dapat membuat draf dengan cepat. Anda ...",
       "options": [
         {
           "key": "A",
-          "text": "Memberikannya karena saling percaya",
-          "points": 1
-        },
-        {
-          "key": "B",
-          "text": "Menolak dan menyarankan prosedur akses resmi",
+          "text": "Memakai aplikasi untuk membuat draf, lalu memeriksa kebenaran isinya dan tidak memasukkan data rahasia instansi",
           "points": 5
         },
         {
-          "key": "C",
-          "text": "Memberikan dengan syarat dirahasiakan",
+          "key": "B",
+          "text": "Menyalin hasil aplikasi apa adanya agar laporan cepat selesai",
           "points": 2
         },
         {
+          "key": "C",
+          "text": "Memasukkan seluruh data internal instansi ke aplikasi agar hasilnya lengkap",
+          "points": 1
+        },
+        {
           "key": "D",
-          "text": "Melaporkan permintaan tersebut kepada atasan",
+          "text": "Tidak memakai aplikasi sama sekali karena khawatir hasilnya salah",
           "points": 3
         },
         {
           "key": "E",
-          "text": "Menolak dengan tegas tanpa penjelasan",
+          "text": "Memakai aplikasi hanya untuk merapikan bahasa laporan yang sudah Anda tulis",
           "points": 4
         }
       ],
-      "explanation": "Menolak sambil mengarahkan ke prosedur resmi (B,5) paling profesional; menolak tegas (E,4) aman tetapi kurang edukatif; melapor ke atasan (D,3) berlebihan bila cukup ditolak; memberi dengan syarat (C,2) melanggar keamanan; memberi kata sandi (A,1) terburuk."
+      "explanation": "Memanfaatkan aplikasi sambil memeriksa isi dan menjaga data rahasia (A,5) bijak dan etis; memakai untuk merapikan bahasa saja (E,4) aman tetapi manfaatnya terbatas; menolak sama sekali (D,3) aman tetapi tidak adaptif; menyalin tanpa memeriksa (B,2) berisiko salah; memasukkan data internal (C,1) melanggar kerahasiaan."
     },
     {
       "slug": "tkp-ti-4",
@@ -133,35 +133,35 @@
     },
     {
       "slug": "tkp-ti-5",
-      "stem": "Anda menerima email mencurigakan berisi tautan yang mengatasnamakan instansi. Anda ...",
+      "stem": "Instansi meluncurkan layanan pengaduan daring, tetapi sebagian warga di wilayah kerja Anda belum bisa memakainya. Anda ...",
       "options": [
         {
           "key": "A",
-          "text": "Mengklik tautan untuk memastikan isinya",
-          "points": 1
-        },
-        {
-          "key": "B",
-          "text": "Mengabaikan dan menghapus tanpa melapor",
-          "points": 3
-        },
-        {
-          "key": "C",
-          "text": "Melaporkan ke tim IT dan tidak mengklik tautan",
-          "points": 5
-        },
-        {
-          "key": "D",
-          "text": "Meneruskan email ke rekan untuk bertanya",
+          "text": "Meminta warga mempelajari aplikasi itu sendiri",
           "points": 2
         },
         {
-          "key": "E",
-          "text": "Memverifikasi pengirim melalui kanal resmi lalu melapor",
+          "key": "B",
+          "text": "Menolak pengaduan yang tidak masuk melalui aplikasi",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mencatat pengaduan warga secara manual tanpa memasukkannya ke sistem",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Memasukkan pengaduan warga ke aplikasi tanpa menjelaskan caranya kepada mereka",
           "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Membantu warga memakai aplikasi sambil menjelaskan langkahnya, dan tetap menerima pengaduan langsung dari yang belum bisa",
+          "points": 5
         }
       ],
-      "explanation": "Melapor dan tidak mengklik (C,5) paling aman; memverifikasi lalu melapor (E,4) baik; menghapus tanpa melapor (B,3) menghilangkan jejak; meneruskan ke rekan (D,2) menyebarkan risiko; mengklik tautan (A,1) paling berbahaya."
+      "explanation": "Mendampingi warga sambil tetap membuka jalur langsung (E,5) memanfaatkan teknologi tanpa meninggalkan warga; memasukkan aduan tanpa mengajari (D,4) membantu tetapi warga tidak belajar; mencatat manual tanpa sistem (C,3) membuat data tercecer; menyuruh belajar sendiri (A,2) kurang melayani; menolak aduan (B,1) terburuk."
     },
     {
       "slug": "tkp-ti-6",
@@ -206,13 +206,13 @@
         },
         {
           "key": "B",
-          "text": "Menjaga kerahasiaan dan mengakses data hanya sesuai kewenangan",
-          "points": 5
+          "text": "Membagikan data kepada rekan satu tim",
+          "points": 2
         },
         {
           "key": "C",
-          "text": "Membagikan data kepada rekan satu tim",
-          "points": 2
+          "text": "Menjaga kerahasiaan dan mengakses data hanya sesuai kewenangan",
+          "points": 5
         },
         {
           "key": "D",
@@ -225,7 +225,7 @@
           "points": 4
         }
       ],
-      "explanation": "Menjaga kerahasiaan dan mengakses sesuai kewenangan (B,5) paling bertanggung jawab; mengakses hanya saat dibutuhkan (E,4) baik; menyimpan salinan pribadi (D,3) berisiko; membagikan ke rekan (C,2) melanggar privasi; memakai untuk kepentingan pribadi (A,1) terburuk."
+      "explanation": "Menjaga kerahasiaan dan mengakses sesuai kewenangan (C,5) paling bertanggung jawab; mengakses hanya saat dibutuhkan (E,4) baik; menyimpan salinan pribadi (D,3) berisiko; membagikan ke rekan (B,2) melanggar privasi; memakai untuk kepentingan pribadi (A,1) terburuk."
     }
   ]
 }
