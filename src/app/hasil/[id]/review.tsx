@@ -34,11 +34,7 @@ export function Review({ items }: { items: ResultItemView[] }) {
         {FILTERS.map((value) => (
           <button
             aria-pressed={filter === value}
-            className={`min-h-11 rounded-md border-2 px-4 py-1.5 text-sm font-semibold transition-transform active:translate-x-0.5 active:translate-y-0.5 ${
-              filter === value
-                ? "border-primary bg-primary text-white shadow-riso-pink active:shadow-none"
-                : "border-secondary bg-surface text-secondary shadow-riso-press hover:bg-secondary-soft active:shadow-none"
-            }`}
+            className={`btn ${filter === value ? "btn-primary" : "btn-secondary"}`}
             key={value}
             onClick={() => setFilter(value)}
             type="button"

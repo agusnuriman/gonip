@@ -204,7 +204,7 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
 
           <div className="mt-5 flex flex-wrap gap-2">
             <button
-              className="min-h-11 rounded-md border-2 border-secondary bg-surface px-4 py-2 text-sm font-semibold text-secondary shadow-riso-press transition-transform hover:bg-secondary-soft active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:opacity-50"
+              className="btn btn-secondary"
               disabled={index === 0}
               onClick={() => setIndex((i) => i - 1)}
               type="button"
@@ -212,10 +212,10 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
               Sebelumnya
             </button>
             <button
-              className={`min-h-11 rounded-md border-2 px-4 py-2 text-sm font-semibold shadow-riso-press transition-transform active:translate-x-0.5 active:translate-y-0.5 active:shadow-none ${
+              className={`btn ${
                 soal.flagged
-                  ? "border-warning bg-warning-soft text-warning"
-                  : "border-secondary bg-surface text-secondary hover:bg-secondary-soft"
+                  ? "border-2 border-warning bg-warning-soft text-warning shadow-riso-press"
+                  : "btn-secondary"
               }`}
               onClick={() => ubahJawaban(soal.selectedKey, !soal.flagged)}
               type="button"
@@ -223,7 +223,7 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
               Ragu-ragu
             </button>
             <button
-              className="min-h-11 rounded-md border-2 border-secondary bg-surface px-4 py-2 text-sm font-semibold text-secondary shadow-riso-press transition-transform hover:bg-secondary-soft active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:opacity-50"
+              className="btn btn-secondary"
               disabled={index === items.length - 1}
               onClick={() => setIndex((i) => i + 1)}
               type="button"
@@ -231,7 +231,7 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
               Berikutnya
             </button>
             <button
-              className="min-h-11 rounded-md border-2 border-secondary bg-surface px-4 py-2 text-sm font-semibold text-secondary shadow-riso-press transition-transform hover:bg-secondary-soft active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:opacity-50"
+              className="btn btn-secondary"
               disabled={soal.selectedKey === null}
               onClick={() => ubahJawaban(null)}
               type="button"
@@ -239,7 +239,7 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
               Kosongkan jawaban
             </button>
             <button
-              className="ml-auto min-h-11 rounded-md bg-primary px-5 py-2 text-sm font-semibold text-white shadow-riso-pink transition-transform hover:brightness-95 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
+              className="btn btn-primary ml-auto"
               onClick={() => dialogSelesai.current?.showModal()}
               type="button"
             >
@@ -306,14 +306,14 @@ export function Exam({ attempt }: { attempt: AttemptView }) {
         </p>
         <div className="mt-4 flex justify-end gap-3">
           <button
-            className="min-h-11 rounded-md border-2 border-secondary bg-surface px-4 py-2 text-sm font-semibold text-secondary shadow-riso-press transition-transform hover:bg-secondary-soft active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
+            className="btn btn-secondary"
             onClick={() => dialogSelesai.current?.close()}
             type="button"
           >
             Lanjutkan ujian
           </button>
           <button
-            className="min-h-11 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-white shadow-riso-pink transition-transform hover:brightness-95 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
+            className="btn btn-primary"
             onClick={() => void selesaikan()}
             type="button"
           >

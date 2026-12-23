@@ -79,6 +79,61 @@
   }
 }
 
+/* Tombol bersama. Efek gerak ada di components/impact-fx.tsx. */
+@layer components {
+  .btn {
+    min-height: 2.75rem;
+    border-radius: var(--radius-md);
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: -0.01em;
+    cursor: pointer;
+    user-select: none;
+    touch-action: manipulation;
+    will-change: transform;
+    transition: background-color 0.15s;
+  }
+  .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  .btn-lg {
+    min-height: 3rem;
+    padding: 0.625rem 1.5rem;
+    font-size: 1.125rem;
+  }
+  .btn-primary {
+    background: var(--color-primary);
+    color: #fff;
+    box-shadow: 4px 4px 0 var(--color-primary);
+  }
+  .btn-secondary {
+    border: 2px solid var(--color-secondary);
+    background: var(--color-surface);
+    color: var(--color-secondary);
+    box-shadow: 1px 1px 0 var(--color-secondary);
+  }
+  .btn-secondary:hover:not(:disabled) {
+    background: var(--color-secondary-soft);
+  }
+  /* Bingkai tabrakan: warna terbalik sesaat. */
+  .btn[data-impact-inv] {
+    background: var(--color-ink);
+    color: var(--color-paper);
+    border-color: var(--color-ink);
+    box-shadow: none;
+  }
+  /* Tanpa animasi, tekanan tombol tetap terasa lewat CSS. */
+  @media (prefers-reduced-motion: reduce) {
+    .btn:active:not(:disabled) {
+      transform: translate(2px, 2px);
+      box-shadow: none;
+    }
+  }
+}
+
 html {
   color-scheme: light;
 }

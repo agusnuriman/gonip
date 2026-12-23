@@ -21,7 +21,7 @@ export function GoogleButton({ label }: { label: string }) {
   return (
     <div>
       <button
-        className="flex min-h-11 w-full items-center justify-center gap-2 rounded-md border-2 border-secondary bg-surface px-4 py-2 font-semibold text-secondary transition-transform hover:bg-paper active:translate-x-0.5 active:translate-y-0.5 disabled:opacity-60"
+        className="btn btn-secondary flex w-full items-center justify-center gap-2"
         disabled={pending}
         onClick={onClick}
         type="button"

@@ -84,7 +84,7 @@ export function MasukForm({ googleEnabled }: { googleEnabled: boolean }) {
             </p>
           ) : null}
           <button
-            className="min-h-11 w-full rounded-md bg-primary px-4 py-2 font-semibold text-white shadow-riso-pink transition-transform hover:brightness-95 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none disabled:opacity-60"
+            className="btn btn-primary w-full"
             disabled={pending}
             type="submit"
           >

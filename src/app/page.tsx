@@ -20,10 +20,8 @@ const LANGKAH = [
   ["Pelajari", "Lihat skor per bagian, apakah memenuhi ambang batas, dan pembahasan tiap soal."],
 ] as const;
 
-const tombolPink =
-  "inline-flex min-h-12 items-center rounded-md bg-primary px-6 py-2.5 text-lg font-semibold text-white shadow-riso-pink transition-transform hover:brightness-95 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none";
-const tombolBiru =
-  "inline-flex min-h-12 items-center rounded-md border-2 border-secondary bg-surface px-6 py-2.5 text-lg font-semibold text-secondary shadow-riso-press transition-transform hover:bg-secondary-soft active:translate-x-0.5 active:translate-y-0.5 active:shadow-none";
+const tombolPink = "btn btn-lg btn-primary inline-flex items-center";
+const tombolBiru = "btn btn-lg btn-secondary inline-flex items-center";
 
 export default async function HomePage() {
   const user = await requireUser();
