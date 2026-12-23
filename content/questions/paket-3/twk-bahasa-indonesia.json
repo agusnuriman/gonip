@@ -33,7 +33,8 @@
           "points": 0
         }
       ],
-      "explanation": "Nama diri \"Pasar Senen\" berhuruf kapital, sedangkan nama buah tidak. Tanda titik dua tidak dipakai bila rincian merupakan pelengkap yang mengakhiri pernyataan."
+      "explanation": "Nama diri \"Pasar Senen\" berhuruf kapital, sedangkan nama buah tidak. Tanda titik dua tidak dipakai bila perincian merupakan bagian dari kalimat lengkap.",
+      "reference": "EYD Edisi V, Badan Bahasa, ejaan.kemendikdasmen.go.id: Huruf Kapital dan Tanda Titik Dua."
     },
     {
       "slug": "twk-bahasa-indonesia-p3-2",
@@ -65,7 +66,8 @@
           "points": 0
         }
       ],
-      "explanation": "Dalam kalimat itu, mengakomodasi berarti menyediakan sesuatu untuk memenuhi kebutuhan. Makna \"tempat tinggal\" berkaitan dengan kata akomodasi dalam konteks perjalanan, bukan konteks ini."
+      "explanation": "Dalam kalimat itu, mengakomodasi berarti menyediakan sesuatu untuk memenuhi kebutuhan. Makna \"tempat tinggal\" berkaitan dengan kata akomodasi dalam konteks perjalanan, bukan konteks ini.",
+      "reference": "KBBI VI Daring, Badan Bahasa, entri mengakomodasi."
     },
     {
       "slug": "twk-bahasa-indonesia-p3-3",

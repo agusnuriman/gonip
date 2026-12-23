@@ -88,12 +88,12 @@
         },
         {
           "key": "D",
-          "text": "Tidak memakai aplikasi sama sekali karena khawatir hasilnya salah",
+          "text": "Tidak memakai aplikasi sama sekali karena khawatir hasilnya salah agar terhindar dari teguran atasan",
           "points": 3
         },
         {
           "key": "E",
-          "text": "Memakai aplikasi hanya untuk merapikan bahasa laporan yang sudah Anda tulis",
+          "text": "Memakai aplikasi hanya untuk merapikan bahasa laporan yang sudah Anda tulis dan memeriksa ejaannya sekali lagi sebelum dikirim",
           "points": 4
         }
       ],
@@ -120,7 +120,7 @@
         },
         {
           "key": "D",
-          "text": "Diterapkan bertahap sesuai kebutuhan",
+          "text": "Diterapkan bertahap sesuai kebutuhan setiap unit, dimulai dari unit yang paling siap",
           "points": 4
         },
         {
@@ -152,7 +152,7 @@
         },
         {
           "key": "D",
-          "text": "Memasukkan pengaduan warga ke aplikasi tanpa menjelaskan caranya kepada mereka",
+          "text": "Memasukkan pengaduan warga ke aplikasi tanpa menjelaskan caranya kepada mereka, lalu memberi tahu mereka nomor pengaduannya untuk disimpan",
           "points": 4
         },
         {
@@ -179,7 +179,7 @@
         },
         {
           "key": "C",
-          "text": "Meminta orang lain yang mengoperasikan aplikasi",
+          "text": "Meminta orang lain yang mengoperasikan aplikasi dan memberikan hasilnya kepada Anda untuk diserahkan",
           "points": 3
         },
         {
@@ -216,7 +216,7 @@
         },
         {
           "key": "D",
-          "text": "Menyimpan salinan data di perangkat pribadi untuk cadangan",
+          "text": "Menyimpan salinan data di perangkat pribadi untuk cadangan bila sistem instansi sewaktu-waktu mengalami gangguan",
           "points": 3
         },
         {

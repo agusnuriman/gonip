@@ -93,7 +93,7 @@
         },
         {
           "key": "E",
-          "text": "Meminta atasan menengahi komunikasi",
+          "text": "Meminta atasan menengahi komunikasi agar pekerjaan bersama tidak terhambat lebih lama lagi",
           "points": 4
         }
       ],
@@ -113,7 +113,11 @@
           "text": "Membagikannya secara proaktif agar pekerjaan bersama lancar",
           "points": 5
         },
-        { "key": "C", "text": "Membagikannya hanya jika diminta", "points": 3 },
+        {
+          "key": "C",
+          "text": "Membagikannya hanya jika diminta",
+          "points": 3
+        },
         {
           "key": "D",
           "text": "Menyampaikannya kepada atasan saja",
@@ -121,7 +125,7 @@
         },
         {
           "key": "E",
-          "text": "Membagikannya melalui forum koordinasi rutin",
+          "text": "Membagikannya melalui forum koordinasi rutin yang diadakan setiap akhir pekan",
           "points": 4
         }
       ],
@@ -146,10 +150,14 @@
           "text": "Menjadi penengah, mendengarkan kedua pihak, dan mencari solusi bersama",
           "points": 5
         },
-        { "key": "D", "text": "Melaporkan konflik kepada atasan", "points": 3 },
+        {
+          "key": "D",
+          "text": "Melaporkan konflik kepada atasan",
+          "points": 3
+        },
         {
           "key": "E",
-          "text": "Mengingatkan keduanya untuk tetap profesional",
+          "text": "Mengingatkan keduanya untuk tetap profesional dan tidak membawa urusan pribadi ke tempat kerja",
           "points": 4
         }
       ],
@@ -159,7 +167,11 @@
       "slug": "tkp-jejaring-6",
       "stem": "Instansi lain mengajak kerja sama yang berada di luar tugas pokok Anda. Anda ...",
       "options": [
-        { "key": "A", "text": "Menolak karena bukan tugas Anda", "points": 2 },
+        {
+          "key": "A",
+          "text": "Menolak karena bukan tugas Anda",
+          "points": 2
+        },
         {
           "key": "B",
           "text": "Menerima semua ajakan tanpa batas",
@@ -172,10 +184,14 @@
         },
         {
           "key": "D",
-          "text": "Meneruskan tawaran kepada atasan untuk diputuskan",
+          "text": "Meneruskan tawaran kepada atasan untuk diputuskan tanpa menyampaikan pertimbangan Anda tentang manfaat dan bebannya",
           "points": 4
         },
-        { "key": "E", "text": "Menunda karena ragu", "points": 3 }
+        {
+          "key": "E",
+          "text": "Menunda karena ragu",
+          "points": 3
+        }
       ],
       "explanation": "Membahas dengan atasan dan menimbang keselarasan (C,5) paling bijak; meneruskan ke atasan (D,4) baik; menunda (E,3) kurang tegas; menolak langsung (A,2) menutup peluang; menerima tanpa batas (B,1) berisiko."
     },
@@ -198,8 +214,16 @@
           "text": "Banyaknya kenalan di berbagai instansi",
           "points": 3
         },
-        { "key": "D", "text": "Keuntungan timbal balik sesaat", "points": 1 },
-        { "key": "E", "text": "Kepatuhan penuh pada satu pihak", "points": 4 }
+        {
+          "key": "D",
+          "text": "Keuntungan timbal balik sesaat",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Kepatuhan penuh pada satu pihak yang memimpin kerja sama tersebut",
+          "points": 4
+        }
       ],
       "explanation": "Kepercayaan, komunikasi terbuka, dan tujuan bersama (A,5) adalah fondasi jejaring; kepatuhan satu pihak (E,4) kurang setara namun masih berjalan; banyaknya kenalan (C,3) kuantitatif; kedekatan pribadi (B,2) sempit; keuntungan sesaat (D,1) tidak berkelanjutan."
     },
@@ -217,11 +241,19 @@
           "text": "Membantu menyelesaikan bagiannya lalu mengevaluasi pembagian tugas",
           "points": 5
         },
-        { "key": "C", "text": "Melaporkan kepada atasan", "points": 3 },
-        { "key": "D", "text": "Mengerjakan bagian sendiri saja", "points": 2 },
+        {
+          "key": "C",
+          "text": "Melaporkan kepada atasan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengerjakan bagian sendiri saja",
+          "points": 2
+        },
         {
           "key": "E",
-          "text": "Mengingatkan anggota tersebut secara pribadi",
+          "text": "Mengingatkan anggota tersebut secara pribadi agar tidak mengulanginya pada target berikutnya",
           "points": 4
         }
       ],

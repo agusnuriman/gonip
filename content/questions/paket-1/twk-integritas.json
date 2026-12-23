@@ -24,7 +24,7 @@
         },
         {
           "key": "D",
-          "text": "Menyesuaikan prinsip dengan kepentingan pihak yang membayar",
+          "text": "Menyesuaikan prinsip dengan kepentingan pihak yang membayar atau yang paling banyak memberi dukungan",
           "points": 0
         },
         {
@@ -51,7 +51,7 @@
         },
         {
           "key": "C",
-          "text": "Ikut memanipulasi dengan syarat tidak ketahuan",
+          "text": "Ikut memanipulasi dengan syarat tidak ketahuan oleh atasan maupun pemeriksa keuangan",
           "points": 0
         },
         {
@@ -179,7 +179,7 @@
         },
         {
           "key": "C",
-          "text": "Tidak berdampak apa pun selama hasil kerja baik",
+          "text": "Tidak berdampak apa pun selama hasil kerja baik dan target instansi tercapai",
           "points": 0
         },
         {
@@ -187,7 +187,11 @@
           "text": "Kehilangan kepercayaan publik serta dapat dikenai sanksi",
           "points": 5
         },
-        { "key": "E", "text": "Dianggap fleksibel dalam bekerja", "points": 0 }
+        {
+          "key": "E",
+          "text": "Dianggap fleksibel dalam bekerja",
+          "points": 0
+        }
       ],
       "explanation": "Pelanggaran integritas merusak kepercayaan publik dan dapat berujung pada sanksi administratif hingga pidana."
     }

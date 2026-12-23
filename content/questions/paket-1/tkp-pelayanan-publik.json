@@ -29,7 +29,7 @@
         },
         {
           "key": "E",
-          "text": "Menjelaskan dengan baik bahwa pelayanan sudah tutup",
+          "text": "Menjelaskan dengan baik bahwa pelayanan sudah tutup dan menyarankannya datang lebih awal besok",
           "points": 4
         }
       ],
@@ -88,7 +88,7 @@
         },
         {
           "key": "D",
-          "text": "Mengarahkan warga mengisi formulir pengaduan resmi",
+          "text": "Mengarahkan warga mengisi formulir pengaduan resmi dan menunggu tanggapan dari bagian pengaduan",
           "points": 4
         },
         {
@@ -152,7 +152,7 @@
         },
         {
           "key": "D",
-          "text": "Melaporkan rekan kepada atasan tanpa konfirmasi",
+          "text": "Melaporkan rekan kepada atasan tanpa konfirmasi dan meminta agar rekan itu segera diberi teguran",
           "points": 3
         },
         {
@@ -189,7 +189,7 @@
         },
         {
           "key": "E",
-          "text": "Memberi tahu warga bahwa sistem sedang bermasalah",
+          "text": "Memberi tahu warga bahwa sistem sedang bermasalah dan meminta mereka memantau pengumuman di laman resmi instansi",
           "points": 4
         }
       ],
@@ -199,16 +199,24 @@
       "slug": "tkp-pelayanan-7",
       "stem": "Warga meminta layanan yang ternyata di luar kewenangan unit Anda. Anda ...",
       "options": [
-        { "key": "A", "text": "Menolak tanpa penjelasan", "points": 1 },
+        {
+          "key": "A",
+          "text": "Menolak tanpa penjelasan",
+          "points": 1
+        },
         {
           "key": "B",
           "text": "Mengarahkan ke unit yang berwenang beserta informasi kontak atau lokasinya",
           "points": 5
         },
-        { "key": "C", "text": "Menyuruh warga mencari sendiri", "points": 2 },
+        {
+          "key": "C",
+          "text": "Menyuruh warga mencari sendiri",
+          "points": 2
+        },
         {
           "key": "D",
-          "text": "Menerima lalu meneruskan ke unit lain tanpa memberi tahu warga",
+          "text": "Menerima lalu meneruskan ke unit lain tanpa memberi tahu warga bahwa berkasnya sudah berpindah",
           "points": 3
         },
         {
@@ -230,11 +238,19 @@
         },
         {
           "key": "B",
-          "text": "Keramahan petugas kepada masyarakat",
+          "text": "Keramahan petugas kepada masyarakat dan kenyamanan ruang tunggu selama mereka dilayani",
           "points": 4
         },
-        { "key": "C", "text": "Kecepatan penyelesaian layanan", "points": 3 },
-        { "key": "D", "text": "Kelengkapan fasilitas gedung", "points": 2 },
+        {
+          "key": "C",
+          "text": "Kecepatan penyelesaian layanan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Kelengkapan fasilitas gedung",
+          "points": 2
+        },
         {
           "key": "E",
           "text": "Biaya semurah mungkin tanpa memedulikan prosedur",

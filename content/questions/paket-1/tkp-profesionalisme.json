@@ -7,7 +7,11 @@
       "slug": "tkp-profesional-1",
       "stem": "Anda diberi tugas di luar bidang keahlian Anda. Anda ...",
       "options": [
-        { "key": "A", "text": "Menolak karena bukan bidang Anda", "points": 1 },
+        {
+          "key": "A",
+          "text": "Menolak karena bukan bidang Anda",
+          "points": 1
+        },
         {
           "key": "B",
           "text": "Menerima dan mempelajarinya dengan sungguh-sungguh",
@@ -18,8 +22,16 @@
           "text": "Menerima lalu meminta bantuan rekan yang ahli",
           "points": 4
         },
-        { "key": "D", "text": "Mengerjakan seadanya", "points": 2 },
-        { "key": "E", "text": "Menunda sampai ada pelatihan", "points": 3 }
+        {
+          "key": "D",
+          "text": "Mengerjakan seadanya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menunda sampai ada pelatihan",
+          "points": 3
+        }
       ],
       "explanation": "Menerima dan belajar sungguh-sungguh (B,5) paling profesional; menerima sambil meminta bantuan ahli (C,4) baik; menunda sampai pelatihan (E,3) lambat; mengerjakan seadanya (D,2) tidak bertanggung jawab; menolak (A,1) terburuk. Bobot poin merupakan perkiraan penyusun, bukan kunci resmi."
     },
@@ -42,8 +54,16 @@
           "text": "Menjelaskan kepada atasan apa adanya",
           "points": 4
         },
-        { "key": "D", "text": "Menyalahkan keadaan", "points": 3 },
-        { "key": "E", "text": "Meminta rekan menutupi kesalahan", "points": 2 }
+        {
+          "key": "D",
+          "text": "Menyalahkan keadaan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Meminta rekan menutupi kesalahan sampai keadaan kembali tenang",
+          "points": 2
+        }
       ],
       "explanation": "Mengakui dan memperbaiki (B,5) paling bertanggung jawab; menjelaskan apa adanya ke atasan (C,4) jujur; menyalahkan keadaan (D,3) menghindar; meminta rekan menutupi (E,2) tidak etis; menyembunyikan (A,1) terburuk."
     },
@@ -83,16 +103,24 @@
       "slug": "tkp-profesional-4",
       "stem": "Menurut Anda, profesionalisme seorang ASN terutama tampak pada ...",
       "options": [
-        { "key": "A", "text": "Penampilan rapi setiap hari", "points": 2 },
+        {
+          "key": "A",
+          "text": "Penampilan rapi setiap hari",
+          "points": 2
+        },
         {
           "key": "B",
           "text": "Tanggung jawab, kompetensi, dan integritas dalam bekerja",
           "points": 5
         },
-        { "key": "C", "text": "Kedekatan dengan pimpinan", "points": 1 },
+        {
+          "key": "C",
+          "text": "Kedekatan dengan pimpinan",
+          "points": 1
+        },
         {
           "key": "D",
-          "text": "Ketepatan waktu menyelesaikan tugas",
+          "text": "Ketepatan waktu menyelesaikan tugas yang diberikan oleh pimpinan kepadanya",
           "points": 4
         },
         {
@@ -117,7 +145,11 @@
           "text": "Menerima dan berusaha meningkatkan kompetensi",
           "points": 5
         },
-        { "key": "C", "text": "Menerima semata demi jabatan", "points": 1 },
+        {
+          "key": "C",
+          "text": "Menerima semata demi jabatan",
+          "points": 1
+        },
         {
           "key": "D",
           "text": "Mendiskusikan kesiapan dengan atasan dan meminta pembinaan",
@@ -135,7 +167,11 @@
       "slug": "tkp-profesional-6",
       "stem": "Tenggat pekerjaan Anda bertabrakan dengan kepentingan pribadi yang penting. Anda ...",
       "options": [
-        { "key": "A", "text": "Mengabaikan pekerjaan", "points": 1 },
+        {
+          "key": "A",
+          "text": "Mengabaikan pekerjaan",
+          "points": 1
+        },
         {
           "key": "B",
           "text": "Menyelesaikan pekerjaan lebih dulu lalu mengurus kepentingan pribadi",
@@ -153,7 +189,7 @@
         },
         {
           "key": "E",
-          "text": "Membicarakan prioritas dengan atasan untuk mencari solusi",
+          "text": "Membicarakan prioritas dengan atasan untuk mencari solusi yang dapat diterima semua pihak",
           "points": 4
         }
       ],
@@ -163,8 +199,16 @@
       "slug": "tkp-profesional-7",
       "stem": "Rekan kerja sering datang terlambat sehingga mengganggu pekerjaan tim. Anda ...",
       "options": [
-        { "key": "A", "text": "Ikut terlambat karena kecewa", "points": 1 },
-        { "key": "B", "text": "Menegurnya di depan semua orang", "points": 2 },
+        {
+          "key": "A",
+          "text": "Ikut terlambat karena kecewa",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menegurnya di depan semua orang",
+          "points": 2
+        },
         {
           "key": "C",
           "text": "Mengingatkannya secara pribadi dan melapor bila terus berlanjut",
@@ -177,7 +221,7 @@
         },
         {
           "key": "E",
-          "text": "Menyampaikan langsung kepada atasan",
+          "text": "Menyampaikan langsung kepada atasan tanpa membicarakannya lebih dahulu dengan rekan itu",
           "points": 4
         }
       ],

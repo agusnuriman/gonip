@@ -117,8 +117,7 @@ describe("paket soal content/questions", () => {
     }
   });
 
-  // Paket-1 ditulis sebelum aturan ini ada, jadi belum diperiksa.
-  it.each(PAKET.filter((p) => p !== "paket-1"))("%s: jawaban terbaik tidak bisa ditebak dari panjangnya", (paket) => {
+  it.each(PAKET)("%s: jawaban terbaik tidak bisa ditebak dari panjangnya", (paket) => {
     const naratif = allQuestions.filter((q) => q.paket === paket && q.section !== "TIU");
     const terpanjang = naratif.filter((q) => {
       const kunci = q.options.find((o) => o.points === 5)!;

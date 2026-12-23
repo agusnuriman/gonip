@@ -7,7 +7,11 @@
       "slug": "twk-bela-negara-1",
       "stem": "Bela negara merupakan hak sekaligus kewajiban setiap warga negara. Ketentuan ini diatur dalam ...",
       "options": [
-        { "key": "A", "text": "UUD NRI 1945 Pasal 28", "points": 0 },
+        {
+          "key": "A",
+          "text": "UUD NRI 1945 Pasal 28",
+          "points": 0
+        },
         {
           "key": "B",
           "text": "UUD NRI 1945 Pasal 30 ayat (1) saja",
@@ -23,7 +27,11 @@
           "text": "UU No. 39 Tahun 1999 tentang Hak Asasi Manusia",
           "points": 0
         },
-        { "key": "E", "text": "UUD NRI 1945 Pasal 27 ayat (3)", "points": 5 }
+        {
+          "key": "E",
+          "text": "UUD NRI 1945 Pasal 27 ayat (3)",
+          "points": 5
+        }
       ],
       "explanation": "Pasal 27 ayat (3) UUD NRI 1945 menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.",
       "reference": "UUD NRI Tahun 1945 Pasal 27 ayat (3), mpr.go.id; diakses 23 Des 2026."
@@ -32,7 +40,11 @@
       "slug": "twk-bela-negara-2",
       "stem": "Contoh sikap bela negara bagi seorang pelajar adalah ...",
       "options": [
-        { "key": "A", "text": "Ikut berperang di daerah konflik", "points": 0 },
+        {
+          "key": "A",
+          "text": "Ikut berperang di daerah konflik demi menunjukkan keberanian kepada teman",
+          "points": 0
+        },
         {
           "key": "B",
           "text": "Menghindari wajib lapor kepada aparat",
@@ -48,7 +60,11 @@
           "text": "Menyebarkan berita tanpa verifikasi",
           "points": 0
         },
-        { "key": "E", "text": "Menolak menghormati simbol negara", "points": 0 }
+        {
+          "key": "E",
+          "text": "Menolak menghormati simbol negara",
+          "points": 0
+        }
       ],
       "explanation": "Bela negara diwujudkan sesuai peran masing-masing; bagi pelajar wujudnya adalah belajar sungguh-sungguh dan berprestasi."
     },
@@ -63,7 +79,7 @@
         },
         {
           "key": "B",
-          "text": "Perintah atasan tanpa pertimbangan",
+          "text": "Perintah atasan tanpa pertimbangan yang berlaku di lingkungan kerja",
           "points": 0
         },
         {
@@ -71,8 +87,16 @@
           "text": "Kepentingan partai politik tertentu",
           "points": 0
         },
-        { "key": "D", "text": "Keinginan untuk mendapat pujian", "points": 0 },
-        { "key": "E", "text": "Kemampuan finansial pribadi", "points": 0 }
+        {
+          "key": "D",
+          "text": "Keinginan untuk mendapat pujian",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Kemampuan finansial pribadi",
+          "points": 0
+        }
       ],
       "explanation": "UU No. 3 Tahun 2002 menegaskan bela negara diwujudkan antara lain melalui pengabdian sesuai profesi dan kemampuan.",
       "reference": "UU No. 3 Tahun 2002 tentang Pertahanan Negara; diakses 23 Des 2026."
@@ -83,7 +107,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Meningkatkan anggaran pembelian senjata",
+          "text": "Meningkatkan anggaran pembelian senjata dan jumlah pasukan di perbatasan",
           "points": 0
         },
         {
@@ -133,7 +157,11 @@
           "text": "Menyebar fitnah terhadap tetangga",
           "points": 0
         },
-        { "key": "E", "text": "Mengabaikan kegiatan kerja bakti", "points": 0 }
+        {
+          "key": "E",
+          "text": "Mengabaikan kegiatan kerja bakti",
+          "points": 0
+        }
       ],
       "explanation": "Menjaga keamanan dan ketertiban lingkungan adalah wujud nyata bela negara di tingkat masyarakat."
     },
@@ -141,8 +169,16 @@
       "slug": "twk-bela-negara-6",
       "stem": "Mengikuti pendidikan kewarganegaraan merupakan bagian dari upaya ...",
       "options": [
-        { "key": "A", "text": "Menambah beban belajar siswa", "points": 0 },
-        { "key": "B", "text": "Membatasi kebebasan berpikir", "points": 0 },
+        {
+          "key": "A",
+          "text": "Menambah beban belajar siswa",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Membatasi kebebasan berpikir",
+          "points": 0
+        },
         {
           "key": "C",
           "text": "Menumbuhkan kesadaran bela negara sejak dini",
@@ -153,7 +189,11 @@
           "text": "Mempersiapkan wajib militer secara fisik",
           "points": 0
         },
-        { "key": "E", "text": "Menghafal pasal tanpa pengamalan", "points": 0 }
+        {
+          "key": "E",
+          "text": "Menghafal pasal tanpa pengamalan",
+          "points": 0
+        }
       ],
       "explanation": "Pendidikan kewarganegaraan bertujuan membentuk kesadaran bela negara serta cinta tanah air sejak dini."
     }

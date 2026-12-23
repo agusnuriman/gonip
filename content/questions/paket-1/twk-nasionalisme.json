@@ -24,7 +24,7 @@
         },
         {
           "key": "D",
-          "text": "Membanggakan budaya daerah sendiri sambil merendahkan budaya lain",
+          "text": "Membanggakan budaya daerah sendiri sambil merendahkan budaya lain yang dianggap kurang maju",
           "points": 0
         },
         {
@@ -120,7 +120,7 @@
         },
         {
           "key": "D",
-          "text": "Mengabaikan pelayanan kepada masyarakat yang berbeda pilihan politik",
+          "text": "Mengabaikan pelayanan kepada masyarakat yang berbeda pilihan politik atau berasal dari daerah lain",
           "points": 0
         },
         {
@@ -135,7 +135,11 @@
       "slug": "twk-nasionalisme-5",
       "stem": "Menjaga nama baik bangsa ketika berada di luar negeri merupakan ...",
       "options": [
-        { "key": "A", "text": "Kewajiban pihak kedutaan saja", "points": 0 },
+        {
+          "key": "A",
+          "text": "Kewajiban pihak kedutaan saja",
+          "points": 0
+        },
         {
           "key": "B",
           "text": "Tindakan yang tidak berkaitan dengan nasionalisme",
@@ -146,7 +150,11 @@
           "text": "Bentuk mencari pujian dari negara lain",
           "points": 0
         },
-        { "key": "D", "text": "Urusan pribadi masing-masing", "points": 0 },
+        {
+          "key": "D",
+          "text": "Urusan pribadi masing-masing",
+          "points": 0
+        },
         {
           "key": "E",
           "text": "Wujud nyata sikap nasionalisme setiap warga negara",
@@ -174,8 +182,16 @@
           "text": "Menjaga kerukunan antarumat beragama",
           "points": 0
         },
-        { "key": "D", "text": "Membayar pajak tepat waktu", "points": 0 },
-        { "key": "E", "text": "Melestarikan budaya daerah", "points": 0 }
+        {
+          "key": "D",
+          "text": "Membayar pajak tepat waktu",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Melestarikan budaya daerah dan memperkenalkannya kepada bangsa lain",
+          "points": 0
+        }
       ],
       "explanation": "Ujaran kebencian merusak persatuan dan kesatuan bangsa sehingga bertentangan dengan nasionalisme, berbeda dengan pilihan lain yang justru menguatkannya."
     }

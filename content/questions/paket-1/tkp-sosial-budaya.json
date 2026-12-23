@@ -29,7 +29,7 @@
         },
         {
           "key": "E",
-          "text": "Mengamati lebih dulu sebelum perlahan menyesuaikan",
+          "text": "Mengamati lebih dulu sebelum perlahan menyesuaikan dengan kebiasaan warga setempat",
           "points": 4
         }
       ],
@@ -44,10 +44,14 @@
           "text": "Memberi kesempatan beribadah dan membantu menutupi tugasnya sementara",
           "points": 5
         },
-        { "key": "B", "text": "Membiarkan tanpa menghalangi", "points": 4 },
+        {
+          "key": "B",
+          "text": "Membiarkan tanpa menghalangi",
+          "points": 4
+        },
         {
           "key": "C",
-          "text": "Menyarankan beribadah sebelum atau sesudah jam kerja",
+          "text": "Menyarankan beribadah sebelum atau sesudah jam kerja agar pekerjaan bersama tidak terganggu",
           "points": 3
         },
         {
@@ -67,13 +71,21 @@
       "slug": "tkp-sosbud-3",
       "stem": "Warga dari kelompok minoritas mengeluh mendapat perlakuan berbeda dalam pelayanan. Anda ...",
       "options": [
-        { "key": "A", "text": "Menganggap keluhannya berlebihan", "points": 1 },
+        {
+          "key": "A",
+          "text": "Menganggap keluhannya berlebihan",
+          "points": 1
+        },
         {
           "key": "B",
           "text": "Menjamin perlakuan setara dan menindaklanjuti keluhan sesuai prosedur",
           "points": 5
         },
-        { "key": "C", "text": "Meneruskan keluhan kepada atasan", "points": 3 },
+        {
+          "key": "C",
+          "text": "Meneruskan keluhan kepada atasan",
+          "points": 3
+        },
         {
           "key": "D",
           "text": "Menenangkan warga tanpa tindakan lanjut",
@@ -91,7 +103,11 @@
       "slug": "tkp-sosbud-4",
       "stem": "Di lingkungan kantor terdapat rekan dari berbagai suku dan bahasa. Sikap Anda ...",
       "options": [
-        { "key": "A", "text": "Bergaul hanya dengan yang sesuku", "points": 1 },
+        {
+          "key": "A",
+          "text": "Bergaul hanya dengan yang sesuku",
+          "points": 1
+        },
         {
           "key": "B",
           "text": "Mengutamakan bahasa daerah agar lebih akrab",
@@ -104,7 +120,7 @@
         },
         {
           "key": "D",
-          "text": "Menghargai perbedaan hanya saat bekerja",
+          "text": "Menghargai perbedaan hanya saat bekerja dan menjaga jarak di luar urusan kantor",
           "points": 3
         },
         {
@@ -129,9 +145,21 @@
           "text": "Ikut berpartisipasi sesuai kemampuan",
           "points": 5
         },
-        { "key": "C", "text": "Menyumbang dana tanpa hadir", "points": 3 },
-        { "key": "D", "text": "Hadir sebentar lalu pulang", "points": 4 },
-        { "key": "E", "text": "Mengabaikan undangan kegiatan", "points": 1 }
+        {
+          "key": "C",
+          "text": "Menyumbang dana tanpa hadir",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Hadir sebentar lalu pulang",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengabaikan undangan kegiatan",
+          "points": 1
+        }
       ],
       "explanation": "Berpartisipasi sesuai kemampuan (B,5) paling menunjukkan kepedulian sosial; hadir sebentar (D,4) tetap menunjukkan kehadiran; menyumbang tanpa hadir (C,3) cukup; tidak ikut karena istirahat (A,2) wajar tetapi kurang peka; mengabaikan undangan (E,1) terburuk."
     },
@@ -149,10 +177,14 @@
           "text": "Tidak mencampuri urusan pribadinya",
           "points": 2
         },
-        { "key": "C", "text": "Menanyakan kabar seperlunya", "points": 3 },
+        {
+          "key": "C",
+          "text": "Menanyakan kabar seperlunya",
+          "points": 3
+        },
         {
           "key": "D",
-          "text": "Memberi dukungan moral kepada rekan",
+          "text": "Memberi dukungan moral kepada rekan melalui pesan singkat setelah ia kembali bekerja",
           "points": 4
         },
         {
@@ -177,8 +209,16 @@
           "text": "Dihormati dan menjadi kekuatan persatuan",
           "points": 5
         },
-        { "key": "C", "text": "Dibiarkan tanpa perlu dipahami", "points": 2 },
-        { "key": "D", "text": "Dijaga hanya oleh pemerintah", "points": 3 },
+        {
+          "key": "C",
+          "text": "Dibiarkan tanpa perlu dipahami",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Dijaga hanya oleh pemerintah",
+          "points": 3
+        },
         {
           "key": "E",
           "text": "Diperkenalkan melalui pendidikan dan kegiatan bersama",
@@ -203,7 +243,7 @@
         },
         {
           "key": "C",
-          "text": "Menjelaskan manfaat program kepada warga",
+          "text": "Menjelaskan manfaat program kepada warga melalui selebaran dan pengumuman di papan informasi desa",
           "points": 4
         },
         {
