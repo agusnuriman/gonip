@@ -8,6 +8,16 @@ The exam format, scoring and thresholds follow KepmenPANRB No. 674/2026, the dec
 
 **GoNIP is an independent practice tool, not an official BKN application.** It contains no BKN branding and no official BKN questions. Every question was written for this project.
 
+## Screenshots
+
+| Exam (desktop) | Exam (phone) |
+| --- | --- |
+| <img src="docs/screenshots/exam-figural.png" alt="A figural matrix question with the question navigator" width="520"> | <img src="docs/screenshots/exam-mobile.png" alt="A reading comprehension question on a phone" width="220"> |
+
+| Home | Result |
+| --- | --- |
+| <img src="docs/screenshots/home.png" alt="Home page" width="380"> | <img src="docs/screenshots/result.png" alt="Result page with pass thresholds and score per subtest" width="380"> |
+
 ## Features
 
 - Full 110-question simulation with a server-side timer. Closing or refreshing the tab does not pause the clock or lose answers.
@@ -72,6 +82,7 @@ pnpm build
 | `content/questions/` | question bank, one JSON file per topic |
 | `scripts/` | question generators and import scripts |
 | `design/logo/` | logo files and usage notes |
+| `src/app/manifest.ts` | web app manifest, used to install the app and build the Android APK |
 | `docs/` | design notes, plans and research (Indonesian) |
 
 ## Status
@@ -83,3 +94,7 @@ The question bank (110 questions) is still a draft under review. It was checked 
 ## Disclaimer
 
 The scoring, durations and thresholds are taken from KepmenPANRB No. 674/2026. Check them against official BKN and KemenPANRB announcements before relying on them. The TKP point values are the author's judgement, not an official answer key.
+
+## License
+
+MIT. See [LICENSE](LICENSE). The license covers the code and the questions written for this project. It does not cover the decree, which is a government document.
