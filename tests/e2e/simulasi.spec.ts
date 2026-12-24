@@ -190,7 +190,7 @@ test("tombol gulir membawa ke bawah dan kembali ke atas di layar ponsel", async 
   await daftar(page, emailBaru("e2e-gulir"));
   await page.goto("/simulasi");
   const judul = page.getByRole("heading", { name: "Mulai simulasi" });
-  const kaki = page.getByText("GoNIP adalah aplikasi latihan mandiri");
+  const kaki = page.getByText("Aplikasi latihan mandiri, bukan aplikasi resmi BKN.", { exact: true });
   await expect(judul).toBeInViewport();
   await expect(page.getByRole("button", { name: "Gulir ke atas" })).toBeHidden();
 
@@ -268,4 +268,42 @@ test("halaman hasil ringkas: 10 soal per tampilan, pilihan jawaban tertutup, sar
   await expect(kartu).toHaveCount(10);
   await page.getByText("Lihat pilihan jawaban").first().click();
   await expect(page.locator("details[open] li")).toHaveCount(5);
+});
+
+test("nomor soal muat di kotaknya dan footer ringkas selama ujian", async ({ page }) => {
+  await daftar(page, emailBaru("e2e-navigasi"));
+
+  const footer = page.getByRole("contentinfo");
+  await expect(footer.getByRole("link", { name: /^Email/ })).toHaveAttribute("href", /^mailto:/);
+  await expect(footer.getByRole("link", { name: /^Instagram/ })).toHaveAttribute(
+    "href",
+    "https://www.instagram.com/agusnrimn/",
+  );
+
+  await mulai(page);
+  // Di tengah ujian tidak ada tautan yang mengajak keluar dari halaman.
+  await expect(footer.getByRole("link")).toHaveCount(0);
+
+  await page.getByRole("button", { name: "Soal 110, kosong" }).click();
+  await page.getByRole("button", { name: "Ragu-ragu" }).click();
+  await expect(page.getByRole("button", { name: "Soal 110, kosong, ragu-ragu" })).toBeVisible();
+
+  for (const width of [360, 768, 1024, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    const meluap = await page
+      .getByRole("navigation", { name: "Daftar nomor soal" })
+      .getByRole("button")
+      .evaluateAll((buttons) =>
+        buttons
+          .filter((button) => {
+            const range = document.createRange();
+            range.selectNodeContents(button);
+            const isi = range.getBoundingClientRect();
+            const kotak = button.getBoundingClientRect();
+            return isi.left < kotak.left + 2 || isi.right > kotak.right - 2;
+          })
+          .map((button) => button.textContent),
+      );
+    expect(meluap, `lebar ${width}px`).toEqual([]);
+  }
 });
