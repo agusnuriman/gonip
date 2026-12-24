@@ -249,3 +249,23 @@ test("Paket 2 terkunci sampai Paket 1 selesai, lalu terkunci lagi setelah riwaya
   await bukaPilihan();
   await expect(paket2).toBeDisabled();
 });
+
+test("halaman hasil ringkas: 10 soal per tampilan, pilihan jawaban tertutup, saringan mengulang hitungan", async ({ page }) => {
+  await daftar(page, emailBaru("e2e-hasil"));
+  await mulai(page);
+  await page.getByRole("button", { name: "Selesai ujian" }).click();
+  await page.getByRole("button", { name: "Ya, selesaikan" }).click();
+
+  await expect(page.getByRole("heading", { name: "Apa yang kurang" })).toBeVisible();
+  await expect(page.getByText("110 dari 110 soal tidak dijawab.")).toBeVisible();
+  const kartu = page.getByRole("heading", { level: 3, name: /^Soal \d+/ });
+  await expect(kartu).toHaveCount(10);
+  await expect(page.getByText(/Kunci \(superadmin\)/)).toHaveCount(0);
+
+  await page.getByRole("button", { name: "Tampilkan 10 soal lagi" }).click();
+  await expect(kartu).toHaveCount(20);
+  await page.getByRole("button", { name: /^TIU 35/ }).click();
+  await expect(kartu).toHaveCount(10);
+  await page.getByText("Lihat pilihan jawaban").first().click();
+  await expect(page.locator("details[open] li")).toHaveCount(5);
+});

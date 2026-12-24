@@ -33,7 +33,7 @@ Or, with no download and no address bar: open the link in Chrome, tap the menu, 
 - Tabs for TWK, TIU and TKP, so you can choose which subtest to work on first, plus a numbered navigator that marks answered, empty and flagged questions.
 - Scoring per the decree: TWK and TIU score 5 for a correct answer and 0 otherwise; each TKP option is worth 1 to 5. The maximum is 550.
 - Pass rules for each applicant category: general (TWK 65, TIU 80, TKP 166), cum laude and diaspora (total 311 and TIU 85), and applicants with disabilities or from Papua (total 286 and TIU 60). Visually impaired applicants get 130 minutes.
-- Results with a score per subtest, the topics you scored lowest on, and a review of every question with its explanation.
+- Results that open with a short evaluation (what fell short, what to fix, what to study), followed by a review of every question, ten at a time.
 - Figural TIU questions drawn as SVG: series, analogies and 3 × 3 matrices.
 - Sign in with email and password, or with Google when the OAuth keys are configured.
 - Answer keys never reach the browser while an exam is running. After the exam, regular users see their own answer and the explanation; only the superadmin account sees the key and option points.
