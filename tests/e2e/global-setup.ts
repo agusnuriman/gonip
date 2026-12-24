@@ -9,5 +9,5 @@ export default async function globalSetup() {
   await db.execute(
     sql`truncate "user", questions, attempts, attempt_items cascade`,
   );
-  await seedQuestions(db, fixtureFiles());
+  await seedQuestions(db, [...fixtureFiles(), ...fixtureFiles(2)]);
 }

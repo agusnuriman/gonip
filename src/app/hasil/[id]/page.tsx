@@ -49,7 +49,7 @@ export default async function HasilPage({ params }: { params: Promise<{ id: stri
             {result.passed ? "Memenuhi ambang batas" : "Belum memenuhi ambang batas"}
           </span>
         </div>
-        <p className="relative mt-3 text-sm text-ink-soft">Formasi: {FORMATION_NAMES[result.formation]}</p>
+        <p className="relative mt-3 text-sm text-ink-soft">{result.paket ? `Paket ${result.paket} · ` : ""}Formasi: {FORMATION_NAMES[result.formation]}</p>
       </header>
 
       <section aria-labelledby="syarat" className="mt-6 rounded-lg border-2 border-secondary bg-surface p-5 shadow-riso-sm">

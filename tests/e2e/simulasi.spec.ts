@@ -18,7 +18,7 @@ async function mulai(page: Page) {
   await page
     .getByRole("button", { name: "Mulai simulasi", exact: true })
     .click();
-  await page.getByRole("button", { name: "Ya, mulai" }).click();
+  await page.getByRole("button", { name: /^Paket 1/ }).click();
   await expect(
     page.getByRole("heading", { name: "Simulasi SKD" }),
   ).toBeVisible();
@@ -143,7 +143,7 @@ for (const viewport of [
   { width: 1280, height: 800 },
   { width: 375, height: 812 },
 ]) {
-  test(`dialog konfirmasi mulai berada di tengah layar ${viewport.width}px`, async ({
+  test(`dialog pilih paket berada di tengah layar ${viewport.width}px`, async ({
     page,
   }) => {
     await page.setViewportSize(viewport);
@@ -173,7 +173,7 @@ test("halaman mulai tanpa pilihan bagian; tab bagian di ujian pindah ke soal 31 
   await page
     .getByRole("button", { name: "Mulai simulasi", exact: true })
     .click();
-  await page.getByRole("button", { name: "Ya, mulai" }).click();
+  await page.getByRole("button", { name: /^Paket 1/ }).click();
 
   await expect(page.getByText(/Soal 1 dari 110 — TWK/)).toBeVisible();
   const bagian = page.getByRole("navigation", { name: "Bagian ujian" });
@@ -221,4 +221,31 @@ test("hapus riwayat: batal tidak menghapus, konfirmasi mengosongkan beranda", as
   await expect(page.getByRole("link", { name: "Mulai simulasi" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Lihat hasil terakhir" })).toHaveCount(0);
   await expect(page.getByRole("button", { name: "Hapus riwayat" })).toHaveCount(0);
+});
+
+test("Paket 2 terkunci sampai Paket 1 selesai, lalu terkunci lagi setelah riwayat dihapus", async ({ page }) => {
+  await daftar(page, emailBaru("e2e-paket"));
+  const bukaPilihan = async () => {
+    await page.goto("/simulasi");
+    await page.getByRole("button", { name: "Mulai simulasi", exact: true }).click();
+  };
+  const paket2 = page.getByRole("button", { name: /^Paket 2/ });
+  await bukaPilihan();
+  await expect(paket2).toBeDisabled();
+
+  await page.getByRole("button", { name: /^Paket 1/ }).click();
+  await page.getByRole("button", { name: "Selesai ujian" }).click();
+  await page.getByRole("button", { name: "Ya, selesaikan" }).click();
+  await expect(page.getByText(/^Paket 1 · Formasi/)).toBeVisible();
+
+  await bukaPilihan();
+  await expect(paket2).toBeEnabled();
+  await expect(page.getByRole("button", { name: /^Paket 1.*Selesai/ })).toBeEnabled();
+
+  await page.goto("/");
+  await page.getByRole("button", { name: "Hapus riwayat" }).click();
+  await page.getByRole("button", { name: "Ya, hapus" }).click();
+  await expect(page.getByRole("button", { name: "Hapus riwayat" })).toHaveCount(0);
+  await bukaPilihan();
+  await expect(paket2).toBeDisabled();
 });

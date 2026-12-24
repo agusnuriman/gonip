@@ -3,7 +3,9 @@ import {
   BLUEPRINT,
   durationMinutes,
   evaluate,
+  isPackOpen,
   NotEnoughQuestionsError,
+  packCount,
   pickQuestions,
   scoreItems,
   type Section,
@@ -117,4 +119,20 @@ test("bila stok baru habis, soal yang paling lama dilihat dipakai lebih dulu", (
   );
   const dilihat = new Map(stok.map((q) => [q.id, q.i < q.b.count ? 100 : 200]));
   expect(pickQuestions(stok, dilihat).every((q) => q.i < q.b.count)).toBe(true);
+});
+
+test("jumlah paket mengikuti topik yang stoknya paling sedikit", () => {
+  const stok = BLUEPRINT.flatMap((b) => Array.from({ length: b.count * 3 }, () => ({ section: b.section, topic: b.topic })));
+  expect(packCount(stok)).toBe(3);
+  expect(packCount(stok.slice(1))).toBe(2);
+  expect(packCount([])).toBe(0);
+});
+
+test("paket terbuka berurutan, dan paket yang sudah selesai tetap terbuka", () => {
+  expect(isPackOpen(1, new Set())).toBe(true);
+  expect(isPackOpen(2, new Set())).toBe(false);
+  expect(isPackOpen(2, new Set([1]))).toBe(true);
+  expect(isPackOpen(3, new Set([1]))).toBe(false);
+  expect(isPackOpen(3, new Set([3]))).toBe(true);
+  expect(isPackOpen(4, new Set([3]))).toBe(false);
 });

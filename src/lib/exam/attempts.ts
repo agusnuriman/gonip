@@ -1,4 +1,4 @@
-import { and, eq, isNotNull, max, ne, sql } from "drizzle-orm";
+import { and, eq, isNotNull, ne, sql } from "drizzle-orm";
 import type { Db } from "@/db";
 import { attemptItems, attempts, questions, type Snapshot } from "@/db/schema";
 import {
@@ -6,6 +6,8 @@ import {
   NotEnoughQuestionsError,
   durationMinutes,
   evaluate,
+  isPackOpen,
+  packCount,
   pickQuestions,
   scoreItems,
   type Formation,
@@ -58,6 +60,7 @@ export type ResultItemView = {
 
 export type ResultView = {
   id: string;
+  paket: number | null;
   status: "submitted" | "expired";
   formation: Formation;
   startedAt: string;
@@ -166,10 +169,14 @@ async function applyScores(
   }
 }
 
+/** Paket belum terbuka untuk pengguna ini, atau nomornya melebihi stok soal. */
+export class PackLockedError extends Error {}
+
 export async function startSimulation(
   db: Db,
   userId: string,
   formation: Formation,
+  paket: number,
   now: Date,
 ) {
   const active = await findActive(db, userId, now);
@@ -179,14 +186,28 @@ export async function startSimulation(
     .select()
     .from(questions)
     .where(sql`${questions.status} = 'published'`);
-  const seen = await db
-    .select({ id: attemptItems.questionId, at: max(attempts.startedAt) })
+  const history = await db
+    .select({
+      questionId: attemptItems.questionId,
+      attemptId: attempts.id,
+      paket: attempts.paket,
+      startedAt: attempts.startedAt,
+    })
     .from(attemptItems)
     .innerJoin(attempts, eq(attempts.id, attemptItems.attemptId))
-    .where(and(eq(attempts.userId, userId), isNotNull(attemptItems.questionId)))
-    .groupBy(attemptItems.questionId);
-  const seenAt = new Map(seen.map((s) => [s.id!, s.at!.getTime()]));
-  const picked = pickQuestions(pool, seenAt); // melempar NotEnoughQuestionsError bila soal kurang
+    .where(eq(attempts.userId, userId))
+    .orderBy(attempts.startedAt);
+
+  const finished = new Set(history.flatMap((h) => h.paket ?? []));
+  if (paket > Math.max(1, packCount(pool)) || !isPackOpen(paket, finished)) throw new PackLockedError();
+
+  // Paket yang diulang memakai soal yang sama. Paket baru diisi soal yang belum pernah dilihat.
+  const lastAttempt = history.findLast((h) => h.paket === paket)?.attemptId;
+  const sameIds = new Set(history.filter((h) => h.attemptId === lastAttempt).map((h) => h.questionId));
+  const samePack = pool.filter((q) => sameIds.has(q.id));
+  const seenAt = new Map(history.flatMap((h) => (h.questionId ? [[h.questionId, h.startedAt.getTime()] as const] : [])));
+  // Bila sebagian soal paket lama sudah ditarik, paket itu diisi ulang. Melempar NotEnoughQuestionsError bila stok kurang.
+  const picked = packCount(samePack) >= 1 ? pickQuestions(samePack) : pickQuestions(pool, seenAt);
 
   try {
     const created = await db.transaction(async (tx) => {
@@ -199,6 +220,7 @@ export async function startSimulation(
           userId,
           mode: "simulation",
           formation,
+          paket,
           status: "active",
           startedAt: now,
           endsAt,
@@ -440,6 +462,7 @@ export async function getResult(
 
   return {
     id,
+    paket: current.paket,
     status: current.status === "expired" ? "expired" : "submitted",
     formation: current.formation,
     startedAt: current.startedAt.toISOString(),
@@ -488,6 +511,28 @@ export async function getHomeState(db: Db, userId: string, now: Date) {
     lastFinishedId: finished[0]?.id ?? null,
     finishedCount: finished.length,
   };
+}
+
+export type PackView = { paket: number; open: boolean; lastScore: number | null };
+
+/** Daftar paket untuk halaman mulai, dengan skor terakhir bagi paket yang sudah selesai. */
+export async function getPacks(db: Db, userId: string): Promise<PackView[]> {
+  const stock = await db
+    .select({ section: questions.section, topic: questions.topic })
+    .from(questions)
+    .where(eq(questions.status, "published"));
+  const done = await db
+    .select({ paket: attempts.paket, twk: attempts.scoreTwk, tiu: attempts.scoreTiu, tkp: attempts.scoreTkp })
+    .from(attempts)
+    .where(and(eq(attempts.userId, userId), ne(attempts.status, "active"), isNotNull(attempts.paket)))
+    .orderBy(attempts.startedAt);
+  const lastScore = new Map(done.map((d) => [d.paket!, (d.twk ?? 0) + (d.tiu ?? 0) + (d.tkp ?? 0)]));
+  const finished = new Set(lastScore.keys());
+  return Array.from({ length: packCount(stock) }, (_, i) => ({
+    paket: i + 1,
+    open: isPackOpen(i + 1, finished),
+    lastScore: lastScore.get(i + 1) ?? null,
+  }));
 }
 
 /** Hapus semua simulasi selesai milik pengguna (itemnya ikut lewat cascade). Yang masih berjalan disisakan. */

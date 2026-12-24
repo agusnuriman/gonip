@@ -102,6 +102,22 @@ export function pickQuestions<T extends { id: string; section: Section; topic: s
   return SECTIONS.flatMap((section) => shuffle(picked.filter((q) => q.section === section)));
 }
 
+/** Banyaknya paket 110 soal yang bisa dibentuk tanpa soal berulang dari stok ini. */
+export function packCount(pool: { section: Section; topic: string }[]): number {
+  return Math.min(
+    ...BLUEPRINT.map(({ section, topic, count }) =>
+      Math.floor(pool.filter((q) => q.section === section && q.topic === topic).length / count),
+    ),
+  );
+}
+
+/** Paket terbuka bila semua paket sebelumnya selesai, atau paket itu sendiri sudah pernah selesai. */
+export function isPackOpen(paket: number, finished: ReadonlySet<number>): boolean {
+  if (finished.has(paket)) return true;
+  for (let n = 1; n < paket; n++) if (!finished.has(n)) return false;
+  return true;
+}
+
 function shuffle<T>(items: T[]): T[] {
   const result = [...items];
   for (let i = result.length - 1; i > 0; i--) {

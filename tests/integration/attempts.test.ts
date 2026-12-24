@@ -6,6 +6,8 @@ import {
   getAttempt,
   getResult,
   getHomeState,
+  getPacks,
+  PackLockedError,
   resetHistory,
   saveItem,
   startSimulation,
@@ -26,7 +28,7 @@ beforeEach(async () => {
 describe("startSimulation", () => {
   it("membuat 110 item dengan batas waktu 100 menit, 130 untuk netra", async () => {
     const userId = await createUser("u-1");
-    const { id, resumed } = await startSimulation(db, userId, "umum", T0);
+    const { id, resumed } = await startSimulation(db, userId, "umum", 1, T0);
     expect(resumed).toBe(false);
 
     const items = await db
@@ -42,7 +44,7 @@ describe("startSimulation", () => {
     expect(row!.endsAt!.getTime() - T0.getTime()).toBe(100 * 60_000);
 
     const netra = await createUser("u-2");
-    const second = await startSimulation(db, netra, "disabilitas_netra", T0);
+    const second = await startSimulation(db, netra, "disabilitas_netra", 1, T0);
     const [netraRow] = await db
       .select()
       .from(attempts)
@@ -53,8 +55,8 @@ describe("startSimulation", () => {
   it("dua panggilan bersamaan mengembalikan id yang sama", async () => {
     const userId = await createUser("u-3");
     const [a, b] = await Promise.all([
-      startSimulation(db, userId, "umum", T0),
-      startSimulation(db, userId, "umum", T0),
+      startSimulation(db, userId, "umum", 1, T0),
+      startSimulation(db, userId, "umum", 1, T0),
     ]);
     expect(a.id).toBe(b.id);
     const count = await db
@@ -67,7 +69,7 @@ describe("startSimulation", () => {
 describe("getAttempt", () => {
   it("tidak membocorkan kunci, pembahasan, atau rujukan", async () => {
     const userId = await createUser("u-4");
-    const { id } = await startSimulation(db, userId, "umum", T0);
+    const { id } = await startSimulation(db, userId, "umum", 1, T0);
     const result = await getAttempt(db, userId, id, T0);
     expect(result?.status).toBe("active");
     const json = JSON.stringify(result);
@@ -79,7 +81,7 @@ describe("getAttempt", () => {
   it("percobaan pengguna lain dijawab null", async () => {
     const owner = await createUser("u-5");
     const other = await createUser("u-6");
-    const { id } = await startSimulation(db, owner, "umum", T0);
+    const { id } = await startSimulation(db, owner, "umum", 1, T0);
     expect(await getAttempt(db, other, id, T0)).toBeNull();
     expect(
       await saveItem(
@@ -97,7 +99,7 @@ describe("getAttempt", () => {
 
   it("waktu habis membuat status finished dengan submitted_at sama dengan ends_at", async () => {
     const userId = await createUser("u-7");
-    const { id } = await startSimulation(db, userId, "umum", T0);
+    const { id } = await startSimulation(db, userId, "umum", 1, T0);
     expect(await getAttempt(db, userId, id, inMinutes(100))).toEqual({
       status: "finished",
     });
@@ -127,7 +129,7 @@ describe("getAttempt", () => {
 describe("saveItem", () => {
   it("revision lama dengan jawaban berbeda menghasilkan conflict", async () => {
     const userId = await createUser("u-8");
-    const { id } = await startSimulation(db, userId, "umum", T0);
+    const { id } = await startSimulation(db, userId, "umum", 1, T0);
 
     const first = await saveItem(
       db,
@@ -163,7 +165,7 @@ describe("saveItem", () => {
 
   it("posisi di luar 1..110 ditolak", async () => {
     const userId = await createUser("u-9");
-    const { id } = await startSimulation(db, userId, "umum", T0);
+    const { id } = await startSimulation(db, userId, "umum", 1, T0);
     expect(
       await saveItem(
         db,
@@ -190,7 +192,7 @@ describe("saveItem", () => {
 describe("kunci jawaban di hasil", () => {
   it("disembunyikan secara bawaan dan hanya terkirim bila revealKey", async () => {
     const userId = await createUser("u-key");
-    const { id } = await startSimulation(db, userId, "umum", T0);
+    const { id } = await startSimulation(db, userId, "umum", 1, T0);
     await submitAttempt(db, userId, id, T0);
 
     const hidden = await getResult(db, userId, id, T0);
@@ -213,7 +215,7 @@ describe("kunci jawaban di hasil", () => {
 describe("submitAttempt dan getResult", () => {
   it("dua submit bersamaan menghasilkan satu nilai yang sama", async () => {
     const userId = await createUser("u-10");
-    const { id } = await startSimulation(db, userId, "umum", T0);
+    const { id } = await startSimulation(db, userId, "umum", 1, T0);
     const [a, b] = await Promise.all([
       submitAttempt(db, userId, id, T0),
       submitAttempt(db, userId, id, T0),
@@ -228,7 +230,7 @@ describe("submitAttempt dan getResult", () => {
 
   it("jawaban terbaik 150/175/225, semua kosong 0/0/0", async () => {
     const best = await createUser("u-11");
-    const bestId = (await startSimulation(db, best, "umum", T0)).id;
+    const bestId = (await startSimulation(db, best, "umum", 1, T0)).id;
     for (let position = 1; position <= 110; position++) {
       const view = await getAttempt(db, best, bestId, T0);
       if (view?.status !== "active") throw new Error("attempt hilang");
@@ -267,7 +269,7 @@ describe("submitAttempt dan getResult", () => {
     expect(bestResult?.total).toBe(550);
 
     const empty = await createUser("u-12");
-    const emptyId = (await startSimulation(db, empty, "umum", T0)).id;
+    const emptyId = (await startSimulation(db, empty, "umum", 1, T0)).id;
     await submitAttempt(db, empty, emptyId, T0);
     const emptyResult = await getResult(db, empty, emptyId, T0);
     expect(emptyResult?.sections.map((s) => s.score)).toEqual([0, 0, 0]);
@@ -276,7 +278,7 @@ describe("submitAttempt dan getResult", () => {
 
   it("mengubah soal tidak mengubah hasil lama", async () => {
     const userId = await createUser("u-13");
-    const { id } = await startSimulation(db, userId, "umum", T0);
+    const { id } = await startSimulation(db, userId, "umum", 1, T0);
     await submitAttempt(db, userId, id, T0);
     const before = await getResult(db, userId, id, T0);
 
@@ -299,7 +301,7 @@ describe("getHomeState", () => {
       finishedCount: 0,
     });
 
-    const { id } = await startSimulation(db, userId, "umum", T0);
+    const { id } = await startSimulation(db, userId, "umum", 1, T0);
     expect((await getHomeState(db, userId, T0)).activeId).toBe(id);
 
     await submitAttempt(db, userId, id, T0);
@@ -316,9 +318,9 @@ describe("variasi soal antar simulasi", () => {
     const soalDari = async (id: string) =>
       (await db.select({ q: attemptItems.questionId }).from(attemptItems).where(sql`attempt_id = ${id}`)).map((r) => r.q);
 
-    const satu = await startSimulation(db, userId, "umum", T0);
+    const satu = await startSimulation(db, userId, "umum", 1, T0);
     await submitAttempt(db, userId, satu.id, T0);
-    const dua = await startSimulation(db, userId, "umum", inMinutes(5));
+    const dua = await startSimulation(db, userId, "umum", 2, inMinutes(5));
 
     const lama = new Set(await soalDari(satu.id));
     const baru = await soalDari(dua.id);
@@ -330,9 +332,9 @@ describe("variasi soal antar simulasi", () => {
 describe("resetHistory", () => {
   it("menghapus simulasi selesai beserta itemnya, menyisakan yang masih berjalan", async () => {
     const userId = await createUser("u-reset");
-    const selesai = await startSimulation(db, userId, "umum", T0);
+    const selesai = await startSimulation(db, userId, "umum", 1, T0);
     await submitAttempt(db, userId, selesai.id, T0);
-    const berjalan = await startSimulation(db, userId, "umum", inMinutes(1));
+    const berjalan = await startSimulation(db, userId, "umum", 1, inMinutes(1));
 
     expect((await getHomeState(db, userId, inMinutes(2))).finishedCount).toBe(1);
     expect(await resetHistory(db, userId, inMinutes(2))).toBe(1);
@@ -347,7 +349,7 @@ describe("resetHistory", () => {
     const saya = await createUser("u-reset-a");
     const lain = await createUser("u-reset-b");
     for (const u of [saya, lain]) {
-      const { id } = await startSimulation(db, u, "umum", T0);
+      const { id } = await startSimulation(db, u, "umum", 1, T0);
       await submitAttempt(db, u, id, T0);
     }
     expect(await resetHistory(db, saya, T0)).toBe(1);
@@ -356,8 +358,64 @@ describe("resetHistory", () => {
 
   it("simulasi yang waktunya sudah habis dihitung selesai dan ikut terhapus", async () => {
     const userId = await createUser("u-reset-habis");
-    await startSimulation(db, userId, "umum", T0);
+    await startSimulation(db, userId, "umum", 1, T0);
     expect(await resetHistory(db, userId, inMinutes(101))).toBe(1);
     expect(await db.select().from(attempts)).toHaveLength(0);
+  });
+});
+
+describe("paket berurutan", () => {
+  const soalDari = async (id: string) =>
+    new Set((await db.select({ q: attemptItems.questionId }).from(attemptItems).where(sql`attempt_id = ${id}`)).map((r) => r.q));
+  const kerjakan = async (userId: string, paket: number, menit: number) => {
+    const { id } = await startSimulation(db, userId, "umum", paket, inMinutes(menit));
+    await submitAttempt(db, userId, id, inMinutes(menit));
+    return id;
+  };
+
+  beforeEach(async () => {
+    await seedQuestions(db, [...fixtureFiles(), ...fixtureFiles(2), ...fixtureFiles(3)]);
+  });
+
+  it("menolak paket yang terkunci atau tidak ada, dan membukanya setelah paket sebelumnya selesai", async () => {
+    const userId = await createUser("u-paket");
+    await expect(startSimulation(db, userId, "umum", 2, T0)).rejects.toBeInstanceOf(PackLockedError);
+    await kerjakan(userId, 1, 0);
+    await expect(startSimulation(db, userId, "umum", 3, T0)).rejects.toBeInstanceOf(PackLockedError);
+    await kerjakan(userId, 2, 1);
+    await kerjakan(userId, 3, 2);
+    await expect(startSimulation(db, userId, "umum", 4, T0)).rejects.toBeInstanceOf(PackLockedError);
+  });
+
+  it("simulasi yang masih berjalan belum membuka paket berikutnya", async () => {
+    const userId = await createUser("u-paket-jalan");
+    await startSimulation(db, userId, "umum", 1, T0);
+    expect((await getPacks(db, userId)).map((p) => p.open)).toEqual([true, false, false]);
+  });
+
+  it("semua paket berisi soal berbeda, dan mengulang paket memakai soal yang sama", async () => {
+    const userId = await createUser("u-paket-isi");
+    const [a, b, c] = [await kerjakan(userId, 1, 0), await kerjakan(userId, 2, 1), await kerjakan(userId, 3, 2)];
+    const gabungan = new Set([...(await soalDari(a)), ...(await soalDari(b)), ...(await soalDari(c))]);
+    expect(gabungan.size).toBe(330);
+    expect(await soalDari(await kerjakan(userId, 1, 3))).toEqual(await soalDari(a));
+  });
+
+  it("setelah riwayat dihapus, isi Paket 1 berubah dan paket lain terkunci lagi", async () => {
+    const userId = await createUser("u-paket-reset");
+    const lama = await soalDari(await kerjakan(userId, 1, 0));
+    await kerjakan(userId, 2, 1);
+    await resetHistory(db, userId, inMinutes(2));
+    expect((await getPacks(db, userId)).map((p) => p.open)).toEqual([true, false, false]);
+    expect(await soalDari(await kerjakan(userId, 1, 3))).not.toEqual(lama);
+  });
+
+  it("getPacks memuat skor terakhir, dan hasil menyebut nomor paketnya", async () => {
+    const userId = await createUser("u-paket-skor");
+    const id = await kerjakan(userId, 1, 0);
+    expect((await getPacks(db, userId))[0]).toEqual({ paket: 1, open: true, lastScore: 0 });
+    expect((await getPacks(db, userId))[1]).toEqual({ paket: 2, open: true, lastScore: null });
+    expect((await getPacks(db, userId))[2]).toEqual({ paket: 3, open: false, lastScore: null });
+    expect((await getResult(db, userId, id, T0))?.paket).toBe(1);
   });
 });

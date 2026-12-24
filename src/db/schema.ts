@@ -58,6 +58,8 @@ export const attempts = pgTable(
       .references(() => user.id, { onDelete: "cascade" }),
     mode: text("mode", { enum: ["simulation", "practice", "retry"] }).notNull(),
     formation: text("formation", { enum: FORMATIONS }).notNull(),
+    /** Nomor paket di akun ini, mulai dari 1. Isinya diacak per pengguna, bukan nama folder soal. */
+    paket: integer("paket"),
     status: text("status", { enum: ["active", "submitted", "expired"] }).notNull().default("active"),
     startedAt: time("started_at").notNull().defaultNow(),
     endsAt: time("ends_at"),

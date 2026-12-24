@@ -38,8 +38,8 @@ export function ResetHistoryButton({ count }: { count: number }) {
           Hapus {count} simulasi yang sudah selesai?
         </h2>
         <p className="mt-2 text-sm text-ink">
-          Skor dan pembahasannya ikut terhapus dan tidak bisa dikembalikan. Akun Anda tetap ada, dan simulasi yang
-          masih berjalan tidak ikut terhapus.
+          Skor dan pembahasannya hilang dan tidak bisa dikembalikan. Isi semua paket diacak ulang, dan paket lain
+          terkunci lagi sampai Paket 1 selesai. Akun Anda dan simulasi yang masih berjalan tidak ikut terhapus.
         </p>
         {failed ? (
           <p className="mt-3 rounded-md border-2 border-danger bg-danger-soft px-3 py-2 text-sm font-medium text-danger" role="alert">

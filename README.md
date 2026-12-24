@@ -37,7 +37,8 @@ Or, with no download and no address bar: open the link in Chrome, tap the menu, 
 - Figural TIU questions drawn as SVG: series, analogies and 3 × 3 matrices.
 - Sign in with email and password, or with Google when the OAuth keys are configured.
 - Answer keys never reach the browser while an exam is running. After the exam, regular users see their own answer and the explanation; only the superadmin account sees the key and option points.
-- Clear your finished simulations and start over. A simulation in progress is never deleted.
+- Packs unlock one at a time: finishing pack 1 opens pack 2, and so on. Each account gets its own random mix.
+- Clear your finished simulations and start over: packs lock again and their questions are reshuffled. A simulation in progress is never deleted.
 - Installable as a web app (manifest, icons, shortcuts), with button micro-interactions that respect the reduced-motion setting.
 
 ## Tech stack
@@ -51,7 +52,7 @@ Next.js 16 (App Router), React 19, Tailwind CSS 4, PostgreSQL 16 (Neon in produc
 - **Concurrency is handled in the database.** A partial unique index allows one active simulation per user. Submitting and expiring lock the attempt row, so a double click produces one result. Each answer carries a revision number, so an old request cannot overwrite a newer answer.
 - **Questions are snapshotted.** When a simulation starts, each question is copied into the attempt, so editing a question later never changes an old result.
 - **Question content lives in JSON files**, one folder per pack (`content/questions/paket-N/`) and one file per topic, validated with Zod. Tests rebuild the answer to every figural question from its SVG, and check the logic and number questions from pack 2 on by trying every possible case, so each has exactly one correct option.
-- **Each simulation draws different questions.** All published packs form one pool per topic. Questions the user has never seen come first, then the ones seen longest ago.
+- **Packs are drawn per user.** All published questions form one pool per topic. Opening a new pack fills it with questions the user has not seen, repeating a finished pack reuses the same ones, and the number of packs follows the size of the pool.
 
 ## Running locally
 

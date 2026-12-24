@@ -44,7 +44,7 @@ function params(id: string, position?: string) {
 
 async function start(userId: string) {
   state.userId = userId;
-  const response = await createAttempt(req("POST", { formation: "umum" }));
+  const response = await createAttempt(req("POST", { formation: "umum", paket: 1 }));
   return { response, id: ((await response.json()) as { id: string }).id };
 }
 
@@ -57,7 +57,7 @@ beforeEach(async () => {
 describe("tanpa sesi", () => {
   it("semua route menjawab 401", async () => {
     expect(
-      (await createAttempt(req("POST", { formation: "umum" }))).status,
+      (await createAttempt(req("POST", { formation: "umum", paket: 1 }))).status,
     ).toBe(401);
     expect((await resetAttempts()).status).toBe(401);
     expect((await readAttempt(req("GET"), params(RANDOM_UUID))).status).toBe(
@@ -84,12 +84,12 @@ describe("POST /api/attempts", () => {
     expect(first.response.status).toBe(201);
     expect(first.response.headers.get("Cache-Control")).toBe("no-store");
 
-    const again = await createAttempt(req("POST", { formation: "cumlaude" }));
+    const again = await createAttempt(req("POST", { formation: "cumlaude", paket: 1 }));
     expect(again.status).toBe(200);
     expect(((await again.json()) as { id: string }).id).toBe(first.id);
 
     expect(
-      (await createAttempt(req("POST", { formation: "tidak-ada" }))).status,
+      (await createAttempt(req("POST", { formation: "tidak-ada", paket: 1 }))).status,
     ).toBe(400);
     expect((await createAttempt(req("POST", {}))).status).toBe(400);
   });
@@ -98,7 +98,7 @@ describe("POST /api/attempts", () => {
     const userId = await createUser("api-2");
     await db.execute(sql`truncate questions cascade`);
     state.userId = userId;
-    const response = await createAttempt(req("POST", { formation: "umum" }));
+    const response = await createAttempt(req("POST", { formation: "umum", paket: 1 }));
     expect(response.status).toBe(503);
     expect(await response.json()).toEqual({ error: "not_enough_questions" });
     const remaining = await db
@@ -204,5 +204,14 @@ describe("DELETE /api/attempts", () => {
     expect(response.status).toBe(200);
     expect(await response.json()).toEqual({ deleted: 1 });
     expect((await readAttempt(req("GET"), params(id))).status).toBe(404);
+  });
+});
+
+describe("POST /api/attempts dengan nomor paket", () => {
+  it("403 bila terkunci, 400 bila nomornya tidak sah", async () => {
+    state.userId = await createUser("api-paket");
+    expect((await createAttempt(req("POST", { formation: "umum", paket: 2 }))).status).toBe(403);
+    for (const paket of [0, 1.5, "1", undefined])
+      expect((await createAttempt(req("POST", { formation: "umum", paket }))).status).toBe(400);
   });
 });

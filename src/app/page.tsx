@@ -16,7 +16,7 @@ const SUBTES = [
 ] as const;
 
 const LANGKAH = [
-  ["Mulai", "Pilih kategori pelamar. Waktu berjalan di server, jadi menutup tab tidak menghentikannya."],
+  ["Mulai", "Pilih formasi dan paket soal. Paket berikutnya terbuka setelah paket sebelumnya selesai."],
   ["Kerjakan", "Pindah antarbagian lewat tab TWK, TIU, TKP. Tandai soal yang masih ragu."],
   ["Pelajari", "Lihat skor per bagian, apakah memenuhi ambang batas, dan pembahasan tiap soal."],
 ] as const;
