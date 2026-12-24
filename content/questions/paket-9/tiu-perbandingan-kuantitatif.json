@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Perbandingan Kuantitatif",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p9-1",
+      "stem": "P = 25% dari 360 dan Q = 3/8 dari 232. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P < Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "2P = Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P = Q + 5",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P > Q",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "P = Q",
+          "points": 0
+        }
+      ],
+      "explanation": "P = 90 dan Q = 232 ÷ 8 × 3 = 87. Jadi P > Q dengan selisih 3."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p9-2",
+      "stem": "Diketahui x bilangan bulat dari 2 sampai 5, P = x², dan Q = 4x − 3. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P < Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P = Q − 1",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "P = Q",
+          "points": 0
+        }
+      ],
+      "explanation": "Untuk x = 2, P = 4 dan Q = 5. Untuk x = 3, keduanya 9. Untuk x = 4, P = 16 dan Q = 13. Hubungannya berubah-ubah."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p9-3",
+      "stem": "Tiga mesin cetak bekerja dengan kecepatan tetap. P mencetak 90 lembar dalam 6 menit, Q 112 lembar dalam 8 menit, dan R 80 lembar dalam 5 menit. Urutan mesin dari yang paling lambat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P, Q, R",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Q, P, R",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Q, R, P",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P, R, Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "R, P, Q",
+          "points": 0
+        }
+      ],
+      "explanation": "Per menit P mencetak 15 lembar, Q 14 lembar, dan R 16 lembar. Yang paling lambat Q, lalu P, lalu R."
+    }
+  ]
+}

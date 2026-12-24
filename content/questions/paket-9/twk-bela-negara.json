@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Bela Negara",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-bela-negara-p9-1",
+      "stem": "Dokter gigi, juru masak, dan ahli komputer dapat ikut bela negara tanpa menjadi tentara. Dasar yang paling tepat adalah ketentuan bahwa keikutsertaan warga negara dapat melalui ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "izin praktik yang dikeluarkan oleh kementerian bidang pertahanan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pembentukan pasukan khusus oleh setiap kelompok profesi di seluruh wilayah Indonesia",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "pengabdian sesuai dengan profesi",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "penggantian pekerjaan lama dengan pekerjaan di bidang pertahanan selama keadaan damai",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pembayaran iuran pertahanan yang besarnya disesuaikan dengan pendapatan setiap profesi",
+          "points": 0
+        }
+      ],
+      "explanation": "Pengabdian sesuai dengan profesi adalah salah satu bentuk keikutsertaan warga negara dalam bela negara, di samping pendidikan kewarganegaraan, pelatihan dasar kemiliteran, dan pengabdian sebagai prajurit TNI.",
+      "reference": "Undang-Undang Nomor 23 Tahun 2019 Pasal 6 ayat (2)."
+    },
+    {
+      "slug": "twk-bela-negara-p9-2",
+      "stem": "Data pelanggan sebuah bank di Indonesia dicuri peretas asing. Pegawai bank mengetahui penyebabnya adalah kebiasaan rekan memakai sandi yang mudah ditebak. Sikap bela negara yang dapat ia lakukan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melaporkan penyebabnya dan membantu rekan-rekan memperbaiki kebiasaan keamanan data",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "membalas dengan meretas bank yang berada di negara asal peretas tersebut",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menyerahkan seluruh persoalan itu kepada pemerintah karena menyangkut pihak asing",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "merahasiakan penyebabnya supaya nasabah tidak kehilangan kepercayaan kepada bank",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "memindahkan tabungannya sendiri ke bank lain secepatnya",
+          "points": 0
+        }
+      ],
+      "explanation": "Pertahanan di ruang siber dimulai dari kebiasaan pemakainya. Peretasan balasan melanggar hukum, sedangkan merahasiakan penyebab membuat serangan berulang.",
+      "reference": "UUD NRI Tahun 1945 Pasal 30 ayat (1)."
+    },
+    {
+      "slug": "twk-bela-negara-p9-3",
+      "stem": "Seorang pendaki tersesat di gunung. Warga desa, relawan, polisi, dan tentara mencari bersama selama tiga hari. Nilai dasar bela negara yang paling tampak pada warga desa adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kemampuan awal bela negara, karena mereka semuanya telah mengikuti latihan militer",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "sadar berbangsa, karena mereka menerima perintah dari tentara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "rela berkorban, karena mereka memberikan waktu dan tenaga bagi keselamatan orang lain",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "setia pada Pancasila, karena mereka membacakan sila-silanya sebelum memulai pencarian",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "cinta tanah air, karena gunung itu terletak di wilayah desa yang mereka tempati",
+          "points": 0
+        }
+      ],
+      "explanation": "Warga mendahulukan keselamatan orang lain di atas kepentingannya sendiri. Nilai lain mungkin ikut hadir, tetapi alasan yang disebutkan pada pilihan itu tidak didukung cerita.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3)."
+    },
+    {
+      "slug": "twk-bela-negara-p9-4",
+      "stem": "Seorang warga berkata, \"Kalau negara terancam perang, barulah saya belajar membela negara.\" Kelemahan pandangan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pelajaran bela negara terlalu mahal bila diberikan pada masa perang",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "kesiapan dan kesadaran perlu dibangun sejak masa damai",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "perang tidak akan pernah terjadi lagi sehingga bela negara tidak perlu dipelajari",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "warga negara dilarang mempelajari pertahanan sebelum negara dinyatakan dalam bahaya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pembelaan negara hanya boleh dipelajari oleh warga yang masih berusia sekolah",
+          "points": 0
+        }
+      ],
+      "explanation": "Ancaman tidak selalu berupa perang dan sering datang tanpa pemberitahuan. Pembinaan kesadaran bela negara karena itu dilakukan pada masa damai di sekolah, masyarakat, dan tempat kerja.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7."
+    },
+    {
+      "slug": "twk-bela-negara-p9-5",
+      "stem": "Menurut UUD NRI Tahun 1945, pihak yang menyatakan perang dengan persetujuan DPR adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Panglima Tentara Nasional Indonesia",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Presiden",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Ketua Majelis Permusyawaratan Rakyat",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Menteri Pertahanan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Ketua Mahkamah Konstitusi",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 11 ayat (1) memberi Presiden kewenangan menyatakan perang, membuat perdamaian, dan membuat perjanjian dengan negara lain dengan persetujuan DPR.",
+      "reference": "UUD NRI Tahun 1945 Pasal 11 ayat (1)."
+    },
+    {
+      "slug": "twk-bela-negara-p9-6",
+      "stem": "Sekolah ingin menanamkan bela negara, tetapi sebagian orang tua khawatir anaknya akan dilatih seperti tentara. Penjelasan yang paling tepat dari kepala sekolah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "anak yang tidak ikut dianggap tidak mencintai Indonesia",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "kekhawatiran itu benar, tetapi latihan militer diwajibkan bagi seluruh siswa sekolah",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kegiatannya membentuk sikap, misalnya disiplin, gotong royong, dan cinta tanah air",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "kegiatan itu hanya berlangsung sehari sehingga tidak perlu dikhawatirkan orang tua",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "orang tua yang tidak setuju dapat memindahkan anaknya ke sekolah yang lain",
+          "points": 0
+        }
+      ],
+      "explanation": "Pembinaan di lingkungan pendidikan menanamkan nilai dasar bela negara, bukan mencetak prajurit. Ancaman kepada orang tua justru memperkuat kekhawatirannya.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 dan 8."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Anti Radikalisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-anti-radikalisme-p7-1",
+      "stem": "Kelompok belajar anak Anda memakai buku yang menyebut penganut agama lain layak diperangi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengeluarkan anak Anda tanpa menjelaskan alasannya",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menunjukkan isinya kepada pengelola, meminta buku diganti, dan melaporkannya kepada dinas terkait",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mendampingi anak dan menjelaskan bagian yang keliru setiap kali ia membaca buku itu",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta pengelola menghentikan pemakaian buku itu dan memilih buku lain",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Membiarkannya karena buku itu mungkin hanya salah cetak",
+          "points": 1
+        }
+      ],
+      "explanation": "Laporan mencegah buku yang sama dipakai di tempat lain. Mendampingi anak melindungi satu anak, sedangkan teman-temannya tetap membacanya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p7-2",
+      "stem": "Rekan Anda sering menyatakan bahwa kekerasan boleh dipakai apabila tujuannya mulia. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyatakan tidak setuju dan menjelaskan bahwa kekerasan melanggar hukum",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menyetujuinya untuk keadaan yang sangat terpaksa",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengalihkan pembicaraan setiap kali ia menyinggungnya",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengajaknya membahas akibat kekerasan bagi korban dan jalan hukum yang tersedia",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan kepadanya tujuan mulia seperti apa yang ia maksudkan dalam pembicaraan itu",
+          "points": 3
+        }
+      ],
+      "explanation": "Membahas korban dan jalan hukum menguji dasar pandangannya. Pernyataan tidak setuju itu tegas, tetapi percakapan memberi peluang perubahan lebih besar."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p7-3",
+      "stem": "Setelah kejadian teror, warga hendak mengusir satu keluarga hanya karena seagama dengan pelakunya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menemani keluarga itu dan mengajak beberapa warga memberi dukungan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta warga menunggu sampai penyelidikan aparat keamanan selesai dilaksanakan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mencegahnya, menjelaskan bahwa kesalahan bersifat pribadi, dan meminta aparat melindungi keluarga itu",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan keluarga itu pergi sementara demi keselamatan",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Tidak ikut campur supaya tidak ikut dicurigai",
+          "points": 1
+        }
+      ],
+      "explanation": "Menghukum orang karena persamaan agama adalah ketidakadilan yang diinginkan pelaku teror. Meminta menunggu penyelidikan menyiratkan keluarga itu patut dicurigai."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p7-4",
+      "stem": "Seorang guru mengusulkan siswa yang tidak seagama tidak boleh menjadi ketua kelas. Anda rekan guru itu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan usul itu kepada kepala sekolah tanpa menyampaikan pendapat Anda sendiri",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan pemilihan ketua kelas berdasarkan kemampuan yang disepakati bersama",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyarankan usul itu diterapkan hanya di kelasnya",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mendukungnya supaya hubungan baik dengan guru itu terjaga",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menolak usul itu dan mengingatkan bahwa setiap siswa memiliki hak yang sama",
+          "points": 5
+        }
+      ],
+      "explanation": "Hak yang sama bagi siswa perlu ditegaskan sejak awal. Kriteria kemampuan memperkuatnya, sedangkan menyerahkannya tanpa pendapat membiarkan usul itu tampak wajar."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p7-5",
+      "stem": "Akun media sosial komunitas Anda disusupi komentar yang mengajak membenci kelompok tertentu. Anda pengelolanya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghapus komentar itu dan memblokir akun yang menuliskannya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Membalas komentar itu dengan penjelasan bahwa ajakan tersebut tidak dibenarkan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menghapusnya, menyimpan bukti, melaporkan akun itu, dan mengingatkan aturan komunitas",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menutup kolom komentar untuk semua anggota",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Membiarkannya supaya komunitas terlihat ramai",
+          "points": 1
+        }
+      ],
+      "explanation": "Penghapusan menghentikan penyebaran, bukti dan laporan mencegah pelaku berpindah tempat, dan pengingat menjaga anggota. Membalasnya dapat membuat komentar itu makin terlihat."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p7-6",
+      "stem": "Seorang mahasiswa penerima beasiswa negara aktif menyebarkan ajakan mendirikan negara lain di dalam Indonesia. Anda pengelola beasiswa. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghentikan beasiswanya hari itu juga tanpa pemeriksaan",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Melaporkan temuan itu kepada pimpinan disertai bukti yang Anda miliki",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menunggu sampai ia lulus karena beasiswanya hampir selesai",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengirim surat peringatan kepadanya supaya menghentikan kegiatan tersebut",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Memanggilnya untuk klarifikasi dan menindaklanjutinya sesuai ketentuan bila terbukti",
+          "points": 5
+        }
+      ],
+      "explanation": "Klarifikasi menjamin keadilan, dan ketentuan memberi dasar tindakan. Penghentian tanpa pemeriksaan melanggar prosedur meskipun dugaannya serius."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p7-7",
+      "stem": "Menurut Anda, berita tentang aksi teror sebaiknya disikapi dengan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membicarakannya dengan keluarga supaya semuanya lebih waspada terhadap keadaan sekitar",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengikuti perkembangan dari media tepercaya dan tetap tenang",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyebarkan setiap kabar baru supaya orang lain waspada",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menghindari semua berita supaya tidak merasa takut",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Memeriksa sumber resmi dan tidak menyebarkan gambar korban atau pesan pelaku",
+          "points": 5
+        }
+      ],
+      "explanation": "Pelaku teror menginginkan ketakutan tersebar luas. Menahan diri dari menyebarkan gambar dan pesannya menghilangkan panggung itu serta menghormati korban."
+    }
+  ]
+}

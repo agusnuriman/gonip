@@ -117,7 +117,7 @@ The Google button is decided at build time, so redeploy after adding the keys.
 
 Phase 1 is complete: accounts, the full simulation, results and explanations.
 
-The question bank has 660 published questions in six packs. Pack 1 was checked against the 2026 decree: the exam format and scoring match, topic names use the decree's terms, and five topics were revised so the questions test what the decree asks for (applying the four national consensuses, reading comprehension, adapting to ICT, constrained reasoning and comparing three quantities). Planned next: history and charts, practice by topic, retrying wrong answers, and an admin page for questions.
+The question bank has 1,100 questions in ten packs. Pack 1 was checked against the 2026 decree: the exam format and scoring match, topic names use the decree's terms, and five topics were revised so the questions test what the decree asks for (applying the four national consensuses, reading comprehension, adapting to ICT, constrained reasoning and comparing three quantities). Planned next: history and charts, practice by topic, retrying wrong answers, and an admin page for questions.
 
 ## Disclaimer
 

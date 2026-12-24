@@ -566,6 +566,78 @@ const PAKET_BARU: Record<number, PaketFigural> = {
       { tetap: { count: 2 }, pola: { shape: ["latin2", ["bintang", "segitiga", "segienam"]], fill: ["baris", ["kosong", "penuh", "setengah"]] } },
     ],
   },
+  7: {
+    status: "published",
+    serial: [
+      { ulang: { shape: ["belahketupat", "lingkaran"], fill: ["setengah", "kosong", "penuh"] } },
+      { tetap: { count: 3 }, putar: [180, 90], ulang: { fill: ["kosong", "penuh"] } },
+      { tetap: { count: 2 }, ulang: { shape: ["segienam", "segitiga", "persegi"], fill: ["penuh", "kosong"] } },
+    ],
+    analogi: [
+      { A: { shape: "panah", rot: 0, fill: "penuh" }, B: { rot: 90, fill: "setengah" }, C: { rot: 270, count: 3 } },
+      { A: { shape: "persegi", count: 1, fill: "setengah" }, B: { count: 3, fill: "kosong" }, C: { shape: "lingkaran" } },
+      { A: { shape: "bintang", count: 3 }, B: { shape: "belahketupat", count: 2 }, C: { count: 2, fill: "setengah" } },
+    ],
+    matriks: [
+      { tetap: { fill: "setengah" }, pola: { shape: ["latin", ["persegi", "segienam", "segitiga"]], count: ["kolom", [1, 3, 2]] } },
+      { tetap: { shape: "panah" }, pola: { rot: ["baris", [270, 90, 0]], count: ["latin", [2, 3, 1]], fill: ["latin2", ["penuh", "kosong", "setengah"]] } },
+      { pola: { shape: ["kolom", ["bintang", "lingkaran", "belahketupat"]], fill: ["baris", ["setengah", "kosong", "penuh"]], count: ["latin", [1, 2, 3]] } },
+    ],
+  },
+  8: {
+    status: "published",
+    serial: [
+      { tetap: { count: 2 }, putar: [0, 180], ulang: { fill: ["setengah", "kosong", "penuh"] } },
+      { tetap: { count: 3 }, ulang: { shape: ["segitiga", "belahketupat"], fill: ["penuh", "kosong", "setengah"] } },
+      { ulang: { shape: ["lingkaran", "persegi", "bintang"], fill: ["kosong", "penuh"] } },
+    ],
+    analogi: [
+      { A: { shape: "panah", rot: 90, count: 1 }, B: { rot: 270, count: 3 }, C: { rot: 0, count: 1, fill: "penuh" } },
+      { A: { shape: "segienam", count: 2, fill: "kosong" }, B: { shape: "segitiga", fill: "penuh" }, C: { count: 1 } },
+      { A: { shape: "lingkaran", count: 3, fill: "penuh" }, B: { count: 2, fill: "setengah" }, C: { shape: "belahketupat", count: 2 } },
+    ],
+    matriks: [
+      { tetap: { shape: "segienam" }, pola: { count: ["latin2", [1, 2, 3]], fill: ["latin", ["penuh", "setengah", "kosong"]] } },
+      { pola: { shape: ["baris", ["segitiga", "lingkaran", "bintang"]], count: ["latin2", [3, 1, 2]], fill: ["kolom", ["kosong", "penuh", "setengah"]] } },
+      { tetap: { shape: "panah", fill: "penuh" }, pola: { rot: ["latin", [0, 270, 90]], count: ["baris", [3, 1, 2]] } },
+    ],
+  },
+  9: {
+    status: "published",
+    serial: [
+      { tetap: { count: 2 }, putar: [270, 90], ulang: { fill: ["kosong", "setengah", "penuh"] } },
+      { tetap: { count: 3 }, ulang: { shape: ["bintang", "lingkaran", "segienam"], fill: ["setengah", "penuh"] } },
+      { ulang: { shape: ["persegi", "belahketupat"], fill: ["kosong", "setengah", "penuh"] } },
+    ],
+    analogi: [
+      { A: { shape: "panah", rot: 180, count: 3, fill: "kosong" }, B: { rot: 90, count: 2 }, C: { rot: 0, count: 3, fill: "setengah" } },
+      { A: { shape: "belahketupat", count: 2, fill: "penuh" }, B: { shape: "segienam", fill: "kosong" }, C: { count: 3 } },
+      { A: { shape: "bintang", count: 1, fill: "kosong" }, B: { count: 2, fill: "setengah" }, C: { shape: "persegi", count: 2 } },
+    ],
+    matriks: [
+      { pola: { shape: ["latin2", ["lingkaran", "persegi", "bintang"]], count: ["kolom", [2, 3, 1]], fill: ["baris", ["penuh", "kosong", "setengah"]] } },
+      { tetap: { shape: "panah" }, pola: { rot: ["kolom", [180, 0, 90]], fill: ["latin2", ["setengah", "penuh", "kosong"]], count: ["baris", [1, 3, 2]] } },
+      { pola: { shape: ["latin", ["segitiga", "belahketupat", "persegi"]], count: ["latin2", [2, 1, 3]] } },
+    ],
+  },
+  10: {
+    status: "published",
+    serial: [
+      { ulang: { shape: ["segitiga", "segienam", "lingkaran"], fill: ["penuh", "setengah"] } },
+      { tetap: { count: 3 }, putar: [90, -90], ulang: { fill: ["setengah", "kosong", "penuh"] } },
+      { tetap: { count: 2 }, ulang: { shape: ["bintang", "persegi"], fill: ["penuh", "setengah", "kosong"] } },
+    ],
+    analogi: [
+      { A: { shape: "panah", rot: 270, fill: "setengah" }, B: { rot: 90, fill: "penuh" }, C: { rot: 180, count: 2 } },
+      { A: { shape: "segitiga", count: 1, fill: "penuh" }, B: { shape: "persegi", count: 3 }, C: { fill: "kosong" } },
+      { A: { shape: "segienam", count: 3, fill: "kosong" }, B: { count: 2, fill: "penuh" }, C: { shape: "bintang" } },
+    ],
+    matriks: [
+      { pola: { shape: ["baris", ["lingkaran", "segitiga", "belahketupat"]], fill: ["latin", ["kosong", "setengah", "penuh"]], count: ["latin2", [1, 3, 2]] } },
+      { tetap: { shape: "panah", count: 3 }, pola: { rot: ["latin", [270, 0, 180]], fill: ["kolom", ["setengah", "penuh", "kosong"]] } },
+      { pola: { shape: ["latin2", ["segienam", "bintang", "persegi"]], fill: ["latin", ["penuh", "kosong", "setengah"]], count: ["kolom", [3, 1, 2]] } },
+    ],
+  },
 };
 
 async function main() {

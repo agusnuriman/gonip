@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Silogisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-silogisme-p10-1",
+      "stem": "Semua kue di etalase dibuat pagi ini. Sebagian kue di etalase mengandung kacang. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua yang dibuat pagi ini berada di etalase",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian yang dibuat pagi ini mengandung kacang",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Semua yang mengandung kacang berada di etalase",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian kue di etalase tidak dibuat pagi ini",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua yang dibuat pagi ini mengandung kacang",
+          "points": 0
+        }
+      ],
+      "explanation": "Kue berkacang di etalase juga dibuat pagi ini, jadi sebagian yang dibuat pagi ini mengandung kacang. Kue yang dibuat pagi ini dapat saja berada di luar etalase."
+    },
+    {
+      "slug": "tiu-silogisme-p10-2",
+      "stem": "Jika Tono lulus, maka ia pindah ke Medan. Jika Tono pindah ke Medan, maka ia menjual motornya. Tono tidak menjual motornya. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tono lulus, tetapi tidak menjual motornya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Tono tidak lulus, tetapi pindah ke Medan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Tono tidak lulus dan tidak pindah ke Medan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Tono lulus atau pindah ke Medan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Tono lulus, tetapi tidak pindah ke Medan",
+          "points": 0
+        }
+      ],
+      "explanation": "Tidak menjual motor berarti tidak pindah ke Medan. Tidak pindah berarti tidak lulus."
+    },
+    {
+      "slug": "tiu-silogisme-p10-3",
+      "stem": "Tidak ada ruang ber-AC yang jendelanya dibuka. Semua ruang rapat ber-AC. Sebagian ruang di lantai dua adalah ruang rapat. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian ruang di lantai dua jendelanya tidak dibuka",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Semua ruang ber-AC adalah ruang rapat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua ruang di lantai dua jendelanya tidak dibuka",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua ruang di lantai dua ber-AC",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian ruang rapat jendelanya dibuka",
+          "points": 0
+        }
+      ],
+      "explanation": "Ruang rapat di lantai dua pasti ber-AC, sehingga jendelanya tidak dibuka. Ruang lain di lantai dua tidak diketahui."
+    },
+    {
+      "slug": "tiu-silogisme-p10-4",
+      "stem": "Acara diadakan di aula atau di taman. Jika acara di taman, maka panitia menyewa tenda. Jika acara di aula, maka panitia menyewa pengeras suara. Panitia tidak menyewa tenda. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acara di taman dan panitia menyewa pengeras suara",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Panitia tidak menyewa pengeras suara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Acara di aula dan panitia menyewa pengeras suara",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Acara tidak diadakan di aula maupun di taman",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Acara di taman dan panitia tidak menyewa tenda",
+          "points": 0
+        }
+      ],
+      "explanation": "Tidak menyewa tenda berarti acara tidak di taman, jadi acaranya di aula. Karena di aula, panitia menyewa pengeras suara."
+    }
+  ]
+}

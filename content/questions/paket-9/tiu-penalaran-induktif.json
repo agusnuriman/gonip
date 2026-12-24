@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Induktif",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-induktif-p9-1",
+      "stem": "Tiga kebun diberi pupuk yang sama. Hasil kebun pertama dan kedua, yang tanahnya gembur, naik banyak. Hasil kebun ketiga, yang tanahnya padat, hampir tidak berubah. Simpulan yang paling didukung adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pengaruh pupuk itu mungkin bergantung pada keadaan tanah",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Kebun ketiga seharusnya memperoleh pupuk dua kali lebih banyak daripada kebun lain",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Pupuk itu tidak berguna karena satu dari tiga kebun tidak mengalami kenaikan hasil",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Kenaikan hasil kebun pertama disebabkan oleh cuaca",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Tanah padat selalu menghasilkan panen yang lebih sedikit untuk semua jenis tanaman",
+          "points": 0
+        }
+      ],
+      "explanation": "Perbedaan yang diketahui antara kebun yang berhasil dan tidak adalah tanahnya. Kata \"mungkin\" tepat karena percobaannya hanya tiga kebun."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p9-2",
+      "stem": "Setiap kali ayam di halaman ribut pada malam hari, Pak Wira menemukan jejak musang esok paginya. Malam ini ayam ribut. Simpulan yang paling kuat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Musang hanya keluar pada malam ketika ayam sedang ribut",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Kemungkinan besar ada musang di sekitar halaman malam ini",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Ayam tidak akan pernah ribut apabila tidak ada musang di sekitar halaman",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Pak Wira memelihara musang tanpa diketahui oleh para tetangganya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Musang pasti memakan semua ayam milik Pak Wira sebelum pagi tiba",
+          "points": 0
+        }
+      ],
+      "explanation": "Pengalaman berulang membuat dugaan itu kuat, tetapi tetap berupa kemungkinan. Simpulan yang memakai \"pasti\" atau \"tidak akan pernah\" melampaui bukti."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p9-3",
+      "stem": "Sebuah iklan menyatakan: \"Sembilan dari sepuluh pelanggan yang membeli lagi menyukai sabun ini.\" Alasan mengapa pernyataan itu belum membuktikan sabun itu disukai kebanyakan pembeli adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "iklan tidak boleh memakai angka apabila produknya merupakan kebutuhan sehari-hari",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "sabun sebaiknya dinilai oleh dokter kulit dan bukan pembelinya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "angka sembilan dari sepuluh terlalu kecil untuk disebut sebagai sebagian besar orang",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "orang yang tidak suka cenderung tidak membeli lagi sehingga tidak ikut dihitung",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "pelanggan yang membeli lagi biasanya tidak dapat menilai mutu sabun dengan benar",
+          "points": 0
+        }
+      ],
+      "explanation": "Kelompok yang ditanya sudah tersaring: mereka membeli lagi karena suka. Pembeli yang kecewa hilang dari hitungan."
+    }
+  ]
+}

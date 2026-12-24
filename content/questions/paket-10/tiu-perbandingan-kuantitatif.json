@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Perbandingan Kuantitatif",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p10-1",
+      "stem": "P = keliling persegi dengan sisi 14 cm dan Q = keliling persegi panjang berukuran 18 cm × 11 cm. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P = 2Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P = Q + 2",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P < Q",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "P = Q",
+          "points": 0
+        }
+      ],
+      "explanation": "P = 4 × 14 = 56 cm dan Q = 2 × (18 + 11) = 58 cm, jadi P < Q."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p10-2",
+      "stem": "Diketahui x bilangan bulat dari 3 sampai 9, P = 4x, dan Q = 5x − 2. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P = Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P = Q − 1",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "P < Q",
+          "points": 5
+        }
+      ],
+      "explanation": "Q − P = x − 2. Untuk x paling kecil 3 selisihnya 1, dan makin besar untuk x berikutnya. Jadi P selalu lebih kecil. P = Q − 1 hanya berlaku ketika x = 3."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p10-3",
+      "stem": "Tiga sepatu mendapat potongan harga: P seharga Rp200.000 dipotong 15%, Q seharga Rp180.000 dipotong 5%, dan R seharga Rp240.000 dipotong 30%. Urutan dari harga akhir termurah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P, Q, R",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Q, P, R",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "R, P, Q",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "R, Q, P",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "P, R, Q",
+          "points": 0
+        }
+      ],
+      "explanation": "Harga akhir P Rp170.000, Q Rp171.000, dan R Rp168.000. Yang termurah R, lalu P, lalu Q."
+    }
+  ]
+}

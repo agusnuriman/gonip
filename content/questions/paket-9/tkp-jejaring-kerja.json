@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Jejaring Kerja",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-jejaring-kerja-p9-1",
+      "stem": "Anda baru sadar bahwa keputusan tim diambil tanpa meminta pendapat anggota yang bekerja dari kota lain. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan keputusan itu ditinjau bersama mereka dan rapat berikutnya diadakan daring",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menganggap mereka setuju karena tidak hadir",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengirimkan catatan rapat kepada mereka supaya mengetahui keputusan yang telah diambil",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menghubungi mereka untuk menjelaskan keputusan dan menampung pendapatnya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menunggu sampai mereka menanyakan keputusan itu",
+          "points": 2
+        }
+      ],
+      "explanation": "Peninjauan bersama mengembalikan hak mereka untuk ikut memutuskan. Menampung pendapat setelahnya baik, tetapi belum mengubah cara tim mengambil keputusan."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p9-2",
+      "stem": "Rekan Anda sedang banyak masalah pribadi sehingga mudah marah dalam rapat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghindarinya supaya tidak menjadi sasaran kemarahan",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Memberinya waktu dan mengambil sebagian kecil tugasnya untuk sementara",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menceritakan masalahnya kepada seluruh peserta rapat",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengajaknya berbicara secara pribadi dan menawarkan bantuan yang ia perlukan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan rapat ditunda sampai suasana hati rekan itu kembali membaik",
+          "points": 3
+        }
+      ],
+      "explanation": "Perhatian langsung membuka jalan bagi bantuan yang tepat. Mengambil sebagian tugas juga menolong, meskipun sebabnya belum dibicarakan."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p9-3",
+      "stem": "Kerja sama kantor Anda dengan kelompok petani hampir berakhir. Hasilnya baik, tetapi petani masih bergantung pada kantor Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghubungkan petani dengan lembaga lain yang dapat mendampingi",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Memberi petani bantuan terakhir yang lebih besar",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengakhirinya sesuai jadwal tanpa pembicaraan lebih lanjut",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan perpanjangan kerja sama selama satu tahun dengan bentuk yang sama",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyusun masa peralihan supaya petani mampu melanjutkannya sendiri",
+          "points": 5
+        }
+      ],
+      "explanation": "Kemandirian mitra adalah hasil kerja sama yang paling tahan lama. Lembaga pendamping membantu, tetapi ketergantungannya dapat berpindah."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p9-4",
+      "stem": "Anda mendengar rekan dari unit lain menyalahkan unit Anda di depan pimpinan. Tuduhannya sebagian benar. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meninggalkan rapat sebagai tanda keberatan",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menemui rekan itu setelah rapat untuk membahas tuduhannya",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengakui bagian yang benar, meluruskan yang keliru, dan mengajak mencari perbaikan bersama",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta waktu kepada pimpinan untuk memeriksa kebenaran tuduhan itu lebih dahulu",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyebutkan kesalahan unit rekan itu supaya seimbang",
+          "points": 2
+        }
+      ],
+      "explanation": "Pengakuan yang jujur meredakan ketegangan dan mengarahkan rapat kepada perbaikan. Saling membalas tuduhan membuat kedua unit terlihat buruk."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p9-5",
+      "stem": "Tim Anda harus memilih satu dari tiga usul yang sama kuatnya. Pembahasan sudah berlangsung lama. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendukung usul dari rekan yang paling dekat dengan Anda",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan ukuran penilaian yang disepakati, lalu menilai ketiganya bersama",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan penggabungan bagian terbaik dari ketiga usul itu",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta ketua tim memilih salah satunya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan pemungutan suara supaya pembahasan segera selesai dan semua dapat bekerja",
+          "points": 3
+        }
+      ],
+      "explanation": "Ukuran bersama membuat keputusan dapat diterima oleh pengusul yang tidak terpilih. Penggabungan baik bila bagian-bagiannya memang cocok."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p9-6",
+      "stem": "Lembaga donor meminta laporan dengan format yang rumit, sedangkan mitra Anda di desa kesulitan mengisinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melatih mitra mengisi format itu dengan contoh dari kegiatan mereka",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengumpulkan datanya bersama mitra dan membicarakan penyederhanaan format dengan donor",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta mitra mencari orang yang mampu mengisinya",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengisi seluruh format itu sendiri berdasarkan cerita yang disampaikan mitra di desa",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengirim laporan seadanya dan menunggu teguran donor",
+          "points": 1
+        }
+      ],
+      "explanation": "Anda menjadi penghubung yang memahami kebutuhan dua pihak. Pelatihan meningkatkan kemampuan mitra, meskipun formatnya tetap rumit."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p9-7",
+      "stem": "Rekan yang dahulu membantu Anda kini meminta Anda mendukung usulnya yang menurut Anda kurang baik. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolaknya di depan rapat tanpa memberi tahu lebih dahulu",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan kepadanya mengapa Anda belum dapat mendukung",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan kelemahannya secara jujur dan membantunya memperbaiki usul itu",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Tidak menyatakan pendapat dalam rapat supaya hubungan dengannya tetap terjaga",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mendukungnya sebagai balas budi atas bantuannya",
+          "points": 2
+        }
+      ],
+      "explanation": "Balas budi yang baik adalah membantunya berhasil, bukan membenarkan usul yang lemah. Penjelasan jujur menghormatinya meskipun belum menawarkan perbaikan."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p9-8",
+      "stem": "Menurut Anda, kesepakatan kerja sama sebaiknya dicatat tertulis terutama karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dapat dipakai untuk menyalahkan pihak lain",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Merupakan kebiasaan dalam setiap instansi",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Dapat diserahkan kepada pejabat pengganti apabila terjadi pergantian pengurus nanti",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Setiap pihak memiliki pemahaman yang sama tentang tugas dan tanggung jawabnya",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memudahkan evaluasi ketika kerja sama berjalan",
+          "points": 4
+        }
+      ],
+      "explanation": "Catatan menyamakan pemahaman sejak awal sehingga perselisihan berkurang. Kegunaannya untuk evaluasi dan pergantian pengurus mengikuti dari kejelasan itu."
+    }
+  ]
+}

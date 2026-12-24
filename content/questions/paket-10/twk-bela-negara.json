@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Bela Negara",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-bela-negara-p10-1",
+      "stem": "Menurut UUD NRI Tahun 1945, pihak yang menyatakan keadaan bahaya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Presiden",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Dewan Perwakilan Rakyat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Panglima Tentara Nasional Indonesia",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Kepala Kepolisian Negara Republik Indonesia",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Majelis Permusyawaratan Rakyat",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 12 menyebut Presiden menyatakan keadaan bahaya. Syarat-syarat dan akibatnya ditetapkan dengan undang-undang.",
+      "reference": "UUD NRI Tahun 1945 Pasal 12."
+    },
+    {
+      "slug": "twk-bela-negara-p10-2",
+      "stem": "Hoaks tentang gempa besar membuat warga panik dan meninggalkan rumah. Seorang guru memeriksa keterangan lembaga resmi, lalu menyebarkannya di grup warga. Tindakannya termasuk bela negara karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memaksa warga kembali ke rumah masing-masing meskipun keadaannya belum tentu aman",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "membuat grup warga lebih ramai daripada hari-hari biasanya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "membuktikan bahwa guru lebih memahami gempa dibandingkan warga lain di lingkungannya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menjaga ketenangan dan keselamatan warga dari ancaman informasi palsu",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "menggantikan tugas lembaga resmi yang tidak mampu memberi keterangan kepada warga",
+          "points": 0
+        }
+      ],
+      "explanation": "Kepanikan karena berita palsu dapat membahayakan jiwa dan mengganggu ketertiban. Ia menyebarkan keterangan resmi, bukan menggantikan lembaganya.",
+      "reference": "UUD NRI Tahun 1945 Pasal 30 ayat (1)."
+    },
+    {
+      "slug": "twk-bela-negara-p10-3",
+      "stem": "Seorang anak tentara merasa dirinya lebih berjasa kepada negara daripada temannya yang anak petani. Tanggapan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "anak petani harus menjadi tentara supaya keluarganya ikut berjasa kepada negaranya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "anak-anak belum boleh membicarakan jasa kepada negara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "anak tentara memang lebih berjasa karena orang tuanya memegang senjata untuk negara",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "petani dan tentara sama-sama menjaga negara melalui bidangnya",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "jasa kepada negara hanya dapat dinilai dari jumlah penghargaan yang telah diterima",
+          "points": 0
+        }
+      ],
+      "explanation": "Pangan dan pertahanan sama-sama diperlukan agar negara bertahan. Bela negara dapat diwujudkan melalui pengabdian sesuai dengan profesi.",
+      "reference": "Undang-Undang Nomor 23 Tahun 2019 Pasal 6 ayat (2) huruf d."
+    },
+    {
+      "slug": "twk-bela-negara-p10-4",
+      "stem": "Kelompok pencinta alam ingin menyumbang bagi ketahanan bangsa. Kegiatan yang paling sesuai dengan keahliannya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menjaga perbatasan negara dengan membawa senjata tajam pada setiap akhir pekan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "melatih warga di daerah rawan bencana mengenali jalur evakuasi",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "menutup jalur pendakian bagi orang yang bukan anggota kelompok pencinta alam",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mengumpulkan dana dari pendaki untuk membeli perlengkapan pribadi",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mendaki gunung tertinggi supaya nama kelompoknya dikenal oleh masyarakat luas",
+          "points": 0
+        }
+      ],
+      "explanation": "Pengetahuan medan mereka dapat menyelamatkan warga. Penjagaan perbatasan dengan senjata bukan kewenangan kelompok warga.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 9."
+    },
+    {
+      "slug": "twk-bela-negara-p10-5",
+      "stem": "Nilai dasar bela negara \"kemampuan awal bela negara\" paling tampak pada seseorang yang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengikuti perkembangan berita politik setiap hari melalui beberapa saluran televisi",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menghafal nama semua pahlawan nasional beserta tanggal lahir dan daerah asalnya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menjaga kesehatan jasmani dan mental serta terus mengasah keterampilannya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "memiliki senjata di rumah supaya siap menghadapi ancaman yang datang tiba-tiba",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mengenakan pakaian berwarna merah putih pada setiap hari Senin",
+          "points": 0
+        }
+      ],
+      "explanation": "Kemampuan awal menyangkut kesiapan fisik, mental, dan keterampilan untuk berperan. Pengetahuan sejarah dan simbol bermanfaat, tetapi menunjukkan nilai yang lain.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3)."
+    },
+    {
+      "slug": "twk-bela-negara-p10-6",
+      "stem": "Seorang pegawai perusahaan swasta bertanya mengapa perusahaannya mengadakan pembinaan kesadaran bela negara, padahal ia bukan pegawai negeri. Jawaban yang sesuai dengan undang-undang adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "lingkup pekerjaan mencakup warga negara yang bekerja pada badan usaha swasta",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "pembinaan itu hanya formalitas supaya perusahaan memperoleh keringanan pajak negara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "perusahaan swasta wajib mengubah sebagian pegawainya menjadi prajurit cadangan negara",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "perusahaan itu sedang dipersiapkan menjadi badan usaha milik negara",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pegawai swasta yang menolak pembinaan akan kehilangan kewarganegaraan Indonesianya",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 10 huruf f menyebut badan usaha swasta. Pembinaan kesadaran tidak sama dengan perekrutan prajurit, dan undang-undang itu tidak mengatur ancaman kehilangan kewarganegaraan.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 10 huruf f."
+    }
+  ]
+}

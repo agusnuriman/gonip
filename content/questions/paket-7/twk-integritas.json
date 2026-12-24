@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Integritas",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-integritas-p7-1",
+      "stem": "Dokter di puskesmas ditawari perjalanan wisata oleh perusahaan obat dengan syarat meresepkan produknya. Tawaran itu bermasalah terutama karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "puskesmas tidak memiliki anggaran untuk mengganti biaya perjalanan itu",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "perjalanan wisata membuat dokter tidak dapat bekerja selama beberapa hari kerja",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "harga obat perusahaan itu mungkin lebih mahal daripada harga obat perusahaan yang lain",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "keputusan medis dapat bergeser dari kepentingan pasien ke kepentingan pemberi hadiah",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "perusahaan obat seharusnya memberikan hadiah yang sama kepada seluruh tenaga kesehatan",
+          "points": 0
+        }
+      ],
+      "explanation": "Hadiah bersyarat menciptakan konflik kepentingan. Memberi hadiah merata tidak menghilangkan masalahnya, karena tujuannya tetap memengaruhi resep.",
+      "reference": "UU Nomor 31 Tahun 1999 jo. UU Nomor 20 Tahun 2001 Pasal 12B ayat (1)."
+    },
+    {
+      "slug": "twk-integritas-p7-2",
+      "stem": "Seorang pegawai menandai dirinya hadir di aplikasi, lalu pergi mengurus keperluan pribadi selama dua jam. Pekerjaannya tetap selesai hari itu. Penilaian yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tindakan itu dapat diterima karena hasil kerja lebih penting daripada kehadiran",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "tindakan itu dapat diterima selama tidak lebih dari dua jam dalam satu hari kerja",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "tindakan itu menunjukkan bahwa ia mampu bekerja secara efisien",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "tindakan itu tidak jujur meskipun pekerjaannya selesai",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "tindakan itu salah hanya apabila ada warga yang mengeluh karena tidak terlayani",
+          "points": 0
+        }
+      ],
+      "explanation": "Ia menyatakan hadir padahal tidak berada di tempat kerja. Selesainya pekerjaan tidak mengubah keterangan yang tidak benar itu. Jalan yang jujur adalah meminta izin.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 1."
+    },
+    {
+      "slug": "twk-integritas-p7-3",
+      "stem": "Asas yang memberi masyarakat hak memperoleh informasi yang benar, jujur, dan tidak diskriminatif tentang penyelenggaraan negara adalah asas ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "proporsionalitas",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "keterbukaan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "profesionalitas",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kepentingan umum",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "kepastian hukum",
+          "points": 0
+        }
+      ],
+      "explanation": "Keterbukaan berarti membuka diri terhadap hak masyarakat memperoleh informasi, dengan tetap melindungi hak pribadi, golongan, dan rahasia negara. Asas ini termasuk asas umum penyelenggaraan negara.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 3 angka 4."
+    },
+    {
+      "slug": "twk-integritas-p7-4",
+      "stem": "Bendahara organisasi kampus menemukan kas berkurang Rp500.000 dan tidak tahu penyebabnya. Laporan harus dibacakan malam ini. Tindakan yang berintegritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melaporkan selisih itu apa adanya dan menyampaikan langkah penelusurannya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "menambal kekurangan dengan uang pribadinya tanpa memberi tahu anggota lain",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "meminta ketua membacakan laporan tanpa menyebutkan adanya selisih",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mencatat pengeluaran tambahan yang masuk akal supaya jumlah kasnya menjadi sesuai",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menunda pembacaan laporan dengan alasan sedang sakit sampai penyebabnya ditemukan",
+          "points": 0
+        }
+      ],
+      "explanation": "Keterbukaan memungkinkan penelusuran bersama. Menambal diam-diam terlihat bertanggung jawab, tetapi menyembunyikan masalah yang mungkin terulang.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b."
+    },
+    {
+      "slug": "twk-integritas-p7-5",
+      "stem": "Sebuah instansi memberi penghargaan \"pegawai terjujur\" hanya kepada orang yang mengembalikan barang hilang. Kelemahan utama ukuran itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pegawai yang tidak pernah menemukan barang akan merasa iri kepada pemenangnya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pegawai dapat berpura-pura kehilangan barang supaya temannya memperoleh penghargaan itu",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "integritas juga mencakup kejujuran sehari-hari yang tidak terlihat orang",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "penghargaan sebaiknya berupa uang supaya pegawai lebih bersemangat mengembalikan barang",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "barang hilang jarang ditemukan sehingga penghargaan itu tidak dapat diberikan setiap bulan",
+          "points": 0
+        }
+      ],
+      "explanation": "Mengembalikan barang adalah satu contoh kejujuran. Integritas juga tampak pada laporan yang benar, janji yang ditepati, dan keputusan yang adil, yang sering tidak disaksikan siapa pun.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 1."
+    },
+    {
+      "slug": "twk-integritas-p7-6",
+      "stem": "Penyelenggara negara diminta menjadi saksi dalam perkara korupsi yang melibatkan mantan atasannya. Menurut UU Nomor 28 Tahun 1999, ia ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "berkewajiban bersedia menjadi saksi sesuai peraturan perundang-undangan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "hanya wajib bersaksi apabila memperoleh izin tertulis dari mantan atasannya itu",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "wajib mengundurkan diri lebih dahulu sebelum memberikan kesaksian di pengadilan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "cukup mengirim surat yang menyatakan bahwa ia tidak mengetahui apa pun",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "boleh menolak karena mantan atasannya pernah banyak membantu kariernya dahulu",
+          "points": 0
+        }
+      ],
+      "explanation": "Kesediaan menjadi saksi dalam perkara korupsi, kolusi, dan nepotisme adalah salah satu kewajiban penyelenggara negara. Hubungan pribadi tidak menghapus kewajiban itu.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 5 angka 7."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Sosial Budaya",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-sosial-budaya-p7-1",
+      "stem": "Kantor akan memilih menu untuk tamu dari berbagai daerah. Seorang rekan mengusulkan hanya makanan daerahnya karena paling enak. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima usul itu dan menambahkan satu hidangan dari daerah asal Anda sendiri",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan beberapa hidangan dari daerah berbeda yang dapat dinikmati semua tamu",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menolak usul itu karena makanan daerahnya tidak enak",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan hidangan umum yang dikenal di seluruh daerah",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyerahkan pilihan kepada rekan yang paling pandai memasak",
+          "points": 2
+        }
+      ],
+      "explanation": "Hidangan beragam menyambut setiap tamu. Hidangan umum aman, tetapi melewatkan kesempatan mengenalkan kekayaan daerah."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p7-2",
+      "stem": "Seorang ibu berpakaian tradisional ditertawakan pegawai muda di ruang tunggu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan kepada ibu itu bahwa pakaiannya kurang sesuai",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memberi isyarat kepada rekan supaya berhenti tertawa di depan pengunjung kantor",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Segera melayani ibu itu supaya ia tidak lama berada di ruang tunggu",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Berpura-pura tidak melihat supaya ibu itu tidak bertambah malu",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyapa ibu itu dengan hormat dan menegur rekan Anda setelahnya",
+          "points": 5
+        }
+      ],
+      "explanation": "Sapaan yang hormat memulihkan martabatnya, dan teguran mencegah kejadian berulang. Memberi isyarat menghentikan tawa, tetapi belum mengubah sikap."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p7-3",
+      "stem": "Warga pendatang mengadakan ibadah di rumah karena tempat ibadahnya jauh. Sebagian tetangga keberatan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankan warga pendatang itu memberi tahu tetangga sebelum mengadakan ibadah",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan kepada tetangga bahwa beribadah adalah hak setiap orang",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengajak kedua pihak berdialog bersama ketua RT tentang waktu dan ketertibannya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mendukung keberatan tetangga demi ketenangan lingkungan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan mereka beribadah di kota lain",
+          "points": 2
+        }
+      ],
+      "explanation": "Dialog menjaga hak beribadah sekaligus ketertiban yang wajar. Penjelasan tentang hak itu benar, tetapi kekhawatiran tetangga juga perlu didengar."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p7-4",
+      "stem": "Dalam lomba pidato, juri tampak memberi nilai rendah kepada peserta berlogat daerah kental. Anda anggota panitia. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan lomba berikutnya hanya diikuti peserta tanpa logat",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menghibur peserta itu dan menyarankannya berlatih berbicara dengan logat baku",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan juri memakai lembar penilaian yang memisahkan isi pidato dari logat",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Membiarkannya karena keputusan juri tidak dapat diganggu gugat",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkan juri bahwa logat bukan termasuk kriteria penilaian lomba",
+          "points": 4
+        }
+      ],
+      "explanation": "Kriteria tertulis yang jelas mengurangi prasangka tanpa disadari. Mengingatkan juri membantu, tetapi penilaiannya tetap sulit diperiksa."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p7-5",
+      "stem": "Rekan Anda yang tuli tidak pernah diajak dalam percakapan santai kantor. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Belajar beberapa isyarat dasar dan mengajak rekan lain ikut mempelajarinya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menganggap ia lebih nyaman bekerja sendiri",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengobrol dengannya melalui tulisan di ponsel ketika istirahat",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengajaknya bicara hanya ketika ada urusan pekerjaan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan isi percakapan rekan-rekan kepadanya setelah waktu istirahat berakhir",
+          "points": 3
+        }
+      ],
+      "explanation": "Isyarat dasar membuka percakapan langsung dan melibatkan banyak orang. Tulisan juga berguna, tetapi terbatas pada Anda berdua."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p7-6",
+      "stem": "Tradisi kampung mengharuskan setiap keluarga menyumbang dalam jumlah sama, sedangkan sebagian keluarga miskin. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankan keluarga miskin tidak mengikuti tradisi itu",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan sumbangan sesuai kemampuan, termasuk berupa tenaga",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Membantu menutup kekurangan keluarga miskin bersama beberapa warga lain",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan jumlah sumbangan diturunkan supaya semua keluarga sanggup membayarnya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mempertahankan aturan karena sudah berlaku turun-temurun",
+          "points": 1
+        }
+      ],
+      "explanation": "Bentuk sumbangan yang beragam mempertahankan tradisi dan martabat keluarga miskin. Menutup kekurangan mereka baik, tetapi dapat membuat mereka merasa berutang."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p7-7",
+      "stem": "Teman anak Anda menolak makan di rumah Anda karena khawatir makanannya tidak sesuai ajaran agamanya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meyakinkannya bahwa makanan Anda bersih dan sehat",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mempersilakannya membawa bekal sendiri ketika bermain ke rumah Anda lagi",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menawarkan buah atau makanan kemasan yang jelas kandungannya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta anak Anda bermain di rumah temannya saja",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan makanan yang boleh ia makan dan menyiapkannya",
+          "points": 5
+        }
+      ],
+      "explanation": "Bertanya menunjukkan penghormatan dan membuatnya merasa diterima. Makanan dengan kandungan jelas adalah jalan praktis, sedangkan meyakinkan tentang kebersihan tidak menjawab kekhawatirannya."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p7-8",
+      "stem": "Menurut Anda, adat istiadat yang bertentangan dengan hak seseorang sebaiknya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dihormati karena setiap daerah memiliki kebiasaannya masing-masing sejak dahulu",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Dibahas bersama masyarakatnya supaya menemukan bentuk yang lebih adil",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Dilarang seluruhnya tanpa membicarakannya",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Dibiarkan sampai generasi berikutnya mengubahnya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Disesuaikan dengan hukum yang berlaku melalui pendampingan",
+          "points": 4
+        }
+      ],
+      "explanation": "Perubahan yang lahir dari masyarakat lebih bertahan dan tetap menghormati budaya. Hukum menjadi rujukannya, sedangkan pembiaran membuat pelanggaran hak berlanjut."
+    }
+  ]
+}

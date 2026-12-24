@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Nasionalisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-nasionalisme-p8-1",
+      "stem": "Naskah proklamasi ditandatangani \"atas nama bangsa Indonesia\", bukan atas nama suku, agama, atau organisasi tertentu. Makna pilihan kata itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hanya penandatangan yang bertanggung jawab atas kelangsungan negara yang baru berdiri",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "organisasi yang ikut berjuang tidak diakui sumbangannya terhadap kemerdekaan bangsa",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kemerdekaan hanya berlaku bagi warga yang hadir pada saat pembacaan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kemerdekaan menjadi milik bersama seluruh rakyat tanpa membedakan golongan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "suku dan agama dilarang disebutkan dalam seluruh dokumen resmi milik negara",
+          "points": 0
+        }
+      ],
+      "explanation": "Penyebutan bangsa Indonesia menempatkan seluruh rakyat sebagai pemilik kemerdekaan. Sumbangan setiap golongan tetap diakui, tetapi tidak ada yang diistimewakan.",
+      "reference": "Naskah Proklamasi Kemerdekaan Indonesia, 17 Agustus 1945."
+    },
+    {
+      "slug": "twk-nasionalisme-p8-2",
+      "stem": "Seorang programmer Indonesia membuka kode aplikasinya untuk dipakai sekolah-sekolah di daerah tanpa biaya. Tindakannya paling tepat disebut sebagai nasionalisme karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "ia menghemat anggaran perusahaannya untuk biaya pemasaran aplikasi tersebut",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "ia membuktikan bahwa aplikasi buatan luar negeri tidak boleh dipakai di sekolah",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "ia menjadi terkenal sehingga dapat mewakili Indonesia dalam lomba tingkat dunia",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "ia memakai keahliannya untuk memperkecil kesenjangan antardaerah",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "ia memaksa semua sekolah memakai aplikasi yang sama",
+          "points": 0
+        }
+      ],
+      "explanation": "Keahlian yang dibagikan memberi kesempatan lebih merata kepada anak bangsa. Ketenaran atau penolakan terhadap produk asing bukan inti tindakannya.",
+      "reference": "UUD NRI Tahun 1945 Pasal 28C ayat (2)."
+    },
+    {
+      "slug": "twk-nasionalisme-p8-3",
+      "stem": "Sekelompok turis mengejek upacara adat di sebuah desa. Pemandu wisata yang nasionalis sebaiknya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meminta warga menghentikan upacara sampai rombongan turis itu pulang ke penginapan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menjelaskan makna upacara itu dengan ramah dan meminta mereka menghormatinya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "menghentikan perjalanan dan meninggalkan para turis itu di tengah desa sendirian",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mengejek balik kebiasaan yang berlaku di negara asal turis itu",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "ikut tertawa supaya turis merasa senang dan memberikan penilaian yang baik kepadanya",
+          "points": 0
+        }
+      ],
+      "explanation": "Penjelasan mengubah ejekan menjadi pemahaman dan menjaga martabat budaya setempat. Ikut tertawa atau menghentikan upacara merendahkan warga demi kenyamanan tamu.",
+      "reference": "UUD NRI Tahun 1945 Pasal 32 ayat (1)."
+    },
+    {
+      "slug": "twk-nasionalisme-p8-4",
+      "stem": "Istilah yang paling tepat untuk paham yang mencintai bangsa sendiri secara berlebihan sampai merendahkan bangsa lain adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "patriotisme",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "internasionalisme",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "chauvinisme",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "humanisme",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "federalisme",
+          "points": 0
+        }
+      ],
+      "explanation": "Chauvinisme adalah kecintaan yang berlebihan disertai sikap merendahkan bangsa lain. Patriotisme berarti kesediaan membela tanah air tanpa merendahkan yang lain.",
+      "reference": "Pembukaan UUD NRI Tahun 1945 alinea pertama."
+    },
+    {
+      "slug": "twk-nasionalisme-p8-5",
+      "stem": "Sebuah kabupaten hendak menghapus pelajaran bahasa daerah karena dianggap menghambat penguasaan bahasa Indonesia. Pertimbangan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kedua bahasa dapat dipelajari bersama karena memiliki fungsi yang berbeda",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "pelajaran bahasa daerah memang perlu dihapus supaya persatuan bangsa semakin kuat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "keputusan itu diserahkan kepada murid melalui pemungutan suara di kelas",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "bahasa daerah harus menggantikan bahasa Indonesia sebagai bahasa pengantar sekolah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "bahasa asing lebih penting daripada bahasa daerah maupun bahasa Indonesia saat ini",
+          "points": 0
+        }
+      ],
+      "explanation": "Bahasa Indonesia menjadi bahasa negara dan pemersatu, sedangkan bahasa daerah dipelihara sebagai kekayaan budaya. Keduanya tidak saling meniadakan.",
+      "reference": "UUD NRI Tahun 1945 Pasal 32 ayat (2) dan Pasal 36."
+    },
+    {
+      "slug": "twk-nasionalisme-p8-6",
+      "stem": "Seorang mahasiswa berpendapat bahwa memperingati hari nasional hanya membuang waktu. Tanggapan yang paling membangun adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "peringatan wajib diikuti karena mahasiswa yang tidak hadir dapat dikeluarkan dari kampus",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "peringatan bermakna bila dipakai untuk memahami nilai perjuangan dan menerapkannya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "peringatan sebaiknya diganti dengan hari libur supaya mahasiswa dapat beristirahat",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "peringatan memang tidak berguna karena semua pejuang sudah lama meninggal dunia",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pendapat itu tidak perlu ditanggapi karena berasal dari satu orang",
+          "points": 0
+        }
+      ],
+      "explanation": "Kritik itu benar bila peringatan hanya seremonial. Jawabannya adalah mengisi peringatan dengan pemahaman dan tindakan, bukan ancaman atau penghapusan.",
+      "reference": "Keputusan Presiden Nomor 316 Tahun 1959 tentang Hari-Hari Nasional yang Bukan Hari Libur."
+    }
+  ]
+}

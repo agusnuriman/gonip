@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Anti Radikalisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-anti-radikalisme-p9-1",
+      "stem": "Sepupu Anda pulang dari perantauan dan melarang ibunya mengikuti pengajian kampung karena dianggap sesat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengejeknya di depan keluarga supaya ia malu",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mendengarkan alasannya, lalu mengajaknya berdialog dengan tokoh agama yang dipercaya keluarga",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Meyakinkan ibunya bahwa pengajian kampung itu tidak menyimpang",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membiarkannya karena itu urusan ibu dan anak",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta anggota keluarga yang lebih tua menasihati sepupu Anda pada pertemuan keluarga",
+          "points": 3
+        }
+      ],
+      "explanation": "Dialog dengan tokoh yang dipercaya membuka pandangannya tanpa memutus hubungan. Ejekan membuatnya makin dekat dengan kelompok yang memengaruhinya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p9-2",
+      "stem": "Pada masa pemilihan, seorang tokoh menyerukan agar pendukung calon lain dianggap musuh agama. Anda panitia lingkungan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajak para tokoh menyatakan bersama bahwa perbedaan pilihan bukan permusuhan agama",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyebarkan seruan itu supaya warga mengetahuinya",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Tidak mengundang tokoh itu dalam kegiatan warga",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Melaporkan seruan itu kepada pengawas pemilihan",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkan warga supaya tidak membicarakan pemilihan selama masa kampanye berlangsung",
+          "points": 3
+        }
+      ],
+      "explanation": "Pernyataan bersama meredam permusuhan sebelum meluas. Laporan kepada pengawas juga tepat, tetapi suasana di lingkungan perlu segera ditenangkan."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p9-3",
+      "stem": "Seorang teman menunjukkan rencana menyerang tempat hiburan dan meminta Anda merahasiakannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Merahasiakannya karena sudah berjanji",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menghubungi keluarganya dan bersama mereka melapor kepada polisi",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Segera melaporkannya kepada polisi dengan keterangan yang Anda ketahui",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memperingatkan pemilik tempat hiburan itu tanpa menyebut sumbernya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Membujuknya membatalkan rencana itu dan mengawasinya selama beberapa hari ke depan",
+          "points": 3
+        }
+      ],
+      "explanation": "Nyawa banyak orang terancam sehingga aparat harus segera tahu. Melibatkan keluarga dapat membantu, tetapi berisiko menunda laporan."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p9-4",
+      "stem": "Anak kos menolak bergaul dengan penghuni lain karena menganggap mereka tidak seiman dan najis. Anda ketua penghuni. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta penghuni lain tetap menyapanya dengan ramah",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menghormati pilihannya untuk menyendiri selama ia tidak mengganggu penghuni yang lain",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengajaknya berbincang secara pribadi dan melibatkannya dalam kegiatan bersama yang ringan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta penghuni lain menjauhinya juga",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Memindahkannya ke kamar yang paling jauh",
+          "points": 2
+        }
+      ],
+      "explanation": "Hubungan yang hangat perlahan mengikis prasangka. Keramahan penghuni lain mendukungnya, sedangkan menjauhinya memperkuat pandangannya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p9-5",
+      "stem": "Halaman sekolah dicoret dengan simbol kelompok kekerasan. Beberapa siswa tampak bangga. Anda guru. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memanggil orang tua para siswa yang diduga mencoret halaman sekolah tersebut",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menghapusnya bersama siswa, membahas bahayanya, dan mendampingi siswa yang terlibat",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menghapus coretan itu tanpa membicarakannya",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengeluarkan siswa yang dicurigai tanpa pemeriksaan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Membahas sejarah dan akibat kekerasan kelompok itu di kelas",
+          "points": 4
+        }
+      ],
+      "explanation": "Siswa memahami bahaya simbol itu dan yang terlibat memperoleh pendampingan. Penghapusan diam-diam menghilangkan tandanya, bukan pandangannya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p9-6",
+      "stem": "Rekan mengajak Anda menandatangani petisi yang meminta pemerintah mengusir penganut kepercayaan tertentu dari desa. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menandatanganinya setelah melihat banyak warga setuju",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menolaknya dan menjelaskan bahwa setiap warga dijamin haknya untuk memeluk keyakinan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menolaknya dan menyarankan pertemuan antara warga dengan penganut kepercayaan itu",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membantu mengumpulkan tanda tangan warga",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menolaknya tanpa memberi alasan supaya hubungan dengan rekan Anda tetap terjaga baik",
+          "points": 3
+        }
+      ],
+      "explanation": "Penjelasan dapat mengubah pandangan rekan dan mencegah pelanggaran hak. Banyaknya pendukung tidak membuat pengusiran menjadi benar."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p9-7",
+      "stem": "Menurut Anda, orang yang sudah meninggalkan kelompok ekstrem paling memerlukan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tempat tinggal yang jauh dari masyarakat",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Lingkungan yang menerimanya dan kesempatan membangun hidup baru",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Pengawasan aparat yang terus-menerus sampai ia terbukti tidak akan kembali lagi",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Pendampingan dari ahli dan tokoh yang ia percaya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Hukuman tambahan supaya jera",
+          "points": 1
+        }
+      ],
+      "explanation": "Penerimaan dan pekerjaan mengurangi alasan untuk kembali. Pendampingan menguatkan prosesnya, sedangkan pengasingan membuatnya mudah ditarik lagi."
+    }
+  ]
+}

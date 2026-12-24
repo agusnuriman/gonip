@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Jejaring Kerja",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-jejaring-kerja-p10-1",
+      "stem": "Anda pandai berbicara dalam rapat sehingga pendapat Anda hampir selalu diterima. Beberapa rekan mulai diam. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap berbicara seperti biasa karena pendapat Anda baik",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menahan diri dan meminta pendapat rekan-rekan lebih dahulu sebelum menyampaikan milik Anda",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan kepada rekan-rekan setelah rapat apakah mereka memiliki pendapat berbeda",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan setiap peserta memperoleh waktu berbicara yang sama",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menganggap rekan yang diam tidak memiliki gagasan",
+          "points": 1
+        }
+      ],
+      "explanation": "Memberi ruang lebih dahulu membuat gagasan lain muncul sebelum terpengaruh. Waktu bicara yang sama membantu secara aturan, tetapi kebiasaan Anda juga perlu berubah."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p10-2",
+      "stem": "Dua mitra kerja Anda bersaing di pasar yang sama dan tidak mau duduk dalam satu rapat. Program memerlukan keduanya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memilih mitra yang lebih besar dan melepas yang lain",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Memaksa keduanya hadir tanpa memberi tahu lebih dahulu",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Bertemu dengan masing-masing, menyepakati batas informasi, lalu mempertemukan mereka pada tujuan bersama",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengadakan rapat terpisah secara terus-menerus dan menyampaikan hasilnya kepada keduanya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Membagi program menjadi bagian yang dapat dikerjakan mitra secara terpisah",
+          "points": 4
+        }
+      ],
+      "explanation": "Batas informasi menjawab kekhawatiran persaingan. Pembagian pekerjaan dapat berjalan, tetapi keuntungan kerja sama keduanya berkurang."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p10-3",
+      "stem": "Rekan memberi masukan tentang pekerjaan Anda melalui orang ketiga. Masukannya benar. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memperbaikinya dan menitipkan terima kasih melalui orang yang menyampaikannya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Memperbaikinya, lalu berterima kasih langsung kepada rekan itu dan membuka diri untuk dihubungi",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menemui rekan itu untuk menanyakan mengapa ia tidak menyampaikannya secara langsung",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengabaikannya karena tidak disampaikan langsung",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Membalas dengan mencari kekurangan pekerjaannya",
+          "points": 1
+        }
+      ],
+      "explanation": "Terima kasih langsung membuat rekan berani berbicara langsung lain kali. Menanyakan alasannya sah, tetapi dapat terdengar seperti teguran."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p10-4",
+      "stem": "Kantor Anda dan dinas lain memakai istilah yang sama dengan arti berbeda sehingga data tidak cocok. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyatakan bahwa dinas itu salah memakai istilah",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyesuaikan angka supaya data keduanya terlihat cocok",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan daftar istilah bersama dan memeriksa ulang data yang terdampak",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mencantumkan catatan pada data Anda bahwa istilahnya berbeda dengan dinas lainnya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan arti istilah kantor Anda kepada dinas itu dan menanyakan milik mereka",
+          "points": 4
+        }
+      ],
+      "explanation": "Daftar bersama menyelesaikan sebab ketidakcocokan bagi semua data berikutnya. Menyesuaikan angka menyembunyikan masalah dan merusak data."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p10-5",
+      "stem": "Anggota tim termuda mengusulkan cara baru yang belum pernah dicoba. Anggota lain tersenyum meremehkan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya menjelaskan lebih lanjut dan mengusulkan percobaan kecil",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengajaknya berbicara setelah rapat untuk menyempurnakan usulnya sebelum diajukan lagi",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengalihkan pembahasan supaya ia tidak malu",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Ikut tersenyum dan melanjutkan rapat",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyatakan bahwa usul itu layak dipertimbangkan bersama usul lain",
+          "points": 4
+        }
+      ],
+      "explanation": "Percobaan kecil menilai usul berdasarkan hasil, bukan usia pengusulnya. Mengalihkan pembahasan bermaksud melindungi, tetapi membuang gagasannya."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p10-6",
+      "stem": "Bantuan dari mitra tiba dalam jumlah kurang dari yang dijanjikan, dan warga sudah menunggu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membagikannya menurut prioritas yang terbuka dan menagih kekurangannya kepada mitra",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menunda pembagian bantuan sampai seluruh jumlah yang dijanjikan mitra tiba di tempat",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengumumkan kepada warga bahwa mitra ingkar janji",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menghubungi mitra untuk memastikan kapan kekurangannya akan dikirim",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Membagi rata semuanya meskipun jumlahnya menjadi tidak berguna",
+          "points": 2
+        }
+      ],
+      "explanation": "Warga yang paling membutuhkan segera terbantu dan mitra tetap dimintai tanggung jawab. Memastikan kekurangan perlu, tetapi warga masih menunggu."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p10-7",
+      "stem": "Anda dan rekan memiliki tugas yang batasnya tidak jelas sehingga beberapa pekerjaan tidak dikerjakan siapa pun. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengerjakan yang mendesak lebih dahulu, lalu membicarakan pembagiannya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengajaknya membagi tugas secara tertulis dan meminta persetujuan atasan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengerjakan hanya bagian yang Anda yakini milik Anda",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Meminta atasan menetapkan pembagian tugas yang jelas antara Anda dan rekan tersebut",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyalahkan rekan ketika ada pekerjaan yang terlewat",
+          "points": 1
+        }
+      ],
+      "explanation": "Kesepakatan yang disetujui atasan mencegah kekosongan tugas. Mendahulukan yang mendesak menjaga layanan, asalkan pembagiannya segera dibicarakan."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p10-8",
+      "stem": "Menurut Anda, pemimpin tim yang memperkuat kerja sama adalah pemimpin yang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membuat setiap anggota memahami perannya dan berani menyampaikan pendapat",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Membagi tugas menurut kemampuan setiap anggota",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Membandingkan anggota yang terbaik dengan yang terburuk",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Turun tangan langsung mengerjakan tugas anggotanya ketika mereka mengalami kesulitan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Selalu menyetujui permintaan anggotanya",
+          "points": 2
+        }
+      ],
+      "explanation": "Kejelasan peran dan rasa aman untuk berbicara membuat tim saling melengkapi. Pembagian tugas yang tepat mendukungnya, tetapi belum menjamin komunikasi."
+    }
+  ]
+}

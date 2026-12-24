@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Sosial Budaya",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-sosial-budaya-p10-1",
+      "stem": "Kelompok ibu di kampung Anda berasal dari dua suku dan selalu duduk terpisah dalam pertemuan. Tidak ada permusuhan. Anda ketuanya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun kegiatan dengan kelompok campuran, misalnya bertukar resep masakan daerah",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Membiarkannya karena tidak ada permusuhan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Membagi pertemuan menjadi dua menurut suku",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengajak beberapa ibu dari kedua suku menjadi panitia bersama",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengatur tempat duduk dalam pertemuan supaya para ibu dari kedua suku bercampur",
+          "points": 3
+        }
+      ],
+      "explanation": "Kegiatan yang menarik membuat mereka berbaur dengan sukarela. Panitia bersama memulai kedekatan, sedangkan pengaturan tempat duduk dapat terasa dipaksakan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p10-2",
+      "stem": "Anda memimpin doa pembuka dalam acara kantor yang pesertanya berbeda agama. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta peserta yang berbeda agama keluar sebentar",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memakai kalimat umum yang dapat diterima semua peserta",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Berdoa menurut agama Anda dengan suara keras",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Bertanya kepada panitia mengenai kebiasaan doa pada acara kantor tahun sebelumnya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengajak peserta berdoa menurut keyakinannya masing-masing",
+          "points": 5
+        }
+      ],
+      "explanation": "Setiap peserta dapat berdoa tanpa merasa dipaksa. Kalimat umum juga menghormati, meskipun tidak selalu sesuai dengan semua keyakinan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p10-3",
+      "stem": "Warga desa memercayai pengobatan tradisional untuk luka yang sebenarnya perlu dijahit. Anda relawan kesehatan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya karena itu kepercayaan setempat",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Membersihkan lukanya dan menunggu apakah keadaannya membaik pada hari berikutnya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan bahaya infeksi dan menawarkan mengantarnya ke puskesmas",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menghormati keyakinannya dan bersama pengobat tradisional mengajaknya ke puskesmas",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyebut pengobatan tradisional itu bodoh",
+          "points": 1
+        }
+      ],
+      "explanation": "Dukungan pengobat tradisional membuat warga lebih menerima perawatan medis. Penjelasan dan tawaran mengantar juga membantu, meskipun kepercayaannya belum tentu tersentuh."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p10-4",
+      "stem": "Tetangga baru Anda menggantung pakaian dalam di pagar depan rumah, yang dianggap tidak sopan oleh warga. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memindahkan jemurannya ketika ia pergi",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Memotretnya dan mengirimkannya ke grup warga",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Berkunjung untuk berkenalan dan menyampaikan kebiasaan setempat dengan santun",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta ketua RT menjelaskan kebiasaan lingkungan kepada warga baru",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menunggu ia menyadarinya sendiri setelah mengenal kebiasaan warga di sekitarnya",
+          "points": 3
+        }
+      ],
+      "explanation": "Perkenalan yang ramah membuat pesan itu diterima tanpa rasa malu. Mengunggah fotonya mempermalukan orang yang mungkin tidak tahu."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p10-5",
+      "stem": "Dalam lomba cerita rakyat, juri memberi nilai rendah kepada peserta karena ceritanya \"tidak terkenal\". Anda salah satu juri. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankan peserta memilih cerita yang terkenal",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengajak juri kembali pada ukuran penilaian dan menghargai keunikan cerita daerah",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan kepada juri lain nilai yang terkandung dalam cerita itu",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Memberi nilai yang lebih tinggi dari biasanya untuk mengimbangi nilai juri yang lain",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengikuti nilai juri lain supaya seragam",
+          "points": 2
+        }
+      ],
+      "explanation": "Ukuran yang disepakati menjaga keadilan bagi semua peserta. Menaikkan nilai sebagai penyeimbang sama kelirunya dengan nilai rendah tanpa dasar."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p10-6",
+      "stem": "Orang tua murid menuntut guru dari suku lain diganti karena logatnya sulit dipahami. Guru itu cakap. Anda kepala sekolah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menggantinya supaya orang tua tenang",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mempertemukan orang tua dengan guru itu dan membantu murid membiasakan diri",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menunjukkan hasil belajar murid yang diajar guru itu",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Memindahkannya ke kelas yang orang tuanya tidak mengeluh",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta guru itu berbicara lebih pelan dan memperjelas ucapannya di dalam kelas",
+          "points": 3
+        }
+      ],
+      "explanation": "Perjumpaan mengurangi prasangka, dan murid belajar dari keberagaman. Hasil belajar menjadi bukti yang baik, sedangkan penggantian membenarkan penolakan karena asal."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p10-7",
+      "stem": "Hajatan keluarga Anda akan memakai pengeras suara sampai larut malam, padahal tetangga memiliki bayi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengecilkan suaranya setelah pukul sembilan malam",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan tetangga menginap di rumah saudaranya",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta maaf kepada tetangga pada hari berikutnya sambil membawakannya makanan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Membatasi waktu dan suaranya, lalu memberi tahu tetangga sebelum acara",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Melanjutkannya karena hajatan hanya sekali",
+          "points": 1
+        }
+      ],
+      "explanation": "Tenggang rasa ditunjukkan sebelum gangguan terjadi. Mengecilkan suara menolong, dan pemberitahuan membuat tetangga dapat bersiap."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p10-8",
+      "stem": "Menurut Anda, sebuah tradisi sebaiknya diubah apabila ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berbeda dengan tradisi kelompok yang lebih besar",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Kurang menarik bagi wisatawan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Pelaksanaannya membutuhkan biaya yang memberatkan sebagian besar keluarga di sana",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Merugikan martabat atau keselamatan seseorang, melalui pembicaraan dengan masyarakatnya",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Masyarakat pemiliknya sepakat bahwa bentuk lama tidak lagi sesuai",
+          "points": 4
+        }
+      ],
+      "explanation": "Martabat dan keselamatan menjadi batas, dan masyarakat pemiliknya dilibatkan. Perbedaan dengan kelompok besar bukan alasan untuk mengubah tradisi."
+    }
+  ]
+}

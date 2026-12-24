@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Analitis",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-analitis-p7-1",
+      "stem": "Lima kotak bernomor 1 sampai 5 berisi bola merah, putih, kuning, hijau, dan biru, satu bola per kotak. Merah ada di kotak bernomor genap. Kuning tepat setelah merah. Biru di kotak 1. Hijau tidak di kotak 5. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jika merah di kotak 4, maka putih atau hijau di kotak 2",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Kuning ada di kotak 5",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Hijau ada di kotak 4",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Merah ada di kotak 2",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Putih ada di kotak 5",
+          "points": 0
+        }
+      ],
+      "explanation": "Merah bisa di kotak 2 atau 4, sehingga letak pastinya tidak dapat ditentukan. Bila merah di kotak 4, kuning di kotak 5, dan kotak 2 serta 3 diisi putih dan hijau."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p7-2",
+      "stem": "Tiga dari enam bahan, yaitu gula, garam, lada, kunyit, jahe, dan serai, dipilih untuk sebuah resep. Syaratnya: gula dan garam tidak dipakai bersama; bila lada dipakai, jahe juga dipakai; kunyit atau serai dipakai, tetapi tidak keduanya. Susunan yang memenuhi semua syarat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "lada, jahe, serai",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "garam, kunyit, serai",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "garam, lada, jahe",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "gula, lada, serai",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "gula, garam, kunyit",
+          "points": 0
+        }
+      ],
+      "explanation": "Gula bersama garam melanggar syarat pertama. Lada tanpa jahe melanggar syarat kedua. Kunyit bersama serai, atau tanpa keduanya, melanggar syarat ketiga. Lada, jahe, serai memenuhi semuanya."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p7-3",
+      "stem": "Enam orang, yaitu A, B, C, D, E, dan F, mengantre. A tepat di depan B. C di urutan pertama. D di belakang B. E tepat di belakang D. F di urutan terakhir. Orang yang berada di urutan ketiga adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "A",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "B",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "D",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "E",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "C atau F",
+          "points": 0
+        }
+      ],
+      "explanation": "C pertama dan F terakhir. A dan B berurutan, D di belakang B, dan E tepat setelah D. Susunannya C, A, B, D, E, F, jadi urutan ketiga adalah B."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p7-4",
+      "stem": "Empat dosen, yaitu K, L, M, dan N, menguji pada empat hari berbeda, Senin sampai Kamis. K menguji sebelum L. M tidak menguji pada hari Senin maupun Kamis. N menguji sehari setelah M. Hari menguji L adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Senin atau Selasa",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Rabu",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Selasa",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Senin",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Kamis atau Selasa",
+          "points": 5
+        }
+      ],
+      "explanation": "Bila M hari Selasa, N Rabu, sehingga K Senin dan L Kamis. Bila M hari Rabu, N Kamis, sehingga K Senin dan L Selasa. Jadi L menguji hari Kamis atau Selasa."
+    }
+  ]
+}

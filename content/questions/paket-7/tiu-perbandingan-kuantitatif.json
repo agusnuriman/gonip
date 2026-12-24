@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Perbandingan Kuantitatif",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p7-1",
+      "stem": "P = banyaknya detik dalam 3/4 jam dan Q = banyaknya menit dalam 2 hari. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P = Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "2P = Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P = 2Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "P < Q",
+          "points": 5
+        }
+      ],
+      "explanation": "P = 3/4 × 3.600 = 2.700 dan Q = 2 × 24 × 60 = 2.880. Jadi P lebih kecil daripada Q."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p7-2",
+      "stem": "Diketahui x bilangan bulat dari −2 sampai 2, P = 2x + 1, dan Q = x + 1. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P = Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P < Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "P ≤ Q",
+          "points": 0
+        }
+      ],
+      "explanation": "P − Q = x. Untuk x negatif, P lebih kecil. Untuk x = 0, keduanya sama. Untuk x positif, P lebih besar. Jadi hubungannya bergantung pada x."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p7-3",
+      "stem": "Tiga kelas memiliki persentase kelulusan: P = 27 dari 30 siswa, Q = 34 dari 40 siswa, dan R = 22 dari 25 siswa. Urutan dari yang tertinggi adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Q, R, P",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P, Q, R",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P, R, Q",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Q, P, R",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "R, P, Q",
+          "points": 0
+        }
+      ],
+      "explanation": "P = 90%, Q = 85%, dan R = 88%. Urutan dari yang tertinggi adalah P, R, Q, meskipun Q memiliki siswa lulus paling banyak."
+    }
+  ]
+}

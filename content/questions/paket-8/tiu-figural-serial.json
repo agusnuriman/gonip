@@ -1,0 +1,121 @@
+{
+  "section": "TIU",
+  "topic": "Figural Serial",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-figural-serial-p8-1",
+      "stem": "Perhatikan urutan gambar di atas. Gambar mana yang tepat untuk kotak bertanda tanya?",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"112\" viewBox=\"0 0 650 112\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"h0-0\"><rect x=\"24.1\" y=\"8\" width=\"20.4\" height=\"96\"/></clipPath><clipPath id=\"h0-1\"><rect x=\"65.1\" y=\"8\" width=\"20.4\" height=\"96\"/></clipPath><rect x=\"17\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M44.5 39L58.1 54.3H49.6V73H39.4V54.3H30.9Z\" transform=\"rotate(0 44.5 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M44.5 39L58.1 54.3H49.6V73H39.4V54.3H30.9Z\" transform=\"rotate(0 44.5 56)\" fill=\"#2C40A7\" clip-path=\"url(#h0-0)\"/><path d=\"M85.5 39L99.1 54.3H90.6V73H80.4V54.3H71.9Z\" transform=\"rotate(0 85.5 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M85.5 39L99.1 54.3H90.6V73H80.4V54.3H71.9Z\" transform=\"rotate(0 85.5 56)\" fill=\"#2C40A7\" clip-path=\"url(#h0-1)\"/></g><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"kosong\" data-rot=\"180\"><rect x=\"147\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M174.5 39L188.1 54.3H179.6V73H169.4V54.3H160.9Z\" transform=\"rotate(180 174.5 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M215.5 39L229.1 54.3H220.6V73H210.4V54.3H201.9Z\" transform=\"rotate(180 215.5 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"277\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M304.5 39L318.1 54.3H309.6V73H299.4V54.3H290.9Z\" transform=\"rotate(0 304.5 56)\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M345.5 39L359.1 54.3H350.6V73H340.4V54.3H331.9Z\" transform=\"rotate(0 345.5 56)\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"setengah\" data-rot=\"180\"><clipPath id=\"h3-0\"><rect x=\"414.1\" y=\"8\" width=\"20.4\" height=\"96\"/></clipPath><clipPath id=\"h3-1\"><rect x=\"455.1\" y=\"8\" width=\"20.4\" height=\"96\"/></clipPath><rect x=\"407\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M434.5 39L448.1 54.3H439.6V73H429.4V54.3H420.9Z\" transform=\"rotate(180 434.5 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M434.5 39L448.1 54.3H439.6V73H429.4V54.3H420.9Z\" transform=\"rotate(180 434.5 56)\" fill=\"#2C40A7\" clip-path=\"url(#h3-0)\"/><path d=\"M475.5 39L489.1 54.3H480.6V73H470.4V54.3H461.9Z\" transform=\"rotate(180 475.5 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M475.5 39L489.1 54.3H480.6V73H470.4V54.3H461.9Z\" transform=\"rotate(180 475.5 56)\" fill=\"#2C40A7\" clip-path=\"url(#h3-1)\"/></g><g data-cell=\"1\" data-blank=\"1\"><rect x=\"537\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#FDE3F1\" stroke=\"#F237A1\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><text x=\"585\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#F237A1\">?</text></g></svg>",
+      "explanation": "Panah berputar 180 derajat di setiap langkah, jadi berikutnya menunjuk arah atas. Isian berulang dengan urutan terisi setengah, kosong, terisi penuh, jadi berikutnya kosong. Jawabannya dua panah kosong yang menunjuk arah atas.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"kosong\" data-rot=\"180\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(180 31.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(180 72.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"o1-0\"><rect x=\"11.100000000000001\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><clipPath id=\"o1-1\"><rect x=\"52.1\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(0 31.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(0 31.5 52)\" fill=\"#2C40A7\" clip-path=\"url(#o1-0)\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(0 72.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(0 72.5 52)\" fill=\"#2C40A7\" clip-path=\"url(#o1-1)\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"1\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M52 26L72.8 49.4H59.8V78H44.2V49.4H31.2Z\" transform=\"rotate(0 52 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(0 31.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(0 72.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"kosong\" data-rot=\"90\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(90 31.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(90 72.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-figural-serial-p8-2",
+      "stem": "Urutan gambar di atas mengikuti lebih dari satu pola. Gambar mana yang melanjutkannya?",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"112\" viewBox=\"0 0 650 112\"><g data-cell=\"1\" data-shape=\"segitiga\" data-count=\"3\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"17\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M36 45L46.45 63.7L25.55 63.7Z\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M65 45L75.45 63.7L54.55 63.7Z\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M94 45L104.45 63.7L83.55 63.7Z\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g data-cell=\"1\" data-shape=\"belahketupat\" data-count=\"3\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"147\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"166,45 173.7,56 166,67 158.3,56\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"195,45 202.7,56 195,67 187.3,56\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"224,45 231.7,56 224,67 216.3,56\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g data-cell=\"1\" data-shape=\"segitiga\" data-count=\"3\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"h2-0\"><rect x=\"282.8\" y=\"8\" width=\"13.2\" height=\"96\"/></clipPath><clipPath id=\"h2-1\"><rect x=\"311.8\" y=\"8\" width=\"13.2\" height=\"96\"/></clipPath><clipPath id=\"h2-2\"><rect x=\"340.8\" y=\"8\" width=\"13.2\" height=\"96\"/></clipPath><rect x=\"277\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M296 45L306.45 63.7L285.55 63.7Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M296 45L306.45 63.7L285.55 63.7Z\" fill=\"#2C40A7\" clip-path=\"url(#h2-0)\"/><path d=\"M325 45L335.45 63.7L314.55 63.7Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M325 45L335.45 63.7L314.55 63.7Z\" fill=\"#2C40A7\" clip-path=\"url(#h2-1)\"/><path d=\"M354 45L364.45 63.7L343.55 63.7Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M354 45L364.45 63.7L343.55 63.7Z\" fill=\"#2C40A7\" clip-path=\"url(#h2-2)\"/></g><g data-cell=\"1\" data-shape=\"belahketupat\" data-count=\"3\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"407\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"426,45 433.7,56 426,67 418.3,56\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"455,45 462.7,56 455,67 447.3,56\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"484,45 491.7,56 484,67 476.3,56\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g data-cell=\"1\" data-blank=\"1\"><rect x=\"537\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#FDE3F1\" stroke=\"#F237A1\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><text x=\"585\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#F237A1\">?</text></g></svg>",
+      "explanation": "Bentuk berulang dengan urutan segitiga, belah ketupat, jadi berikutnya segitiga. Isian berulang dengan urutan terisi penuh, kosong, terisi setengah, jadi berikutnya kosong. Jawabannya tiga segitiga kosong.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"belahketupat\" data-count=\"3\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"23,41 30.7,52 23,63 15.3,52\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"52,41 59.7,52 52,63 44.3,52\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"81,41 88.7,52 81,63 73.3,52\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"segitiga\" data-count=\"3\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M23 41L33.45 59.7L12.55 59.7Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M52 41L62.45 59.7L41.55 59.7Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M81 41L91.45 59.7L70.55 59.7Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"segitiga\" data-count=\"3\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"o2-0\"><rect x=\"9.8\" y=\"4\" width=\"13.2\" height=\"96\"/></clipPath><clipPath id=\"o2-1\"><rect x=\"38.8\" y=\"4\" width=\"13.2\" height=\"96\"/></clipPath><clipPath id=\"o2-2\"><rect x=\"67.8\" y=\"4\" width=\"13.2\" height=\"96\"/></clipPath><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M23 41L33.45 59.7L12.55 59.7Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M23 41L33.45 59.7L12.55 59.7Z\" fill=\"#2C40A7\" clip-path=\"url(#o2-0)\"/><path d=\"M52 41L62.45 59.7L41.55 59.7Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M52 41L62.45 59.7L41.55 59.7Z\" fill=\"#2C40A7\" clip-path=\"url(#o2-1)\"/><path d=\"M81 41L91.45 59.7L70.55 59.7Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M81 41L91.45 59.7L70.55 59.7Z\" fill=\"#2C40A7\" clip-path=\"url(#o2-2)\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"segitiga\" data-count=\"1\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M52 26L76.7 70.2L27.3 70.2Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"segitiga\" data-count=\"3\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M23 41L33.45 59.7L12.55 59.7Z\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M52 41L62.45 59.7L41.55 59.7Z\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M81 41L91.45 59.7L70.55 59.7Z\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-figural-serial-p8-3",
+      "stem": "Tentukan gambar yang melengkapi urutan di atas.",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"112\" viewBox=\"0 0 650 112\"><g data-cell=\"1\" data-shape=\"lingkaran\" data-count=\"1\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"17\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><circle cx=\"65\" cy=\"56\" r=\"26\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g data-cell=\"1\" data-shape=\"persegi\" data-count=\"1\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"147\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><rect x=\"172.64\" y=\"33.64\" width=\"44.72\" height=\"44.72\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g data-cell=\"1\" data-shape=\"bintang\" data-count=\"1\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"277\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"325.0,27.4 332.6,45.6 352.2,47.2 337.2,60.0 341.8,79.1 325.0,68.9 308.2,79.1 312.8,60.0 297.8,47.2 317.4,45.6\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g data-cell=\"1\" data-shape=\"lingkaran\" data-count=\"1\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"407\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><circle cx=\"455\" cy=\"56\" r=\"26\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g data-cell=\"1\" data-blank=\"1\"><rect x=\"537\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#FDE3F1\" stroke=\"#F237A1\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><text x=\"585\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#F237A1\">?</text></g></svg>",
+      "explanation": "Bentuk berulang dengan urutan lingkaran, persegi, bintang, jadi berikutnya persegi. Isian berulang dengan urutan kosong, terisi penuh, jadi berikutnya kosong. Jawabannya satu persegi kosong.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"lingkaran\" data-count=\"1\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"persegi\" data-count=\"1\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><rect x=\"29.64\" y=\"29.64\" width=\"44.72\" height=\"44.72\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"persegi\" data-count=\"2\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><rect x=\"16.880000000000003\" y=\"37.38\" width=\"29.24\" height=\"29.24\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"57.88\" y=\"37.38\" width=\"29.24\" height=\"29.24\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"bintang\" data-count=\"1\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"52.0,23.4 59.6,41.6 79.2,43.2 64.2,56.0 68.8,75.1 52.0,64.9 35.2,75.1 39.8,56.0 24.8,43.2 44.4,41.6\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"persegi\" data-count=\"1\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><rect x=\"29.64\" y=\"29.64\" width=\"44.72\" height=\"44.72\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 5
+        }
+      ]
+    }
+  ]
+}

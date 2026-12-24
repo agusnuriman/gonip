@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Silogisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-silogisme-p8-1",
+      "stem": "Tidak ada barang pecah belah yang dikirim lewat pos biasa. Sebagian hadiah lomba dikirim lewat pos biasa. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian hadiah lomba bukan barang pecah belah",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Semua barang pecah belah adalah hadiah lomba",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua hadiah lomba bukan barang pecah belah",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian hadiah lomba adalah barang pecah belah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua yang dikirim lewat pos biasa adalah hadiah lomba",
+          "points": 0
+        }
+      ],
+      "explanation": "Hadiah yang dikirim lewat pos biasa pasti bukan barang pecah belah. Hadiah lainnya tidak diketahui, sehingga yang pasti hanya sebagian."
+    },
+    {
+      "slug": "tiu-silogisme-p8-2",
+      "stem": "Jika jembatan rusak atau sungai meluap, maka sekolah diliburkan. Sekolah tidak diliburkan. Jika sungai tidak meluap, maka perahu tetap berjalan. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jembatan rusak, tetapi sungai tidak meluap",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Sungai meluap dan perahu tetap berjalan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Perahu tidak berjalan karena sekolah masuk",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Jembatan tidak rusak dan perahu tetap berjalan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Jembatan rusak atau sungai meluap",
+          "points": 0
+        }
+      ],
+      "explanation": "Sekolah tidak diliburkan, jadi jembatan tidak rusak dan sungai tidak meluap. Karena sungai tidak meluap, perahu tetap berjalan."
+    },
+    {
+      "slug": "tiu-silogisme-p8-3",
+      "stem": "Semua anggota paduan suara mengikuti latihan pernapasan. Semua yang mengikuti latihan pernapasan datang pukul enam. Sebagian guru adalah anggota paduan suara. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua guru datang pukul enam",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Tidak ada guru yang datang setelah pukul enam",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebagian guru datang pukul enam",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Sebagian guru tidak mengikuti latihan pernapasan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua yang datang pukul enam adalah anggota paduan suara",
+          "points": 0
+        }
+      ],
+      "explanation": "Guru yang menjadi anggota paduan suara mengikuti latihan pernapasan, sehingga datang pukul enam. Guru lainnya tidak diketahui."
+    },
+    {
+      "slug": "tiu-silogisme-p8-4",
+      "stem": "Rina hanya memakai payung ketika hujan. Hari ini Rina memakai payung atau jas hujan. Hari ini tidak hujan. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rina memakai payung karena takut kepanasan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Rina memakai jas hujan dan tidak memakai payung",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Rina tidak memakai jas hujan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Rina tidak memakai payung maupun jas hujan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rina memakai payung dan jas hujan",
+          "points": 0
+        }
+      ],
+      "explanation": "Tidak hujan berarti Rina tidak memakai payung. Karena ia memakai salah satunya, yang dipakai adalah jas hujan."
+    }
+  ]
+}

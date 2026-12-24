@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Profesionalisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-profesionalisme-p8-1",
+      "stem": "Atasan memuji hasil kerja Anda, tetapi Anda tahu mutunya sebenarnya kurang karena terburu-buru. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berterima kasih, menyampaikan kekurangannya, dan menawarkan perbaikan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Berterima kasih dan berjanji kepada diri sendiri untuk bekerja lebih baik nanti",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta penghargaan atas hasil kerja itu",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menerima pujian itu karena atasan sudah puas",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Berterima kasih dan memperbaikinya tanpa diminta",
+          "points": 4
+        }
+      ],
+      "explanation": "Standar pribadi yang jujur melindungi kantor dari akibat kekurangan itu. Memperbaiki diam-diam baik, tetapi atasan mungkin sudah memakai hasil yang lama."
+    },
+    {
+      "slug": "tkp-profesionalisme-p8-2",
+      "stem": "Rekan sering meminjam alat kerja Anda dan mengembalikannya dalam keadaan rusak. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta ia memperbaiki alat yang rusak sebelum meminjam lagi",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikannya dengan jujur dan menyepakati aturan peminjaman",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Merusak alat miliknya supaya ia merasakan hal yang sama",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyimpan alat Anda di tempat terkunci supaya tidak dapat dipinjam siapa pun",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Memperbaikinya sendiri tanpa mengatakan apa pun",
+          "points": 2
+        }
+      ],
+      "explanation": "Kesepakatan yang jelas menjaga alat dan hubungan kerja. Meminta perbaikan adil, tetapi belum mencegah kejadian berikutnya."
+    },
+    {
+      "slug": "tkp-profesionalisme-p8-3",
+      "stem": "Anda diminta mewakili kantor dalam kegiatan pada hari libur keluarga yang sudah lama direncanakan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyetujuinya, lalu membatalkannya pada hari kegiatan",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Hadir sepanjang kegiatan dan mengganti acara keluarga pada pekan berikutnya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Tidak hadir tanpa memberi kabar",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Hadir pada bagian terpenting kegiatan, lalu bergabung dengan keluarga",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan keadaannya lebih awal dan mengusulkan rekan pengganti yang siap",
+          "points": 5
+        }
+      ],
+      "explanation": "Kabar lebih awal beserta pengganti memenuhi kebutuhan kantor dan janji keluarga. Mengorbankan acara keluarga menunjukkan dedikasi, tetapi tidak selalu diperlukan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p8-4",
+      "stem": "Hasil kerja tim Anda dikritik di media, sebagian kritiknya tidak adil. Anda juru bicara tim. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengakui kritik yang benar dan menjelaskan yang keliru dengan data",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengumpulkan tim untuk membahas kritik itu sebelum memberi tanggapan",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyindir media itu melalui akun pribadi Anda",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Membantah seluruh kritik demi menjaga semangat tim",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan bahwa tim menghargai semua kritik dan akan mempelajarinya lebih lanjut",
+          "points": 3
+        }
+      ],
+      "explanation": "Tanggapan yang jujur dan berdasar data dipercaya publik. Membahasnya dengan tim lebih dahulu langkah yang bijak, asalkan tanggapan tidak terlalu lama."
+    },
+    {
+      "slug": "tkp-profesionalisme-p8-5",
+      "stem": "Anda menemukan cara menghemat anggaran kegiatan, tetapi sisa anggaran harus dikembalikan. Rekan menyarankan menghabiskannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menanyakan kepada bagian keuangan apa yang sebaiknya dilakukan dengan sisa anggaran",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menghemat dan mengusulkan pemakaian sisanya untuk kebutuhan yang sah",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menghabiskannya supaya anggaran tahun depan tidak dikurangi",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menghabiskannya untuk membeli perlengkapan yang mungkin berguna",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menghemat dan mengembalikan sisanya sambil melaporkan cara penghematannya",
+          "points": 5
+        }
+      ],
+      "explanation": "Uang negara dipakai sesuai kebutuhan, dan cara penghematan berguna bagi kegiatan lain. Pemakaian untuk kebutuhan lain boleh bila disetujui sesuai aturan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p8-6",
+      "stem": "Anda ditugaskan melatih pegawai baru yang ternyata lebih pandai daripada Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menahan sebagian pengetahuan supaya Anda tetap dibutuhkan",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Melatihnya sesuai materi yang sudah disiapkan kantor untuk semua pegawai baru",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memberinya tugas yang lebih menantang sesuai kemampuannya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membagikan pengalaman Anda dan belajar dari keahliannya",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta atasan mencari pelatih yang lebih pandai",
+          "points": 2
+        }
+      ],
+      "explanation": "Kedua pihak dapat saling mengisi, karena pengalaman dan keahlian berbeda nilainya. Tugas menantang membantunya berkembang, sedangkan menahan pengetahuan merugikan kantor."
+    },
+    {
+      "slug": "tkp-profesionalisme-p8-7",
+      "stem": "Menurut Anda, disiplin yang paling bernilai adalah disiplin yang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lahir dari kesadaran akan akibatnya bagi orang lain",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Dipaksakan melalui hukuman yang berat",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Muncul ketika ada pemeriksaan dari pimpinan",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Dijalankan secara konsisten dalam keadaan apa pun",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Ditunjukkan dengan selalu datang tepat waktu pada setiap kegiatan kantor",
+          "points": 3
+        }
+      ],
+      "explanation": "Kesadaran membuat disiplin bertahan tanpa pengawasan. Konsistensi adalah buahnya, sedangkan hukuman hanya menghasilkan kepatuhan sementara."
+    }
+  ]
+}

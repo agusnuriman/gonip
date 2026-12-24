@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Profesionalisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-profesionalisme-p7-1",
+      "stem": "Atasan meminta Anda menyelesaikan laporan malam ini, padahal menurut Anda datanya belum layak. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan kelemahan datanya dan menawarkan laporan sementara yang diberi catatan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyelesaikan laporan dan mencantumkan keterbatasan datanya di halaman akhir",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta waktu tambahan satu hari untuk memperbaiki datanya terlebih dahulu",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menolak mengerjakannya sampai datanya lengkap",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyelesaikannya tanpa mengatakan apa pun karena itu perintah atasan",
+          "points": 2
+        }
+      ],
+      "explanation": "Atasan dapat memutuskan dengan informasi lengkap dan tetap memperoleh bahan. Catatan di halaman akhir jujur, tetapi mudah terlewat oleh pembaca."
+    },
+    {
+      "slug": "tkp-profesionalisme-p7-2",
+      "stem": "Dalam wawancara promosi, Anda ditanya tentang kegagalan terbesar Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menceritakan kegagalan yang disebabkan oleh rekan kerja Anda",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menceritakan kegagalan tim dan peran Anda dalam membantu memperbaiki keadaannya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengatakan bahwa Anda belum pernah mengalami kegagalan yang berarti",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menceritakan kegagalan kecil dan pelajaran yang Anda peroleh darinya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menceritakan kegagalan yang nyata, penyebabnya, dan perubahan yang Anda lakukan",
+          "points": 5
+        }
+      ],
+      "explanation": "Kejujuran tentang kegagalan nyata menunjukkan tanggung jawab dan kemampuan belajar. Memilih kegagalan kecil aman, tetapi kurang menggambarkan diri Anda."
+    },
+    {
+      "slug": "tkp-profesionalisme-p7-3",
+      "stem": "Bawahan Anda melakukan kesalahan besar karena arahan Anda kurang jelas. Pimpinan menanyakan penyebabnya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyatakan bahwa arahan Anda sudah jelas",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyatakan bertanggung jawab sebagai atasan dan meminta waktu memperbaikinya",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan bahwa kesalahan itu terjadi karena salah paham antara Anda dan bawahan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengakui arahan Anda kurang jelas dan menyampaikan langkah perbaikan bersama bawahan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyebut nama bawahan supaya pimpinan mengetahui pelakunya",
+          "points": 2
+        }
+      ],
+      "explanation": "Mengakui bagian kesalahan sendiri melindungi bawahan dari tuduhan yang tidak adil. Menyebutnya salah paham tidak keliru, tetapi mengaburkan tanggung jawab Anda."
+    },
+    {
+      "slug": "tkp-profesionalisme-p7-4",
+      "stem": "Anda selalu menjadi orang terakhir yang pulang karena terus menerima tugas tambahan. Hasil kerja mulai menurun. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengambil cuti beberapa hari untuk memulihkan tenaga sebelum bekerja seperti biasa",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Tetap menerima semua tugas agar dianggap berdedikasi",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Membahas beban kerja dengan atasan dan mengusulkan pembagian yang lebih seimbang",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyusun ulang prioritas dan menolak tugas baru yang tidak mendesak dengan sopan",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakan tugas seadanya supaya cepat selesai",
+          "points": 1
+        }
+      ],
+      "explanation": "Mutu kerja memerlukan beban yang wajar, dan atasan perlu mengetahuinya. Cuti memulihkan tenaga, tetapi penyebabnya akan kembali."
+    },
+    {
+      "slug": "tkp-profesionalisme-p7-5",
+      "stem": "Pelanggan meminta Anda menuliskan nilai pembelian lebih tinggi pada nota untuk diklaim ke kantornya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak dan memintanya membicarakan hal itu langsung dengan pemilik toko",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menolak dan menawarkan rincian pembelian yang lebih lengkap",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menolak dan menjelaskan bahwa nota harus sesuai dengan pembayaran sebenarnya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memberinya nota kosong supaya ia mengisinya sendiri",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menuliskannya supaya ia tetap menjadi pelanggan",
+          "points": 1
+        }
+      ],
+      "explanation": "Nota yang tidak sesuai adalah pemalsuan yang merugikan pihak lain. Nota kosong sama saja membantu pemalsuan itu."
+    },
+    {
+      "slug": "tkp-profesionalisme-p7-6",
+      "stem": "Anda dan rekan memiliki cara kerja yang sangat berbeda, tetapi harus menghasilkan satu laporan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyepakati susunan dan standar akhir, lalu memberi ruang cara kerja masing-masing",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Membagi laporan menjadi bagian yang jelas dan menyatukannya bersama pada akhir",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengikuti cara kerja rekan supaya tidak terjadi perselisihan selama pengerjaan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta atasan menetapkan cara kerja siapa yang dipakai",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakan versi Anda sendiri dan membandingkannya nanti",
+          "points": 1
+        }
+      ],
+      "explanation": "Kesepakatan tentang hasil akhir lebih penting daripada menyeragamkan cara. Pembagian bagian juga berjalan baik, asalkan standarnya sudah disepakati."
+    },
+    {
+      "slug": "tkp-profesionalisme-p7-7",
+      "stem": "Menurut Anda, seseorang sebaiknya berhenti memperbaiki pekerjaannya ketika ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Waktu yang tersisa lebih berguna untuk pekerjaan lain yang penting",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Atasan sudah menyatakan bahwa hasil pekerjaan tersebut dapat diterima",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Hasilnya sudah memenuhi kebutuhan pengguna dan standar yang disepakati",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Ia sudah merasa bosan mengerjakannya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Tidak ada lagi orang yang memeriksanya",
+          "points": 1
+        }
+      ],
+      "explanation": "Ukurannya adalah kebutuhan dan standar, bukan perasaan atau pengawasan. Mempertimbangkan pekerjaan lain juga bijak setelah standar terpenuhi."
+    }
+  ]
+}

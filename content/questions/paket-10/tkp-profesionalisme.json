@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Profesionalisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-profesionalisme-p10-1",
+      "stem": "Anda diminta membuat laporan yang menurut Anda tidak akan dibaca siapa pun. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengerjakannya dengan benar dan mengusulkan bentuk yang lebih berguna",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyalin laporan bulan lalu dan mengganti tanggalnya",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan kepada atasan siapa yang akan membaca dan memakai laporan tersebut nantinya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengerjakannya dengan mutu yang sama seperti laporan lain",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Tidak mengerjakannya sampai ada yang menanyakan",
+          "points": 1
+        }
+      ],
+      "explanation": "Mutu kerja tidak bergantung pada ada tidaknya pembaca, dan usul Anda membuat laporan bermanfaat. Menyalin laporan lama berarti memalsukan isinya."
+    },
+    {
+      "slug": "tkp-profesionalisme-p10-2",
+      "stem": "Rekan yang lebih muda diangkat menjadi atasan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu ia membuktikan kemampuannya sebelum memberinya dukungan sepenuhnya di kantor",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengucapkan selamat dan bekerja seperti biasa",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mendukungnya, berbagi pengalaman bila diperlukan, dan menjalankan arahannya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menjalankan arahannya hanya bila Anda sependapat",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta dipindahkan supaya tidak dipimpin olehnya",
+          "points": 1
+        }
+      ],
+      "explanation": "Dukungan dan pengalaman Anda memperkuat unit. Bekerja seperti biasa sudah baik, sedangkan menunggu pembuktian menghambat kerja bersama."
+    },
+    {
+      "slug": "tkp-profesionalisme-p10-3",
+      "stem": "Anda mendapat bagian pekerjaan yang paling tidak disukai semua orang untuk ketiga kalinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyelesaikannya tanpa mengatakan apa pun supaya tidak dianggap sering mengeluh",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menolaknya karena sudah dua kali mengerjakannya",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan kepada atasan pertimbangan pembagian tugasnya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyelesaikannya dengan baik dan mengusulkan pembagian bergilir kepada atasan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakannya dengan lambat supaya tidak diberi lagi",
+          "points": 2
+        }
+      ],
+      "explanation": "Tanggung jawab dipenuhi dan ketidakadilan disampaikan melalui usul. Diam menunjukkan kesabaran, tetapi pembagian yang tidak adil akan berlanjut."
+    },
+    {
+      "slug": "tkp-profesionalisme-p10-4",
+      "stem": "Setelah keputusan yang Anda ambil dilaksanakan, muncul data baru yang menunjukkan keputusan itu kurang tepat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memeriksa kebenaran data baru itu sebelum mengusulkan perubahan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menunggu hasil pelaksanaan keputusan itu selama beberapa bulan sebelum menilainya lagi",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mempertahankan keputusan supaya terlihat tegas",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan data itu secara terbuka dan menyesuaikan keputusannya",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyembunyikan data itu dari anggota tim",
+          "points": 1
+        }
+      ],
+      "explanation": "Mengubah keputusan karena bukti menunjukkan tanggung jawab, bukan kelemahan. Pemeriksaan data memang perlu dan sebaiknya segera diikuti penyesuaian."
+    },
+    {
+      "slug": "tkp-profesionalisme-p10-5",
+      "stem": "Teman Anda yang bekerja di perusahaan pemeriksa meminta bocoran kelemahan kantor Anda \"supaya pemeriksaannya cepat\". Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankannya menghubungi rekan Anda yang bertugas mendampingi proses pemeriksaan",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menolaknya dan memberi tahu atasan bahwa ada permintaan itu",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menolaknya dan memintanya memakai jalur resmi untuk memperoleh data",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memberi sedikit petunjuk karena tujuannya baik",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Memberi semua informasi asalkan nama Anda dirahasiakan",
+          "points": 1
+        }
+      ],
+      "explanation": "Pemeriksaan harus berjalan melalui jalur yang dapat dipertanggungjawabkan. Memberi tahu atasan juga tepat karena menyangkut kepentingan kantor."
+    },
+    {
+      "slug": "tkp-profesionalisme-p10-6",
+      "stem": "Pekerjaan Anda dipuji cepat, tetapi rekan yang menerima hasilnya sering harus memperbaiki. Anda baru mengetahuinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta contoh kesalahannya dan menambah pemeriksaan sebelum menyerahkan hasil",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Berterima kasih kepadanya karena sudah memperbaiki pekerjaan Anda selama beberapa waktu ini",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mempertahankan kecepatan karena itulah yang dipuji",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyalahkan rekan karena tidak memberi tahu sejak awal",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta maaf dan bekerja sedikit lebih lambat supaya teliti",
+          "points": 4
+        }
+      ],
+      "explanation": "Contoh kesalahan menunjukkan yang harus diperiksa sehingga kecepatan dan mutu dapat dijaga. Bekerja lebih lambat belum tentu mengenai sebabnya."
+    },
+    {
+      "slug": "tkp-profesionalisme-p10-7",
+      "stem": "Menurut Anda, batas antara loyal kepada atasan dan loyal kepada negara terlihat ketika ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pegawai membela atasan dalam segala keadaan",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Pegawai melaksanakan perintah atasan setelah memastikan perintah itu dibuat secara tertulis",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Perintah atasan bertentangan dengan hukum dan pegawai memilih menaati hukum",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Pegawai berani menyampaikan keberatan dengan cara yang santun",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Atasan diganti dan pegawai berhenti bekerja dengan baik",
+          "points": 1
+        }
+      ],
+      "explanation": "Kesetiaan kepada atasan berlaku selama sejalan dengan hukum. Keberatan yang santun adalah langkah awalnya, sedangkan perintah tertulis tidak membuat perintah melanggar hukum menjadi sah."
+    }
+  ]
+}

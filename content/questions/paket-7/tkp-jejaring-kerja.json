@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Jejaring Kerja",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-jejaring-kerja-p7-1",
+      "stem": "Rekan dari instansi mitra salah paham dan mengira Anda menyalahkannya dalam sebuah surel. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta rekan lain menjelaskan kepadanya bahwa Anda tidak bermaksud menyalahkannya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Meneleponnya, menjelaskan maksud Anda, dan meminta maaf atas kalimat yang kurang jelas",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Membalas surel itu dengan penjelasan yang lebih lengkap dan nada yang ramah",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Membalas bahwa ia terlalu mudah tersinggung",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menunggu sampai ia membaca ulang surel itu dengan lebih tenang",
+          "points": 2
+        }
+      ],
+      "explanation": "Percakapan langsung menghilangkan nada yang hilang dalam tulisan. Surel penjelasan membantu, tetapi dapat menimbulkan salah paham baru."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p7-2",
+      "stem": "Anda memimpin tim yang hasilnya bagus, tetapi anggotanya hampir tidak pernah berbicara satu sama lain. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menegur anggota yang paling pendiam",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Membiarkannya karena hasil kerja tim sudah bagus",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Memasangkan anggota dalam tugas yang harus diselesaikan bersama-sama",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengajak seluruh anggota makan siang bersama setiap awal bulan supaya lebih akrab",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengadakan pertemuan singkat rutin untuk saling berbagi kemajuan dan kesulitan",
+          "points": 5
+        }
+      ],
+      "explanation": "Pertemuan rutin membuat kesulitan cepat diketahui dan pengetahuan tersebar. Tugas berpasangan juga baik. Hasil bagus hari ini belum tentu bertahan bila tidak ada komunikasi."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p7-3",
+      "stem": "Sponsor acara bersama tiba-tiba mengundurkan diri seminggu sebelum pelaksanaan. Mitra Anda panik. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghubungi sponsor lain yang pernah bekerja sama dengan kantor Anda",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengajak mitra menyusun ulang anggaran dan membagi pencarian pengganti",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan acara ditunda sampai dana yang diperlukan terkumpul seluruhnya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta mitra mencari jalan keluar karena mereka yang membawa sponsor",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menarik kantor Anda dari kepanitiaan",
+          "points": 1
+        }
+      ],
+      "explanation": "Menyusun ulang bersama membuat acara tetap mungkin terlaksana dan beban terbagi. Mencari sponsor sendiri menolong, tetapi waktunya singkat."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p7-4",
+      "stem": "Anda mengetahui dua unit membeli perangkat lunak yang sama secara terpisah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi tahu bagian pengadaan tentang pembelian yang berulang itu",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan unit Anda membeli perangkat yang sama juga",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mempertemukan keduanya agar membeli bersama dan menghemat anggaran",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Membiarkannya karena anggaran setiap unit terpisah",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mencatatnya sebagai bahan usulan untuk rapat anggaran pada tahun berikutnya",
+          "points": 3
+        }
+      ],
+      "explanation": "Mempertemukan kedua unit menghasilkan penghematan sekarang dan membuka kerja sama berikutnya. Memberi tahu bagian pengadaan juga tepat, tetapi lebih lambat."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p7-5",
+      "stem": "Rekan kerja menolak bekerja bersama Anda karena mendengar kabar buruk yang tidak benar. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta atasan menjelaskan kepada rekan itu bahwa kabar tersebut tidak benar",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Tetap bersikap ramah dan bekerja sebaik mungkin sampai ia melihatnya sendiri",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyebarkan kabar tentang rekan itu sebagai balasan",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengajaknya berbicara, meluruskan kabar itu, dan membuktikannya lewat pekerjaan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mencari tahu siapa yang menyebarkan kabar itu",
+          "points": 2
+        }
+      ],
+      "explanation": "Pembicaraan terbuka memberi kesempatan meluruskan, dan pekerjaan menjadi buktinya. Menunggu ia menyadari sendiri dapat berlangsung sangat lama."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p7-6",
+      "stem": "Dalam proyek dengan warga, seorang tokoh ingin namanya dicantumkan sebagai penggagas, padahal gagasan itu milik kelompok pemuda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan pencantuman peran setiap pihak sesuai sumbangan sebenarnya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mencantumkan nama tokoh itu supaya proyek berjalan lancar",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Membatalkan pencantuman semua nama dan menyebut nama kantor Anda saja",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mencantumkan nama seluruh warga tanpa menyebutkan siapa yang menjadi penggagasnya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Membicarakannya dengan tokoh itu dan kelompok pemuda sampai mereka sepakat",
+          "points": 4
+        }
+      ],
+      "explanation": "Pencantuman sesuai peran menghargai pemuda tanpa meniadakan sumbangan tokoh itu. Pembicaraan bersama juga perlu, asalkan hasilnya tetap jujur."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p7-7",
+      "stem": "Anda mendapat tugas menggabungkan dua tim yang dahulu bersaing. Pada rapat pertama, mereka duduk terpisah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta setiap tim menceritakan cara kerja terbaiknya kepada tim yang lain",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengatur tempat duduk supaya anggota kedua tim tercampur pada setiap pertemuan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memberi penghargaan kepada tim yang paling cepat menyesuaikan diri",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Membentuk kelompok kerja campuran dengan sasaran pertama yang dapat segera dicapai",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menunggu mereka akrab dengan sendirinya setelah beberapa bulan",
+          "points": 2
+        }
+      ],
+      "explanation": "Keberhasilan kecil yang diraih bersama membentuk jati diri baru. Mengatur tempat duduk mencampur orangnya, tetapi belum mencampur kerjanya. Penghargaan antartim menghidupkan persaingan lama."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p7-8",
+      "stem": "Menurut Anda, meminta bantuan kepada rekan kerja menunjukkan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Keinginan menyelesaikan pekerjaan dengan lebih baik",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Kesadaran akan batas diri dan kepercayaan kepada orang lain",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Kurangnya persiapan sebelum mengerjakan tugas",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Ketidakmampuan yang sebaiknya disembunyikan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Kebutuhan yang wajar ketika tenggat pekerjaan sudah semakin dekat",
+          "points": 3
+        }
+      ],
+      "explanation": "Mengenal batas diri membuat bantuan datang tepat waktu dan mempererat kerja sama. Menyembunyikan kesulitan merugikan seluruh tim."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Adaptasi terhadap Perkembangan TIK",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-adaptasi-tik-p8-1",
+      "stem": "Sandi bersama untuk satu aplikasi ditempel di dinding ruang kerja supaya mudah diingat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan akun terpisah bagi setiap pegawai dan melepas kertas itu",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memotret sandi itu supaya kertasnya dapat dilepas",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya karena ruang itu hanya dimasuki pegawai",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengganti sandinya dan membagikannya secara langsung kepada yang berhak",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Memindahkan kertas itu ke dalam laci yang dapat dikunci oleh kepala ruangan",
+          "points": 3
+        }
+      ],
+      "explanation": "Akun terpisah membuat setiap tindakan dapat dipertanggungjawabkan. Mengganti sandi bersama lebih aman daripada menempelnya, tetapi jejak pemakainya tetap tidak jelas."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p8-2",
+      "stem": "Pimpinan ingin membeli perangkat canggih, sedangkan aplikasi yang ada belum dimanfaatkan sepenuhnya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendukung pembelian dan mengusulkan pelatihan setelah perangkatnya tiba di kantor",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mendukung pembelian karena perangkat baru selalu lebih baik",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyajikan data pemakaian aplikasi sekarang dan mengusulkan pelatihan sebelum membeli",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan uji coba perangkat itu di satu unit lebih dahulu",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Diam karena keputusan pembelian bukan urusan Anda",
+          "points": 1
+        }
+      ],
+      "explanation": "Data membantu pimpinan memutuskan menurut kebutuhan. Uji coba di satu unit mengurangi risiko, tetapi aplikasi yang ada tetap belum dimanfaatkan."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p8-3",
+      "stem": "Anda bekerja di lapangan dengan aplikasi peta. Petanya menunjukkan jalan yang ternyata sudah longsor. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencari jalur aman, memberi tahu tim, dan melaporkan perubahan itu pada aplikasi",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menunggu di tempat aman sampai aplikasi menunjukkan jalur yang baru",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan jalur lain kepada warga dan memberi tahu tim",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mencoba melewati jalan itu karena aplikasi menyarankannya",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Kembali ke kantor karena petanya keliru",
+          "points": 2
+        }
+      ],
+      "explanation": "Keselamatan didahulukan, dan laporan memperbaiki data bagi pemakai lain. Pengetahuan warga setempat sering lebih baru daripada peta."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p8-4",
+      "stem": "Rekan Anda takut mencoba fitur baru karena khawatir merusak data. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengerjakan bagian yang memakai fitur itu untuknya",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyarankannya tetap memakai cara lama",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyediakan data latihan supaya ia dapat mencoba tanpa risiko",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menemaninya mencoba dan menunjukkan cara membatalkan perubahan",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Meyakinkannya bahwa aplikasi itu memiliki salinan cadangan yang dapat dipulihkan",
+          "points": 3
+        }
+      ],
+      "explanation": "Tempat berlatih yang aman menghilangkan sumber ketakutannya. Pendampingan juga menumbuhkan keberanian, terutama bila disertai cara membatalkan perubahan."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p8-5",
+      "stem": "Kantor menerima usul pemakaian pengenalan wajah untuk absensi. Anda diminta memberi pendapat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menilai manfaat, keamanan penyimpanan datanya, dan persetujuan pegawai sebelum menyetujui",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan uji coba terbatas dengan pegawai yang bersedia",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menolaknya karena teknologi itu membuat pegawai diawasi",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menanyakan pengalaman kantor lain yang sudah lebih dahulu memakai teknologi tersebut",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyetujuinya karena mencegah titip absen",
+          "points": 2
+        }
+      ],
+      "explanation": "Data wajah tidak dapat diganti seperti sandi, sehingga keamanan dan persetujuan harus diperiksa. Mencegah titip absen adalah manfaat, bukan satu-satunya pertimbangan."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p8-6",
+      "stem": "Anda mengirim pesan kerja ke grup yang salah. Isinya memuat rencana yang belum boleh diumumkan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Segera menghapusnya, meminta anggota grup tidak menyebarkannya, dan memberi tahu atasan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menghapusnya diam-diam dan berharap belum ada yang membaca",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta pengelola grup menghapus pesan itu karena Anda sedang mengikuti rapat lain",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Membiarkannya karena pesan itu akan tertimbun",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menghapusnya dan mengirim permintaan maaf di grup itu",
+          "points": 4
+        }
+      ],
+      "explanation": "Penanganan terbuka membatasi penyebaran dan memberi atasan waktu bersiap. Menghapus diam-diam membiarkan kemungkinan pesan itu sudah disalin."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p8-7",
+      "stem": "Menurut Anda, cara terbaik mengikuti perkembangan teknologi tanpa kewalahan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berhenti mengikutinya sampai pekerjaan berkurang",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mempelajari semua teknologi baru sekaligus",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Memilih yang berkaitan dengan pekerjaan dan mempelajarinya secara teratur",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti satu atau dua sumber tepercaya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta rekan yang ahli memberi tahu apabila ada teknologi yang penting",
+          "points": 3
+        }
+      ],
+      "explanation": "Memilih menurut kebutuhan membuat waktu belajar bermanfaat. Sumber tepercaya mendukungnya, sedangkan mempelajari semuanya menghabiskan tenaga tanpa arah."
+    }
+  ]
+}

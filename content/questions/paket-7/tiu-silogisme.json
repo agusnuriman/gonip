@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Silogisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-silogisme-p7-1",
+      "stem": "Semua kapal penumpang memiliki sekoci. Sebagian kapal di pelabuhan tidak memiliki sekoci. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak ada kapal penumpang di pelabuhan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian kapal di pelabuhan bukan kapal penumpang",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Semua kapal yang memiliki sekoci adalah kapal penumpang",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua kapal di pelabuhan bukan kapal penumpang",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian kapal di pelabuhan adalah kapal penumpang",
+          "points": 0
+        }
+      ],
+      "explanation": "Kapal yang tidak memiliki sekoci pasti bukan kapal penumpang. Kapal lain di pelabuhan tidak diketahui jenisnya, jadi simpulannya terbatas pada \"sebagian\"."
+    },
+    {
+      "slug": "tiu-silogisme-p7-2",
+      "stem": "Jika Nina rajin menabung, maka ia membeli sepeda. Jika Nina membeli sepeda, maka ia tidak naik bus. Nina naik bus. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nina membeli sepeda dan naik bus",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Nina rajin menabung, tetapi tidak membeli sepeda",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Nina membeli sepeda",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Nina tidak rajin menabung",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Nina rajin menabung atau membeli sepeda",
+          "points": 0
+        }
+      ],
+      "explanation": "Nina naik bus, jadi ia tidak membeli sepeda. Karena tidak membeli sepeda, ia tidak rajin menabung."
+    },
+    {
+      "slug": "tiu-silogisme-p7-3",
+      "stem": "Semua penyiar fasih berbicara. Sebagian penyiar adalah penulis. Tidak ada penulis yang buta warna. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak ada penyiar yang buta warna",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian penyiar buta warna",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua orang yang fasih berbicara tidak buta warna",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua penulis fasih berbicara",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian orang yang fasih berbicara tidak buta warna",
+          "points": 5
+        }
+      ],
+      "explanation": "Penyiar yang juga penulis fasih berbicara dan tidak buta warna. Jadi, ada orang fasih yang tidak buta warna. Penyiar yang bukan penulis tidak diketahui keadaannya."
+    },
+    {
+      "slug": "tiu-silogisme-p7-4",
+      "stem": "Pintu darurat terbuka hanya jika alarm berbunyi. Pintu darurat terbuka. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak dapat dipastikan apakah alarm berbunyi",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Pintu darurat terbuka, tetapi alarm tidak berbunyi",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Alarm berbunyi, tetapi pintu darurat tertutup",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Alarm berbunyi",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Alarm tidak berbunyi",
+          "points": 0
+        }
+      ],
+      "explanation": "\"Terbuka hanya jika alarm berbunyi\" berarti terbukanya pintu mensyaratkan alarm berbunyi. Pernyataan itu tidak berarti pintu selalu terbuka setiap kali alarm berbunyi."
+    }
+  ]
+}

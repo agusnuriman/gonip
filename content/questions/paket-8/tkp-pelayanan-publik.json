@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Pelayanan Publik",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-pelayanan-publik-p8-1",
+      "stem": "Warga menyampaikan keluhan lewat surat tanpa nama. Isinya jelas dan masuk akal. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengabaikannya karena tidak mencantumkan nama",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyimpannya sampai ada keluhan serupa dari warga yang bersedia menyebutkan namanya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mencari tahu siapa penulisnya supaya dapat dimintai penjelasan",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Memeriksa kebenarannya dan memperbaiki layanan, lalu mengumumkan hasilnya secara terbuka",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memeriksa kebenarannya dan melaporkannya kepada pimpinan",
+          "points": 4
+        }
+      ],
+      "explanation": "Yang penting adalah isi keluhannya. Pengumuman hasil memberi tahu penulis tanpa harus mengungkap identitasnya. Mencari penulisnya dapat menakuti warga lain."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p8-2",
+      "stem": "Rombongan warga dari desa jauh tiba lima menit setelah loket tutup karena busnya mogok. Anda masih di loket. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta persetujuan atasan untuk melayani mereka hari itu dan mengajak rekan yang bersedia",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan mereka menginap di dekat kantor supaya tidak terlambat lagi",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan jam pelayanan dan memberi mereka nomor antrean pertama untuk besok pagi",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menerima berkas mereka dan memprosesnya besok pagi tanpa mereka harus kembali",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta petugas keamanan menjelaskan bahwa loket sudah tutup",
+          "points": 1
+        }
+      ],
+      "explanation": "Keadaan mereka luar biasa, dan persetujuan atasan menjaga ketertiban. Menerima berkas juga meringankan, asalkan berkasnya sudah lengkap."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p8-3",
+      "stem": "Dua warga memiliki nama dan tanggal lahir yang sama. Berkas mereka tertukar karena kesalahan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memperbaiki berkas keduanya dan meminta maaf atas kesalahan itu",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta keduanya memeriksa kembali berkasnya masing-masing sebelum meninggalkan kantor",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyalahkan sistem yang tidak membedakan nama yang sama",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memberi tahu keduanya, memperbaiki berkasnya, dan menambah langkah pemeriksaan nomor identitas",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menukar kembali berkasnya tanpa memberi tahu keduanya",
+          "points": 2
+        }
+      ],
+      "explanation": "Pemberitahuan menjaga kepercayaan, dan langkah pemeriksaan baru mencegah kesalahan serupa. Menukar diam-diam menyembunyikan risiko kebocoran data."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p8-4",
+      "stem": "Warga marah karena petugas sebelumnya menjanjikan sesuatu yang tidak sesuai aturan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memanggil petugas sebelumnya supaya menjelaskan sendiri janji yang pernah ia sampaikan",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan aturan yang benar dan menunjukkan dasar tertulisnya",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyatakan bahwa janji petugas lain bukan tanggung jawab Anda",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Meminta maaf atas janji itu, menjelaskan aturannya, dan mencari pilihan terbaik yang tersedia",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memenuhi janji itu sekali ini saja supaya warga tenang",
+          "points": 2
+        }
+      ],
+      "explanation": "Kantor bertanggung jawab atas kekeliruan petugasnya, tetapi aturan tetap dijaga. Memenuhi janji yang melanggar aturan melahirkan ketidakadilan baru."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p8-5",
+      "stem": "Sebagian warga datang hanya untuk menanyakan apakah berkasnya sudah selesai, sehingga antrean panjang. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memprioritaskan warga yang datang dengan urusan baru",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Meminta warga menelepon lebih dahulu sebelum datang untuk mengambil berkasnya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan pemberitahuan otomatis ketika berkas selesai dan loket khusus pengambilan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Membuat papan informasi yang memuat nomor berkas yang sudah selesai",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta warga bersabar karena berkas pasti selesai",
+          "points": 1
+        }
+      ],
+      "explanation": "Pemberitahuan menghilangkan sebab warga datang tanpa kepastian. Papan informasi mempercepat jawaban, tetapi warga tetap harus datang."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p8-6",
+      "stem": "Seorang warga merekam Anda dengan ponsel selama pelayanan tanpa meminta izin. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap melayani seperti biasa tanpa mempermasalahkan rekamannya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menanyakan tujuan rekamannya sebelum melanjutkan pelayanan kepada warga tersebut",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menolak melayaninya sampai ia menghapus rekaman itu",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Merekamnya balik supaya ia merasa tidak nyaman",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Tetap melayani dengan baik dan mengingatkannya dengan sopan supaya tidak merekam data orang lain",
+          "points": 5
+        }
+      ],
+      "explanation": "Petugas yang bekerja benar tidak perlu khawatir direkam, tetapi data pengunjung lain tetap harus dilindungi. Menolak melayani memperkeruh keadaan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p8-7",
+      "stem": "Anda mengetahui jalan pintas yang mempercepat layanan, tetapi melewati satu tahap pemeriksaan. Tidak ada yang akan tahu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakai jalan pintas hanya ketika antrean sangat panjang",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Memakai jalan pintas karena menguntungkan warga",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengikuti semua tahap dan mengerjakannya secepat mungkin",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti semua tahap dan mengusulkan kajian apakah tahap itu masih diperlukan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan kepada atasan apakah tahap pemeriksaan itu boleh dilewati pada hari yang ramai",
+          "points": 3
+        }
+      ],
+      "explanation": "Tahap pemeriksaan melindungi warga dari kesalahan. Bila memang tidak diperlukan, perubahannya dilakukan melalui kajian, bukan diam-diam."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p8-8",
+      "stem": "Menurut Anda, layanan yang adil bagi penyandang disabilitas berarti ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyediakan sarana khusus di setiap kantor pelayanan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta mereka selalu datang bersama pendamping",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyesuaikan cara layanan supaya mereka memperoleh hasil yang sama",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memberikan layanan yang sama persis seperti warga lain",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mendahulukan mereka dalam semua antrean tanpa melihat jenis kebutuhannya",
+          "points": 3
+        }
+      ],
+      "explanation": "Keadilan diukur dari kesempatan memperoleh hasil yang setara. Sarana khusus mendukungnya, sedangkan perlakuan yang sama persis dapat menutup akses."
+    }
+  ]
+}

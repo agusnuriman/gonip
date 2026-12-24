@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Sosial Budaya",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-sosial-budaya-p9-1",
+      "stem": "Panitia kegiatan warga membagi tugas: laki-laki mengatur acara, perempuan memasak. Beberapa warga perempuan ingin ikut mengatur acara. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan keinginan mereka kepada ketua panitia setelah acara tersebut selesai diadakan",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan beberapa perempuan ikut mengatur acara pada kegiatan ini",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyatakan bahwa urusan acara terlalu berat bagi perempuan",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan tugas dibagi menurut minat dan kemampuan, termasuk bagi laki-laki yang ingin memasak",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta mereka mengikuti pembagian yang sudah ada",
+          "points": 2
+        }
+      ],
+      "explanation": "Pembagian menurut minat berlaku adil bagi semua orang. Melibatkan beberapa perempuan sudah maju, tetapi pembagian lamanya belum berubah."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p9-2",
+      "stem": "Seorang warga asing yang tinggal di lingkungan Anda melanggar kebiasaan melepas alas kaki di balai warga. Beberapa warga marah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya karena ia tidak akan memahaminya",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan kebiasaan itu kepadanya dengan ramah dan menenangkan warga",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Memberi contoh dengan melepas alas kaki di hadapannya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Memasang tulisan dalam bahasa Inggris di pintu balai warga pada pekan berikutnya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menegurnya dengan keras supaya ia tidak mengulangi",
+          "points": 1
+        }
+      ],
+      "explanation": "Ia kemungkinan tidak tahu. Penjelasan ramah menyelesaikan salah paham pada kedua pihak, sedangkan tulisan membantu tamu berikutnya."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p9-3",
+      "stem": "Kesenian daerah Anda dianggap kuno oleh anak muda. Anda pengurus sanggar. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mempertahankan bentuk aslinya bagi penonton yang masih berminat",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengajak anak muda mengembangkan penyajian baru tanpa menghilangkan nilai utamanya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengganti kesenian itu dengan hiburan yang sedang digemari",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mementaskan kesenian itu lebih sering supaya anak muda terbiasa melihatnya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengadakan latihan gratis di sekolah-sekolah sekitar sanggar",
+          "points": 4
+        }
+      ],
+      "explanation": "Keterlibatan membuat anak muda merasa memiliki. Latihan gratis membuka kesempatan, sedangkan menggantinya berarti kehilangan kesenian itu."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p9-4",
+      "stem": "Seorang warga miskin jarang menghadiri hajatan tetangga karena malu tidak dapat memberi sumbangan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memaklumi ketidakhadirannya tanpa mengatakan apa pun",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengajaknya hadir dan mengusulkan kebiasaan sumbangan sukarela tanpa pencatatan nama",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengajaknya hadir bersama dan meyakinkannya bahwa kehadirannya berarti",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Memberinya uang secara diam-diam supaya ia dapat ikut memberi sumbangan hajatan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menganggapnya tidak mau bergaul dengan warga lain",
+          "points": 1
+        }
+      ],
+      "explanation": "Kebiasaan yang membuat orang malu perlu diubah supaya semua dapat ikut. Ajakan pribadi menguatkannya, sedangkan pemberian uang dapat menambah rasa segan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p9-5",
+      "stem": "Di kantor, hari besar satu agama selalu dirayakan, tetapi hari besar agama lain tidak pernah disebut. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan kalender bersama yang memberi perhatian setara kepada semua hari besar",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengucapkan selamat kepada rekan pada hari besar agamanya",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan semua perayaan agama dilarang di kantor",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menanyakan kepada rekan-rekan apakah mereka merasa keberatan dengan kebiasaan tersebut",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Membiarkannya karena mengikuti agama mayoritas",
+          "points": 2
+        }
+      ],
+      "explanation": "Perhatian yang setara membuat semua pegawai merasa menjadi bagian kantor. Pelarangan memang terlihat sama rata, tetapi menghilangkan kebersamaan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p9-6",
+      "stem": "Seorang rekan mengubah logatnya karena sering ditertawakan. Ia menjadi pendiam. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membantunya berlatih berbicara tanpa logat daerah",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengatakan kepadanya bahwa logatnya tidak perlu diubah",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menganggapnya terlalu mudah tersinggung",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengajaknya makan siang bersama supaya ia tidak merasa sendirian di kantor",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengajak rekan-rekan berhenti menertawakan logat dan menghargai sumbangan pikirannya",
+          "points": 5
+        }
+      ],
+      "explanation": "Sumber masalahnya adalah sikap rekan-rekan, bukan logatnya. Dukungan pribadi menguatkan, sedangkan melatihnya menghilangkan logat membenarkan ejekan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p9-7",
+      "stem": "Pembangunan jalan desa memerlukan pemindahan makam leluhur sebuah keluarga. Keluarga itu menolak. Anda petugas desa. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memindahkan makam itu ketika keluarganya tidak berada di desa",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan manfaat jalan itu bagi perekonomian seluruh warga desa kepada keluarga tersebut",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mendengarkan keberatan mereka dan mencari jalur lain atau tata cara pemindahan yang disepakati",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menawarkan uang yang lebih besar supaya mereka menerima",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mempertemukan keluarga itu dengan tokoh adat dan perencana jalan",
+          "points": 4
+        }
+      ],
+      "explanation": "Makam memiliki nilai yang tidak dapat diganti dengan uang. Pertemuan dengan tokoh adat menjadi jalan yang baik menuju kesepakatan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p9-8",
+      "stem": "Menurut Anda, seseorang belajar menghargai budaya lain paling mendalam ketika ia ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membaca buku atau menonton film dokumenter mengenai budaya yang berbeda dari budayanya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Terlibat dan bekerja bersama orang dari budaya itu",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Membandingkannya untuk mencari budaya yang lebih unggul",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Membeli pakaian dan cendera mata khas budaya itu",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Bertanya dan mendengarkan cerita dari pemilik budayanya",
+          "points": 4
+        }
+      ],
+      "explanation": "Pengalaman bersama membentuk pemahaman yang tidak diperoleh dari jarak jauh. Percakapan dan bacaan menjadi pengantar yang baik."
+    }
+  ]
+}

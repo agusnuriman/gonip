@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Integritas",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-integritas-p9-1",
+      "stem": "Dalam UU Nomor 28 Tahun 1999, asas yang mengutamakan keseimbangan antara hak dan kewajiban penyelenggara negara disebut asas ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kepastian hukum",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "keterbukaan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kepentingan umum",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "proporsionalitas",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "profesionalitas",
+          "points": 0
+        }
+      ],
+      "explanation": "Asas proporsionalitas mengutamakan keseimbangan hak dan kewajiban. Asas profesionalitas mengutamakan keahlian yang berlandaskan kode etik dan ketentuan peraturan perundang-undangan.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 3 angka 5 dan 6."
+    },
+    {
+      "slug": "twk-integritas-p9-2",
+      "stem": "Sopir kantor menemukan bahwa struk bahan bakar dapat diisi sendiri angkanya oleh pembeli. Ia melaporkan celah itu walaupun belum ada yang memanfaatkannya. Tindakannya bernilai karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mencegah kecurangan sebelum terjadi, termasuk oleh dirinya sendiri",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "membuat rekan-rekannya takut sehingga mereka tidak lagi mengisi bahan bakar kendaraan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "membuktikan bahwa rekan sopir yang lain sudah berbuat curang",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "memberinya alasan untuk meminta tambahan upah karena telah menghemat uang kantor",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menunjukkan kepada pimpinan bahwa ia lebih cerdas daripada bagian keuangan kantor",
+          "points": 0
+        }
+      ],
+      "explanation": "Integritas juga berarti memperbaiki sistem yang memberi peluang curang. Ia tidak menuduh siapa pun dan tidak mengejar imbalan.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 3 angka 7."
+    },
+    {
+      "slug": "twk-integritas-p9-3",
+      "stem": "Seorang dosen mengetahui skripsi mahasiswanya dibuat oleh orang lain. Orang tua mahasiswa itu adalah penyumbang besar kampus. Keputusan yang berintegritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memprosesnya sesuai aturan akademik tanpa mempertimbangkan sumbangan orang tuanya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "memberi tahu mahasiswa itu cara supaya tidak ketahuan penguji",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "meminta orang tuanya menambah sumbangan supaya kampus dapat memperbaiki fasilitasnya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menyerahkan mahasiswa itu kepada dosen lain supaya ia tidak ikut terlibat dalam urusan itu",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "meluluskannya dengan nilai terendah sebagai jalan tengah yang menyenangkan semua pihak",
+          "points": 0
+        }
+      ],
+      "explanation": "Aturan akademik berlaku sama bagi semua mahasiswa. Nilai terendah tetap meluluskan karya yang tidak jujur, sedangkan pengalihan hanya menghindari tanggung jawab.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 5 angka 5."
+    },
+    {
+      "slug": "twk-integritas-p9-4",
+      "stem": "Seorang calon legislatif meminta Anda, seorang ASN, mengenakan kaus kampanyenya saat senam kantor. Ia teman lama Anda. Anda sebaiknya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meminta calon lain juga mengirim kaus supaya terlihat adil",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "memakainya hanya pada saat senam karena kegiatan itu bukan bagian dari jam pelayanan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menolaknya dengan baik karena ASN wajib menjaga netralitas",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "memakainya di balik jaket supaya teman Anda senang dan atasan tidak melihatnya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menerima kaus itu dan membagikannya kepada keluarga besar yang bukan pegawai kantor",
+          "points": 0
+        }
+      ],
+      "explanation": "Netralitas berarti tidak menunjukkan keberpihakan, termasuk melalui atribut. Pertemanan dapat dijaga tanpa mengorbankan kewajiban itu.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 24 ayat (1)."
+    },
+    {
+      "slug": "twk-integritas-p9-5",
+      "stem": "Pengusaha memberi diskon khusus kepada seorang pejabat pemberi izin, tetapi tidak kepada pembeli lain. Pejabat itu berkata, \"Saya tetap membayar, jadi ini bukan pemberian.\" Penilaian yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "potongan harga khusus karena jabatannya termasuk gratifikasi",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "pengusaha berhak memberi harga berapa pun kepada siapa pun juga",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "diskon baru dapat dipersoalkan apabila pejabat itu menjual kembali barang yang dibelinya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "diskon tidak termasuk gratifikasi karena bentuknya bukan uang tunai atau barang mewah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pembelian itu sah karena pejabat tersebut memiliki bukti pembayaran yang lengkap",
+          "points": 0
+        }
+      ],
+      "explanation": "Penjelasan Pasal 12B menyebut rabat (diskon) sebagai salah satu bentuk gratifikasi. Yang dipersoalkan adalah keistimewaan yang berkaitan dengan jabatannya.",
+      "reference": "Penjelasan UU Nomor 20 Tahun 2001 Pasal 12B ayat (1)."
+    },
+    {
+      "slug": "twk-integritas-p9-6",
+      "stem": "Seorang ketua kelas berjanji mengumpulkan tugas teman-temannya pukul dua, tetapi lupa. Guru mengira tugas itu tidak dikerjakan. Tindakan ketua kelas yang menunjukkan integritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengundurkan diri sebagai ketua kelas tanpa menyebutkan alasannya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mengatakan kepada guru bahwa teman-temannya terlambat menyerahkan tugas mereka kepadanya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menyerahkan tugas itu diam-diam ke meja guru dan berharap guru mengira terselip di sana",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mengakui kelupaannya kepada guru dan teman-temannya, lalu segera menyerahkan tugas itu",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "meminta teman-temannya mengumpulkan sendiri tugas mereka mulai pekan depan tanpa penjelasan",
+          "points": 0
+        }
+      ],
+      "explanation": "Pengakuan melindungi teman-temannya dari penilaian yang salah. Menyerahkan diam-diam tampak menyelesaikan masalah, tetapi menciptakan kebohongan baru.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b."
+    }
+  ]
+}

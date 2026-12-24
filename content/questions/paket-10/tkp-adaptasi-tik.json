@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Adaptasi terhadap Perkembangan TIK",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-adaptasi-tik-p10-1",
+      "stem": "Anda menemukan bahwa peramban di komputer loket menyimpan sandi warga yang memakai komputer itu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghapus semua sandi yang tersimpan dan mematikan fitur penyimpanannya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Memeriksa akun warga untuk memastikan sandinya benar",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menutup peramban itu dan melanjutkan pekerjaan",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menghapusnya, mematikan penyimpanan sandi, dan memberi tahu pengelola serta warga terdampak",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memasang tulisan supaya warga tidak menyimpan sandinya ketika memakai komputer loket",
+          "points": 3
+        }
+      ],
+      "explanation": "Warga yang terdampak perlu mengganti sandinya. Menghapus dan mematikan fitur menutup risiko berikutnya, sedangkan membuka akun warga melanggar privasi."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p10-2",
+      "stem": "Kantor menguji aplikasi baru dan meminta masukan. Menurut Anda aplikasinya buruk. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengisi formulir masukan dengan nilai rendah untuk semua bagian yang ditanyakan",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mencatat masalah yang spesifik, langkah terjadinya, dan usul perbaikannya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan tiga masalah yang paling mengganggu pekerjaan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Tidak memberi masukan dan kembali memakai cara lama",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyatakan aplikasinya cukup baik supaya cepat selesai",
+          "points": 2
+        }
+      ],
+      "explanation": "Masukan yang jelas dapat langsung dikerjakan pengembang. Nilai rendah tanpa penjelasan menunjukkan ketidakpuasan, tetapi tidak menunjukkan yang harus diperbaiki."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p10-3",
+      "stem": "Anak Anda lebih mahir memakai aplikasi yang harus Anda pelajari untuk pekerjaan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu pelatihan dari kantor supaya memperoleh penjelasan yang lengkap dan resmi",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengikuti panduan resmi dan bertanya kepada anak bila mengalami kesulitan",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta anak mengerjakan tugas kantor itu",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menolak belajar dari anak karena merasa malu",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Belajar cara memakainya dari anak dengan contoh yang bukan data kantor",
+          "points": 5
+        }
+      ],
+      "explanation": "Belajar dapat dari siapa saja, dan data kantor tetap terlindungi. Meminta anak mengerjakan tugas membuka data dan tidak menambah kemampuan Anda."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p10-4",
+      "stem": "Hasil pencarian di internet memberi dua keterangan yang bertentangan tentang aturan yang sedang Anda butuhkan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakai keterangan yang paling memudahkan pekerjaan Anda",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Membandingkan keduanya dengan situs instansi yang menerbitkan aturan",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memakai keterangan dari situs yang muncul paling atas",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Membuka naskah resmi aturannya dan memeriksa apakah aturan itu masih berlaku",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan kepada rekan yang sering bekerja dengan aturan semacam itu di kantor",
+          "points": 3
+        }
+      ],
+      "explanation": "Naskah resmi menjadi rujukan utama dan aturan dapat berubah. Urutan hasil pencarian tidak menunjukkan kebenaran."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p10-5",
+      "stem": "Rapat daring sering terganggu karena peserta melakukan pekerjaan lain. Anda pemimpin rapat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menegur satu per satu peserta yang tidak memperhatikan",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Membuat agenda yang jelas dan menanyakan pendapat peserta secara bergantian",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Merekam rapat supaya dapat ditonton kembali",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Membagikan bahan sebelumnya, mempersingkat rapat, dan memberi peran kepada peserta",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mewajibkan semua peserta menyalakan kamera selama rapat berlangsung dari awal",
+          "points": 3
+        }
+      ],
+      "explanation": "Rapat singkat dengan peran yang jelas menjaga perhatian peserta. Kamera menyala tidak menjamin peserta ikut berpikir."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p10-6",
+      "stem": "Kantor Anda ingin memindahkan data warga ke penyimpanan awan yang murah tanpa perjanjian keamanan. Anda diminta menyiapkannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memindahkannya dan membuat salinan di ponsel Anda",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memindahkannya karena sudah diperintahkan pimpinan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan perjanjian keamanan kepada penyedia sebelum mulai memindahkan data",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menunjukkan risikonya kepada pimpinan dan mengusulkan layanan dengan jaminan keamanan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memindahkan data yang tidak bersifat pribadi terlebih dahulu ke penyimpanan tersebut",
+          "points": 3
+        }
+      ],
+      "explanation": "Data warga adalah titipan yang harus dilindungi. Bertanya kepada penyedia merupakan langkah benar, tetapi pimpinan juga perlu mengetahui risikonya."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p10-7",
+      "stem": "Menurut Anda, kebiasaan digital yang paling melindungi pekerjaan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencadangkan data secara teratur",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Membatasi pekerjaan digital sesedikit mungkin",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengganti sandi setiap bulan dan mencatatnya di dalam buku kerja milik pribadi",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Memeriksa kebenaran dan keamanan sebelum mengeklik, mengirim, atau menyimpan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memakai perangkat yang paling mahal",
+          "points": 2
+        }
+      ],
+      "explanation": "Kehati-hatian sebelum bertindak mencegah sebagian besar kesalahan dan penipuan. Cadangan data memulihkan kerugian yang sudah terjadi."
+    }
+  ]
+}

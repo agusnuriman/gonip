@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Berhitung",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-berhitung-p8-1",
+      "stem": "Hasil dari 0,15 × 240 + 5/8 × 48 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "60",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "56",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "76",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "66",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "36",
+          "points": 0
+        }
+      ],
+      "explanation": "0,15 × 240 = 36 dan 5/8 × 48 = 30. Jumlahnya 36 + 30 = 66."
+    },
+    {
+      "slug": "tiu-berhitung-p8-2",
+      "stem": "Hasil dari 3 1/2 − 1 3/4 + 1/4 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "2,5",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "2",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "1,75",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "1,5",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "2,25",
+          "points": 0
+        }
+      ],
+      "explanation": "3 1/2 = 14/4 dan 1 3/4 = 7/4. Jadi 14/4 − 7/4 + 1/4 = 8/4 = 2."
+    },
+    {
+      "slug": "tiu-berhitung-p8-3",
+      "stem": "Jika 125% dari y adalah 90, maka nilai y adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "65",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "75",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "72",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "67,5",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "112,5",
+          "points": 0
+        }
+      ],
+      "explanation": "y = 90 ÷ 1,25 = 72. Karena 125% lebih dari seluruhnya, nilai y lebih kecil daripada 90."
+    },
+    {
+      "slug": "tiu-berhitung-p8-4",
+      "stem": "Hasil dari (18 − 6)² ÷ 8 − 2³ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "12",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "18",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "10",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "16",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "6",
+          "points": 0
+        }
+      ],
+      "explanation": "(18 − 6)² = 144. Lalu 144 ÷ 8 = 18 dan 2³ = 8, sehingga 18 − 8 = 10."
+    }
+  ]
+}

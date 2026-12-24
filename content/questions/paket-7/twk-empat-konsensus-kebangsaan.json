@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Empat Konsensus Kebangsaan",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p7-1",
+      "stem": "Terjadi keadaan genting yang memaksa, sedangkan undang-undang yang diperlukan belum ada. Menurut UUD NRI Tahun 1945, Presiden berhak menetapkan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "undang-undang tanpa DPR",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "ketetapan MPR",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "peraturan pemerintah pengganti undang-undang",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "peraturan daerah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "putusan pengadilan",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 22 ayat (1) memberi hak itu dalam hal ihwal kegentingan yang memaksa. Peraturan tersebut harus mendapat persetujuan DPR dalam persidangan berikutnya, dan dicabut bila tidak disetujui.",
+      "reference": "UUD NRI Tahun 1945 Pasal 22 ayat (1) sampai (3)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p7-2",
+      "stem": "Seorang hakim diminta pejabat meringankan hukuman keluarganya. Permintaan itu bertentangan dengan UUD NRI Tahun 1945 karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pengadilan berada di bawah pengawasan langsung Presiden",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "hakim diangkat oleh rakyat melalui pemilihan umum yang diadakan setiap lima tahun",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kekuasaan kehakiman merdeka untuk menegakkan hukum dan keadilan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "hukuman bagi keluarga pejabat hanya dapat ditetapkan oleh Dewan Perwakilan Rakyat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pejabat hanya boleh menyampaikan permintaan kepada hakim melalui surat resmi negara",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 24 ayat (1) menjamin kekuasaan kehakiman yang merdeka. Campur tangan pejabat, dalam bentuk apa pun, merusak kemerdekaan itu dan melanggar persamaan di dalam hukum.",
+      "reference": "UUD NRI Tahun 1945 Pasal 24 ayat (1)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p7-3",
+      "stem": "Pemerintah kabupaten menarik pungutan wajib dari pedagang hanya berdasarkan perintah lisan bupati. Hal itu tidak sesuai dengan UUD NRI Tahun 1945 karena pungutan yang bersifat memaksa ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hanya boleh ditarik dari pedagang yang berpenghasilan paling besar",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "hanya berlaku selama satu masa jabatan bupati",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "seharusnya ditetapkan melalui pemungutan suara di antara para pedagang",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "tidak pernah diperbolehkan ditarik oleh pemerintah dalam keadaan apa pun",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "harus diatur dengan undang-undang",
+          "points": 5
+        }
+      ],
+      "explanation": "Pasal 23A menetapkan bahwa pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan undang-undang. Dasar hukum melindungi warga dari pungutan sewenang-wenang.",
+      "reference": "UUD NRI Tahun 1945 Pasal 23A."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p7-4",
+      "stem": "Anggota DPR dari daerah yang berbeda berdebat keras tentang pembagian anggaran, lalu menerima hasil keputusan bersama. Sikap itu mencerminkan nilai Pancasila, yaitu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengutamakan kepentingan daerah sendiri dalam setiap keputusan negara",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menghindari perbedaan pendapat supaya rapat dapat berlangsung dengan cepat dan tenang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menghormati keputusan musyawarah meskipun berbeda pendapat",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "mengubah keputusan setelah rapat berakhir melalui pembicaraan tertutup",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menyerahkan keputusan kepada anggota yang berasal dari daerah dengan penduduk terbanyak",
+          "points": 0
+        }
+      ],
+      "explanation": "Sila keempat memberi ruang bagi perbedaan pendapat, lalu meminta semua pihak menerima dan melaksanakan hasil musyawarah dengan tanggung jawab.",
+      "reference": "Pembukaan UUD NRI Tahun 1945 alinea keempat (rumusan Pancasila)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p7-5",
+      "stem": "Pemerintah daerah menerapkan kebijakan yang sama persis bagi suku pedalaman dan warga kota tanpa memperhatikan cara hidup mereka. Dilihat dari Bhinneka Tunggal Ika, kebijakan itu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kurang tepat karena suku pedalaman seharusnya tidak dikenai kebijakan apa pun",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "tidak dapat dinilai karena semboyan itu hanya berlaku pada lambang negara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "tepat karena semua warga negara harus menjalani cara hidup yang sama persis",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "tepat karena suku pedalaman akan maju apabila meninggalkan seluruh kebiasaannya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "kurang tepat karena persatuan tidak berarti mengabaikan perbedaan keadaan",
+          "points": 5
+        }
+      ],
+      "explanation": "UUD menghormati identitas budaya dan hak masyarakat tradisional. Kebijakan yang adil menjaga hak yang setara sambil memperhatikan keadaan yang berbeda.",
+      "reference": "UUD NRI Tahun 1945 Pasal 28I ayat (3)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p7-6",
+      "stem": "Seorang anak dipekerjakan penuh waktu sehingga berhenti sekolah. Selain hak atas pendidikan, hal itu melanggar jaminan UUD NRI Tahun 1945 bahwa setiap anak berhak atas ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kesempatan memilih pekerjaan yang paling disukainya sejak masih duduk di sekolah dasar",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pembagian keuntungan perusahaan pada setiap akhir tahun",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kelangsungan hidup, tumbuh, dan berkembang serta perlindungan dari kekerasan dan diskriminasi",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "jaminan pekerjaan tetap di perusahaan tersebut setelah ia berusia tujuh belas tahun",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "upah yang sama besarnya dengan upah pekerja dewasa pada perusahaan yang sama",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 28B ayat (2) menjamin hak anak untuk tumbuh dan berkembang. Memberi upah yang layak tidak memperbaiki hilangnya masa belajar anak itu.",
+      "reference": "UUD NRI Tahun 1945 Pasal 28B ayat (2)."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Pelayanan Publik",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-pelayanan-publik-p10-1",
+      "stem": "Seorang warga menolak dilayani petugas perempuan dan meminta petugas laki-laki. Rekan perempuan Anda mampu melayaninya. Anda petugas laki-laki di loket sebelah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan bahwa rekan Anda berwenang dan mampu, lalu tetap mendukungnya melayani",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengambil alih pelayanan itu supaya cepat selesai",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta kepala layanan menjelaskan kepada warga itu tentang pembagian tugas petugas",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan Anda mengalah karena warga adalah raja",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan alasan warga itu dan menjelaskan aturan pelayanan di kantor",
+          "points": 4
+        }
+      ],
+      "explanation": "Dukungan menjaga kehormatan rekan dan kepastian layanan. Menanyakan alasan dapat mengungkap kebutuhan khusus yang wajar, sehingga juga baik."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p10-2",
+      "stem": "Kantor Anda mengganti alur layanan. Pada hari pertama, banyak warga salah loket. Anda bertugas di belakang meja. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan alur yang baru kepada setiap warga yang datang ke meja Anda",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Berdiri di area masuk untuk mengarahkan warga dan mencatat titik yang membingungkan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta satu petugas mengarahkan warga di pintu masuk",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta warga membaca papan petunjuk lebih teliti",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta warga yang salah loket mengulang antrean",
+          "points": 1
+        }
+      ],
+      "explanation": "Bantuan di pintu masuk mencegah kesalahan, dan catatannya memperbaiki petunjuk. Penjelasan di meja menolong, tetapi warga sudah telanjur salah antre."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p10-3",
+      "stem": "Seorang warga meminta Anda menilai apakah usahanya layak dipinjami modal. Itu bukan kewenangan kantor Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyatakan bahwa Anda tidak mengurusi usaha warga",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mendengarkan rencananya dan memberi pendapat umum berdasarkan pengalaman Anda",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan batas kewenangan Anda dan menunjukkan lembaga yang dapat menilainya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memberinya daftar lembaga yang menyediakan pinjaman dan pendampingan usaha",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyatakan usahanya layak supaya ia bersemangat",
+          "points": 2
+        }
+      ],
+      "explanation": "Rujukan yang jelas membantu tanpa memberi harapan palsu. Pendapat pribadi dapat disalahartikan sebagai penilaian resmi."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p10-4",
+      "stem": "Ruang laktasi di kantor Anda dipakai untuk menyimpan kardus. Seorang ibu terpaksa menyusui di mobil. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengosongkan ruang itu bersama rekan dan mengusulkan penanggung jawab tetap",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta bagian perlengkapan memindahkan kardus itu pada kesempatan berikutnya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyarankan ibu itu menyusui di rumah sebelum datang",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mencarikan ruang tertutup untuk ibu itu dan melaporkan keadaan ruang laktasi",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Membiarkannya karena jarang ada ibu menyusui",
+          "points": 1
+        }
+      ],
+      "explanation": "Ruang itu dikembalikan pada kegunaannya dan dijaga supaya tidak terulang. Mencarikan ruang sementara segera menolong ibu itu, tetapi masalahnya belum selesai."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p10-5",
+      "stem": "Petugas senior mengajari Anda cara membuat warga cepat pergi: menjawab seperlunya dan tidak menawarkan informasi tambahan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap melayani dengan cara Anda dan menghargai sarannya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Tetap memberi informasi yang diperlukan warga secara ringkas dan menunjukkan manfaatnya kepada petugas itu",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengikuti caranya dan mengajarkannya kepada petugas baru",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti caranya karena ia lebih berpengalaman",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Memakai caranya hanya ketika antrean di ruang tunggu sedang sangat panjang sekali",
+          "points": 3
+        }
+      ],
+      "explanation": "Informasi yang lengkap mencegah warga datang berkali-kali. Menunjukkan manfaatnya memberi kesempatan petugas senior mengubah kebiasaannya."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p10-6",
+      "stem": "Seorang warga selalu datang tanpa berkas dan meminta Anda memaklumi. Sudah tiga kali terjadi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menuliskan daftar syaratnya dan memeriksa bersama bagian mana yang sulit ia penuhi",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memproses permohonannya sebagian supaya ia tidak kembali",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengingatkannya dengan tegas bahwa permohonannya belum dapat diproses tanpa berkas",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menolak melayaninya untuk seterusnya",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan kembali syaratnya dan memberinya contoh berkas yang benar",
+          "points": 4
+        }
+      ],
+      "explanation": "Kedatangan berulang dapat menandakan kesulitan yang belum ia katakan. Contoh berkas menolong, dan ketegasan perlu tanpa menutup layanan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p10-7",
+      "stem": "Kantor Anda dinilai baik dalam lomba pelayanan. Setelah lomba selesai, sebagian fasilitas ditarik kembali. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi tahu warga bahwa layanan bagus hanya untuk lomba",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memaklumi karena lomba sudah selesai",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan fasilitas yang paling dibutuhkan warga dipertahankan dengan data pemakaiannya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menanyakan alasan penarikan itu dan menyampaikan dampaknya bagi warga",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menjaga keramahan dan mutu layanan meskipun fasilitasnya tidak lagi lengkap",
+          "points": 3
+        }
+      ],
+      "explanation": "Pelayanan ditujukan bagi warga, bukan juri. Data pemakaian memberi alasan kuat untuk mempertahankan fasilitas yang bermanfaat."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p10-8",
+      "stem": "Menurut Anda, kata \"maaf\" dari petugas pelayanan paling bernilai apabila ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diucapkan supaya warga berhenti mengeluh",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Diucapkan oleh pimpinan kantor",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Diucapkan dengan nada yang tulus dan menatap warga yang sedang dilayani petugas",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Disampaikan segera setelah kesalahan diketahui",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Disertai perbaikan yang dapat dirasakan warga",
+          "points": 5
+        }
+      ],
+      "explanation": "Perbaikan membuktikan kesungguhan. Kecepatan dan ketulusan penting, tetapi warga tetap dirugikan bila keadaannya tidak berubah."
+    }
+  ]
+}

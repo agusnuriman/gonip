@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Pelayanan Publik",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-pelayanan-publik-p7-1",
+      "stem": "Seorang kurir menunggu tanda terima berkas, sedangkan Anda sedang melayani warga dengan urusan panjang. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta kurir menunggu sampai urusan warga yang sedang Anda layani selesai seluruhnya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Melayani kurir lebih dahulu tanpa menjelaskan apa pun kepada warga",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta kurir meletakkan berkas di meja tanpa tanda terima",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan yang sedang tidak sibuk menerima berkas dari kurir itu",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta izin sebentar kepada warga, menandatangani tanda terima, lalu melanjutkan pelayanan",
+          "points": 5
+        }
+      ],
+      "explanation": "Meminta izin menghargai warga dan menyelesaikan urusan singkat kurir. Meminta bantuan rekan juga tepat. Berkas tanpa tanda terima berisiko hilang."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p7-2",
+      "stem": "Data menunjukkan warga di satu kelurahan jarang mengurus akta kelahiran. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu warga datang ketika mereka memerlukannya untuk sekolah",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengadakan sosialisasi tentang manfaat akta kelahiran di balai kelurahan tersebut",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mencatatnya sebagai rendahnya kesadaran warga setempat",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mencari tahu penyebabnya bersama pengurus kelurahan dan menyiapkan layanan yang sesuai",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengirim surat imbauan kepada setiap keluarga yang belum memiliki akta kelahiran",
+          "points": 3
+        }
+      ],
+      "explanation": "Penyebabnya bisa jarak, biaya, atau ketidaktahuan, dan masing-masing memerlukan cara berbeda. Sosialisasi berguna bila masalahnya memang ketidaktahuan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p7-3",
+      "stem": "Warga lanjut usia bercerita panjang tentang hidupnya ketika Anda melayaninya, sementara lima orang menunggu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan dengan sopan bahwa masih ada lima orang lain yang menunggu giliran",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Memotong ceritanya dan meminta ia segera menyerahkan berkas",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya bercerita sampai selesai karena ia sudah lanjut usia",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyelesaikan berkasnya sambil sesekali menanggapi ceritanya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mendengarkan sebentar dengan hangat, lalu mengarahkannya kembali kepada urusannya",
+          "points": 5
+        }
+      ],
+      "explanation": "Kehangatan dan arah pembicaraan yang jelas menghargai beliau sekaligus pengunjung lain. Mengerjakan sambil menanggapi juga baik, asalkan ketelitiannya terjaga."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p7-4",
+      "stem": "Pengaduan yang Anda terima ternyata menyangkut kesalahan Anda sendiri bulan lalu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memprosesnya sesuai prosedur dan memberi tahu atasan bahwa pengaduan itu tentang Anda",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan memproses pengaduan itu tanpa menjelaskan alasannya kepada siapa pun",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menghubungi warga itu, meminta maaf, dan memperbaiki kesalahannya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyelesaikan masalahnya diam-diam, lalu menandai pengaduan itu sebagai selesai",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menghapus pengaduan itu karena warga salah paham",
+          "points": 1
+        }
+      ],
+      "explanation": "Keterbukaan mencegah konflik kepentingan dan menjaga kepercayaan pada saluran pengaduan. Memperbaiki langsung itu baik, tetapi prosesnya tetap harus tercatat."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p7-5",
+      "stem": "Kantor Anda menyediakan ruang bermain anak, tetapi mainannya rusak dan berbahaya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta orang tua mengawasi anaknya lebih ketat selama bermain di ruangan tersebut",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menyingkirkan mainan yang berbahaya hari itu juga dan mengusulkan penggantiannya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menutup ruang itu selamanya supaya tidak menimbulkan masalah",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menunggu jadwal pemeriksaan fasilitas pada akhir tahun",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Memasang pemberitahuan dan melaporkannya kepada bagian perlengkapan kantor",
+          "points": 4
+        }
+      ],
+      "explanation": "Bahaya dihilangkan saat itu juga, dan fasilitasnya tetap diupayakan. Pemberitahuan membantu, tetapi anak kecil tidak dapat membacanya."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p7-6",
+      "stem": "Warga menuduh Anda berpihak karena Anda dan warga yang dilayani sebelumnya berasal dari desa yang sama. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta rekan menggantikan Anda supaya warga itu merasa lebih yakin dengan pelayanannya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan urutan dan dasar pelayanannya dengan tenang serta menunjukkan catatannya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta maaf atas ketidaknyamanannya dan segera melayani urusannya dengan teliti",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyatakan bahwa asal desa Anda bukan urusannya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mendahulukan warga itu agar ia berhenti menuduh",
+          "points": 1
+        }
+      ],
+      "explanation": "Catatan yang terbuka menjawab tuduhan dengan bukti. Mendahulukannya justru melahirkan ketidakadilan yang nyata bagi orang lain."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p7-7",
+      "stem": "Peraturan baru mengharuskan warga membawa dokumen tambahan mulai hari ini, dan banyak yang belum tahu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan peraturan itu dan memberi catatan dokumen yang harus dibawa",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menerima berkas tanpa dokumen itu dan tidak memberi tahu atasan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan masa peralihan dan membantu warga yang sudah datang melengkapinya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memasang pengumuman peraturan baru di pintu masuk dan di laman resmi kantor hari itu juga",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menolak semua warga yang belum membawa dokumen tambahan",
+          "points": 1
+        }
+      ],
+      "explanation": "Masa peralihan melindungi warga dari perubahan mendadak dengan cara yang sah. Menerima berkas diam-diam tampak menolong, tetapi melanggar aturan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p7-8",
+      "stem": "Menurut Anda, petugas yang solutif adalah petugas yang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menguasai seluruh aturan yang berkaitan dengan layanannya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Selalu mengabulkan permintaan warga supaya mereka pulang dengan perasaan puas",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menunjukkan jalan keluar yang sah ketika permintaan warga tidak dapat dipenuhi",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan alasan penolakan secara panjang lebar",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyerahkan masalah yang sulit kepada atasannya",
+          "points": 2
+        }
+      ],
+      "explanation": "Solutif berarti menemukan jalan yang mungkin di dalam batas aturan. Penguasaan aturan menjadi modalnya, sedangkan mengabulkan semua permintaan dapat melanggar aturan."
+    }
+  ]
+}

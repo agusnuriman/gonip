@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Integritas",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-integritas-p10-1",
+      "stem": "Dalam Penjelasan UU Nomor 28 Tahun 1999, asas yang mendahulukan kesejahteraan umum dengan cara yang aspiratif, akomodatif, dan selektif adalah asas ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "akuntabilitas",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "kepentingan umum",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "proporsionalitas",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "tertib penyelenggaraan negara",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "keterbukaan",
+          "points": 0
+        }
+      ],
+      "explanation": "Itulah pengertian asas kepentingan umum. Akuntabilitas berkaitan dengan pertanggungjawaban hasil akhir kegiatan, sedangkan keterbukaan berkaitan dengan hak masyarakat memperoleh informasi.",
+      "reference": "Penjelasan UU Nomor 28 Tahun 1999 Pasal 3 angka 3."
+    },
+    {
+      "slug": "twk-integritas-p10-2",
+      "stem": "Seorang apoteker rumah sakit menemukan bahwa stok obat di komputer lebih banyak daripada stok di rak. Rekannya menyarankan menyamakan angka di komputer saja. Tindakan yang berintegritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menuduh petugas jaga malam mengambil obat yang hilang itu",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mencatat selisihnya, melaporkannya, dan ikut menelusuri penyebabnya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "membeli obat yang kurang dengan uang sendiri supaya persoalan itu cepat selesai",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menunggu pemeriksaan tahunan supaya selisih itu ditemukan oleh petugas pemeriksa",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menyamakan angka di komputer karena yang penting catatan dan stok obatnya sama",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisih stok dapat berarti salah catat atau pencurian. Menyamakan angka maupun menutupnya dengan uang sendiri menghapus petunjuk tentang penyebabnya.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 1 dan 2."
+    },
+    {
+      "slug": "twk-integritas-p10-3",
+      "stem": "Seorang wasit pertandingan antarkantor menyadari bahwa keputusannya tadi salah dan menguntungkan tim kantornya sendiri. Pertandingan masih berlangsung. Ia sebaiknya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengakui kesalahannya kepada tim lawan setelah hasil pertandingan disahkan panitia",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "memberi keputusan yang menguntungkan tim lawan supaya kedudukannya menjadi seimbang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menghentikan pertandingan sejenak dan memperbaiki keputusannya secara terbuka",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "melanjutkan pertandingan karena keputusan wasit tidak boleh dipertanyakan oleh pemain",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "meminta tim kantornya bermain lebih lambat",
+          "points": 0
+        }
+      ],
+      "explanation": "Kesalahan diperbaiki dengan pembetulan, bukan dengan kesalahan lain sebagai penyeimbang. Pengakuan setelah hasil disahkan tidak lagi memulihkan kerugian.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 3 angka 7."
+    },
+    {
+      "slug": "twk-integritas-p10-4",
+      "stem": "Pejabat kepegawaian memindahkan seorang pegawai ke daerah jauh karena pegawai itu melaporkan penyimpangan. Surat pemindahannya lengkap. Tindakan pejabat itu tetap salah karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "surat pemindahan pegawai seharusnya ditandatangani oleh pejabat dari daerah tujuan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pemindahan pegawai hanya boleh dilakukan pada awal tahun anggaran",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "pegawai tidak boleh dipindahkan ke daerah lain tanpa persetujuan keluarganya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kewenangan dipakai untuk membalas, bukan untuk kepentingan organisasi",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "pegawai yang melaporkan penyimpangan seharusnya langsung memperoleh kenaikan jabatan",
+          "points": 0
+        }
+      ],
+      "explanation": "Kelengkapan surat tidak menghapus tujuan yang menyimpang. Kode perilaku ASN melarang penyalahgunaan kewenangan jabatan.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 3."
+    },
+    {
+      "slug": "twk-integritas-p10-5",
+      "stem": "Seorang pelajar menemukan soal ujian besok tertinggal di mesin fotokopi. Tindakan yang paling menunjukkan integritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyerahkannya kepada guru tanpa menyebarkan dan menjelaskan di mana ia menemukannya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "membacanya sebentar, lalu mengembalikannya ke mesin fotokopi seperti keadaan semula",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menyimpannya dan berjanji kepada diri sendiri tidak akan membacanya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "merobeknya supaya tidak ditemukan siswa lain, lalu tidak menceritakannya kepada siapa pun",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "membagikannya kepada semua teman sekelas supaya tidak ada yang memperoleh keuntungan sendiri",
+          "points": 0
+        }
+      ],
+      "explanation": "Guru perlu tahu bahwa soal sempat terbuka agar dapat memutuskan langkahnya. Membagikan kepada semua orang tampak adil, tetapi tetap merusak kejujuran ujian.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b."
+    },
+    {
+      "slug": "twk-integritas-p10-6",
+      "stem": "Penyelenggara negara diminta menjadi saksi dalam perkara korupsi yang melibatkan sahabatnya. Menurut UU Nomor 28 Tahun 1999, ia ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "boleh menolak selama ia masih memegang jabatan sebagai penyelenggara negara",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "diwajibkan mengundurkan diri lebih dahulu sebelum bersaksi",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "boleh menolak apabila sahabatnya itu telah mengembalikan seluruh uang kepada negara",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "hanya boleh bersaksi setelah memperoleh izin tertulis dari keluarga sahabatnya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "berkewajiban bersedia menjadi saksi",
+          "points": 5
+        }
+      ],
+      "explanation": "Pasal 5 angka 7 mewajibkan penyelenggara negara bersedia menjadi saksi dalam perkara korupsi, kolusi, dan nepotisme serta perkara lain sesuai peraturan. Persahabatan bukan alasan pengecualian.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 5 angka 7."
+    }
+  ]
+}

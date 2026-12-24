@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Empat Konsensus Kebangsaan",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p8-1",
+      "stem": "DPR ingin meminta keterangan pemerintah tentang kebijakan penting yang berdampak luas bagi masyarakat. Hak yang dapat digunakan DPR menurut UUD NRI Tahun 1945 adalah hak ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "grasi",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "amnesti",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "veto",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "prerogatif",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "interpelasi",
+          "points": 5
+        }
+      ],
+      "explanation": "Pasal 20A ayat (2) menyebut hak interpelasi, hak angket, dan hak menyatakan pendapat. Interpelasi adalah hak meminta keterangan, sedangkan grasi dan amnesti diberikan Presiden.",
+      "reference": "UUD NRI Tahun 1945 Pasal 20A ayat (2)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p8-2",
+      "stem": "Presiden memberi grasi dengan memperhatikan pertimbangan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dewan Perwakilan Rakyat",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Majelis Permusyawaratan Rakyat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Mahkamah Konstitusi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Mahkamah Agung",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Komisi Yudisial",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 14 ayat (1) mengatur grasi dan rehabilitasi dengan pertimbangan Mahkamah Agung. Amnesti dan abolisi memperhatikan pertimbangan DPR menurut ayat (2).",
+      "reference": "UUD NRI Tahun 1945 Pasal 14 ayat (1) dan (2)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p8-3",
+      "stem": "Sebuah rumah sakit mendahulukan pasien yang memberi uang tambahan dibandingkan pasien gawat darurat yang miskin. Nilai Pancasila yang paling dilanggar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kemanusiaan, karena keselamatan manusia dinilai menurut kemampuannya membayar",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "kerakyatan, karena keputusan rumah sakit tidak dibuat melalui pemungutan suara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "persatuan, karena pasien berasal dari daerah yang berbeda-beda di seluruh Indonesia",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "tidak ada nilai yang dilanggar karena rumah sakit memerlukan biaya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "ketuhanan, karena rumah sakit itu tidak menyediakan tempat ibadah bagi para pasien",
+          "points": 0
+        }
+      ],
+      "explanation": "Martabat manusia tidak bergantung pada kekayaan. Hak memperoleh pelayanan kesehatan juga dijamin UUD, sehingga keadaan gawat darurat harus didahulukan.",
+      "reference": "UUD NRI Tahun 1945 Pasal 28H ayat (1)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p8-4",
+      "stem": "Pemerintah provinsi menetapkan peraturan daerah tentang pengelolaan sampah. Kewenangan itu sesuai dengan UUD NRI Tahun 1945 karena pemerintahan daerah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memperoleh kewenangan membentuk undang-undang dari Dewan Perwakilan Rakyat setiap tahun",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "merupakan negara bagian yang memiliki konstitusi sendiri",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "bebas membuat peraturan apa pun meskipun bertentangan dengan undang-undang nasional",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menggantikan pemerintah pusat dalam seluruh urusan pemerintahan di wilayah provinsinya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "berhak menetapkan peraturan daerah untuk melaksanakan otonomi dan tugas pembantuan",
+          "points": 5
+        }
+      ],
+      "explanation": "Pasal 18 ayat (6) memberi hak menetapkan peraturan daerah. Kewenangan itu dijalankan dalam kerangka NKRI dan tidak meliputi urusan yang menjadi urusan pemerintah pusat.",
+      "reference": "UUD NRI Tahun 1945 Pasal 18 ayat (5) dan (6)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p8-5",
+      "stem": "Lembaga yang menurut UUD NRI Tahun 1945 berwenang mengusulkan pengangkatan hakim agung serta menjaga kehormatan dan perilaku hakim adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Komisi Yudisial",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Mahkamah Konstitusi",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Dewan Perwakilan Daerah",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Badan Pemeriksa Keuangan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Kejaksaan Agung",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 24B ayat (1) memberi kewenangan itu kepada Komisi Yudisial yang bersifat mandiri. Usulannya disampaikan kepada DPR untuk memperoleh persetujuan.",
+      "reference": "UUD NRI Tahun 1945 Pasal 24B ayat (1)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p8-6",
+      "stem": "Dua keluarga berbeda agama tinggal berdampingan. Ketika salah satunya berduka, keluarga yang lain mengurus parkir, kursi, dan makanan tanpa mengikuti ritual keagamaannya. Sikap itu menunjukkan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "ketidakpedulian karena keluarga itu tidak bersedia mengikuti seluruh rangkaian ritual",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "keinginan supaya keluarga yang berduka berpindah keyakinan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "toleransi yang menghormati keyakinan masing-masing sambil tetap saling menolong",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "pencampuran ajaran agama yang seharusnya dihindari oleh kedua keluarga itu",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "kewajiban hukum setiap tetangga untuk menanggung biaya pemakaman warga di sekitarnya",
+          "points": 0
+        }
+      ],
+      "explanation": "Mereka membantu dalam urusan kemanusiaan tanpa mencampuri ibadah. Toleransi tidak menuntut seseorang mengikuti ritual agama lain.",
+      "reference": "UUD NRI Tahun 1945 Pasal 29 ayat (2)."
+    }
+  ]
+}

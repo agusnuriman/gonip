@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Profesionalisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-profesionalisme-p9-1",
+      "stem": "Anda diminta menyelesaikan pekerjaan rekan yang tiba-tiba sakit, sedangkan catatannya tidak lengkap. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengerjakannya dengan perkiraan supaya cepat selesai",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengerjakan bagian yang jelas dan melaporkan bagian yang belum lengkap",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menghubungi rekan yang sakit untuk menanyakan semua bagian yang belum Anda pahami",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menelusuri berkasnya, menanyakan kepada pihak terkait, dan mencatat langkah yang Anda ambil",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menunggu sampai rekan itu kembali bekerja",
+          "points": 2
+        }
+      ],
+      "explanation": "Penelusuran mandiri menjaga pekerjaan berjalan tanpa mengganggu orang yang sakit. Catatan Anda memudahkan rekan melanjutkannya nanti."
+    },
+    {
+      "slug": "tkp-profesionalisme-p9-2",
+      "stem": "Penghargaan pegawai terbaik jatuh kepada rekan yang menurut Anda kurang layak. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyebarkan kekurangan rekan itu kepada pegawai lain",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengucapkan selamat dan tetap bekerja sebaik biasanya",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengucapkan selamat dan menanyakan ukuran penilaiannya untuk memperbaiki diri",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengurangi usaha karena kerja keras tidak dihargai",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta penjelasan kepada panitia mengenai alasan Anda tidak terpilih tahun ini",
+          "points": 3
+        }
+      ],
+      "explanation": "Kekecewaan diarahkan menjadi perbaikan, dan hubungan dengan rekan tetap baik. Meminta penjelasan sah, asalkan tidak meremehkan pemenang."
+    },
+    {
+      "slug": "tkp-profesionalisme-p9-3",
+      "stem": "Atasan meminta pendapat Anda tentang rencananya yang menurut Anda berisiko. Rekan-rekan memujinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut memuji supaya tidak berbeda sendiri",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan keraguan Anda kepada atasan setelah rapat",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan risikonya dengan data dan mengusulkan cara menguranginya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyatakan setuju dengan catatan bahwa rencana itu perlu dipelajari lebih lanjut",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Diam, lalu mengeluh ketika rencana itu gagal",
+          "points": 1
+        }
+      ],
+      "explanation": "Atasan memerlukan pendapat jujur sebelum memutuskan. Menyampaikannya setelah rapat masih berguna bila keputusannya belum diambil."
+    },
+    {
+      "slug": "tkp-profesionalisme-p9-4",
+      "stem": "Anda menerima tawaran kerja lain, tetapi proyek yang Anda pimpin belum selesai. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta waktu mulai yang lebih lambat supaya bagian penting dapat diselesaikan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Berhenti sesuai batas waktu tanpa menyiapkan pengganti",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Memberi tahu atasan lebih awal dan menyiapkan serah terima yang lengkap",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Berhenti hari itu juga setelah menerima tawaran",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menolak tawaran itu sampai proyek yang Anda pimpin selesai seluruhnya",
+          "points": 3
+        }
+      ],
+      "explanation": "Tanggung jawab tidak menghalangi seseorang berpindah kerja, tetapi mengharuskan serah terima yang baik. Menolak tawaran adalah pengorbanan yang tidak selalu diperlukan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p9-5",
+      "stem": "Anda merasa lelah dan mulai sering membuat kesalahan. Pekerjaan masih banyak. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengatur ulang prioritas bersama atasan dan beristirahat secukupnya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menambah jam kerja supaya pekerjaan cepat habis",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyembunyikan kesalahan itu dari atasan",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memeriksa hasil kerja dua kali dan meminta rekan membacanya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengambil cuti panjang setelah semua pekerjaan yang ada selesai dikerjakan",
+          "points": 3
+        }
+      ],
+      "explanation": "Kelelahan yang dibiarkan menurunkan mutu kerja. Pemeriksaan ganda menahan kesalahan untuk sementara, tetapi sebabnya tetap ada."
+    },
+    {
+      "slug": "tkp-profesionalisme-p9-6",
+      "stem": "Pemasok langganan kantor mengundang Anda berlibur bersama keluarganya. Kontraknya akan ditinjau bulan depan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolaknya dengan sopan dan memberi tahu atasan tentang undangan itu",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menerimanya karena hubungan baik menguntungkan kantor",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menunda jawaban sampai peninjauan kontraknya selesai dilaksanakan bulan depan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menerimanya dengan membayar sebagian biaya sendiri",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menolaknya dengan menjelaskan aturan kantor tentang hubungan dengan pemasok",
+          "points": 4
+        }
+      ],
+      "explanation": "Undangan itu dapat memengaruhi penilaian atau menimbulkan kecurigaan. Keterbukaan kepada atasan melindungi Anda dan kantor."
+    },
+    {
+      "slug": "tkp-profesionalisme-p9-7",
+      "stem": "Menurut Anda, cara terbaik menanggapi pekerjaan yang gagal adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melupakannya dan beralih ke pekerjaan lain",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mencoba kembali dengan usaha yang lebih keras daripada usaha yang sebelumnya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mencari pihak yang paling bersalah",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengakui bagian Anda, mencari sebabnya, dan mengubah cara kerja",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta masukan dari orang yang berpengalaman",
+          "points": 4
+        }
+      ],
+      "explanation": "Kegagalan bermanfaat bila sebabnya dipahami dan caranya diubah. Usaha lebih keras dengan cara yang sama dapat mengulang hasil yang sama."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Empat Konsensus Kebangsaan",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p10-1",
+      "stem": "Presiden mangkat di tengah masa jabatannya. Menurut UUD NRI Tahun 1945, yang menggantikannya sampai habis masa jabatan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ketua Dewan Perwakilan Rakyat",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Menteri Dalam Negeri",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Ketua Mahkamah Konstitusi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Ketua Majelis Permusyawaratan Rakyat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Wakil Presiden",
+          "points": 5
+        }
+      ],
+      "explanation": "Pasal 8 ayat (1) mengatur bahwa Wakil Presiden menggantikan Presiden sampai habis masa jabatannya bila Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya.",
+      "reference": "UUD NRI Tahun 1945 Pasal 8 ayat (1)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p10-2",
+      "stem": "Warga meminta data anggaran perbaikan jalan kepada pemerintah daerah. Petugas menjawab bahwa data itu bukan urusan warga. Jawaban itu keliru terutama karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "petugas seharusnya meminta bayaran sebelum memberikan data anggaran kepada warga",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "data anggaran hanya boleh diberikan kepada wartawan yang bekerja di daerah tersebut",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "setiap orang berhak memperoleh informasi",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "anggaran perbaikan jalan merupakan urusan perusahaan pelaksana saja",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "warga yang membayar pajak lebih besar berhak memperoleh data anggaran lebih dahulu",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 28F menjamin hak berkomunikasi dan memperoleh informasi. Hak itu tidak bergantung pada besar pajak atau pekerjaan seseorang.",
+      "reference": "UUD NRI Tahun 1945 Pasal 28F."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p10-3",
+      "stem": "Penyelenggara pemilihan umum menurut UUD NRI Tahun 1945 adalah suatu komisi pemilihan umum yang bersifat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "nasional, sementara, dan mandiri",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "daerah, tetap, dan terbuka",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "nasional, tetap, dan rahasia",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "nasional, tetap, dan mandiri",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "independen, sementara, dan terbuka",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 22E ayat (5) menyebut sifat nasional, tetap, dan mandiri. Rahasia adalah asas pemilihannya, bukan sifat penyelenggaranya.",
+      "reference": "UUD NRI Tahun 1945 Pasal 22E ayat (5)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p10-4",
+      "stem": "Pengurus lingkungan melarang satu keluarga menguburkan kerabatnya di pemakaman umum karena agamanya berbeda. Sikap yang paling sesuai dengan Pancasila dan UUD adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menunggu pemilihan pengurus lingkungan yang baru",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "meminta keluarga itu berpindah agama supaya dapat memakai pemakaman umum itu",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "mengusahakan pemakaman yang layak dan memfasilitasi dialog dengan warga",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "menyarankan keluarga itu merahasiakan agama kerabatnya selama upacara pemakaman",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mendukung larangan itu karena keputusan pengurus lingkungan harus dihormati warga",
+          "points": 0
+        }
+      ],
+      "explanation": "Kemanusiaan dan jaminan beragama berlaku bagi setiap penduduk. Dialog membantu warga memahami hal itu, sedangkan merahasiakan agama membenarkan diskriminasi.",
+      "reference": "UUD NRI Tahun 1945 Pasal 29 ayat (2) dan Pasal 28I ayat (2)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p10-5",
+      "stem": "Seorang siswa bertanya, \"Apakah Bhinneka Tunggal Ika berarti semua orang harus menjadi sama?\" Jawaban yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tidak, semboyan itu hanya berlaku pada masa kerajaan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "tidak, setiap kelompok bebas memiliki hukum sendiri yang terpisah dari hukum negara",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "ya, perbedaan harus dihilangkan sedikit demi sedikit supaya bangsa menjadi kuat",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "ya, tetapi hanya bahasa dan pakaian yang harus dibuat sama di seluruh Indonesia",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "tidak, perbedaan tetap ada dan dipersatukan oleh cita-cita bersama",
+          "points": 5
+        }
+      ],
+      "explanation": "Semboyan itu bermakna berbeda-beda tetapi tetap satu. Persatuan tidak menuntut keseragaman dan juga tidak berarti setiap kelompok lepas dari hukum negara.",
+      "reference": "UUD NRI Tahun 1945 Pasal 36A."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p10-6",
+      "stem": "Hasil pemilihan ketua koperasi diterima semua anggota, termasuk pendukung calon yang kalah. Mereka lalu bekerja sama menjalankan program. Sikap itu mengamalkan sila keempat karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "keputusan dibuat oleh pendiri koperasi yang paling lama menjadi anggota koperasi",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "koperasi memperoleh keuntungan lebih besar setelah memiliki ketua baru",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menghormati dan melaksanakan keputusan bersama dengan penuh tanggung jawab",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "calon yang kalah memperoleh jabatan lain sebagai imbalan atas kesediaannya mengalah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "semua anggota memiliki pendapat yang sama sebelum pemilihan ketua dilaksanakan",
+          "points": 0
+        }
+      ],
+      "explanation": "Demokrasi tidak berhenti pada pemungutan suara, tetapi berlanjut pada kesediaan menjalankan hasilnya. Keputusan dihormati meskipun berbeda dengan pilihan sendiri.",
+      "reference": "UUD NRI Tahun 1945 Pasal 33 ayat (1)."
+    }
+  ]
+}

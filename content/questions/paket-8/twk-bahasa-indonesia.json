@@ -1,0 +1,201 @@
+{
+  "section": "TWK",
+  "topic": "Bahasa Indonesia",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-bahasa-indonesia-p8-1",
+      "stem": "Penulisan kata \"per\" yang tepat terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Peserta masuk ke ruang ujian satu persatu.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Peserta masuk ke ruang ujian satu per satu.",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Peserta masuk ke ruang ujian satu-persatu.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Tarif parkir di gedung itu Rp3.000,00 perjam.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Peraturan itu berlaku per1 Januari tahun depan.",
+          "points": 0
+        }
+      ],
+      "explanation": "Kata \"per\" yang berarti demi, tiap, mulai, atau melalui ditulis terpisah dari kata yang mengikutinya: satu per satu, per jam, per 1 Januari.",
+      "reference": "EYD Edisi V, Badan Bahasa, ejaan.kemendikdasmen.go.id: Partikel, butir 4."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p8-2",
+      "stem": "Penulisan bilangan tingkat yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "abad ke-XXI",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "abad ke 21",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "abad ke dua puluh satu",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "abad ke-21",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "abad-21",
+          "points": 0
+        }
+      ],
+      "explanation": "Bilangan tingkat ditulis dengan angka Romawi (abad XXI), dengan \"ke-\" dan angka Arab (abad ke-21), atau dengan huruf (abad kedua puluh satu). Angka Romawi tidak didahului \"ke-\".",
+      "reference": "EYD Edisi V, Badan Bahasa, ejaan.kemendikdasmen.go.id: Angka dan Bilangan."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p8-3",
+      "stem": "Kalimat \"Karena sering terlambat, atasan menegur pegawai itu\" kurang tepat karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tanda koma seharusnya diletakkan setelah kata \"atasan\"",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pihak yang sering terlambat menjadi tidak jelas",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "kata \"menegur\" merupakan bentuk tidak baku yang seharusnya tidak dipakai lagi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kata \"karena\" tidak boleh diletakkan pada awal kalimat dalam keadaan apa pun",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "kalimat itu tidak memiliki predikat yang menjelaskan tindakan atasannya",
+          "points": 0
+        }
+      ],
+      "explanation": "Anak kalimat tanpa subjek dibaca memiliki subjek yang sama dengan induk kalimatnya, yaitu \"atasan\". Perbaikannya: \"Karena pegawai itu sering terlambat, atasan menegurnya.\""
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p8-4",
+      "stem": "Bacalah paragraf berikut.\n\nLebah madu berkurang di beberapa kebun apel. Petani sempat menyalahkan cuaca. Setelah penyemprotan racun serangga dipindahkan ke malam hari, ketika lebah tidak mencari makan, jumlah lebah di kebun itu perlahan bertambah. Hasil panen apel juga membaik.\n\nPernyataan yang tersirat dalam paragraf tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "petani sebaiknya berhenti memakai racun serangga untuk selamanya mulai sekarang",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "cuaca di sekitar kebun apel berubah menjadi lebih baik setelah penyemprotan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "apel tidak dapat berbuah apabila tidak ada lebah sama sekali",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "lebah hanya mencari makan pada malam hari ketika kebun sudah tidak disemprot",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "penyemprotan pada siang hari kemungkinan mengurangi jumlah lebah",
+          "points": 5
+        }
+      ],
+      "explanation": "Jumlah lebah bertambah setelah waktu penyemprotan dipindah, jadi penyemprotan siang hari kemungkinan menjadi penyebabnya. Teks menyatakan lebah tidak mencari makan pada malam hari."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p8-5",
+      "stem": "Bacalah teks berikut.\n\n\"Kami menyambut baik rencana pembangunan pasar baru. Akan tetapi, pedagang lama perlu dipastikan memperoleh tempat. Tanpa jaminan itu, pasar yang megah hanya akan memindahkan kesulitan.\"\n\nSikap penulis terhadap rencana pasar baru adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mendukung sepenuhnya tanpa mempermasalahkan nasib para pedagang yang lama",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "tidak peduli karena rencana pembangunan itu bukan urusan penulis",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menolak sepenuhnya karena bangunan pasar yang baru terlalu megah dan mahal",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mendukung dengan syarat",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "ragu karena belum mengetahui adanya rencana pembangunan pasar",
+          "points": 0
+        }
+      ],
+      "explanation": "\"Menyambut baik\" menunjukkan dukungan, sedangkan \"akan tetapi\" memperkenalkan syarat, yaitu jaminan tempat bagi pedagang lama."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p8-6",
+      "stem": "Bentuk kata yang tepat untuk melengkapi kalimat \"Pemerintah berupaya ... kualitas udara di kota besar\" adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meningkat",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "tingkatkan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "meningkatkan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "peningkatan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "tertingkat",
+          "points": 0
+        }
+      ],
+      "explanation": "Kalimat itu memerlukan kata kerja berobjek. \"Meningkatkan\" berarti membuat menjadi lebih tinggi dan diikuti objek \"kualitas udara\". \"Meningkat\" tidak memerlukan objek."
+    }
+  ]
+}

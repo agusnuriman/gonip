@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Jejaring Kerja",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-jejaring-kerja-p8-1",
+      "stem": "Dalam rapat, seorang rekan mengulang usul Anda seolah-olah gagasannya sendiri dan memperoleh pujian. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta notulis mencatat nama pengusul setiap gagasan pada rapat-rapat selanjutnya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mendukung usul itu dan menambahkan penjelasan dari gagasan yang tadi Anda sampaikan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Tidak menyampaikan gagasan lagi dalam rapat berikutnya",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Berbicara dengannya setelah rapat tentang kejadian itu",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyela dan menyatakan bahwa itu gagasan Anda",
+          "points": 2
+        }
+      ],
+      "explanation": "Menambahkan penjelasan memperkuat gagasan sekaligus menunjukkan asalnya secara halus. Berbicara setelah rapat juga dewasa dan memberi ia kesempatan memperbaiki."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p8-2",
+      "stem": "Unit Anda diminta meminjamkan pegawai terbaik kepada unit lain selama dua bulan. Anda kepala unitnya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menawarkan pegawai lain yang kemampuannya hampir sama kepada unit yang meminta",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menyetujuinya setelah pegawai itu menyatakan kesediaannya",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyetujuinya dengan syarat unit itu mengirim pegawai terbaiknya kepada Anda",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyepakati tugas dan jangka waktunya, lalu menyiapkan pengganti di unit Anda",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menolaknya karena pekerjaan unit Anda akan terganggu",
+          "points": 1
+        }
+      ],
+      "explanation": "Kesepakatan yang jelas membantu unit lain tanpa mengorbankan tugas sendiri. Kesediaan pegawai penting, tetapi pekerjaan yang ditinggalkan juga perlu diatur."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p8-3",
+      "stem": "Rekan dari negara lain dalam proyek internasional jarang menyatakan ketidaksetujuan secara langsung. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menanyakan pendapatnya secara pribadi dan memberi pilihan yang mudah ia tanggapi",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memintanya berbicara terus terang seperti peserta lain",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta semua peserta menuliskan keberatannya setelah setiap rapat selesai dilaksanakan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menganggap diamnya sebagai persetujuan",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mempelajari kebiasaan berkomunikasi di negaranya sebelum rapat berikutnya",
+          "points": 4
+        }
+      ],
+      "explanation": "Pertanyaan pribadi memberi ruang yang nyaman untuk berbeda pendapat. Mempelajari kebiasaannya membantu, dan akan berguna bila diterapkan dalam cara bertanya."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p8-4",
+      "stem": "Kantor Anda dan sekolah bekerja sama, tetapi laporan kegiatan selalu dibuat kantor Anda seorang diri. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta data dan foto dari sekolah untuk melengkapi laporan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengirim laporan kepada sekolah supaya mereka memeriksa sebelum laporan dikirimkan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menghentikan pembuatan laporan sampai sekolah ikut mengerjakan",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyepakati format sederhana dan membagi bagian laporan dengan pihak sekolah",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Tetap membuatnya sendiri supaya selesai tepat waktu",
+          "points": 2
+        }
+      ],
+      "explanation": "Pembagian yang ringan membuat kedua pihak memiliki hasil dan tanggung jawabnya. Meminta data sudah melibatkan mereka, tetapi bebannya tetap di satu pihak."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p8-5",
+      "stem": "Dua rekan meminta Anda memilih pihak dalam perselisihan pribadi mereka. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menceritakan persoalan mereka kepada rekan yang lain",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mendengarkan keduanya tanpa menyampaikan cerita yang satu kepada yang lain",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memihak rekan yang lebih lama Anda kenal",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menolak memihak dan menawarkan diri mempertemukan mereka bila keduanya bersedia",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan keduanya menyelesaikan persoalan itu di luar jam kerja kantor",
+          "points": 3
+        }
+      ],
+      "explanation": "Sikap netral yang aktif membuka jalan damai. Mendengarkan tanpa menyebarkan cerita menjaga kepercayaan, tetapi perselisihannya belum tentu selesai."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p8-6",
+      "stem": "Mitra mengusulkan perubahan besar ketika proyek tinggal dua pekan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolaknya karena usul itu disampaikan terlambat",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Memilah bagian yang dapat diterapkan sekarang dan menjadwalkan sisanya setelah proyek selesai",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menerima seluruh usul itu dan meminta tim bekerja lebih lama selama dua pekan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengabaikan usul itu dan melanjutkan pekerjaan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Membahas dampaknya terhadap waktu dan biaya bersama mitra",
+          "points": 4
+        }
+      ],
+      "explanation": "Pemilahan menghargai usul mitra tanpa menggagalkan tenggat. Pembahasan dampak adalah langkah yang benar, dan pemilahan menjadikannya keputusan."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p8-7",
+      "stem": "Anda bergabung dengan grup kerja yang sudah berjalan setahun. Banyak istilah dan kebiasaan yang tidak Anda pahami. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan istilah baru yang lebih mudah Anda pahami",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Memperhatikan selama beberapa rapat sampai Anda memahaminya dengan sendirinya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Membaca catatan rapat, mencatat istilahnya, dan bertanya kepada seorang anggota yang berpengalaman",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Bertanya langsung dalam rapat setiap kali ada istilah yang tidak Anda pahami",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyetujui semua pembahasan supaya tidak terlihat bingung",
+          "points": 1
+        }
+      ],
+      "explanation": "Belajar mandiri disertai bertanya mempercepat Anda berperan tanpa menghambat rapat. Bertanya di rapat jujur dan berguna, tetapi dapat memperlambat pembahasan."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p8-8",
+      "stem": "Menurut Anda, kerja sama antarinstansi paling sering gagal karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Anggaran kerja sama terlalu kecil",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Pertemuan terlalu jarang diadakan di hotel",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Setiap instansi memiliki aturan dan kebiasaan kerja yang berbeda-beda",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Tujuan dan tanggung jawab setiap pihak tidak disepakati sejak awal",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Komunikasi hanya berlangsung ketika muncul masalah",
+          "points": 4
+        }
+      ],
+      "explanation": "Tanpa tujuan dan peran yang jelas, setiap pihak berjalan menurut perkiraannya sendiri. Komunikasi yang buruk memperparah, sedangkan perbedaan aturan masih dapat dijembatani."
+    }
+  ]
+}

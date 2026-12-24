@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Soal Cerita",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-soal-cerita-p9-1",
+      "stem": "Delapan pekerja dapat menyelesaikan pagar dalam 12 hari. Setelah 3 hari bekerja, dua orang berhenti. Dengan kecepatan yang sama, sisa pekerjaan selesai dalam ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "14 hari",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "9 hari",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "15 hari",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "10 hari",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "12 hari",
+          "points": 5
+        }
+      ],
+      "explanation": "Sisa pekerjaan sama dengan 8 orang × 9 hari = 72 hari kerja. Dengan 6 orang, 72 ÷ 6 = 12 hari."
+    },
+    {
+      "slug": "tiu-soal-cerita-p9-2",
+      "stem": "Sebuah tas berharga Rp450.000 mendapat potongan 20%, lalu potongan 10% dari harga setelah potongan pertama. Harga yang dibayar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp324.000",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Rp315.000",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp330.000",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp342.000",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp360.000",
+          "points": 0
+        }
+      ],
+      "explanation": "Setelah potongan 20% harganya Rp360.000. Potongan 10% dari jumlah itu Rp36.000, sehingga dibayar Rp324.000. Potongannya tidak sama dengan 30%."
+    },
+    {
+      "slug": "tiu-soal-cerita-p9-3",
+      "stem": "Nilai rata-rata 24 siswa adalah 75. Setelah nilai seorang siswa susulan dimasukkan, rata-ratanya menjadi 75,2. Nilai siswa susulan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "85",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "80",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "82",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "76",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "78",
+          "points": 0
+        }
+      ],
+      "explanation": "Jumlah nilai 25 siswa 25 × 75,2 = 1.880. Jumlah nilai 24 siswa 24 × 75 = 1.800. Selisihnya 80."
+    },
+    {
+      "slug": "tiu-soal-cerita-p9-4",
+      "stem": "Sebuah tandon terisi 2/5 bagian. Setelah ditambah 180 liter air, isinya menjadi 7/10 bagian. Kapasitas tandon itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "450 liter",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "540 liter",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "900 liter",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "720 liter",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "600 liter",
+          "points": 5
+        }
+      ],
+      "explanation": "Tambahan air sama dengan 7/10 − 4/10 = 3/10 kapasitas. Jadi kapasitasnya 180 ÷ 3 × 10 = 600 liter."
+    }
+  ]
+}

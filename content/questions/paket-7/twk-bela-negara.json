@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Bela Negara",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-bela-negara-p7-1",
+      "stem": "Menurut UU Nomor 23 Tahun 2019, ancaman adalah usaha dan kegiatan yang membahayakan kedaulatan negara, keutuhan wilayah, dan keselamatan bangsa, yang dapat berasal dari ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "negara tetangga saja",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "luar negeri saja",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kelompok bersenjata saja",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "dalam negeri maupun luar negeri",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "bencana alam saja",
+          "points": 0
+        }
+      ],
+      "explanation": "Pengertian ancaman dalam undang-undang itu mencakup usaha dan kegiatan dari dalam maupun luar negeri. Karena itu, kewaspadaan tidak hanya ditujukan ke luar.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 1 angka 2."
+    },
+    {
+      "slug": "twk-bela-negara-p7-2",
+      "stem": "Pembinaan Kesadaran Bela Negara lingkup masyarakat antara lain ditujukan kepada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "siswa, mahasiswa, serta tenaga pendidik pada setiap jalur dan jenjang pendidikan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "tokoh agama, tokoh adat, dan kader organisasi masyarakat",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "pegawai badan usaha milik negara, badan usaha milik daerah, dan badan usaha swasta",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "pegawai kementerian, lembaga, dan pemerintah daerah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "prajurit Tentara Nasional Indonesia dan anggota Kepolisian Negara Republik Indonesia",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 9 menyebut tokoh agama, tokoh masyarakat, tokoh adat, serta kader organisasi. Pegawai dan prajurit termasuk lingkup pekerjaan, sedangkan siswa termasuk lingkup pendidikan.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 9."
+    },
+    {
+      "slug": "twk-bela-negara-p7-3",
+      "stem": "Seorang teknisi menara telekomunikasi tetap memperbaiki jaringan di daerah bencana supaya warga dapat meminta pertolongan. Tindakannya menunjukkan bela negara karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menara telekomunikasi merupakan milik pemerintah yang harus dijaga oleh tentara",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "perusahaan telekomunikasi berada di bawah komando militer saat bencana",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "setiap pekerja telekomunikasi wajib menjadi anggota komponen cadangan pertahanan negara",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "ia memakai keahliannya untuk menjaga keselamatan warga pada saat genting",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "pekerjaan di daerah bencana selalu dilakukan tanpa menerima upah dari perusahaannya",
+          "points": 0
+        }
+      ],
+      "explanation": "Bela negara mencakup tindakan warga menjaga keselamatan bangsa sesuai perannya. Upah yang ia terima tidak mengurangi nilai pengabdiannya.",
+      "reference": "UUD NRI Tahun 1945 Pasal 27 ayat (3)."
+    },
+    {
+      "slug": "twk-bela-negara-p7-4",
+      "stem": "Sekelompok warga menolak vaksinasi karena berita bohong, sehingga wabah meluas. Bentuk bela negara yang paling tepat bagi mahasiswa kesehatan di desa itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melaporkan semua warga yang menolak kepada kepolisian supaya segera ditahan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pulang ke kota sampai wabah berakhir supaya tidak ikut tertular penyakit itu",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "memaksa warga datang ke puskesmas dengan bantuan pemuda desa yang bertubuh besar",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "memberi penjelasan yang mudah dipahami bersama petugas dan tokoh desa",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "menulis kecaman terhadap warga desa di media sosial miliknya",
+          "points": 0
+        }
+      ],
+      "explanation": "Penyebabnya adalah informasi yang keliru, jadi yang dibutuhkan adalah penjelasan dari orang yang dipercaya. Paksaan dan kecaman memperkuat penolakan.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf d dan e."
+    },
+    {
+      "slug": "twk-bela-negara-p7-5",
+      "stem": "Nilai \"setia pada Pancasila sebagai ideologi negara\" paling jelas diuji ketika seorang warga ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membeli barang buatan dalam negeri karena harganya lebih murah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "diminta menyebutkan kelima sila secara berurutan di depan kelas atau rapat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "memilih warna pakaian yang akan dikenakannya pada peringatan hari besar nasional",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "ditawari keuntungan untuk ikut menyebarkan paham yang menolak Pancasila",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "menonton pertandingan olahraga antara tim nasional dan tim dari negara tetangga",
+          "points": 0
+        }
+      ],
+      "explanation": "Kesetiaan terlihat ketika ada godaan untuk meninggalkannya. Hafalan dan pilihan sehari-hari yang tanpa pengorbanan belum menguji kesetiaan itu.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf c."
+    },
+    {
+      "slug": "twk-bela-negara-p7-6",
+      "stem": "Pertempuran Surabaya pada 10 November 1945 diperingati sebagai Hari Pahlawan. Cara meneladaninya yang paling tepat bagi pelajar masa kini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membenci bangsa yang dahulu menjadi lawan dalam pertempuran di kota Surabaya itu",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mengunjungi taman makam pahlawan satu kali setelah lulus sekolah",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "mempelajari penggunaan senjata sejak dini supaya siap apabila terjadi peperangan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "meniru cara berpakaian para pejuang setiap hari selama mengikuti pelajaran di sekolah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "berani menghadapi kesulitan demi kepentingan bersama, misalnya melawan perundungan",
+          "points": 5
+        }
+      ],
+      "explanation": "Yang diteladani adalah keberanian dan kesediaan berkorban, diwujudkan sesuai zaman. Meniru pakaian atau membenci bangsa lain tidak menyentuh nilai itu.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf d."
+    }
+  ]
+}

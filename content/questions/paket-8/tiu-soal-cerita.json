@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Soal Cerita",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-soal-cerita-p8-1",
+      "stem": "Dua belas tahun lalu, umur Bima setengah dari umurnya sekarang. Umur Bima sekarang adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 tahun",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "36 tahun",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "18 tahun",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "24 tahun",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "20 tahun",
+          "points": 0
+        }
+      ],
+      "explanation": "Misalkan umur sekarang b. Maka b − 12 = b/2, sehingga b = 24."
+    },
+    {
+      "slug": "tiu-soal-cerita-p8-2",
+      "stem": "Harga 5 kg jeruk sama dengan harga 3 kg apel. Bila 1 kg apel Rp35.000, harga 2 kg jeruk adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp70.000",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp35.000",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp21.000",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp46.000",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp42.000",
+          "points": 5
+        }
+      ],
+      "explanation": "Harga 3 kg apel Rp105.000, sama dengan 5 kg jeruk. Jadi 1 kg jeruk Rp21.000 dan 2 kg Rp42.000."
+    },
+    {
+      "slug": "tiu-soal-cerita-p8-3",
+      "stem": "Sebuah kelas 40 siswa. Setelah 4 siswa laki-laki pindah, perbandingan laki-laki dan perempuan menjadi 4 : 5. Banyaknya siswa laki-laki semula adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "16",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "24",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "22",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "20",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "18",
+          "points": 0
+        }
+      ],
+      "explanation": "Siswa yang tersisa 36 orang. Laki-laki 4/9 × 36 = 16 orang. Semula 16 + 4 = 20 orang."
+    },
+    {
+      "slug": "tiu-soal-cerita-p8-4",
+      "stem": "Bus berangkat pukul 07.20 dan tiba pukul 11.50 setelah berhenti 30 menit. Jarak yang ditempuh 260 km. Kecepatan rata-rata selama bus bergerak adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "65 km/jam",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "52 km/jam",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "70 km/jam",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "58 km/jam",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "60 km/jam",
+          "points": 0
+        }
+      ],
+      "explanation": "Lama perjalanan 4 jam 30 menit, dikurangi berhenti 30 menit menjadi 4 jam. Kecepatannya 260 ÷ 4 = 65 km/jam."
+    }
+  ]
+}

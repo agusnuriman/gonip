@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Empat Konsensus Kebangsaan",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p9-1",
+      "stem": "Seorang presiden diduga menerima suap. DPR ingin mengusulkan pemberhentiannya kepada MPR. Menurut UUD NRI Tahun 1945, langkah yang harus ditempuh lebih dahulu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengadakan pemungutan suara seluruh rakyat untuk menentukan nasib presiden tersebut",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "meminta wakil presiden mengambil alih jabatan sampai pemilihan umum berikutnya selesai",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "meminta Mahkamah Konstitusi memeriksa, mengadili, dan memutus pendapat DPR itu",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "meminta Mahkamah Agung menjatuhkan hukuman pidana kepada presiden yang bersangkutan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mengesahkan undang-undang khusus tentang pemberhentian presiden",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 7B mengharuskan pendapat DPR diperiksa Mahkamah Konstitusi lebih dahulu. Presiden diberhentikan melalui jalur hukum, bukan semata-mata karena kehendak politik.",
+      "reference": "UUD NRI Tahun 1945 Pasal 7B ayat (1)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p9-2",
+      "stem": "Lembaga negara yang anggotanya dipilih dari setiap provinsi melalui pemilihan umum, dan dapat mengajukan rancangan undang-undang tentang otonomi daerah kepada DPR, adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dewan Perwakilan Rakyat Daerah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Majelis Permusyawaratan Rakyat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Badan Pemeriksa Keuangan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Komisi Pemilihan Umum",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Dewan Perwakilan Daerah",
+          "points": 5
+        }
+      ],
+      "explanation": "Pasal 22C mengatur pemilihan anggota DPD dari setiap provinsi, dan Pasal 22D ayat (1) mengatur kewenangannya mengajukan rancangan undang-undang yang berkaitan dengan daerah.",
+      "reference": "UUD NRI Tahun 1945 Pasal 22C ayat (1) dan Pasal 22D ayat (1)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p9-3",
+      "stem": "Pengurus RT menolak memberi surat pengantar kepada warga yang mengkritiknya di media sosial. Hal yang paling tepat dikatakan tentang tindakan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "warga itu harus menghapus kritiknya lebih dahulu sebelum meminta surat pengantar",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pengurus RT bukan pejabat negara sehingga bebas memilih warga yang ingin dilayaninya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "penolakan itu wajar karena kritik seharusnya disampaikan hanya dalam rapat warga",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kritik adalah hak warga, dan pelayanan tidak boleh dijadikan alat pembalasan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "warga itu sebaiknya mengurus surat pengantar di RT yang lain",
+          "points": 0
+        }
+      ],
+      "explanation": "Kebebasan mengeluarkan pendapat dijamin UUD. Pelayanan yang dipengaruhi rasa tersinggung melanggar kesamaan kedudukan warga.",
+      "reference": "UUD NRI Tahun 1945 Pasal 28E ayat (3)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p9-4",
+      "stem": "Dalam musyawarah pembagian air sawah, petani di hulu merasa berhak memakai air sebanyak-banyaknya karena letak sawahnya. Kesepakatan yang paling sesuai dengan nilai Pancasila adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pembagian air diserahkan kepada petani yang memiliki sawah terluas",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "petani di hulu memakai air sepuasnya, lalu sisanya mengalir untuk petani di hilir",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "semua petani berhenti menanam padi supaya tidak lagi memperebutkan air sawah",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "petani di hilir membeli air dari petani di hulu dengan harga yang mereka tentukan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pembagian giliran yang memungkinkan sawah di hulu dan hilir sama-sama panen",
+          "points": 5
+        }
+      ],
+      "explanation": "Keadilan sosial menuntut kepentingan bersama didahulukan. Air dikuasai negara dan digunakan sebesar-besarnya untuk kemakmuran rakyat, bukan milik petani yang letak sawahnya menguntungkan.",
+      "reference": "UUD NRI Tahun 1945 Pasal 33 ayat (3)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p9-5",
+      "stem": "Gubernur sebuah provinsi menyatakan hanya akan menjalankan undang-undang yang ia setujui. Pernyataan itu bertentangan dengan konsep negara kesatuan karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "gubernur diangkat oleh Presiden sehingga tidak boleh mempunyai pendapat sendiri",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "provinsi hanya bertugas mengumpulkan pajak bagi kepentingan pemerintah pusat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "semua undang-undang harus disetujui para gubernur sebelum berlaku di seluruh daerah",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "daerah dibentuk dalam negara kesatuan dan otonominya dibatasi undang-undang",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "otonomi daerah telah dihapus melalui perubahan UUD NRI Tahun 1945",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 18 mengatur bahwa NKRI dibagi atas daerah provinsi, kabupaten, dan kota. Otonomi seluas-luasnya tetap berada di dalam batas undang-undang. Gubernur dipilih secara demokratis.",
+      "reference": "UUD NRI Tahun 1945 Pasal 18 ayat (1) dan (5)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p9-6",
+      "stem": "Ahli waris sebuah keluarga ingin mengambil tanah warga miskin dengan memalsukan surat. Warga itu tidak mampu membayar pengacara. Perlindungan yang paling sesuai dengan prinsip negara hukum adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "penyerahan tanah itu kepada kepala desa supaya tidak lagi disengketakan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "bantuan hukum agar ia memperoleh perlakuan yang sama di hadapan hukum",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "pemberian uang oleh keluarga ahli waris supaya warga miskin itu bersedia pindah",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "penundaan perkara sampai warga miskin itu mempunyai cukup uang untuk membayar pengacara",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "penyelesaian oleh warga sekitar dengan mengusir keluarga ahli waris dari kampung itu",
+          "points": 0
+        }
+      ],
+      "explanation": "Jaminan perlakuan yang sama di hadapan hukum tidak berarti bila hanya orang mampu yang dapat membela diri. Main hakim sendiri dan pembiaran sama-sama melanggar prinsip negara hukum.",
+      "reference": "UUD NRI Tahun 1945 Pasal 1 ayat (3) dan Pasal 28D ayat (1)."
+    }
+  ]
+}

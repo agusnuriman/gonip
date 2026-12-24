@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Adaptasi terhadap Perkembangan TIK",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-adaptasi-tik-p7-1",
+      "stem": "Kantor memakai robot percakapan untuk menjawab warga. Anda melihat beberapa jawabannya keliru. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melaporkannya dan mengusulkan pemeriksaan berkala terhadap jawabannya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mencatat jawaban yang keliru, melaporkannya, dan menghubungi warga yang terdampak",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menambahkan pemberitahuan bahwa jawaban robot itu mungkin saja tidak tepat",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengabaikannya karena sebagian besar jawabannya sudah benar",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mematikannya tanpa memberi tahu pengelola",
+          "points": 1
+        }
+      ],
+      "explanation": "Warga yang menerima jawaban keliru perlu dibantu, dan laporan memperbaiki sistemnya. Pemberitahuan membantu berhati-hati, tetapi tidak memperbaiki kesalahan."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p7-2",
+      "stem": "Pelatihan aplikasi baru diadakan pada jam pelayanan. Bila semua ikut, loket tutup. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan dua gelombang pelatihan supaya loket tetap buka",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menawarkan diri menjaga loket dan mengikuti rekaman pelatihannya nanti",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Tidak mengikuti pelatihan karena pelayanan lebih penting",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menutup loket karena pelatihan bersifat wajib",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta satu orang mengikuti pelatihan, lalu mengajarkannya kepada rekan yang lain",
+          "points": 3
+        }
+      ],
+      "explanation": "Dua gelombang memenuhi kebutuhan belajar dan pelayanan. Menjaga loket sambil mempelajari rekaman menunjukkan kesediaan berkorban, tetapi kesempatan bertanya hilang."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p7-3",
+      "stem": "Teman mengajak Anda memakai aplikasi yang mengubah suara menjadi teks untuk mencatat rapat rahasia. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakainya, lalu menghapus hasil rekamannya dari ponsel",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Memeriksa tempat penyimpanan datanya dan meminta izin sebelum memakainya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Memakai alat perekam resmi kantor dan mengetik catatannya sendiri",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menggunakannya hanya untuk bagian rapat yang menurut Anda tidak bersifat rahasia",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Memakainya karena mempercepat pekerjaan Anda",
+          "points": 1
+        }
+      ],
+      "explanation": "Rekaman dapat tersimpan di peladen pihak lain, jadi izin dan pemeriksaan diperlukan. Menghapus dari ponsel tidak menghapus salinan di peladen."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p7-4",
+      "stem": "Rekan baru sangat mahir teknologi, tetapi tidak sabar menghadapi pegawai yang lambat belajar. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajaknya menyusun panduan bersama pegawai yang kesulitan supaya ia memahami kendalanya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan rekan itu mengerjakan sendiri semua tugas yang memakai aplikasi",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta pegawai yang lambat bertanya kepada Anda, bukan kepada rekan baru tersebut",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan kepadanya bahwa setiap orang memiliki kecepatan belajar yang berbeda",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Membiarkannya karena keahliannya sangat dibutuhkan kantor",
+          "points": 1
+        }
+      ],
+      "explanation": "Bekerja bersama membuat ia melihat kesulitan dari dekat dan keahliannya bermanfaat bagi banyak orang. Nasihat saja sering belum cukup mengubah kebiasaan."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p7-5",
+      "stem": "Situs kantor sulit dibuka dengan ponsel lama yang dipakai banyak warga desa. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankan warga membuka situs melalui komputer di balai desa pada jam kerja",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan bukti kendalanya dan mengusulkan versi ringan bagi ponsel lama",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyarankan warga mengganti ponselnya dengan yang lebih baru",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyediakan layanan yang sama melalui pesan singkat atau telepon",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menganggapnya wajar karena teknologi terus berkembang",
+          "points": 1
+        }
+      ],
+      "explanation": "Teknologi publik harus dapat dijangkau warga dengan perangkat yang mereka miliki. Jalur pesan singkat menjadi jembatan yang baik sampai versi ringan tersedia."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p7-6",
+      "stem": "Anda menerima pujian atas grafik laporan yang dibuat dengan bantuan kecerdasan buatan. Pimpinan mengira Anda membuatnya sendiri. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan bantuan yang dipakai dan bagian yang Anda periksa sendiri",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Berterima kasih dan menjelaskan cara membuatnya hanya apabila pimpinan menanyakannya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Berterima kasih dan menunjukkan cara membuatnya kepada rekan-rekan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menerima pujian itu karena Anda yang menyusun perintahnya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyatakan bahwa Anda mengerjakannya semalaman",
+          "points": 1
+        }
+      ],
+      "explanation": "Keterbukaan menjaga kepercayaan dan membantu kantor menetapkan aturan pemakaian alat itu. Menunggu ditanya membiarkan anggapan keliru bertahan."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p7-7",
+      "stem": "Menurut Anda, ukuran keberhasilan peralihan ke layanan digital adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak ada warga yang kehilangan akses karena peralihan itu",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Jumlah aplikasi yang dimiliki kantor bertambah",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Semua pegawai sudah dapat memakai aplikasi baru tanpa bantuan orang lain",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Seluruh dokumen kertas sudah dimusnahkan",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Waktu dan biaya layanan berkurang bagi sebagian besar warga",
+          "points": 4
+        }
+      ],
+      "explanation": "Layanan publik harus menjangkau semua warga. Penghematan waktu dan biaya penting, tetapi tidak boleh mengorbankan yang belum mampu memakai teknologi."
+    }
+  ]
+}

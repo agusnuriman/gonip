@@ -1,0 +1,200 @@
+{
+  "section": "TWK",
+  "topic": "Bahasa Indonesia",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-bahasa-indonesia-p9-1",
+      "stem": "Penulisan bilangan yang tepat terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Panitia menyiapkan 3 kotak air minum untuk peserta.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Ruangan itu hanya dapat menampung 2 orang petugas jaga.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Lelang itu diikuti 5 perusahaan dari 2 provinsi.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebanyak 150 peserta mengikuti seleksi tahap kedua.",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "150 peserta mengikuti seleksi pada tahap yang kedua.",
+          "points": 0
+        }
+      ],
+      "explanation": "Bilangan pada awal kalimat tidak ditulis dengan angka, sehingga susunannya diubah dengan \"sebanyak\". Bilangan yang dapat dinyatakan dengan satu atau dua kata ditulis dengan huruf: dua, lima, tiga.",
+      "reference": "EYD Edisi V, Badan Bahasa, ejaan.kemendikdasmen.go.id: Angka dan Bilangan."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p9-2",
+      "stem": "Kalimat yang seluruh katanya baku adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dokter itu membuka praktik dan sudah memiliki ijin.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Pasien itu diberi nasihat tentang jadwal minum obat.",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Pasien itu diberi nasehat tentang jadwal minum obat.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Dokter itu membuka praktek dan sudah memiliki izin.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Pasien itu diberi nasihat tentang jadual minum obat.",
+          "points": 0
+        }
+      ],
+      "explanation": "Bentuk bakunya nasihat, jadwal, praktik, dan izin. Setiap kalimat lain memuat satu bentuk yang tidak baku."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p9-3",
+      "stem": "Bacalah kalimat berikut.\n\n\"Bagi peserta yang belum mengisi daftar hadir diharapkan segera menghubungi panitia.\"\n\nPerbaikan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menambahkan kata \"para\" di depan kata \"peserta\" supaya menunjukkan jumlah banyak",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menghilangkan kata \"belum\" supaya kalimat menjadi lebih ringkas",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "mengganti kata \"segera\" dengan \"secepatnya\" supaya kalimat terdengar lebih tegas",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "memindahkan kata \"panitia\" ke awal kalimat tanpa mengubah susunan kata lainnya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menghilangkan kata \"bagi\" sehingga kalimat memiliki subjek",
+          "points": 5
+        }
+      ],
+      "explanation": "Kata depan \"bagi\" membuat \"peserta\" menjadi keterangan sehingga kalimat tidak bersubjek. Perbaikannya: \"Peserta yang belum mengisi daftar hadir diharapkan segera menghubungi panitia.\""
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p9-4",
+      "stem": "Bacalah paragraf berikut.\n\nJumlah pengunjung museum naik dua kali lipat setelah tiketnya digratiskan pada akhir pekan. Namun, sebagian besar pengunjung baru hanya berfoto di halaman. Pengelola kini memasang permainan teka-teki yang jawabannya hanya dapat ditemukan di ruang pameran.\n\nMasalah yang hendak diatasi pengelola dengan permainan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "halaman museum terlalu sempit untuk menampung semua pengunjung yang ingin berfoto",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "museum kehilangan pendapatan karena tiketnya digratiskan selama akhir pekan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "pengunjung merusak koleksi yang ada di ruang pameran",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "jumlah pengunjung menurun setelah tiket akhir pekan tidak lagi dikenai biaya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pengunjung datang, tetapi tidak melihat koleksi museum",
+          "points": 5
+        }
+      ],
+      "explanation": "Teka-teki itu mengarahkan orang ke ruang pameran, jadi masalahnya adalah pengunjung hanya berhenti di halaman. Teks tidak menyebut kerusakan ataupun kehilangan pendapatan."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p9-5",
+      "stem": "Bacalah kalimat-kalimat berikut.\n\n(1) Setelah itu, biji dijemur sampai kering.\n(2) Pengolahan kakao dimulai dengan memecah buahnya.\n(3) Biji yang sudah kering siap dijual.\n(4) Biji di dalamnya lalu difermentasi selama beberapa hari.\n\nUrutan yang membentuk paragraf padu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "(2), (1), (4), (3)",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "(4), (2), (1), (3)",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "(2), (4), (1), (3)",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "(2), (4), (3), (1)",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "(3), (2), (4), (1)",
+          "points": 0
+        }
+      ],
+      "explanation": "Kalimat (2) membuka proses. Kata \"di dalamnya\" pada (4) merujuk buah yang dipecah, \"setelah itu\" pada (1) mengikuti fermentasi, dan (3) menutup dengan biji yang sudah kering."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p9-6",
+      "stem": "Kata \"mereka\" dalam kalimat \"Para petani menemui pegawai dinas ketika mereka selesai rapat\" menimbulkan masalah karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "seharusnya diganti dengan \"dia\" karena yang dimaksud adalah satu kelompok",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "dapat merujuk kepada petani atau pegawai dinas",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "merupakan bentuk tidak baku dari kata \"orang-orang\"",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "harus diletakkan pada awal kalimat supaya sesuai dengan aturan tata bahasa",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "tidak boleh dipakai untuk menggantikan orang dalam kalimat resmi",
+          "points": 0
+        }
+      ],
+      "explanation": "Kata ganti harus memiliki rujukan yang jelas. Perbaikannya, misalnya: \"Para petani menemui pegawai dinas setelah pegawai itu selesai rapat.\""
+    }
+  ]
+}

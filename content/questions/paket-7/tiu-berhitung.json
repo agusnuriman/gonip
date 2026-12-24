@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Berhitung",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-berhitung-p7-1",
+      "stem": "Hasil dari 1,25 × 64 − 3/4 × 40 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "110",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "30",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "50",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "55",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "45",
+          "points": 0
+        }
+      ],
+      "explanation": "1,25 × 64 = 80 dan 3/4 × 40 = 30. Jadi 80 − 30 = 50."
+    },
+    {
+      "slug": "tiu-berhitung-p7-2",
+      "stem": "Jika 2/5 dari a adalah 36 dan b setengah dari a, maka nilai b adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "45",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "72",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "18",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "90",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "36",
+          "points": 0
+        }
+      ],
+      "explanation": "a = 36 × 5/2 = 90. Karena b setengah dari a, b = 45."
+    },
+    {
+      "slug": "tiu-berhitung-p7-3",
+      "stem": "Hasil dari 3⁴ ÷ 9 + √144 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "13",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "15",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "27",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "21",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "24",
+          "points": 0
+        }
+      ],
+      "explanation": "3⁴ = 81, sehingga 81 ÷ 9 = 9. √144 = 12. Jumlahnya 9 + 12 = 21."
+    },
+    {
+      "slug": "tiu-berhitung-p7-4",
+      "stem": "Hasil dari 48 × 25 ÷ 15 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "72",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "80",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "75",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "90",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "60",
+          "points": 0
+        }
+      ],
+      "explanation": "48 × 25 = 1.200, lalu 1.200 ÷ 15 = 80."
+    }
+  ]
+}

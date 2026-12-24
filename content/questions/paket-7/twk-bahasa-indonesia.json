@@ -1,0 +1,201 @@
+{
+  "section": "TWK",
+  "topic": "Bahasa Indonesia",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-bahasa-indonesia-p7-1",
+      "stem": "Penulisan partikel \"pun\" yang tepat terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meski pun lelah, ia tetap menyelesaikan tugasnya.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Mereka tetap berangkat walau pun hujan turun.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Apa pun hasilnya, kami menerimanya dengan ikhlas.",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Apapun hasilnya, kami menerimanya dengan ikhlas.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Siapapun boleh mengikuti kegiatan bakti sosial itu.",
+          "points": 0
+        }
+      ],
+      "explanation": "Partikel \"pun\" ditulis terpisah dari kata di depannya, seperti \"apa pun\" dan \"siapa pun\". Pada kata penghubung seperti \"walaupun\" dan \"meskipun\", penulisannya serangkai.",
+      "reference": "EYD Edisi V, Badan Bahasa, ejaan.kemendikdasmen.go.id: Partikel, butir 2 dan 3."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p7-2",
+      "stem": "Penulisan yang memakai tanda hubung dengan benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "lomba seIndonesia",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "lomba se Indonesia",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "lomba se-Indonesia",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "lomba Se-indonesia",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "lomba-se Indonesia",
+          "points": 0
+        }
+      ],
+      "explanation": "Tanda hubung merangkai awalan \"se-\" dengan kata yang diawali huruf kapital, sehingga ditulis \"se-Indonesia\".",
+      "reference": "EYD Edisi V, Badan Bahasa, ejaan.kemendikdasmen.go.id: Tanda Hubung."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p7-3",
+      "stem": "Kata \"signifikan\" dalam kalimat \"Penurunan harga itu berdampak signifikan bagi petani\" paling tepat diganti dengan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "sementara",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "seketika",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "tersembunyi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "berarti",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "mendadak",
+          "points": 0
+        }
+      ],
+      "explanation": "Signifikan berarti penting atau berarti. Kata \"seketika\" dan \"mendadak\" berkaitan dengan waktu, bukan besarnya dampak."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p7-4",
+      "stem": "Bacalah paragraf berikut.\n\nTaman baca di Kampung Sari dibuka setiap sore. Pada awalnya, anak-anak datang hanya untuk memakai internet gratis. Pengelola lalu meminta setiap anak menceritakan satu halaman buku sebelum memakai komputer. Setelah tiga bulan, sebagian anak meminjam buku tanpa diminta.\n\nPesan yang paling sesuai dengan paragraf tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "internet gratis selalu membuat anak-anak tidak mau membaca buku lagi",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "taman baca sebaiknya tidak menyediakan komputer supaya anak-anak rajin membaca",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "minat membaca dapat tumbuh dari kebiasaan kecil yang dilakukan terus-menerus",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "anak-anak hanya mau membaca apabila memperoleh hadiah berupa uang dari pengelola",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "semua anak di Kampung Sari sekarang gemar membaca buku",
+          "points": 0
+        }
+      ],
+      "explanation": "Syarat kecil yang dilakukan berulang membuat sebagian anak membaca atas kemauan sendiri. Teks menyebut \"sebagian\", jadi tidak dapat disimpulkan bahwa semua anak gemar membaca."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p7-5",
+      "stem": "Bacalah teks berikut.\n\n\"Banyak orang menganggap kerja dari rumah menurunkan hasil kerja. Namun, di kantor kami, jumlah berkas yang selesai naik 12% sejak cara itu diterapkan. Jadi, anggapan itu tidak selalu benar.\"\n\nFungsi kalimat kedua dalam teks tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memberi contoh kantor lain yang mengalami penurunan hasil kerja",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "memberi bukti yang membantah anggapan pada kalimat pertama",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "menyimpulkan seluruh isi teks secara singkat bagi pembaca yang terburu-buru",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "mengulang isi kalimat pertama dengan kata-kata yang berbeda supaya lebih jelas",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menjelaskan alasan banyak orang memiliki anggapan pada kalimat pertama",
+          "points": 0
+        }
+      ],
+      "explanation": "Kata \"namun\" menandai pertentangan, dan angka 12% menjadi buktinya. Simpulan baru muncul pada kalimat ketiga yang diawali \"jadi\"."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p7-6",
+      "stem": "Kalimat yang subjeknya jelas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pelatihan itu meningkatkan kemampuan para petani.",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Dengan pelatihan itu meningkatkan kemampuan para petani.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Bagi para petani yang mengikuti pelatihan mendapat sertifikat.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Kepada peserta pelatihan diharapkan membawa alat tulis sendiri.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Dalam pelatihan itu memberikan kemampuan baru kepada petani.",
+          "points": 0
+        }
+      ],
+      "explanation": "Kata depan di awal kalimat, seperti \"dengan\", \"bagi\", \"dalam\", dan \"kepada\", membuat subjeknya kabur. Pada kalimat yang tepat, \"pelatihan itu\" adalah subjek."
+    }
+  ]
+}

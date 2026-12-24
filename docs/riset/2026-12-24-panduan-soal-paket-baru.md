@@ -20,6 +20,9 @@ Kaidah ejaan dicocokkan dengan [EYD Edisi V](https://ejaan.kemendikdasmen.go.id/
 - Perubahan sila pertama, 18 Agustus 1945: [KPU Kabupaten Tolikara](https://kab-tolikara.kpu.go.id/blog/read/7972_hasil-sidang-ppki-18-19-22-agustus-1945-lengkap-dan-rinci).
 - Berakhirnya RIS, 17 Agustus 1950: [jurnal Historia UPI](https://ejournal.upi.edu/index.php/historia/article/viewFile/15775/9463).
 - Konferensi Asia Afrika 1955 dan Dasasila Bandung (paket-6): [Kompas](https://bandung.kompas.com/read/2023/05/02/220805178/dasasila-bandung-isi-sejarah-dan-tokoh-penting-kaa-1955?page=all). Tanggal penutupannya berbeda antar sumber, jadi soalnya hanya menyebut April 1955.
+- Rengasdengklok (paket-7): [Museum Pendidikan Nasional UPI](https://museumpendidikannasional.upi.edu/16-agustus-1945-rengasdengklok-soekarno-hatta-dan-perumusan-naskah-proklamasi/).
+- Konferensi Meja Bundar (paket-7): [Kompas](https://www.kompas.com/tren/read/2023/09/01/074500765/latar-belakang-dan-hasil-konferensi-meja-bundar-belanda-mengakui-kedaulatan).
+- Pertempuran Surabaya (paket-7): [CNN Indonesia](https://www.cnnindonesia.com/nasional/20260813202618-20-1392036/kemerdekaan-ri-dari-medan-perang-ke-meja-perundingan).
 - Rumusan Sumpah Pemuda: [detikEdu](https://www.detik.com/edu/detikpedia/d-7004554/keputusan-kongres-pemuda-ii-awal-mula-sumpah-pemuda/amp).
 
 Situs latihan soal hanya dilihat untuk mengenali bentuk soal yang lazim, misalnya silogisme berkuantor, penempatan jadwal, dan dilema kerja TKP. Tidak ada soal yang disalin.
@@ -35,4 +38,4 @@ Situs latihan soal hanya dilihat untuk mengenali bentuk soal yang lazim, misalny
 
 ## Menerbitkan paket
 
-Paket-2 sampai paket-6 diterbitkan pada 24 Desember 2026. Paket berikutnya dimulai sebagai `draft`. Setelah ditinjau, ubah `status` di berkas paket itu menjadi `published`, termasuk `status` paket yang sama di `scripts/generate-figural.ts`, lalu jalankan `pnpm prod:seed`.
+Paket-2 sampai paket-10 berstatus `published` sejak 24 Desember 2026. Paket berikutnya dimulai sebagai `draft`. Setelah ditinjau, ubah `status` di berkas paket itu menjadi `published`, termasuk `status` paket yang sama di `scripts/generate-figural.ts`, lalu jalankan `pnpm prod:seed`.

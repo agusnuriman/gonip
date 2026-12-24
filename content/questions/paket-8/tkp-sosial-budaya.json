@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Sosial Budaya",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-sosial-budaya-p8-1",
+      "stem": "Anda pindah ke perumahan yang warganya sangat tertutup dan jarang saling menyapa. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencari perumahan lain yang warganya lebih ramah",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memperkenalkan diri kepada tetangga terdekat pada pekan pertama",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengikuti kegiatan warga apabila suatu saat ada undangan dari pengurus lingkungan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mulai menyapa tetangga dan mengusulkan kegiatan kecil yang mudah diikuti",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyesuaikan diri dengan tidak menyapa siapa pun",
+          "points": 2
+        }
+      ],
+      "explanation": "Langkah kecil dari Anda dapat mengubah kebiasaan lingkungan. Memperkenalkan diri adalah awal yang baik, dan kegiatan bersama membuatnya berlanjut."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p8-2",
+      "stem": "Seorang rekan menolak makan bersama karena sedang berpuasa menurut keyakinannya. Rekan lain menggodanya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menemaninya berbincang supaya ia tidak terlalu memperhatikan orang yang sedang makan",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menyarankannya beristirahat di ruangan lain",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta maaf kepadanya atas godaan rekan-rekan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menghentikan godaan itu dengan santun dan mengajak rekan-rekan makan di tempat lain",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Membujuknya makan sedikit karena tidak ada yang melihat",
+          "points": 1
+        }
+      ],
+      "explanation": "Menghentikan godaan dan berpindah tempat menghormati ibadahnya tanpa mengucilkan. Memintanya pindah ruangan membebankan penyesuaian kepada orang yang beribadah."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p8-3",
+      "stem": "Kota Anda menerima pengungsi dari daerah konflik. Beredar kabar mereka membawa kejahatan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencari data resminya dan mengajak warga berkenalan melalui kegiatan bersama",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan kepada warga bahwa kabar itu belum terbukti",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menghindari daerah tempat para pengungsi tinggal",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan warga tetap waspada sambil menunggu penjelasan dari aparat keamanan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Ikut menyebarkan kabar itu supaya warga berhati-hati",
+          "points": 1
+        }
+      ],
+      "explanation": "Data membantah kabar bohong, dan perkenalan mengurangi rasa takut. Menyampaikan bahwa kabar belum terbukti benar, tetapi rasa curiga belum hilang."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p8-4",
+      "stem": "Dalam keluarga Anda, anak perempuan selalu diminta mengalah dalam urusan sekolah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membantu mencarikan beasiswa bagi anak perempuan itu",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menasihati anak perempuan itu supaya bersabar sampai saudaranya selesai bersekolah",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menganggapnya kebiasaan keluarga yang sudah berlangsung lama",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengajak keluarga membahas kesempatan yang sama sesuai minat dan kemampuan setiap anak",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyarankannya mempelajari pekerjaan rumah tangga saja",
+          "points": 1
+        }
+      ],
+      "explanation": "Percakapan keluarga mengubah kebiasaan yang menjadi sumber ketidakadilan. Beasiswa menolong anak itu, tetapi pandangan keluarga belum berubah."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p8-5",
+      "stem": "Kelompok musik tradisional meminta ruang latihan di kantor kecamatan pada malam hari. Sebagian pegawai keberatan karena repot. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolaknya karena kantor bukan tempat berkesenian",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyepakati jadwal, aturan pemakaian, dan penanggung jawab dari kelompok itu",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Membantu mereka mencari tempat latihan lain yang dekat dengan kantor kecamatan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta mereka membayar sewa supaya pegawai tidak keberatan",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengizinkannya pada hari ketika petugas jaga memang bertugas",
+          "points": 4
+        }
+      ],
+      "explanation": "Aturan yang jelas mendukung budaya setempat tanpa membebani pegawai. Mencarikan tempat lain menolong, tetapi melepaskan peran kantor."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p8-6",
+      "stem": "Teman Anda membuat konten yang meniru cara bicara penyandang disabilitas untuk melucu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan kepadanya bahwa konten itu menyakiti dan memintanya menghapusnya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menuliskan komentar tertawa supaya ia tidak tersinggung",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Tidak menyukai dan tidak membagikan konten itu di akun media sosial Anda",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Membagikannya karena banyak orang menganggapnya lucu",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyarankannya membuat konten yang mengajak penyandang disabilitas berkarya",
+          "points": 4
+        }
+      ],
+      "explanation": "Teguran dari teman lebih mudah diterima dan menghentikan penghinaan. Usul konten lain bermanfaat sesudahnya, tetapi konten yang menyakiti perlu dihapus dahulu."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p8-7",
+      "stem": "Pada rapat adat, Anda diminta duduk di tempat yang menurut kebiasaan setempat bagi tamu kehormatan, dan Anda merasa sungkan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta duduk bersama warga lain dan menjelaskan alasan Anda dengan santun",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Memindahkan kursi Anda sendiri ke bagian belakang",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menolaknya karena semua orang harus duduk setara",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menerimanya dengan hormat setelah menanyakan tata krama yang perlu diikuti",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menerimanya dan mengucapkan terima kasih kepada tuan rumah",
+          "points": 4
+        }
+      ],
+      "explanation": "Menerima kehormatan dengan memahami tata kramanya menghargai tuan rumah. Menolak, meskipun karena rendah hati, dapat dipahami sebagai penolakan terhadap sambutan mereka."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p8-8",
+      "stem": "Menurut Anda, orang tua dapat menumbuhkan sikap menghargai perbedaan terutama melalui ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pembatasan pergaulan anak sampai ia dewasa",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Sekolah yang murid-muridnya berasal dari satu latar belakang",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Teladan dalam cara mereka berbicara tentang dan bergaul dengan orang lain",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Aturan tegas yang melarang anak mengejek teman yang berbeda dengan dirinya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Cerita dan buku yang menampilkan beragam budaya",
+          "points": 4
+        }
+      ],
+      "explanation": "Anak meniru sikap yang dilihatnya setiap hari. Buku memperluas wawasan dan aturan memberi batas, tetapi keduanya lemah tanpa teladan."
+    }
+  ]
+}

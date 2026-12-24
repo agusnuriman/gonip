@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Silogisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-silogisme-p9-1",
+      "stem": "Semua peserta magang memakai kartu tamu. Tidak ada pemakai kartu tamu yang boleh masuk ruang server. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak ada peserta magang yang boleh masuk ruang server",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Semua pemakai kartu tamu adalah peserta magang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua yang boleh masuk ruang server memakai kartu tamu",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian peserta magang tidak memakai kartu tamu",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian peserta magang boleh masuk ruang server",
+          "points": 0
+        }
+      ],
+      "explanation": "Setiap peserta magang adalah pemakai kartu tamu, dan tidak satu pun pemakai kartu tamu boleh masuk. Pemakai kartu tamu belum tentu semuanya peserta magang."
+    },
+    {
+      "slug": "tiu-silogisme-p9-2",
+      "stem": "Jika stok habis, maka toko memesan barang. Jika toko memesan barang, maka gudang tidak penuh. Gudang penuh. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toko memesan barang meskipun gudang penuh",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Stok habis, tetapi toko tidak memesan barang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Toko memesan barang",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Stok habis",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Stok tidak habis",
+          "points": 5
+        }
+      ],
+      "explanation": "Gudang penuh, jadi toko tidak memesan barang. Karena toko tidak memesan, stok tidak habis."
+    },
+    {
+      "slug": "tiu-silogisme-p9-3",
+      "stem": "Sebagian pedagang pasar adalah anggota koperasi. Semua anggota koperasi menabung setiap bulan. Tidak ada orang yang menabung setiap bulan yang meminjam kepada rentenir. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian pedagang pasar tidak meminjam kepada rentenir",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Semua pedagang pasar menabung setiap bulan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua yang menabung setiap bulan adalah anggota koperasi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian pedagang pasar meminjam kepada rentenir",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Tidak ada pedagang pasar yang meminjam kepada rentenir",
+          "points": 0
+        }
+      ],
+      "explanation": "Pedagang yang menjadi anggota koperasi menabung setiap bulan, sehingga tidak meminjam kepada rentenir. Pedagang yang bukan anggota tidak diketahui."
+    },
+    {
+      "slug": "tiu-silogisme-p9-4",
+      "stem": "Ketua panitia adalah Dewi atau Farah, tetapi bukan keduanya. Jika Dewi menjadi ketua, maka rapat diadakan di Solo. Rapat tidak diadakan di Solo. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Farah menjadi ketua panitia",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Farah tidak menjadi ketua panitia",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Dewi dan Farah sama-sama tidak menjadi ketua",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Rapat diadakan di Solo karena Farah menjadi ketua",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Dewi menjadi ketua panitia",
+          "points": 0
+        }
+      ],
+      "explanation": "Rapat tidak di Solo berarti Dewi bukan ketua. Karena salah satunya pasti ketua, ketuanya adalah Farah."
+    }
+  ]
+}

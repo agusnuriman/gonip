@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Soal Cerita",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-soal-cerita-p10-1",
+      "stem": "Pedagang membeli 40 buku seharga Rp8.000 per buku. Sebanyak 35 buku dijual Rp10.000 per buku, dan sisanya Rp6.000 per buku. Keuntungannya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp60.000",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Rp50.000",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp80.000",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp55.000",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp70.000",
+          "points": 0
+        }
+      ],
+      "explanation": "Penjualannya Rp350.000 + Rp30.000 = Rp380.000. Modalnya Rp320.000. Keuntungannya Rp60.000."
+    },
+    {
+      "slug": "tiu-soal-cerita-p10-2",
+      "stem": "Bus A berangkat setiap 12 menit dan bus B setiap 18 menit. Keduanya berangkat bersama pukul 06.00. Keduanya berangkat bersama lagi untuk pertama kali setelah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "48 menit",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "36 menit",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "54 menit",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "72 menit",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "30 menit",
+          "points": 0
+        }
+      ],
+      "explanation": "Kelipatan persekutuan terkecil dari 12 dan 18 adalah 36. Setelah 72 menit keduanya juga berangkat bersama, tetapi itu yang kedua kali."
+    },
+    {
+      "slug": "tiu-soal-cerita-p10-3",
+      "stem": "Pada peta berskala 1 : 250.000, jarak dua kota 6,4 cm. Jarak sebenarnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "16 km",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "12,8 km",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "1,6 km",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "160 km",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "25,6 km",
+          "points": 0
+        }
+      ],
+      "explanation": "6,4 × 250.000 = 1.600.000 cm. Karena 1 km = 100.000 cm, jaraknya 16 km."
+    },
+    {
+      "slug": "tiu-soal-cerita-p10-4",
+      "stem": "Sebuah kantong berisi 5 bola merah, 3 bola biru, dan 4 bola hijau. Satu bola diambil acak. Peluang bola yang terambil bukan hijau adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/3",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "3/4",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "1/2",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "2/3",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "5/12",
+          "points": 0
+        }
+      ],
+      "explanation": "Bola yang bukan hijau 5 + 3 = 8 dari 12 bola. Peluangnya 8/12 = 2/3."
+    }
+  ]
+}

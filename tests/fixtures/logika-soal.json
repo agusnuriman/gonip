@@ -1148,5 +1148,925 @@
    "",
    ""
   ]
+ },
+ "tiu-silogisme-p7-1": {
+  "rumus": "set A,B,C | all A B; not C B",
+  "opsi": [
+   "no A C",
+   "not C A",
+   "all B A",
+   "no C A",
+   "some C A"
+  ]
+ },
+ "tiu-silogisme-p7-2": {
+  "rumus": "prop p,q,r | !p||q; !q||!r; r",
+  "opsi": [
+   "q&&r",
+   "p&&!q",
+   "q",
+   "!p",
+   "p||q"
+  ]
+ },
+ "tiu-silogisme-p7-3": {
+  "rumus": "set A,B,C,D | all A B; some A C; no C D",
+  "opsi": [
+   "no A D",
+   "some A D",
+   "no B D",
+   "all C B",
+   "not B D"
+  ]
+ },
+ "tiu-silogisme-p7-4": {
+  "rumus": "prop p,q | !p||q; p",
+  "opsi": [
+   "false",
+   "p&&!q",
+   "q&&!p",
+   "q",
+   "!q"
+  ]
+ },
+ "tiu-penalaran-analitis-p7-1": {
+  "rumus": "perm! M,P,K,H,B | M%2==0; K==M+1; B==1; H!=5",
+  "opsi": [
+   "(M!=4||(P==2||H==2))",
+   "K==5",
+   "H==4",
+   "M==2",
+   "P==5"
+  ]
+ },
+ "tiu-penalaran-analitis-p7-2": {
+  "rumus": "sub3? G,A,L,K,J,S | !(G&&A); !L||J; K!==S",
+  "opsi": [
+   "L&&J&&S",
+   "A&&K&&S",
+   "A&&L&&J",
+   "G&&L&&S",
+   "G&&A&&K"
+  ]
+ },
+ "tiu-penalaran-analitis-p7-3": {
+  "rumus": "perm! A,B,C,D,E,F | B==A+1; C==1; D>B; E==D+1; F==6",
+  "opsi": [
+   "A==3",
+   "B==3",
+   "D==3",
+   "E==3",
+   "(C==3||F==3)"
+  ]
+ },
+ "tiu-penalaran-analitis-p7-4": {
+  "rumus": "perm! K,L,M,N | K<L; M!=1&&M!=4; N==M+1",
+  "opsi": [
+   "(L==1||L==2)",
+   "L==3",
+   "L==2",
+   "L==1",
+   "(L==4||L==2)"
+  ]
+ },
+ "tiu-berhitung-p7-1": {
+  "rumus": "num 1.25*64-3/4*40",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p7-2": {
+  "rumus": "num 36/(2/5)/2",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p7-3": {
+  "rumus": "num 3**4/9+Math.sqrt(144)",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p7-4": {
+  "rumus": "num 48*25/15",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p7-1": {
+  "rumus": "num 56+25",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p7-2": {
+  "rumus": "num 69-1",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p7-3": {
+  "rumus": "num 120*6",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p7-4": {
+  "rumus": "num 15+5",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p7-1": {
+  "rumus": "rel P=2700;Q=2880",
+  "opsi": [
+   "P==Q",
+   "2*P==Q",
+   "P>Q",
+   "P==2*Q",
+   "P<Q"
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p7-2": {
+  "rumus": "var x=-2..2 | P=2*x+1;Q=x+1",
+  "opsi": [
+   "P==Q",
+   "U",
+   "P>Q",
+   "P<Q",
+   "P<=Q"
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p7-3": {
+  "rumus": "rel P=27/30;Q=34/40;R=22/25",
+  "opsi": [
+   "Q>R&&R>P",
+   "P>Q&&Q>R",
+   "P>R&&R>Q",
+   "Q>P&&P>R",
+   "R>P&&P>Q"
+  ]
+ },
+ "tiu-soal-cerita-p7-1": {
+  "rumus": "num 300/(12+8-5)",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p7-2": {
+  "rumus": "num (210000+15000)/0.9",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p7-3": {
+  "rumus": "num 78/3+2",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p7-4": {
+  "rumus": "num 120*0.4*0.75",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-silogisme-p8-1": {
+  "rumus": "set A,B,C | no A B; some C B",
+  "opsi": [
+   "not C A",
+   "all A C",
+   "no C A",
+   "some C A",
+   "all B C"
+  ]
+ },
+ "tiu-silogisme-p8-2": {
+  "rumus": "prop p,q,r,s | !(p||q)||r; !r; q||s",
+  "opsi": [
+   "p&&!q",
+   "q&&s",
+   "!s",
+   "!p&&s",
+   "p||q"
+  ]
+ },
+ "tiu-silogisme-p8-3": {
+  "rumus": "set A,B,C,D | all A B; all B C; some D A",
+  "opsi": [
+   "all D C",
+   "all D C",
+   "some D C",
+   "not D B",
+   "all C A"
+  ]
+ },
+ "tiu-silogisme-p8-4": {
+  "rumus": "prop p,q,r | !p||q; p||r; !q",
+  "opsi": [
+   "p",
+   "r&&!p",
+   "!r",
+   "!p&&!r",
+   "p&&r"
+  ]
+ },
+ "tiu-penalaran-analitis-p8-1": {
+  "rumus": "perm! P,Q,R,S,T,U | P==3; Math.abs(Q-P)==1; R==1||R==6; S==T+1; U==1",
+  "opsi": [
+   "T==5",
+   "S==5",
+   "Q==4",
+   "Math.abs(Q-R)==1",
+   "Math.abs(S-P)==1"
+  ]
+ },
+ "tiu-penalaran-analitis-p8-2": {
+  "rumus": "sub3? A,B,C,D,E,F | !A||B; !(C&&D); E!==F",
+  "opsi": [
+   "A&&B&&F",
+   "B&&C&&D",
+   "A&&C&&E",
+   "C&&D&&E",
+   "B&&E&&F"
+  ]
+ },
+ "tiu-penalaran-analitis-p8-3": {
+  "rumus": "perm! V,W,X,Y,Z | V<W; X>Z; Y==V+1&&W==Y+1; Z==1; X==5",
+  "opsi": [
+   "V==4",
+   "W==4",
+   "X==4",
+   "Y==4",
+   "Z==4"
+  ]
+ },
+ "tiu-penalaran-analitis-p8-4": {
+  "rumus": "perm! M,B,H,U,P | M<B; H==B+1; P==2; Math.abs(U-P)!=1",
+  "opsi": [
+   "M==1",
+   "M==2",
+   "M==3",
+   "M==4",
+   "M==5"
+  ]
+ },
+ "tiu-berhitung-p8-1": {
+  "rumus": "num 0.15*240+5/8*48",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p8-2": {
+  "rumus": "num 3.5-1.75+0.25",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p8-3": {
+  "rumus": "num 90/1.25",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p8-4": {
+  "rumus": "num 144/8-8",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p8-1": {
+  "rumus": "num 22+6",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p8-2": {
+  "rumus": "num 26*2",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p8-3": {
+  "rumus": "num 6/9",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p8-4": {
+  "rumus": "num 15+5",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p8-1": {
+  "rumus": "rel P=216;Q=9*8*3",
+  "opsi": [
+   "P<Q",
+   "P>Q",
+   "P==Q+18",
+   "P==Q",
+   "2*P==Q"
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p8-2": {
+  "rumus": "var x=1..6 | P=10-x;Q=3",
+  "opsi": [
+   "P>Q",
+   "P==Q",
+   "P<Q",
+   "P==Q+1",
+   "U"
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p8-3": {
+  "rumus": "rel P=180000/8;Q=132000/6;R=115000/5",
+  "opsi": [
+   "P>R&&R>Q",
+   "R>P&&P>Q",
+   "Q>P&&P>R",
+   "P>Q&&Q>R",
+   "Q>R&&R>P"
+  ]
+ },
+ "tiu-soal-cerita-p8-1": {
+  "rumus": "num 24",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p8-2": {
+  "rumus": "num 35000*3/5*2",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p8-3": {
+  "rumus": "num 36*4/9+4",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p8-4": {
+  "rumus": "num 260/4",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-silogisme-p9-1": {
+  "rumus": "set A,B,C | all A B; no B C",
+  "opsi": [
+   "no A C",
+   "all B A",
+   "all C B",
+   "not A B",
+   "some A C"
+  ]
+ },
+ "tiu-silogisme-p9-2": {
+  "rumus": "prop p,q,r | !p||q; !q||!r; r",
+  "opsi": [
+   "q&&r",
+   "p&&!q",
+   "q",
+   "p",
+   "!p"
+  ]
+ },
+ "tiu-silogisme-p9-3": {
+  "rumus": "set A,B,C,D | some A B; all B C; no C D",
+  "opsi": [
+   "not A D",
+   "all A C",
+   "all C B",
+   "some A D",
+   "no A D"
+  ]
+ },
+ "tiu-silogisme-p9-4": {
+  "rumus": "prop p,q,r | (p||q)&&!(p&&q); !p||r; !r",
+  "opsi": [
+   "q",
+   "!q",
+   "!p&&!q",
+   "q&&r",
+   "p"
+  ]
+ },
+ "tiu-penalaran-analitis-p9-1": {
+  "rumus": "perm! M,N,O,P,R | M<N; O==3; P==O+1; R!=1&&R!=5",
+  "opsi": [
+   "M==O-1",
+   "R==P+1",
+   "N==P-1",
+   "M==2",
+   "N==5"
+  ]
+ },
+ "tiu-penalaran-analitis-p9-2": {
+  "rumus": "sub3! A,B,C,D,E,F | A; !(A&&B); !C||D; E===F; !E",
+  "opsi": [
+   "B&&C",
+   "D&&F",
+   "C&&D",
+   "C&&F",
+   "B&&D"
+  ]
+ },
+ "tiu-penalaran-analitis-p9-3": {
+  "rumus": "perm? K,L,M,N,O | K!=1&&K!=5; M==L+1; N>K",
+  "opsi": [
+   "M==1&&L==2&&K==3&&N==4&&O==5",
+   "L==1&&M==2&&N==3&&K==4&&O==5",
+   "L==1&&M==2&&K==3&&N==4&&O==5",
+   "O==1&&K==2&&L==3&&N==4&&M==5",
+   "K==1&&L==2&&M==3&&N==4&&O==5"
+  ]
+ },
+ "tiu-penalaran-analitis-p9-4": {
+  "rumus": "perm! K,H,M,A,U | A==3; K==A-1; H>M; U!=5",
+  "opsi": [
+   "M==1",
+   "U==1",
+   "M==K-1",
+   "U==4",
+   "H==5"
+  ]
+ },
+ "tiu-berhitung-p9-1": {
+  "rumus": "num 0.36*250-2/5*75",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p9-2": {
+  "rumus": "num 48+18",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p9-3": {
+  "rumus": "num 13+25*2-3",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p9-4": {
+  "rumus": "num 450/15*0.2",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p9-1": {
+  "rumus": "num 79*2+1",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p9-2": {
+  "rumus": "num 55-10",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p9-3": {
+  "rumus": "num 19+31",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p9-4": {
+  "rumus": "num 12*2",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p9-1": {
+  "rumus": "rel P=90;Q=232*3/8",
+  "opsi": [
+   "P<Q",
+   "2*P==Q",
+   "P==Q+5",
+   "P>Q",
+   "P==Q"
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p9-2": {
+  "rumus": "var x=2..5 | P=x*x;Q=4*x-3",
+  "opsi": [
+   "P<Q",
+   "P>Q",
+   "P==Q-1",
+   "U",
+   "P==Q"
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p9-3": {
+  "rumus": "rel P=90/6;Q=112/8;R=80/5",
+  "opsi": [
+   "P<Q&&Q<R",
+   "Q<P&&P<R",
+   "Q<R&&R<P",
+   "P<R&&R<Q",
+   "R<P&&P<Q"
+  ]
+ },
+ "tiu-soal-cerita-p9-1": {
+  "rumus": "num 8*9/6",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p9-2": {
+  "rumus": "num 450000*0.8*0.9",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p9-3": {
+  "rumus": "num 25*75.2-24*75",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p9-4": {
+  "rumus": "num 180*10/3",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-silogisme-p10-1": {
+  "rumus": "set A,B,C | all A B; some A C",
+  "opsi": [
+   "all B A",
+   "some B C",
+   "all C A",
+   "not A B",
+   "all B C"
+  ]
+ },
+ "tiu-silogisme-p10-2": {
+  "rumus": "prop p,q,r | !p||q; !q||r; !r",
+  "opsi": [
+   "p&&!r",
+   "!p&&q",
+   "!p&&!q",
+   "p||q",
+   "p&&!q"
+  ]
+ },
+ "tiu-silogisme-p10-3": {
+  "rumus": "set A,B,C,D | no A B; all C A; some D C",
+  "opsi": [
+   "not D B",
+   "all A C",
+   "no D B",
+   "all D A",
+   "some C B"
+  ]
+ },
+ "tiu-silogisme-p10-4": {
+  "rumus": "prop p,q,s,t | p||q; !q||t; !p||s; !t",
+  "opsi": [
+   "q&&s",
+   "!s",
+   "p&&s",
+   "!p&&!q",
+   "q&&!t"
+  ]
+ },
+ "tiu-penalaran-analitis-p10-1": {
+  "rumus": "perm! A,B,C,D,E | C==5; B==A+1; D==E+1; B!=2",
+  "opsi": [
+   "B==D+1",
+   "E==3",
+   "A==1",
+   "A==C-1",
+   "D==2"
+  ]
+ },
+ "tiu-penalaran-analitis-p10-2": {
+  "rumus": "sub3! P,Q,R,S,T,U | !(P&&Q); !R||S; !U||Q; P&&T",
+  "opsi": [
+   "Q",
+   "R",
+   "S",
+   "U",
+   "Q||U"
+  ]
+ },
+ "tiu-penalaran-analitis-p10-3": {
+  "rumus": "perm! A,B,C,D,E,F | A==1; D==6; F==C+1; B>F; Math.abs(E-A)==1",
+  "opsi": [
+   "Math.abs(C-D)==1",
+   "Math.abs(E-F)==1",
+   "F==3",
+   "Math.abs(B-D)==1",
+   "B<C"
+  ]
+ },
+ "tiu-penalaran-analitis-p10-4": {
+  "rumus": "perm? G,H,I,J,K | G<H; I!=1; J==K+1",
+  "opsi": [
+   "G==1&&K==2&&H==3&&J==4&&I==5",
+   "I==1&&G==2&&K==3&&J==4&&H==5",
+   "G==1&&J==2&&K==3&&H==4&&I==5",
+   "H==1&&K==2&&J==3&&I==4&&G==5",
+   "G==1&&K==2&&J==3&&I==4&&H==5"
+  ]
+ },
+ "tiu-berhitung-p10-1": {
+  "rumus": "num 7/8*96-0.15*140",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p10-2": {
+  "rumus": "num 24*35/100+1.6",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p10-3": {
+  "rumus": "num 6+2.5",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-berhitung-p10-4": {
+  "rumus": "num 2*15+1",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p10-1": {
+  "rumus": "num 35+13",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p10-2": {
+  "rumus": "num 17-2",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p10-3": {
+  "rumus": "num 15*3",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-deret-angka-p10-4": {
+  "rumus": "num 14+8",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p10-1": {
+  "rumus": "rel P=4*14;Q=2*(18+11)",
+  "opsi": [
+   "P==2*Q",
+   "P>Q",
+   "P==Q+2",
+   "P<Q",
+   "P==Q"
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p10-2": {
+  "rumus": "var x=3..9 | P=4*x;Q=5*x-2",
+  "opsi": [
+   "P==Q",
+   "P>Q",
+   "P==Q-1",
+   "U",
+   "P<Q"
+  ]
+ },
+ "tiu-perbandingan-kuantitatif-p10-3": {
+  "rumus": "rel P=200000*0.85;Q=180000*0.95;R=240000*0.7",
+  "opsi": [
+   "P<Q&&Q<R",
+   "Q<P&&P<R",
+   "R<P&&P<Q",
+   "R<Q&&Q<P",
+   "P<R&&R<Q"
+  ]
+ },
+ "tiu-soal-cerita-p10-1": {
+  "rumus": "num 35*10000+5*6000-40*8000",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p10-2": {
+  "rumus": "num 36",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p10-3": {
+  "rumus": "num 6.4*250000/100000",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "tiu-soal-cerita-p10-4": {
+  "rumus": "num 8/12",
+  "opsi": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
  }
 }

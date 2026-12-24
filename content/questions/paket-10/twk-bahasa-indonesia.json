@@ -1,0 +1,201 @@
+{
+  "section": "TWK",
+  "topic": "Bahasa Indonesia",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-bahasa-indonesia-p10-1",
+      "stem": "Penulisan dengan tanda hubung yang benar terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lagu itu populer pada tahun 1990an di kota ini.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Lomba itu diikuti pelajar ber-KTP Surabaya.",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Lomba itu diikuti pelajar berKTP Surabaya.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Lomba itu diikuti pelajar ber KTP Surabaya.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Ia menempati peringkat ke 2 se Jawa Timur.",
+          "points": 0
+        }
+      ],
+      "explanation": "Tanda hubung merangkaikan imbuhan dengan huruf kapital atau singkatan (ber-KTP), angka dengan \"-an\" (1990-an), \"ke-\" dengan angka (ke-2), dan \"se-\" dengan huruf kapital (se-Jawa Timur).",
+      "reference": "EYD Edisi V, Badan Bahasa, ejaan.kemendikdasmen.go.id: Tanda Hubung."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p10-2",
+      "stem": "Pemakaian tanda titik dua yang tepat terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Peserta harus membawa: pensil, penghapus, dan kartu ujian.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Peserta membawa pensil, penghapus: dan kartu ujian.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Peserta yang membawa: pensil boleh masuk ke ruang ujian.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Peserta: membawa pensil, penghapus, dan kartu ujian.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Peserta membawa tiga benda: pensil, penghapus, dan kartu ujian.",
+          "points": 5
+        }
+      ],
+      "explanation": "Titik dua dipakai pada akhir pernyataan lengkap yang diikuti perincian. Titik dua tidak dipakai bila perincian itu merupakan pelengkap yang mengakhiri pernyataan, seperti setelah kata \"membawa\".",
+      "reference": "EYD Edisi V, Badan Bahasa, ejaan.kemendikdasmen.go.id: Tanda Titik Dua."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p10-3",
+      "stem": "Bacalah kalimat berikut.\n\n\"Para hadirin sekalian dipersilakan berdiri.\"\n\nKalimat itu tidak hemat karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kata \"hadirin\" hanya boleh dipakai untuk satu orang tamu",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "kalimat itu tidak memiliki subjek sehingga tidak jelas siapa yang harus berdiri",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kata \"dipersilakan\" seharusnya ditulis \"dipersilahkan\" sesuai dengan bentuk bakunya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kata \"berdiri\" tidak dapat dipakai bersama dengan kata kerja yang berawalan \"di-\"",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "\"para\", \"hadirin\", dan \"sekalian\" sama-sama menunjukkan jumlah banyak",
+          "points": 5
+        }
+      ],
+      "explanation": "\"Hadirin\" sudah berarti semua orang yang hadir. Cukup ditulis \"Hadirin dipersilakan berdiri.\" Bentuk bakunya memang \"dipersilakan\", dari kata dasar \"sila\"."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p10-4",
+      "stem": "Bacalah paragraf berikut.\n\nPada tahun pertama, kebun sekolah hanya menghasilkan dua karung sayur. Sebagian guru menganggapnya gagal. Akan tetapi, kepala sekolah menunjukkan catatan lain: siswa yang mengurus kebun jarang membolos, dan nilai pelajaran ilmu alam mereka naik.\n\nKepala sekolah menunjukkan catatan itu untuk menyampaikan bahwa ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "siswa yang tidak mengurus kebun akan memperoleh nilai ilmu alam yang lebih rendah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "guru yang menganggap kebun itu gagal belum pernah ikut mengurusnya bersama siswa",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "hasil panen dua karung sayur sebenarnya sudah melebihi target yang ditetapkan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "keberhasilan kebun tidak hanya diukur dari hasil panennya",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "kebun sekolah sebaiknya diperluas pada tahun kedua",
+          "points": 0
+        }
+      ],
+      "explanation": "Ia membalas penilaian \"gagal\" dengan manfaat yang tidak terlihat pada panen, yaitu kehadiran dan nilai. Teks tidak menyebut target panen ataupun rencana perluasan."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p10-5",
+      "stem": "Bacalah teks berikut.\n\n\"Pengguna sepeda di kota ini naik 40% dalam setahun. Menurut saya, jalur sepeda yang ada sekarang sudah tidak memadai. Panjangnya 12 kilometer. Pemerintah sepatutnya segera menambahnya.\"\n\nBagian yang merupakan fakta adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "jalur yang tidak memadai dan perlunya penambahan jalur sepeda",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "kenaikan pengguna sepeda dan panjang jalurnya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "kenaikan pengguna sepeda dan jalur yang tidak lagi memadai",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "seluruh isi teks karena semuanya membicarakan sepeda",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "panjang jalur dan perlunya pemerintah segera menambahnya",
+          "points": 0
+        }
+      ],
+      "explanation": "Angka 40% dan 12 kilometer dapat diperiksa kebenarannya. \"Menurut saya\" dan \"sepatutnya\" menandai pendapat."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p10-6",
+      "stem": "Imbuhan yang tepat untuk melengkapi kalimat \"Petugas ... surat itu kepada penerima yang salah\" adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengirimi",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mengirimkan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "terkirim",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "berkirim",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pengiriman",
+          "points": 0
+        }
+      ],
+      "explanation": "\"Mengirimkan\" diikuti benda yang dikirim. \"Mengirimi\" diikuti penerimanya, misalnya \"mengirimi ibu surat\". \"Berkirim\" tidak diikuti objek."
+    }
+  ]
+}

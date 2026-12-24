@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Analitis",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-analitis-p8-1",
+      "stem": "Enam tamu, yaitu P, Q, R, S, T, dan U, duduk pada kursi 1 sampai 6 yang berderet. P duduk di kursi 3. Q duduk tepat di sebelah P. R duduk di salah satu ujung. S duduk di kursi yang nomornya satu lebih besar daripada kursi T. U duduk di kursi 1. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "T duduk di kursi 5",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "S duduk di kursi 5",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Q duduk di kursi 4",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Q bersebelahan dengan R",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "S bersebelahan dengan P",
+          "points": 0
+        }
+      ],
+      "explanation": "U di kursi 1, jadi R di kursi 6. Q di kursi 2 atau 4. Bila Q di kursi 4, yang tersisa kursi 2 dan 5, padahal T dan S harus berurutan. Jadi Q di kursi 2, T di kursi 4, dan S di kursi 5."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p8-2",
+      "stem": "Tiga dari enam cabang, yaitu A, B, C, D, E, dan F, akan dikunjungi. Syaratnya: bila A dikunjungi, B juga dikunjungi; C dan D tidak dikunjungi bersama; E atau F harus dikunjungi, tetapi tidak keduanya. Susunan yang memenuhi semua syarat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "A, B, F",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "B, C, D",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "A, C, E",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "C, D, E",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "B, E, F",
+          "points": 0
+        }
+      ],
+      "explanation": "A tanpa B melanggar syarat pertama. C bersama D melanggar syarat kedua. E bersama F, atau tanpa keduanya, melanggar syarat ketiga. A, B, F memenuhi semuanya."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p8-3",
+      "stem": "Lima pesawat, yaitu V, W, X, Y, dan Z, mendarat satu per satu. V mendarat sebelum W. X mendarat setelah Z. Y mendarat tepat di antara V dan W. Z mendarat pertama. X mendarat terakhir. Pesawat yang mendarat keempat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "V",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "W",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "X",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Y",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Z",
+          "points": 0
+        }
+      ],
+      "explanation": "Z pertama dan X kelima. V, Y, W berurutan mengisi urutan kedua sampai keempat. Jadi yang keempat adalah W."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p8-4",
+      "stem": "Lima warna cat, yaitu merah, biru, hijau, ungu, dan putih, dipakai untuk lima ruang yang berderet dari kiri ke kanan, satu warna per ruang. Merah berada di sebelah kiri biru. Hijau tepat di sebelah kanan biru. Putih berada di ruang kedua. Ungu tidak bersebelahan dengan putih. Ruang yang bercat merah adalah ruang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pertama",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "kedua",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "ketiga",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "keempat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "kelima",
+          "points": 0
+        }
+      ],
+      "explanation": "Putih di ruang kedua, sehingga ungu tidak di ruang pertama dan ketiga. Bila merah di ruang ketiga, biru dan hijau mengisi keempat dan kelima, dan ungu terpaksa di ruang pertama yang bersebelahan dengan putih. Jadi merah di ruang pertama."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Deret Angka",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-deret-angka-p7-1",
+      "stem": "6, 11, 21, 36, 56, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "86",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "81",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "76",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "80",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "71",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisihnya +5, +10, +15, +20, jadi berikutnya +25: 56 + 25 = 81."
+    },
+    {
+      "slug": "tiu-deret-angka-p7-2",
+      "stem": "3, 9, 8, 24, 23, 69, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "68",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "138",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "66",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "207",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "70",
+          "points": 0
+        }
+      ],
+      "explanation": "Polanya berselang: dikali 3, lalu dikurangi 1. Setelah 23 × 3 = 69, langkah berikutnya 69 − 1 = 68."
+    },
+    {
+      "slug": "tiu-deret-angka-p7-3",
+      "stem": "1, 2, 6, 24, 120, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "240",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "840",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "720",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "360",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "600",
+          "points": 0
+        }
+      ],
+      "explanation": "Pengalinya bertambah satu: ×2, ×3, ×4, ×5. Berikutnya ×6: 120 × 6 = 720."
+    },
+    {
+      "slug": "tiu-deret-angka-p7-4",
+      "stem": "50, 5, 45, 10, 40, 15, 35, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "30",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "20",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "40",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "45",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "25",
+          "points": 0
+        }
+      ],
+      "explanation": "Ada dua pola berselang. Suku ganjil 50, 45, 40, 35 dikurangi 5. Suku genap 5, 10, 15 ditambah 5, jadi berikutnya 20."
+    }
+  ]
+}

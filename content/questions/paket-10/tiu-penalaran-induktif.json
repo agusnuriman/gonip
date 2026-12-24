@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Induktif",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-induktif-p10-1",
+      "stem": "Rumah sakit yang menangani pasien paling parah memiliki angka kematian lebih tinggi daripada klinik kecil. Seorang pembaca menyimpulkan bahwa klinik kecil lebih baik mutunya. Kelemahan simpulan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "klinik kecil seharusnya memiliki angka kematian yang lebih tinggi daripada rumah sakit",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "tingkat keparahan pasien di kedua tempat tidak sama",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "angka kematian tidak dapat dihitung untuk tempat layanan kesehatan yang masih baru",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "pembaca itu belum pernah berobat ke rumah sakit tersebut",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "rumah sakit memiliki lebih banyak dokter sehingga mutunya pasti lebih baik juga",
+          "points": 0
+        }
+      ],
+      "explanation": "Perbandingan hanya adil bila keadaan awal pasiennya serupa. Perbedaan hasil dapat berasal dari keparahan penyakit, bukan mutu layanan."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p10-2",
+      "stem": "Pada empat hari pasar terakhir, harga cabai naik setiap kali hujan turun semalaman. Pada dua hari pasar tanpa hujan, harganya tetap. Dugaan yang paling masuk akal adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hujan semalaman mengurangi pasokan cabai yang sampai ke pasar",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "pembeli cabai lebih banyak daripada pembeli sayuran lain pada setiap musim hujan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "harga cabai akan terus naik setiap hari pasar sampai musim hujan berakhir nanti",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "pedagang cabai hanya datang ke pasar pada hari ketika hujan tidak turun semalaman",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "hujan turun karena harga cabai di pasar sedang naik",
+          "points": 0
+        }
+      ],
+      "explanation": "Dugaan itu menjelaskan mengapa harga naik setelah hujan dan tetap ketika tidak hujan. Dugaan lain tidak didukung data atau membalik sebab dan akibat."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p10-3",
+      "stem": "Seorang penguji mencoba 200 lampu dari satu pabrik dan menemukan 4 yang rusak. Lampunya diambil acak dari seluruh produksi bulan itu. Perkiraan yang paling wajar untuk 10.000 lampu produksi bulan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tepat 4 lampu rusak karena semuanya sudah ditemukan oleh penguji",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "sekitar 200 lampu rusak",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "tidak ada lampu rusak lagi karena yang rusak sudah disingkirkan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "sekitar 2.000 lampu rusak",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "jumlahnya tidak dapat diperkirakan sama sekali dari contoh",
+          "points": 0
+        }
+      ],
+      "explanation": "Contoh acak menunjukkan 4 dari 200 atau 2% rusak. Dua persen dari 10.000 adalah sekitar 200. Kata \"sekitar\" dipakai karena contoh tidak memberi angka pasti."
+    }
+  ]
+}

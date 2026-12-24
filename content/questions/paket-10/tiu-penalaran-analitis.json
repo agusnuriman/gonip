@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Analitis",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-analitis-p10-1",
+      "stem": "Lima kantor, yaitu A, B, C, D, dan E, menempati gedung lima lantai, satu kantor per lantai. C berada di lantai 5. B tepat satu lantai di atas A. D tepat satu lantai di atas E. B tidak berada di lantai 2. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "B tepat satu lantai di atas D",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "E berada di lantai 3",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "A berada di lantai 1",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "A tepat satu lantai di bawah C",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "D berada di lantai 2",
+          "points": 5
+        }
+      ],
+      "explanation": "Pasangan A-B dan E-D mengisi lantai 1-2 dan 3-4. B tidak di lantai 2, jadi A di 3 dan B di 4. E di lantai 1 dan D di lantai 2."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p10-2",
+      "stem": "Tiga dari enam menu, yaitu P, Q, R, S, T, dan U, dipilih untuk rapat. P dan Q tidak dipilih bersama. Bila R dipilih, S juga dipilih. Bila U dipilih, Q juga dipilih. P dan T sudah dipilih. Menu ketiga adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "R",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "S",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "U",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Q atau U",
+          "points": 0
+        }
+      ],
+      "explanation": "P dipilih, jadi Q tidak, dan akibatnya U juga tidak. R memerlukan S, padahal tempatnya tinggal satu. Yang dapat dipilih hanya S."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p10-3",
+      "stem": "Enam buku, yaitu A, B, C, D, E, dan F, disusun berderet. A paling kiri dan D paling kanan. F tepat di sebelah kanan C. B berada di sebelah kanan F. E bersebelahan dengan A. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "C bersebelahan dengan D",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "E bersebelahan dengan F",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "F berada pada urutan ketiga",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "B bersebelahan dengan D",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "B berada di sebelah kiri C",
+          "points": 0
+        }
+      ],
+      "explanation": "A pertama, E kedua, dan D keenam. C dan F berurutan dan B di sebelah kanannya, sehingga C ketiga, F keempat, dan B kelima."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p10-4",
+      "stem": "Lima dokter, yaitu G, H, I, J, dan K, bertugas bergiliran dari Senin sampai Jumat. G bertugas sebelum H. I tidak bertugas pada hari Senin. J bertugas tepat sehari setelah K. Urutan dari Senin yang mungkin adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "G, K, H, J, I",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "I, G, K, J, H",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "G, J, K, H, I",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "H, K, J, I, G",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "G, K, J, I, H",
+          "points": 5
+        }
+      ],
+      "explanation": "Urutan lain melanggar satu syarat: H mendahului G, I pada hari Senin, J sebelum K, atau J tidak tepat sehari setelah K."
+    }
+  ]
+}

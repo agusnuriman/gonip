@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Anti Radikalisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-anti-radikalisme-p10-1",
+      "stem": "Seorang teman yang sedang berduka didekati kelompok yang menjanjikan ketenangan asalkan ia memutus hubungan dengan keluarganya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendoakannya dan menghormati keputusannya",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Sering menemuinya supaya ia tidak merasa sendirian",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyarankannya menunda keputusan bergabung sampai masa berdukanya sudah berlalu",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mendampinginya, menjelaskan tanda bahaya itu, dan menghubungkannya dengan keluarga",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mendukungnya karena ia tampak lebih tenang",
+          "points": 1
+        }
+      ],
+      "explanation": "Pemutusan hubungan keluarga adalah tanda perekrutan kelompok tertutup. Kehadiran Anda mengisi kekosongan yang dimanfaatkan kelompok itu."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p10-2",
+      "stem": "Sebuah stiker di angkutan umum mengajak warga membenci pendatang. Anda penumpang. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya karena hanya sebuah stiker",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Pindah ke angkutan lain yang tidak memiliki stiker itu",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Memberi tahu pengemudi dan melaporkannya kepada pengelola supaya dilepas",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta izin pengemudi untuk melepas stiker itu",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Memotret stiker itu dan mengingatkan teman-teman Anda supaya tidak terpengaruh",
+          "points": 3
+        }
+      ],
+      "explanation": "Laporan membuat pengelola memeriksa kendaraan lain juga. Melepasnya dengan izin menyelesaikan satu stiker, sedangkan memotretnya dapat ikut menyebarkan pesannya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p10-3",
+      "stem": "Guru di sekolah adik Anda mengatakan bahwa orang yang memberi hormat kepada bendera telah berdosa. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memindahkan adik ke sekolah lain tanpa memberi alasan",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan makna penghormatan itu kepada adik dan membicarakannya dengan pihak sekolah",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta adik mengikuti semua ucapan gurunya",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengatakan kepada adik supaya tidak memikirkan ucapan guru itu dan tetap belajar",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menemui guru itu untuk menanyakan maksud ucapannya dengan tenang",
+          "points": 4
+        }
+      ],
+      "explanation": "Adik memperoleh pemahaman yang benar dan sekolah dapat membina gurunya. Bertanya langsung juga baik, tetapi murid lain tetap perlu dilindungi melalui sekolah."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p10-4",
+      "stem": "Sebuah kelompok di kampus menawarkan bimbingan belajar gratis, lalu perlahan memasukkan ajaran membenci negara. Anda pesertanya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap mengikuti bimbingannya, tetapi tidak mendengarkan ajaran yang disisipkan di dalamnya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengajak teman lain karena bimbingannya gratis",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Berdebat dengan pengajarnya pada setiap pertemuan",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Berhenti dan mengajak teman dekat mencari kelompok belajar lain",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Berhenti, memperingatkan peserta lain, dan melaporkannya kepada pihak kampus",
+          "points": 5
+        }
+      ],
+      "explanation": "Laporan dan peringatan melindungi mahasiswa lain yang belum menyadarinya. Bertahan di dalamnya berisiko karena pengaruhnya diberikan sedikit demi sedikit."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p10-5",
+      "stem": "Seorang rekan menyatakan bahwa membunuh orang yang menghina keyakinannya adalah perbuatan mulia. Ia tampak bersungguh-sungguh. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melaporkannya kepada atasan dan pihak berwenang sambil menjaga keselamatan rekan lain",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyetujuinya supaya ia tidak marah",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengajaknya menemui tokoh agama yang menolak kekerasan untuk membicarakan pandangannya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menghindari pembicaraan tentang agama dengannya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan kepadanya bahwa penghinaan diselesaikan melalui hukum, lalu memberi tahu atasan",
+          "points": 4
+        }
+      ],
+      "explanation": "Kesungguhannya menandakan ancaman nyata terhadap nyawa. Penjelasan dan tokoh agama berguna, tetapi keselamatan orang lain harus didahulukan."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p10-6",
+      "stem": "Panitia hari kemerdekaan menerima ancaman dari kelompok yang menolak perayaan itu. Anda ketua panitia. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memindahkan tempat perayaan tanpa memberi tahu alasan pemindahannya kepada para warga",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Melapor kepada polisi dan mengikuti petunjuknya",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menantang kelompok itu melalui media sosial",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Membatalkan perayaan supaya tidak terjadi apa-apa",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Melapor kepada polisi, menyusun pengamanan, dan tetap mengadakan perayaan bila dinyatakan aman",
+          "points": 5
+        }
+      ],
+      "explanation": "Kewaspadaan bersama aparat menjaga keselamatan tanpa tunduk kepada ancaman. Tantangan terbuka memancing kekerasan, dan warga berhak mengetahui risikonya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p10-7",
+      "stem": "Menurut Anda, tanda paling jelas bahwa sebuah kelompok berbahaya adalah kelompok itu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membenarkan kekerasan terhadap orang yang tidak sependapat",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memiliki pandangan yang berbeda dari kebanyakan orang",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Merahasiakan tempat pertemuan dan nama pengurusnya dari orang yang bukan anggota",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Melarang anggotanya bertanya dan bergaul dengan orang luar",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Memiliki pakaian yang seragam",
+          "points": 2
+        }
+      ],
+      "explanation": "Pembenaran kekerasan adalah batas yang tidak boleh ditoleransi. Larangan bertanya dan kerahasiaan patut diwaspadai, sedangkan perbedaan pandangan saja bukan bahaya."
+    }
+  ]
+}

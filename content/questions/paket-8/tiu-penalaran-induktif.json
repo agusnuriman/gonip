@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Induktif",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-induktif-p8-1",
+      "stem": "Sebuah kota menurunkan tarif bus, dan jumlah penumpang naik 30%. Kota kedua menurunkan tarif tanpa menambah bus, dan jumlah penumpang hanya naik 5% karena bus selalu penuh. Simpulan yang paling didukung adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Penurunan tarif selalu menaikkan jumlah penumpang sebesar tiga puluh persen",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Tarif bus sebaiknya dinaikkan kembali di kedua kota tersebut",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Warga kota kedua tidak menyukai bus meskipun tarifnya sudah diturunkan pemerintah",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Jumlah bus tidak berpengaruh terhadap jumlah penumpang di kota mana pun juga",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Penurunan tarif lebih berhasil bila kapasitas busnya mencukupi",
+          "points": 5
+        }
+      ],
+      "explanation": "Bus yang penuh membatasi kenaikan penumpang di kota kedua. Perbedaan kapasitas menjelaskan perbedaan hasil dari kebijakan yang sama."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p8-2",
+      "stem": "Catatan sepuluh tahun menunjukkan bahwa burung tertentu tiba di sebuah danau pada pekan pertama Oktober. Tahun ini burung itu belum terlihat sampai pekan ketiga. Tanggapan yang paling masuk akal dari peneliti adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengabaikannya karena catatan selama sepuluh tahun tidak mungkin keliru",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mengubah catatan tahun-tahun sebelumnya supaya sesuai dengan keadaan sekarang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menyimpulkan bahwa seluruh burung jenis itu telah punah pada tahun ini juga",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menyimpulkan bahwa danau itu sudah tidak memiliki ikan sama sekali",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "memeriksa kemungkinan perubahan lingkungan atau keterlambatan perpindahan burung",
+          "points": 5
+        }
+      ],
+      "explanation": "Penyimpangan dari pola yang kuat adalah petunjuk untuk diselidiki. Menyimpulkan kepunahan atau penyebab tertentu tanpa data melampaui bukti."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p8-3",
+      "stem": "Dari 50 pelanggan yang mengeluh, 40 orang mengeluhkan pengiriman. Manajer menyimpulkan bahwa 80% pelanggan toko tidak puas dengan pengiriman. Kesalahan simpulan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pelanggan yang mengeluh tidak mewakili seluruh pelanggan toko",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "manajer seharusnya menanyakan pendapat perusahaan pengiriman sebelum menghitungnya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "jumlah pelanggan yang mengeluh terlalu banyak untuk diteliti",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "keluhan tentang pengiriman tidak dapat dihitung dalam bentuk angka atau persentase",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "angka 40 dari 50 seharusnya dihitung sebagai enam puluh persen, bukan delapan puluh",
+          "points": 0
+        }
+      ],
+      "explanation": "Angka 80% benar untuk pelanggan yang mengeluh, bukan untuk semua pelanggan. Pelanggan yang puas biasanya tidak menghubungi toko, sehingga tidak tercatat."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Adaptasi terhadap Perkembangan TIK",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-adaptasi-tik-p9-1",
+      "stem": "Aplikasi kantor meminta pembaruan ketika Anda sedang melayani warga. Pembaruannya memperbaiki celah keamanan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjadwalkan pembaruan pada akhir jam pelayanan hari itu",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mematikan pemberitahuan pembaruan supaya tidak mengganggu",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyelesaikan layanan yang berjalan, lalu memperbaruinya pada jeda terdekat",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta petugas teknologi informasi memperbaruinya ketika mereka memiliki waktu luang",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menunda pembaruan sampai ada peringatan berikutnya",
+          "points": 2
+        }
+      ],
+      "explanation": "Layanan warga dan keamanan data sama-sama dijaga. Menunda sampai sore masih dapat diterima, tetapi celah keamanan terbuka lebih lama."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p9-2",
+      "stem": "Hasil kerja Anda ditolak sistem karena ukuran berkasnya terlalu besar, sedangkan tenggat tinggal satu jam. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu tenggat lewat, lalu menyalahkan sistem",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengirimnya melalui surel pribadi kepada pengelola",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Membagi berkas menjadi beberapa bagian sesuai batas sistem",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengecilkan berkas tanpa mengurangi keterbacaannya dan memastikan berkas itu diterima",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menghubungi pengelola sistem dan meminta batas ukuran berkasnya dinaikkan untuk Anda",
+          "points": 3
+        }
+      ],
+      "explanation": "Pemecahan mandiri yang tepat menyelamatkan tenggat. Membagi berkas juga dapat dilakukan, asalkan penerima tahu bahwa bagiannya lebih dari satu."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p9-3",
+      "stem": "Anda mendapati bahwa aplikasi berbagi berkas kantor membuat dokumen gaji dapat dibuka semua pegawai. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membuka dokumen itu untuk memastikan isinya memang rahasia",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Segera memberi tahu pengelola supaya aksesnya ditutup",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyimpan salinannya karena mungkin berguna",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Tidak membukanya, segera memberi tahu pengelola, dan menyarankan pemeriksaan hak akses",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memberi tahu rekan-rekan supaya mereka tidak membuka dokumen gaji tersebut",
+          "points": 3
+        }
+      ],
+      "explanation": "Pemberitahuan cepat menutup kebocoran dan pemeriksaan mencegah kebocoran lain. Memberi tahu rekan-rekan justru dapat mengundang orang membukanya."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p9-4",
+      "stem": "Warga lebih percaya informasi dari grup percakapan daripada aplikasi resmi kantor Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bergabung dalam grup warga untuk meluruskan informasi yang keliru",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Membiarkannya karena aplikasi resmi sudah tersedia",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta grup-grup percakapan itu dibubarkan",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengimbau warga melalui spanduk supaya hanya mempercayai aplikasi resmi milik kantor",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mencari tahu alasannya dan menyajikan informasi resmi yang cepat serta mudah dibagikan ke grup",
+          "points": 5
+        }
+      ],
+      "explanation": "Informasi resmi perlu hadir di tempat warga berada. Bergabung dalam grup membantu meluruskan, tetapi tenaga petugas terbatas."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p9-5",
+      "stem": "Atasan Anda yang sudah senior malu mengakui bahwa ia tidak dapat membuka rapat daring. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menceritakannya kepada rekan sebagai hal yang lucu",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan semua pegawai mengikuti pelatihan rapat daring pada bulan berikutnya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyalakan rapat itu untuknya sebelum peserta lain masuk",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan rapat diadakan tatap muka saja",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Membantunya secara pribadi dan menyiapkan langkah singkat yang dapat ia ikuti sendiri",
+          "points": 5
+        }
+      ],
+      "explanation": "Bantuan pribadi menjaga kehormatannya dan membuatnya mandiri. Menyalakan rapat untuknya menolong hari itu, tetapi ia akan bergantung kepada Anda."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p9-6",
+      "stem": "Kantor akan menghapus berkas digital lama untuk menghemat ruang penyimpanan. Anda pengelola arsip. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghapus berkas yang paling besar ukurannya",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Memilah berkas menurut aturan penyimpanan dan mencadangkan yang masih diperlukan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menghapus semua berkas yang berumur lebih dari dua tahun",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Meminta setiap unit menandai berkas yang masih mereka perlukan",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Memindahkan semua berkas lama ke dalam penyimpanan luar tanpa memilahnya lebih dahulu",
+          "points": 3
+        }
+      ],
+      "explanation": "Aturan penyimpanan melindungi berkas yang bernilai hukum. Penandaan oleh unit membantu pemilahan, tetapi perlu diperiksa terhadap aturan."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p9-7",
+      "stem": "Menurut Anda, teknologi yang baik bagi pelayanan adalah teknologi yang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Belum dimiliki oleh kantor lain",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengurangi kesalahan dan waktu tunggu",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memiliki tampilan yang menarik",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Dapat dipakai bersama oleh seluruh unit di kantor tanpa pelatihan yang panjang",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Membuat layanan lebih mudah dijangkau, termasuk oleh warga yang tidak terbiasa",
+          "points": 5
+        }
+      ],
+      "explanation": "Keterjangkauan memastikan manfaatnya sampai kepada semua warga. Kecepatan dan ketepatan penting, tetapi kurang berarti bila sebagian warga tertinggal."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Soal Cerita",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-soal-cerita-p7-1",
+      "stem": "Keran A mengalirkan 12 liter per menit dan keran B 8 liter per menit. Lubang di dasar bak membuang 5 liter per menit. Bak 300 liter yang kosong penuh dalam waktu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "20 menit",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "30 menit",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "12 menit",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "15 menit",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "25 menit",
+          "points": 0
+        }
+      ],
+      "explanation": "Pertambahan air bersih 12 + 8 − 5 = 15 liter per menit. Waktunya 300 ÷ 15 = 20 menit."
+    },
+    {
+      "slug": "tiu-soal-cerita-p7-2",
+      "stem": "Sebuah toko memberi diskon 10%, lalu potongan tambahan Rp15.000. Pembeli membayar Rp210.000. Harga semula barang itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp216.500",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp250.000",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Rp265.000",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp225.000",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp247.500",
+          "points": 0
+        }
+      ],
+      "explanation": "Sebelum potongan tambahan, harganya Rp225.000. Itu 90% dari harga semula, jadi harga semula Rp225.000 ÷ 0,9 = Rp250.000."
+    },
+    {
+      "slug": "tiu-soal-cerita-p7-3",
+      "stem": "Jumlah tiga bilangan genap berurutan adalah 78. Bilangan terbesarnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "26",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "30",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "32",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "28",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "24",
+          "points": 0
+        }
+      ],
+      "explanation": "Bilangan tengah 78 ÷ 3 = 26, jadi ketiganya 24, 26, 28. Yang terbesar 28."
+    },
+    {
+      "slug": "tiu-soal-cerita-p7-4",
+      "stem": "Dari 120 peserta, 60% laki-laki. Seperempat dari peserta perempuan memakai kacamata. Banyaknya peserta perempuan yang tidak memakai kacamata adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "18",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "12",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "48",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "54",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "36",
+          "points": 5
+        }
+      ],
+      "explanation": "Perempuan 40% × 120 = 48 orang. Yang tidak berkacamata 3/4 × 48 = 36 orang."
+    }
+  ]
+}

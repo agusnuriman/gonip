@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Anti Radikalisme",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-anti-radikalisme-p8-1",
+      "stem": "Seorang tetangga membagikan pamflet yang menyatakan negara tidak sah dan pajak tidak perlu dibayar. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajak tetangga itu berbicara tentang isi pamfletnya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan kekeliruannya kepada warga dan melaporkan pamflet itu kepada aparat",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Membaca dan mencoba menerapkan sarannya",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Membuang pamflet yang Anda terima",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengumpulkan pamflet yang tercecer supaya tidak dibaca oleh anak-anak di lingkungan",
+          "points": 3
+        }
+      ],
+      "explanation": "Penjelasan melindungi warga dan laporan menghentikan sumbernya. Berbicara dengannya baik untuk memahami, tetapi pamflet sudah beredar kepada banyak orang."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p8-2",
+      "stem": "Organisasi pemuda Anda diajak bekerja sama oleh kelompok yang dikenal mengancam pemeluk agama lain. Dananya besar. Anda ketuanya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak kerja sama itu dan menjelaskan alasannya kepada seluruh anggota",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menerima kerja sama karena organisasi memerlukan dana",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menolak kerja sama itu dan mencari sumber dana lain",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta kelompok itu menyatakan secara tertulis bahwa mereka menolak kekerasan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menerima dananya tanpa mengikuti kegiatan kelompok itu",
+          "points": 2
+        }
+      ],
+      "explanation": "Dana dari kelompok seperti itu membawa pengaruh dan merusak nama organisasi. Penjelasan kepada anggota membuat mereka waspada terhadap tawaran serupa."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p8-3",
+      "stem": "Mahasiswa di indekos Anda menggantung bendera kelompok terlarang di kamarnya. Anda pemilik indekos. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya selama ia membayar sewa tepat waktu",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengusirnya malam itu juga tanpa bertanya",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Memintanya menurunkan bendera itu dan menghubungi orang tuanya",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta ketua RT menemui mahasiswa itu untuk menanyakan maksud pemasangan benderanya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menanyainya dengan tenang, memintanya menurunkan, dan melapor bila ada tanda bahaya",
+          "points": 5
+        }
+      ],
+      "explanation": "Pertanyaan yang tenang membedakan ketidaktahuan dari keterlibatan. Pengusiran tanpa bertanya memindahkan masalah tanpa menyelesaikannya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p8-4",
+      "stem": "Dalam pengajian kantor, seorang peserta mengusulkan pegawai berbeda agama tidak dipilih sebagai pemimpin unit. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendukung usul itu supaya hubungan peserta tetap akrab",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan bahwa pemilihan pemimpin didasarkan pada kemampuan dan hak yang sama",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Diam karena itu pendapat pribadi peserta",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Berbicara dengan peserta itu secara pribadi setelah pengajian selesai dilaksanakan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan pembahasan dikembalikan kepada tema pengajian",
+          "points": 4
+        }
+      ],
+      "explanation": "Pernyataan yang tenang di forum itu mencegah usul diskriminatif dianggap wajar. Berbicara pribadi juga perlu, tetapi peserta lain sudah mendengar usulnya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p8-5",
+      "stem": "Anda melihat permainan daring anak yang memberi nilai tinggi bagi pemain yang menyerang rumah ibadah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghapus permainan itu dari ponsel anak dan menggantinya dengan permainan yang lain",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Melaporkannya kepada pengelola dan pihak berwenang serta memberi tahu orang tua lain",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya karena tidak terjadi di dunia nyata",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Melaporkannya kepada pengelola toko aplikasi supaya ditinjau",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan kepada anak bahwa itu hanya permainan",
+          "points": 2
+        }
+      ],
+      "explanation": "Permainan itu menormalkan kekerasan terhadap umat beragama dan dapat dimainkan banyak anak. Menghapusnya melindungi anak Anda, tetapi tidak anak yang lain."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p8-6",
+      "stem": "Rekan Anda menyatakan enggan melayani warga dari kelompok tertentu karena berbeda pandangan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengambil alih pelayanan warga itu supaya mereka tetap terlayani",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mendukungnya dan ikut menolak melayani mereka",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyarankannya bertugas di bagian yang tidak berhadapan langsung dengan warga",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Memakluminya karena setiap orang memiliki pandangan",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkannya bahwa pelayanan harus setara dan melaporkannya bila ia tetap menolak",
+          "points": 5
+        }
+      ],
+      "explanation": "Kesetaraan adalah kewajiban pegawai, sehingga perlu diingatkan dan ditindaklanjuti. Mengambil alih menolong warga saat itu, tetapi sikap rekan tidak berubah."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p8-7",
+      "stem": "Menurut Anda, media sosial dapat memperkuat paham ekstrem terutama karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Media sosial dibuat oleh perusahaan dari luar negeri",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Banyak orang memakainya pada malam hari",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Siapa pun dapat membuat akun tanpa menunjukkan identitas yang sebenarnya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Kabar yang memancing kemarahan lebih cepat tersebar",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Pengguna terus disuguhi pandangan yang serupa sehingga tidak lagi menemukan pembanding",
+          "points": 5
+        }
+      ],
+      "explanation": "Tanpa pembanding, pandangan sempit terasa sebagai kebenaran umum. Penyebaran kemarahan mempercepatnya, sehingga penting mencari sumber yang beragam."
+    }
+  ]
+}

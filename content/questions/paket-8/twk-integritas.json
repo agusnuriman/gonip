@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Integritas",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "twk-integritas-p8-1",
+      "stem": "Seorang pegawai menggunakan jam kerja untuk mengelola toko daringnya. Ia beralasan gajinya kecil. Penilaian yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "alasan itu membenarkan tindakannya karena setiap orang berhak memperoleh penghasilan tambahan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "tindakan itu benar selama toko daringnya menjual barang yang dibutuhkan rekan-rekan sekantornya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "tindakan itu salah hanya apabila penghasilan tokonya lebih besar daripada gaji bulanannya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "alasan itu dapat dimengerti, tetapi memakai jam kerja untuk usaha pribadi tetap tidak jujur",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "tindakan itu menjadi benar apabila atasannya ikut membeli barang",
+          "points": 0
+        }
+      ],
+      "explanation": "Waktu kerja dibayar untuk melaksanakan tugas. Usaha di luar jam kerja dapat dilakukan selama tidak melanggar aturan, tetapi memakai jam kerja merugikan kantor.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 1."
+    },
+    {
+      "slug": "twk-integritas-p8-2",
+      "stem": "Dalam gratifikasi yang nilainya Rp10.000.000 atau lebih, pembuktian bahwa pemberian itu bukan suap dilakukan oleh ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "penuntut umum",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pemberi gratifikasi",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "penerima gratifikasi",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "atasan penerima",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "saksi yang melihatnya",
+          "points": 0
+        }
+      ],
+      "explanation": "Untuk nilai Rp10.000.000 atau lebih, penerima harus membuktikan bahwa gratifikasi itu bukan suap. Untuk nilai di bawahnya, pembuktian bahwa itu suap dilakukan oleh penuntut umum.",
+      "reference": "UU Nomor 31 Tahun 1999 jo. UU Nomor 20 Tahun 2001 Pasal 12B ayat (1) huruf a dan b."
+    },
+    {
+      "slug": "twk-integritas-p8-3",
+      "stem": "Peneliti menemukan bahwa hasil penelitiannya bertentangan dengan harapan pemberi dana. Tindakan yang berintegritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengembalikan dana dan merahasiakan seluruh hasil penelitian yang sudah diperolehnya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menghapus sebagian data supaya hasilnya mendekati harapan pemberi dana penelitian",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menunda laporan sampai menemukan penjelasan yang dapat menyenangkan pemberi dana",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "melaporkan hasil sebenarnya hanya kepada teman-teman dekatnya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "melaporkan hasil sebenarnya beserta cara dan keterbatasan penelitiannya",
+          "points": 5
+        }
+      ],
+      "explanation": "Penelitian dibiayai untuk menemukan kebenaran, bukan membenarkan harapan. Merahasiakan hasil menghindari konflik, tetapi menyembunyikan pengetahuan yang diperlukan.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 1."
+    },
+    {
+      "slug": "twk-integritas-p8-4",
+      "stem": "Kepala desa membagikan bantuan sosial lebih dahulu kepada keluarganya yang memang memenuhi syarat. Tindakan yang paling menjaga kepercayaan warga adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mencoret keluarganya dari daftar supaya tidak ada warga yang mencurigainya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menyerahkan pembagian kepada adiknya yang menjadi perangkat desa",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "mengikuti urutan yang diumumkan secara terbuka, termasuk bagi keluarganya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "membagikan bantuan kepada keluarganya pada malam hari supaya tidak terlihat warga",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "mendahulukan keluarganya karena mereka memang terdaftar sebagai penerima yang sah",
+          "points": 0
+        }
+      ],
+      "explanation": "Keluarganya berhak, tetapi tidak berhak didahulukan. Mencoret mereka juga tidak adil. Urutan yang terbuka melindungi hak semua orang dan menghindari kecurigaan.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 5."
+    },
+    {
+      "slug": "twk-integritas-p8-5",
+      "stem": "Pernyataan yang menunjukkan bahwa seseorang memahami tanggung jawab jabatan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "\"Selama tidak ada yang mengeluh, berarti pekerjaan saya sudah benar.\"",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "\"Saya akan terbuka selama pemeriksaan itu tidak menyangkut keputusan yang saya buat.\"",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "\"Kewenangan ini dititipkan untuk melayani, jadi saya siap diperiksa kapan saja.\"",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "\"Bawahan saya yang menandatangani, jadi saya tidak perlu mengetahui isi berkasnya.\"",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "\"Jabatan ini hasil kerja keras saya, jadi saya bebas menentukan cara memakainya.\"",
+          "points": 0
+        }
+      ],
+      "explanation": "Akuntabilitas berarti kesediaan mempertanggungjawabkan kewenangan kepada masyarakat. Pernyataan lain menempatkan jabatan sebagai milik pribadi atau menghindari pemeriksaan.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 3 angka 7."
+    },
+    {
+      "slug": "twk-integritas-p8-6",
+      "stem": "Rekan Anda meminta tolong mengubah tanggal surat supaya ia tidak dianggap terlambat. Kerugiannya tampak kecil. Alasan paling kuat untuk menolak adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "rekan itu belum tentu membalas kebaikan Anda ketika suatu hari Anda juga terlambat mengirim surat",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "tanggal surat hanya boleh diubah oleh pegawai yang lebih senior",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "pemalsuan kecil merusak kejujuran dokumen dan membuka jalan bagi pelanggaran berikutnya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "surat yang tanggalnya diubah mudah diketahui karena warna tintanya akan terlihat berbeda",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pekerjaan Anda sendiri masih banyak sehingga tidak ada waktu untuk mengubah surat orang lain",
+          "points": 0
+        }
+      ],
+      "explanation": "Yang dipersoalkan adalah kebenaran dokumen, bukan besar kecilnya kerugian atau kemungkinan ketahuan. Integritas berlaku juga untuk hal yang tampak sepele.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b."
+    }
+  ]
+}

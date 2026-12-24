@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Deret Angka",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-deret-angka-p10-1",
+      "stem": "3, 8, 15, 24, 35, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "44",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "47",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "50",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "48",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "46",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisihnya 5, 7, 9, 11, jadi berikutnya 13: 35 + 13 = 48."
+    },
+    {
+      "slug": "tiu-deret-angka-p10-2",
+      "stem": "6, 11, 9, 14, 12, 17, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "14",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "15",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "22",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "19",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "20",
+          "points": 0
+        }
+      ],
+      "explanation": "Polanya berselang: ditambah 5, lalu dikurangi 2. Setelah 12 + 5 = 17, langkah berikutnya 17 − 2 = 15."
+    },
+    {
+      "slug": "tiu-deret-angka-p10-3",
+      "stem": "2, 6, 3, 9, 6, 18, 15, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "30",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "45",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "12",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "42",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "48",
+          "points": 0
+        }
+      ],
+      "explanation": "Polanya berselang: dikali 3, lalu dikurangi 3. Setelah 18 − 3 = 15, langkah berikutnya 15 × 3 = 45."
+    },
+    {
+      "slug": "tiu-deret-angka-p10-4",
+      "stem": "64, 32, 40, 20, 28, 14, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "24",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "16",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "7",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "20",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "22",
+          "points": 5
+        }
+      ],
+      "explanation": "Polanya berselang: dibagi 2, lalu ditambah 8. Setelah 28 ÷ 2 = 14, langkah berikutnya 14 + 8 = 22."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Induktif",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-induktif-p7-1",
+      "stem": "Lima dari enam kelas yang memakai diskusi kelompok memperoleh nilai lebih tinggi. Kelas keenam diajar guru pengganti yang baru datang pada pekan terakhir. Simpulan yang paling hati-hati adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diskusi kelompok pasti meningkatkan nilai di semua kelas dan pada semua mata pelajaran",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Diskusi kelompok tidak berguna karena ada satu kelas yang gagal",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Kelas keenam memiliki siswa yang kemampuannya lebih rendah daripada lima kelas lainnya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Guru pengganti tidak boleh memakai diskusi kelompok ketika mengajar di kelas mana pun",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Diskusi kelompok cenderung membantu, dan pergantian guru mungkin memengaruhi hasilnya",
+          "points": 5
+        }
+      ],
+      "explanation": "Sebagian besar kelas mendukung manfaat diskusi, dan kelas yang berbeda memiliki keadaan khusus. Simpulan yang baik memuat keduanya tanpa memastikan."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p7-2",
+      "stem": "Penjualan toko buku naik setiap Juli selama empat tahun. Tahun ini, sekolah di kota itu memajukan awal tahun ajaran ke bulan Mei. Perkiraan yang paling masuk akal adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kenaikan penjualan tahun ini mungkin terjadi lebih awal, sekitar bulan Mei",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Penjualan pada bulan Juli tahun ini pasti naik karena selalu demikian selama empat tahun",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Penjualan akan naik dua kali, yaitu pada bulan Mei dan bulan Juli",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Penjualan buku tidak ada hubungannya dengan jadwal sekolah di kota tempat toko itu berada",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Toko buku itu akan tutup karena siswa tidak lagi membeli buku pada bulan Juli",
+          "points": 0
+        }
+      ],
+      "explanation": "Kenaikan Juli kemungkinan besar terkait awal tahun ajaran. Bila penyebabnya berpindah, waktunya ikut berpindah. Pola lama tidak dapat dipakai tanpa memperhatikan perubahan itu."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p7-3",
+      "stem": "Pernyataan: \"Orang yang sarapan lebih jarang mengantuk di kelas, jadi sarapan menghilangkan kantuk.\" Temuan yang paling memperkuat pernyataan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Siswa yang sama lebih jarang mengantuk pada hari ketika mereka sarapan",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Kantin sekolah menjual lebih banyak makanan pada hari Senin daripada hari yang lain",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Siswa yang sarapan umumnya tidur lebih awal daripada siswa yang tidak sarapan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Siswa yang sarapan tinggal lebih dekat dengan sekolah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian siswa yang tidak sarapan tetap terjaga selama pelajaran berlangsung di kelas",
+          "points": 0
+        }
+      ],
+      "explanation": "Membandingkan siswa yang sama pada hari berbeda menyingkirkan perbedaan antarsiswa. Tidur lebih awal dan jarak rumah justru menjadi penjelasan lain yang melemahkan."
+    }
+  ]
+}

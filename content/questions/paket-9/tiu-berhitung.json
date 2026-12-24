@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Berhitung",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-berhitung-p9-1",
+      "stem": "Hasil dari 36% × 250 − 2/5 × 75 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "55",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "65",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "60",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "120",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "50",
+          "points": 0
+        }
+      ],
+      "explanation": "36% × 250 = 90 dan 2/5 × 75 = 30. Selisihnya 90 − 30 = 60."
+    },
+    {
+      "slug": "tiu-berhitung-p9-2",
+      "stem": "Hasil dari (2/3 + 1/4) × 72 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "54",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "62",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "60",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "72",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "66",
+          "points": 5
+        }
+      ],
+      "explanation": "Kalikan satu per satu: 2/3 × 72 = 48 dan 1/4 × 72 = 18. Jumlahnya 66."
+    },
+    {
+      "slug": "tiu-berhitung-p9-3",
+      "stem": "Hasil dari √169 + 5² × 2 − 3 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "48",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "73",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "60",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "55",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "63",
+          "points": 0
+        }
+      ],
+      "explanation": "√169 = 13 dan 5² × 2 = 50. Jadi 13 + 50 − 3 = 60. Perkalian dikerjakan sebelum penjumlahan."
+    },
+    {
+      "slug": "tiu-berhitung-p9-4",
+      "stem": "Hasil dari 4,5 ÷ 0,15 × 0,2 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "60",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "6",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "0,6",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "9",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "3",
+          "points": 0
+        }
+      ],
+      "explanation": "4,5 ÷ 0,15 = 450 ÷ 15 = 30. Lalu 30 × 0,2 = 6. Pembagian dan perkalian dikerjakan dari kiri."
+    }
+  ]
+}

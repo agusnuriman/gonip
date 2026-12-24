@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Pelayanan Publik",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tkp-pelayanan-publik-p9-1",
+      "stem": "Seorang ibu datang mengurus akta anaknya sambil menangis karena baru kehilangan suami. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya menenangkan diri karena pengunjung lain memperhatikan",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Melayaninya dengan lembut dan menjelaskan langkahnya satu per satu",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan belasungkawa, memberinya tempat tenang, dan membantu melengkapi berkasnya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyarankannya beristirahat dahulu dan kembali ketika keadaannya sudah lebih tenang",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Melayaninya secepat mungkin supaya antrean tidak terganggu",
+          "points": 2
+        }
+      ],
+      "explanation": "Empati yang disertai bantuan nyata meringankan bebannya. Memintanya kembali lain hari mungkin bermaksud baik, tetapi menambah urusan di masa duka."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p9-2",
+      "stem": "Kantor Anda menerima bantuan mesin layanan mandiri, tetapi mesin itu jarang dipakai warga. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya karena mesin itu hanya bantuan",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memasang pengumuman besar yang menjelaskan keunggulan mesin layanan mandiri tersebut",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengamati kesulitan warga, menyederhanakan petunjuknya, dan menempatkan pendamping",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menempatkan petugas di dekat mesin untuk mengajak dan membantu warga",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menutup sebagian loket supaya warga terpaksa memakai mesin",
+          "points": 2
+        }
+      ],
+      "explanation": "Pengamatan menemukan sebab mesin tidak dipakai. Pendamping membantu saat itu, sedangkan memaksa warga hanya memindahkan antrean dan keluhan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p9-3",
+      "stem": "Seorang warga mengirim pujian atas layanan Anda, tetapi salah menyebut nama rekan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berterima kasih, lalu menyampaikan pujian itu kepada tim karena layanan adalah kerja bersama",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Berterima kasih tanpa mempermasalahkan nama yang disebutkan",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan itu mengakui bahwa pujian itu milik Anda",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Kecewa dan melayani warga berikutnya dengan seadanya",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Memberi tahu warga dengan sopan bahwa petugas yang melayaninya sebenarnya adalah Anda",
+          "points": 3
+        }
+      ],
+      "explanation": "Pujian menjadi penyemangat bila dibagikan kepada tim. Membetulkan nama tidak salah, tetapi bukan hal terpenting bagi mutu layanan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p9-4",
+      "stem": "Warga menyerahkan berkas yang tulisannya sulit dibaca. Ia terburu-buru hendak pergi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memastikan bagian yang penting bersamanya sebentar sebelum ia pergi",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta ia mengisi ulang formulir dengan huruf cetak sebelum meninggalkan loket",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menerima berkasnya, lalu menolaknya setelah ia pergi",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Meminta nomor teleponnya supaya dapat menanyakan bagian yang tidak jelas",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menebak tulisannya dan melanjutkan proses berkas itu",
+          "points": 2
+        }
+      ],
+      "explanation": "Pemeriksaan singkat mencegah kesalahan data dan kunjungan ulang. Menelepon kemudian juga berguna, tetapi prosesnya tertunda sampai ia menjawab."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p9-5",
+      "stem": "Pemerintah desa meminta kantor Anda membuka layanan keliling, sedangkan jumlah petugas terbatas. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan jadwal bergilir ke desa yang paling membutuhkan berdasarkan data",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta desa menunggu sampai kantor Anda memperoleh tambahan petugas yang mencukupi",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menolaknya karena petugas di kantor sudah sibuk",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Melayani desa itu sekali saja supaya permintaannya terpenuhi",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan pelatihan perangkat desa supaya dapat menerima berkas warga",
+          "points": 4
+        }
+      ],
+      "explanation": "Data kebutuhan membuat petugas yang terbatas memberi manfaat terbesar. Pelatihan perangkat desa juga memperluas jangkauan, tetapi memerlukan persiapan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p9-6",
+      "stem": "Rekan Anda berbicara kepada warga lansia dengan suara keras seolah-olah semua lansia sulit mendengar. Warga itu tampak tersinggung. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menegur rekan dengan keras di depan warga itu",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengingatkan rekan dengan isyarat supaya menurunkan suaranya",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya karena maksud rekan Anda baik",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Meminta maaf kepada warga itu setelah ia selesai dilayani oleh rekan Anda",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Membantu melanjutkan layanan dengan ramah, lalu memberi masukan kepada rekan secara pribadi",
+          "points": 5
+        }
+      ],
+      "explanation": "Warga segera merasa dihargai dan rekan dapat memperbaiki diri tanpa dipermalukan. Isyarat membantu saat itu, tetapi rekan belum tentu memahami sebabnya."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p9-7",
+      "stem": "Data yang ditampilkan di papan pengumuman kantor ternyata memuat nomor identitas lengkap warga penerima bantuan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melaporkannya kepada petugas yang memasang supaya ia menurunkan pengumuman tersebut",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menutup nomor identitasnya, lalu memasang kembali pengumuman itu",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Segera menurunkannya, menggantinya dengan data tersamar, dan melapor kepada atasan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menunggu sampai masa pengumuman itu berakhir",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Membiarkannya karena pengumuman harus terbuka",
+          "points": 1
+        }
+      ],
+      "explanation": "Keterbukaan informasi tidak berarti membuka data pribadi. Penurunan segera mengurangi risiko, dan laporan mencegah pengulangan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p9-8",
+      "stem": "Menurut Anda, petugas pelayanan perlu mengetahui latar belakang warga yang dilayaninya terutama agar ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dapat menyesuaikan cara membantu tanpa membedakan haknya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Dapat memperkirakan lamanya pelayanan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Dapat mengingat warga itu ketika suatu saat ia datang kembali ke kantor",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Dapat mendahulukan warga yang berpengaruh",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Dapat menjelaskan dengan bahasa yang mudah dipahami",
+          "points": 4
+        }
+      ],
+      "explanation": "Pemahaman dipakai untuk menyesuaikan cara, bukan membedakan hak. Bahasa yang mudah dipahami adalah salah satu bentuk penyesuaian itu."
+    }
+  ]
+}

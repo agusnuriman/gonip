@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Analitis",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-analitis-p9-1",
+      "stem": "Lima peserta, yaitu Maya, Nanda, Oki, Putri, dan Rafi, berpidato satu per satu. Maya berpidato sebelum Nanda. Oki berpidato pada urutan ketiga. Putri berpidato tepat setelah Oki. Rafi tidak berpidato pertama maupun terakhir. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Maya berpidato tepat sebelum Oki",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Rafi berpidato tepat setelah Putri",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Nanda berpidato tepat sebelum Putri",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Maya berpidato pada urutan kedua",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Nanda berpidato terakhir",
+          "points": 5
+        }
+      ],
+      "explanation": "Oki ketiga dan Putri keempat. Rafi hanya dapat berada di urutan kedua. Maya sebelum Nanda, jadi Maya pertama dan Nanda terakhir."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p9-2",
+      "stem": "Tiga dari enam guru, yaitu A, B, C, D, E, dan F, dikirim ke pelatihan. A pasti dikirim. Bila A dikirim, B tidak dikirim. Bila C dikirim, D juga dikirim. E dan F harus dikirim bersama atau sama-sama tidak dikirim. Bila E tidak dikirim, dua guru yang menemani A adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "B dan C",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "D dan F",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "C dan D",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "C dan F",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "B dan D",
+          "points": 0
+        }
+      ],
+      "explanation": "E tidak dikirim, jadi F juga tidak. B tidak dikirim karena A dikirim. Yang tersisa hanya C dan D, dan keduanya memenuhi syarat."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p9-3",
+      "stem": "Lima orang, yaitu K, L, M, N, dan O, mengantre. K tidak berada di ujung antrean. L tepat di depan M. N berada di belakang K. Urutan dari depan yang mungkin adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "M, L, K, N, O",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "L, M, N, K, O",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "L, M, K, N, O",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "O, K, L, N, M",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "K, L, M, N, O",
+          "points": 0
+        }
+      ],
+      "explanation": "Urutan lain melanggar satu syarat: K di ujung, M di depan L, N di depan K, atau L dan M terpisah."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p9-4",
+      "stem": "Rapat unit Keuangan, Hukum, Humas, Arsip, dan Umum diadakan Senin sampai Jumat, satu unit per hari. Arsip rapat pada hari Rabu. Keuangan rapat tepat sehari sebelum Arsip. Hukum rapat setelah Humas. Umum tidak rapat pada hari Jumat. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Humas rapat pada hari Senin",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Umum rapat pada hari Senin",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Humas rapat tepat sehari sebelum Keuangan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Umum rapat pada hari Kamis",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Hukum rapat pada hari Jumat",
+          "points": 5
+        }
+      ],
+      "explanation": "Arsip Rabu dan Keuangan Selasa. Sisanya Senin, Kamis, dan Jumat. Umum tidak Jumat dan Humas mendahului Hukum, jadi Jumat pasti untuk Hukum. Humas dan Umum masih dapat bertukar."
+    }
+  ]
+}

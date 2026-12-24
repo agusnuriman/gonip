@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Perbandingan Kuantitatif",
+  "status": "published",
+  "questions": [
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p8-1",
+      "stem": "P = volume kubus dengan rusuk 6 cm dan Q = volume balok berukuran 9 cm × 8 cm × 3 cm. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P < Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P = Q + 18",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P = Q",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "2P = Q",
+          "points": 0
+        }
+      ],
+      "explanation": "P = 6³ = 216 cm³ dan Q = 9 × 8 × 3 = 216 cm³, jadi volumenya sama."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p8-2",
+      "stem": "Diketahui x bilangan bulat dari 1 sampai 6, P = 10 − x, dan Q = 3. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "P = Q",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P < Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P = Q + 1",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 0
+        }
+      ],
+      "explanation": "Nilai P paling kecil terjadi ketika x = 6, yaitu 4. Nilai itu masih lebih besar daripada 3, jadi P > Q untuk setiap x."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p8-3",
+      "stem": "Upah per jam: P menerima Rp180.000 untuk 8 jam, Q menerima Rp132.000 untuk 6 jam, dan R menerima Rp115.000 untuk 5 jam. Urutan dari upah per jam terbesar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P, R, Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "R, P, Q",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Q, P, R",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P, Q, R",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Q, R, P",
+          "points": 0
+        }
+      ],
+      "explanation": "P Rp22.500, Q Rp22.000, dan R Rp23.000 per jam. Urutan dari yang terbesar adalah R, P, Q."
+    }
+  ]
+}
