@@ -1,0 +1,201 @@
+{
+  "section": "TWK",
+  "topic": "Bahasa Indonesia",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-bahasa-indonesia-p6-1",
+      "stem": "Kalimat yang menuliskan nama geografi dengan benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "perahu nelayan itu berlabuh di Teluk Jakarta.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Perahu nelayan itu berlabuh di sebuah Teluk yang tenang.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Perahu nelayan itu berlabuh di teluk Jakarta.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Perahu nelayan itu berlabuh di Teluk Jakarta.",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Perahu Nelayan itu berlabuh di Teluk Jakarta.",
+          "points": 0
+        }
+      ],
+      "explanation": "Unsur geografi yang diikuti nama diri berhuruf kapital, seperti Teluk Jakarta. Kata \"teluk\" tanpa nama diri ditulis dengan huruf kecil, begitu juga \"nelayan\".",
+      "reference": "EYD Edisi V, Badan Bahasa, ejaan.kemendikdasmen.go.id: Huruf Kapital, butir 16 dan 17."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p6-2",
+      "stem": "Kalimat yang memakai kata depan \"di\" dan awalan \"di-\" secara benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Barang itu di jual dipasar.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Barang itu di jual di pasar.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Barang itu dijual di pasar.",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Di pasar itu barang di jual.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Barang itu dijual dipasar.",
+          "points": 0
+        }
+      ],
+      "explanation": "Awalan \"di-\" ditulis serangkai dengan kata kerjanya (dijual), sedangkan kata depan \"di\" ditulis terpisah (di pasar).",
+      "reference": "EYD Edisi V, Badan Bahasa, ejaan.kemendikdasmen.go.id: Kata Depan dan Kata Turunan."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p6-3",
+      "stem": "Kalimat yang hemat dan jelas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Banyak warga menghadiri pertemuan itu.",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Banyak para warga menghadiri daripada pertemuan itu.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Para warga-warga banyak yang hadir di pertemuan itu.",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Banyak warga-warga yang menghadiri pertemuan itu.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Di pertemuan itu dihadiri oleh banyak warga-warga.",
+          "points": 0
+        }
+      ],
+      "explanation": "Kata \"banyak\" sudah menyatakan jamak, jadi tidak perlu ditambah \"para\" atau kata ulang. Kalimat yang diawali \"Di pertemuan itu dihadiri\" kehilangan subjek."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p6-4",
+      "stem": "Bacalah paragraf berikut.\n\nPerpustakaan keliling mengunjungi lima belas desa setiap bulan. Di sepuluh desa, warga menunggu kedatangannya dan jumlah peminjam terus naik. Di lima desa lain, mobil itu datang pada jam kerja sehingga hanya sedikit warga yang sempat berkunjung.\n\nSaran yang paling sesuai dengan isi paragraf adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menambah jumlah buku di sepuluh desa yang peminjamnya sudah terus meningkat",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menghentikan kunjungan ke lima desa itu karena warganya tidak suka membaca buku",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "mengganti perpustakaan keliling dengan gedung perpustakaan di setiap desa yang dikunjungi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menyesuaikan jam kunjungan di lima desa yang peminjamnya sedikit",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "mewajibkan warga lima desa itu meminjam sekurang-kurangnya satu buku",
+          "points": 0
+        }
+      ],
+      "explanation": "Paragraf menyebut jam kerja sebagai penyebab sedikitnya pengunjung. Saran yang tepat mengatasi sebab itu. Teks tidak menyatakan bahwa warga lima desa tidak suka membaca."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p6-5",
+      "stem": "Bacalah teks berikut.\n\n\"Program sarapan gratis di sekolah kami dimulai bulan Juli. Sejak itu, jumlah siswa yang terlambat berkurang dari rata-rata 40 menjadi 18 orang per hari. Kepala sekolah menduga siswa datang lebih awal agar tidak kehabisan makanan.\"\n\nBagian teks yang merupakan dugaan, bukan data, adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bulan dimulainya program sarapan gratis di sekolah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "adanya program sarapan gratis",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "jumlah siswa yang terlambat setelah program berjalan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "jumlah siswa yang terlambat sebelum program dimulai",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "alasan siswa datang lebih awal ke sekolah",
+          "points": 5
+        }
+      ],
+      "explanation": "Kata \"menduga\" menandai bahwa alasan itu belum dibuktikan. Waktu mulai dan jumlah siswa terlambat adalah data yang dapat diperiksa."
+    },
+    {
+      "slug": "twk-bahasa-indonesia-p6-6",
+      "stem": "Bacalah dua kalimat berikut.\n\n(1) Curah hujan di daerah itu sangat tinggi.\n(2) Petani di daerah itu tetap kekurangan air pada musim kemarau.\n\nPenggabungan kedua kalimat yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Curah hujan di daerah itu sangat tinggi sehingga petani tetap kekurangan air pada musim kemarau yang panjang.",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Agar curah hujannya sangat tinggi, petani di daerah itu tetap kekurangan air pada musim kemarau.",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Meskipun curah hujannya sangat tinggi, petani di daerah itu tetap kekurangan air pada musim kemarau.",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Karena curah hujannya sangat tinggi, petani di daerah itu tetap kekurangan air pada musim kemarau tersebut.",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Curah hujan di daerah itu sangat tinggi, yaitu petani tetap kekurangan air pada setiap musim kemarau.",
+          "points": 0
+        }
+      ],
+      "explanation": "Kedua kalimat berlawanan dengan yang diharapkan, jadi hubungannya pertentangan dan dinyatakan dengan \"meskipun\". \"Karena\" dan \"sehingga\" menyatakan sebab akibat."
+    }
+  ]
+}

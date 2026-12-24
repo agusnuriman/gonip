@@ -1,0 +1,121 @@
+{
+  "section": "TIU",
+  "topic": "Figural Analogi",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-figural-analogi-p6-1",
+      "stem": "Perubahan dari gambar pertama ke gambar kedua diterapkan pada gambar ketiga. Gambar mana hasilnya?",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"112\" viewBox=\"0 0 520 112\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"kosong\" data-rot=\"270\"><rect x=\"17\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M44.5 39L58.1 54.3H49.6V73H39.4V54.3H30.9Z\" transform=\"rotate(270 44.5 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M85.5 39L99.1 54.3H90.6V73H80.4V54.3H71.9Z\" transform=\"rotate(270 85.5 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><text x=\"130\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2C40A7\">:</text><g data-cell=\"1\" data-shape=\"panah\" data-count=\"3\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"147\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M166 45L174.8 54.9H169.3V67H162.7V54.9H157.2Z\" transform=\"rotate(0 166 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M195 45L203.8 54.9H198.3V67H191.7V54.9H186.2Z\" transform=\"rotate(0 195 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M224 45L232.8 54.9H227.3V67H220.7V54.9H215.2Z\" transform=\"rotate(0 224 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><text x=\"260\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2C40A7\">=</text><g data-cell=\"1\" data-shape=\"panah\" data-count=\"1\" data-fill=\"setengah\" data-rot=\"90\"><clipPath id=\"h2-0\"><rect x=\"293.8\" y=\"8\" width=\"31.2\" height=\"96\"/></clipPath><rect x=\"277\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M325 30L345.8 53.4H332.8V82H317.2V53.4H304.2Z\" transform=\"rotate(90 325 56)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M325 30L345.8 53.4H332.8V82H317.2V53.4H304.2Z\" transform=\"rotate(90 325 56)\" fill=\"#2C40A7\" clip-path=\"url(#h2-0)\"/></g><text x=\"390\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2C40A7\">:</text><g data-cell=\"1\" data-blank=\"1\"><rect x=\"407\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#FDE3F1\" stroke=\"#F237A1\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><text x=\"455\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#F237A1\">?</text></g></svg>",
+      "explanation": "Dari gambar pertama ke gambar kedua, arahnya berputar 90 derajat searah jarum jam dan jumlahnya bertambah satu. Perubahan yang sama pada gambar ketiga menghasilkan dua panah terisi setengah yang menunjuk arah bawah.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"o0-0\"><rect x=\"11.100000000000001\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><clipPath id=\"o0-1\"><rect x=\"52.1\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(0 31.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(0 31.5 52)\" fill=\"#2C40A7\" clip-path=\"url(#o0-0)\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(0 72.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(0 72.5 52)\" fill=\"#2C40A7\" clip-path=\"url(#o0-1)\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"1\" data-fill=\"setengah\" data-rot=\"180\"><clipPath id=\"o1-0\"><rect x=\"20.8\" y=\"4\" width=\"31.2\" height=\"96\"/></clipPath><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M52 26L72.8 49.4H59.8V78H44.2V49.4H31.2Z\" transform=\"rotate(180 52 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M52 26L72.8 49.4H59.8V78H44.2V49.4H31.2Z\" transform=\"rotate(180 52 52)\" fill=\"#2C40A7\" clip-path=\"url(#o1-0)\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"kosong\" data-rot=\"180\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(180 31.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(180 72.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"setengah\" data-rot=\"180\"><clipPath id=\"o3-0\"><rect x=\"11.100000000000001\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><clipPath id=\"o3-1\"><rect x=\"52.1\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(180 31.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(180 31.5 52)\" fill=\"#2C40A7\" clip-path=\"url(#o3-0)\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(180 72.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(180 72.5 52)\" fill=\"#2C40A7\" clip-path=\"url(#o3-1)\"/></g></svg>",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"panah\" data-count=\"2\" data-fill=\"setengah\" data-rot=\"90\"><clipPath id=\"o4-0\"><rect x=\"11.100000000000001\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><clipPath id=\"o4-1\"><rect x=\"52.1\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(90 31.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M31.5 35L45.1 50.3H36.6V69H26.4V50.3H17.9Z\" transform=\"rotate(90 31.5 52)\" fill=\"#2C40A7\" clip-path=\"url(#o4-0)\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(90 72.5 52)\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M72.5 35L86.1 50.3H77.6V69H67.4V50.3H58.9Z\" transform=\"rotate(90 72.5 52)\" fill=\"#2C40A7\" clip-path=\"url(#o4-1)\"/></g></svg>",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-figural-analogi-p6-2",
+      "stem": "Pasangan gambar pertama dan pasangan gambar kedua memiliki hubungan yang sama. Gambar mana yang melengkapinya?",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"112\" viewBox=\"0 0 520 112\"><g data-cell=\"1\" data-shape=\"belahketupat\" data-count=\"3\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"h0-0\"><rect x=\"22.8\" y=\"8\" width=\"13.2\" height=\"96\"/></clipPath><clipPath id=\"h0-1\"><rect x=\"51.8\" y=\"8\" width=\"13.2\" height=\"96\"/></clipPath><clipPath id=\"h0-2\"><rect x=\"80.8\" y=\"8\" width=\"13.2\" height=\"96\"/></clipPath><rect x=\"17\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"36,45 43.7,56 36,67 28.3,56\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"36,45 43.7,56 36,67 28.3,56\" fill=\"#2C40A7\" clip-path=\"url(#h0-0)\"/><polygon points=\"65,45 72.7,56 65,67 57.3,56\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"65,45 72.7,56 65,67 57.3,56\" fill=\"#2C40A7\" clip-path=\"url(#h0-1)\"/><polygon points=\"94,45 101.7,56 94,67 86.3,56\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"94,45 101.7,56 94,67 86.3,56\" fill=\"#2C40A7\" clip-path=\"url(#h0-2)\"/></g><text x=\"130\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2C40A7\">:</text><g data-cell=\"1\" data-shape=\"lingkaran\" data-count=\"1\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"h1-0\"><rect x=\"163.8\" y=\"8\" width=\"31.2\" height=\"96\"/></clipPath><rect x=\"147\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"56\" r=\"26\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"195\" cy=\"56\" r=\"26\" fill=\"#2C40A7\" clip-path=\"url(#h1-0)\"/></g><text x=\"260\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2C40A7\">=</text><g data-cell=\"1\" data-shape=\"belahketupat\" data-count=\"3\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"277\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"296,45 303.7,56 296,67 288.3,56\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"325,45 332.7,56 325,67 317.3,56\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"354,45 361.7,56 354,67 346.3,56\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><text x=\"390\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2C40A7\">:</text><g data-cell=\"1\" data-blank=\"1\"><rect x=\"407\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#FDE3F1\" stroke=\"#F237A1\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><text x=\"455\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#F237A1\">?</text></g></svg>",
+      "explanation": "Dari gambar pertama ke gambar kedua, bentuknya berubah dari belah ketupat menjadi lingkaran dan jumlahnya berkurang dua. Perubahan yang sama pada gambar ketiga menghasilkan satu lingkaran terisi penuh.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"belahketupat\" data-count=\"1\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"52,26 70.2,52 52,78 33.8,52\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"lingkaran\" data-count=\"1\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"52\" r=\"26\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"lingkaran\" data-count=\"3\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><circle cx=\"23\" cy=\"52\" r=\"11\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"52\" cy=\"52\" r=\"11\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"81\" cy=\"52\" r=\"11\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"lingkaran\" data-count=\"1\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"o3-0\"><rect x=\"20.8\" y=\"4\" width=\"31.2\" height=\"96\"/></clipPath><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"52\" r=\"26\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"52\" cy=\"52\" r=\"26\" fill=\"#2C40A7\" clip-path=\"url(#o3-0)\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"lingkaran\" data-count=\"2\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><circle cx=\"31.5\" cy=\"52\" r=\"17\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"72.5\" cy=\"52\" r=\"17\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiu-figural-analogi-p6-3",
+      "stem": "Gambar mana yang tepat mengisi kotak bertanda tanya sehingga kedua pasangan setara?",
+      "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"112\" viewBox=\"0 0 520 112\"><g data-cell=\"1\" data-shape=\"segitiga\" data-count=\"1\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"17\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M65 30L89.7 74.2L40.3 74.2Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><text x=\"130\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2C40A7\">:</text><g data-cell=\"1\" data-shape=\"bintang\" data-count=\"1\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"h1-0\"><rect x=\"163.8\" y=\"8\" width=\"31.2\" height=\"96\"/></clipPath><rect x=\"147\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"195.0,27.4 202.6,45.6 222.2,47.2 207.2,60.0 211.8,79.1 195.0,68.9 178.2,79.1 182.8,60.0 167.8,47.2 187.4,45.6\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"195.0,27.4 202.6,45.6 222.2,47.2 207.2,60.0 211.8,79.1 195.0,68.9 178.2,79.1 182.8,60.0 167.8,47.2 187.4,45.6\" fill=\"#2C40A7\" clip-path=\"url(#h1-0)\"/></g><text x=\"260\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2C40A7\">=</text><g data-cell=\"1\" data-shape=\"segitiga\" data-count=\"2\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"277\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M304.5 39L320.65 67.9L288.35 67.9Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M345.5 39L361.65 67.9L329.35 67.9Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><text x=\"390\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#2C40A7\">:</text><g data-cell=\"1\" data-blank=\"1\"><rect x=\"407\" y=\"8\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#FDE3F1\" stroke=\"#F237A1\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><text x=\"455\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#F237A1\">?</text></g></svg>",
+      "explanation": "Dari gambar pertama ke gambar kedua, bentuknya berubah dari segitiga menjadi bintang dan isiannya berubah dari kosong menjadi terisi setengah. Perubahan yang sama pada gambar ketiga menghasilkan dua bintang terisi setengah.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gambar A",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"segitiga\" data-count=\"2\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"o0-0\"><rect x=\"11.100000000000001\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><clipPath id=\"o0-1\"><rect x=\"52.1\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><path d=\"M31.5 35L47.65 63.9L15.350000000000001 63.9Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M31.5 35L47.65 63.9L15.350000000000001 63.9Z\" fill=\"#2C40A7\" clip-path=\"url(#o0-0)\"/><path d=\"M72.5 35L88.65 63.9L56.35 63.9Z\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M72.5 35L88.65 63.9L56.35 63.9Z\" fill=\"#2C40A7\" clip-path=\"url(#o0-1)\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Gambar B",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"bintang\" data-count=\"2\" data-fill=\"kosong\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"31.5,33.3 36.4,45.2 49.3,46.2 39.5,54.6 42.5,67.1 31.5,60.4 20.5,67.1 23.5,54.6 13.7,46.2 26.6,45.2\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"72.5,33.3 77.4,45.2 90.3,46.2 80.5,54.6 83.5,67.1 72.5,60.4 61.5,67.1 64.5,54.6 54.7,46.2 67.6,45.2\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Gambar C",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"bintang\" data-count=\"1\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"o2-0\"><rect x=\"20.8\" y=\"4\" width=\"31.2\" height=\"96\"/></clipPath><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"52.0,23.4 59.6,41.6 79.2,43.2 64.2,56.0 68.8,75.1 52.0,64.9 35.2,75.1 39.8,56.0 24.8,43.2 44.4,41.6\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"52.0,23.4 59.6,41.6 79.2,43.2 64.2,56.0 68.8,75.1 52.0,64.9 35.2,75.1 39.8,56.0 24.8,43.2 44.4,41.6\" fill=\"#2C40A7\" clip-path=\"url(#o2-0)\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Gambar D",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"bintang\" data-count=\"2\" data-fill=\"penuh\" data-rot=\"0\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"31.5,33.3 36.4,45.2 49.3,46.2 39.5,54.6 42.5,67.1 31.5,60.4 20.5,67.1 23.5,54.6 13.7,46.2 26.6,45.2\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"72.5,33.3 77.4,45.2 90.3,46.2 80.5,54.6 83.5,67.1 72.5,60.4 61.5,67.1 64.5,54.6 54.7,46.2 67.6,45.2\" fill=\"#2C40A7\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Gambar E",
+          "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"104\" height=\"104\" viewBox=\"0 0 104 104\"><g data-cell=\"1\" data-shape=\"bintang\" data-count=\"2\" data-fill=\"setengah\" data-rot=\"0\"><clipPath id=\"o4-0\"><rect x=\"11.100000000000001\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><clipPath id=\"o4-1\"><rect x=\"52.1\" y=\"4\" width=\"20.4\" height=\"96\"/></clipPath><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#E6DCC8\" stroke-width=\"2\"/><polygon points=\"31.5,33.3 36.4,45.2 49.3,46.2 39.5,54.6 42.5,67.1 31.5,60.4 20.5,67.1 23.5,54.6 13.7,46.2 26.6,45.2\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"31.5,33.3 36.4,45.2 49.3,46.2 39.5,54.6 42.5,67.1 31.5,60.4 20.5,67.1 23.5,54.6 13.7,46.2 26.6,45.2\" fill=\"#2C40A7\" clip-path=\"url(#o4-0)\"/><polygon points=\"72.5,33.3 77.4,45.2 90.3,46.2 80.5,54.6 83.5,67.1 72.5,60.4 61.5,67.1 64.5,54.6 54.7,46.2 67.6,45.2\" fill=\"none\" stroke=\"#2C40A7\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"72.5,33.3 77.4,45.2 90.3,46.2 80.5,54.6 83.5,67.1 72.5,60.4 61.5,67.1 64.5,54.6 54.7,46.2 67.6,45.2\" fill=\"#2C40A7\" clip-path=\"url(#o4-1)\"/></g></svg>",
+          "points": 5
+        }
+      ]
+    }
+  ]
+}

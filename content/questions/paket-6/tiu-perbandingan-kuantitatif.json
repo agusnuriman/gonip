@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Perbandingan Kuantitatif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p6-1",
+      "stem": "Sebuah barang dijual di toko P seharga Rp200.000 dengan diskon 30%, dan di toko Q seharga Rp180.000 dengan diskon 20%. Hubungan harga akhir di P dan Q adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P = Q + Rp4.000",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P = 2Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P = Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "P < Q",
+          "points": 5
+        }
+      ],
+      "explanation": "Harga di P 70% × Rp200.000 = Rp140.000. Harga di Q 80% × Rp180.000 = Rp144.000. Jadi harga di P lebih rendah."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p6-2",
+      "stem": "Diketahui x bilangan bulat dari 3 sampai 8, P = x² − x, dan Q = x². Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P = Q − 3",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "P < Q",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "P = Q",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P > Q",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan P dan Q tidak dapat ditentukan",
+          "points": 0
+        }
+      ],
+      "explanation": "P = x² − x selalu lebih kecil daripada x² karena x bernilai positif. Selisihnya x, jadi tidak selalu 3."
+    },
+    {
+      "slug": "tiu-perbandingan-kuantitatif-p6-3",
+      "stem": "Rata-rata P = nilai 6, 8, 10; rata-rata Q = nilai 5, 9, 13; rata-rata R = nilai 4, 7, 10, 11. Hubungan yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P = R dan Q paling besar",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Q = R dan P paling besar",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "P = Q dan R paling kecil",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "P, Q, dan R sama besar",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "R paling besar dan P paling kecil",
+          "points": 0
+        }
+      ],
+      "explanation": "Rata-rata P = 24 ÷ 3 = 8, Q = 27 ÷ 3 = 9, dan R = 32 ÷ 4 = 8. Jadi P sama dengan R, dan Q paling besar."
+    }
+  ]
+}

@@ -548,6 +548,24 @@ const PAKET_BARU: Record<number, PaketFigural> = {
       { pola: { shape: ["baris", ["bintang", "belahketupat", "segienam"]], count: ["latin", [2, 3, 1]], fill: ["latin2", ["penuh", "kosong", "setengah"]] } },
     ],
   },
+  6: {
+    status: "draft",
+    serial: [
+      { putar: [270, -90], ulang: { fill: ["penuh", "setengah", "kosong"] } },
+      { tetap: { count: 2 }, ulang: { shape: ["lingkaran", "segienam"], fill: ["kosong", "penuh", "setengah"] } },
+      { tetap: { count: 3 }, ulang: { shape: ["persegi", "bintang", "segitiga"], fill: ["penuh", "setengah"] } },
+    ],
+    analogi: [
+      { A: { shape: "panah", rot: 270, count: 2 }, B: { rot: 0, count: 3 }, C: { rot: 90, count: 1, fill: "setengah" } },
+      { A: { shape: "belahketupat", count: 3, fill: "setengah" }, B: { shape: "lingkaran", count: 1 }, C: { fill: "penuh" } },
+      { A: { shape: "segitiga", fill: "kosong" }, B: { shape: "bintang", fill: "setengah" }, C: { count: 2 } },
+    ],
+    matriks: [
+      { pola: { shape: ["kolom", ["segienam", "belahketupat", "lingkaran"]], fill: ["latin", ["setengah", "kosong", "penuh"]], count: ["baris", [2, 1, 3]] } },
+      { tetap: { shape: "panah" }, pola: { rot: ["latin2", [180, 270, 0]], count: ["latin", [3, 1, 2]] } },
+      { tetap: { count: 2 }, pola: { shape: ["latin2", ["bintang", "segitiga", "segienam"]], fill: ["baris", ["kosong", "penuh", "setengah"]] } },
+    ],
+  },
 };
 
 async function main() {

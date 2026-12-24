@@ -1,0 +1,103 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Induktif",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-induktif-p6-1",
+      "stem": "Pedagang mencatat bahwa selama delapan pekan, penjualan es naik pada pekan yang suhu rata-ratanya di atas 32 °C. Pekan depan suhu diperkirakan 34 °C. Perkiraan yang paling wajar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Suhu pekan depan naik karena penjualan es meningkat",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua pedagang di kota itu akan beralih menjual es mulai pekan depan",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Penjualan es pekan depan kemungkinan naik",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Penjualan es pekan depan pasti menjadi yang tertinggi sepanjang tahun ini",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Penjualan es tidak akan pernah naik ketika suhunya berada di bawah 32 °C",
+          "points": 0
+        }
+      ],
+      "explanation": "Pola delapan pekan mendukung perkiraan kenaikan, tetapi tidak menjamin besarnya. Pilihan lain memakai kepastian yang berlebihan atau membalik sebab akibat."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p6-2",
+      "stem": "Sebuah sekolah menyimpulkan bahwa les musik meningkatkan nilai matematika karena siswa yang ikut les musik nilainya lebih tinggi. Informasi yang paling melemahkan simpulan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Guru musik di sekolah itu telah mengajar selama lebih dari sepuluh tahun",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian siswa yang ikut les musik juga menyukai pelajaran olahraga dan seni rupa",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Siswa hanya boleh ikut les musik bila nilai matematikanya sudah tinggi",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Les musik diadakan dua kali seminggu setelah jam pelajaran matematika selesai",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Nilai matematika diukur dengan ujian yang sama untuk semua siswa",
+          "points": 0
+        }
+      ],
+      "explanation": "Bila nilai tinggi menjadi syarat, maka nilai itu sudah ada sebelum les dimulai. Jadi les musik belum tentu penyebabnya."
+    },
+    {
+      "slug": "tiu-penalaran-induktif-p6-3",
+      "stem": "Tiga puskesmas mengirim pengingat imunisasi melalui pesan singkat dan kunjungannya naik 20–25%. Puskesmas keempat akan melakukan hal yang sama di daerah yang sinyal teleponnya buruk. Pertimbangan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kunjungan di tiga puskesmas pertama akan turun setelah puskesmas keempat memulainya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Pengingat hanya bermanfaat bagi puskesmas yang berada di kota",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Kunjungannya pasti naik 20–25% karena tiga puskesmas sudah membuktikannya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Hasilnya mungkin berbeda karena keadaan sinyal di daerah itu tidak sama",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Cara itu pasti gagal karena pesan singkat tidak pernah dibaca oleh masyarakat",
+          "points": 0
+        }
+      ],
+      "explanation": "Generalisasi kuat bila keadaannya serupa. Sinyal yang buruk memengaruhi sampai tidaknya pesan, jadi hasil di tempat lain tidak dapat langsung diterapkan."
+    }
+  ]
+}

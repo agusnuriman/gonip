@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Sosial Budaya",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-sosial-budaya-p6-1",
+      "stem": "Keluarga baru dari pulau lain memasak dengan aroma tajam yang dikeluhkan tetangga rumah susun. Anda pengurus penghuni. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan keluhan itu kepada keluarga tersebut secara pribadi dan sopan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Membuat aturan yang melarang masakan beraroma tajam di gedung",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta tetangga memaklumi karena setiap daerah memiliki masakan yang berbeda-beda",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan keluarga itu mencari tempat tinggal yang lebih sesuai",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mempertemukan mereka dengan santai dan mencari jalan keluar, misalnya jam masak atau penyedot asap",
+          "points": 5
+        }
+      ],
+      "explanation": "Pertemuan santai membuat kedua pihak saling mengenal dan menemukan penyesuaian. Aturan larangan tampak tegas, tetapi menyudutkan satu kebiasaan daerah."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p6-2",
+      "stem": "Dalam pelatihan, peserta dari daerah terpencil tampak tertinggal karena belum pernah memakai komputer. Anda peserta yang sudah mahir. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menawarkan duduk di sebelahnya dan membimbingnya selama latihan berlangsung",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminjamkan catatan Anda kepadanya setelah pelatihan hari itu selesai dilaksanakan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memberi tahu pelatih agar materinya disampaikan lebih perlahan",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti pelatihan seperti biasa agar Anda tidak tertinggal",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyarankannya mengikuti pelatihan tingkat dasar lebih dahulu",
+          "points": 2
+        }
+      ],
+      "explanation": "Pendampingan langsung membantunya mengejar tanpa memperlambat orang lain. Memperlambat materi menolong satu orang, tetapi memengaruhi semua peserta."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p6-3",
+      "stem": "Seorang tokoh adat meminta acara kantor diawali dengan ritual setempat yang tidak dikenal sebagian pegawai. Anda panitia. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyediakan waktu untuk ritual itu dan mempersilakan pegawai memilih untuk mengikutinya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengundang tokoh adat memberi sambutan sebagai pengganti pelaksanaan ritual tersebut",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyepakati bentuk ritual yang dapat diikuti semua orang dan menjelaskan maknanya kepada pegawai",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menolaknya karena acara kantor harus seragam di semua daerah",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Melaksanakan ritual itu sebelum pegawai lain datang ke tempat acara",
+          "points": 2
+        }
+      ],
+      "explanation": "Kesepakatan dan penjelasan menghormati adat sekaligus keyakinan pegawai. Memberi pilihan juga menghargai, tetapi pegawai tetap tidak memahami maknanya."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p6-4",
+      "stem": "Anda mendengar warga menyebut penyakit seorang tetangga sebagai kutukan, sehingga keluarganya dijauhi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan kepada warga bahwa penyakit itu memiliki penyebab medis",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan keluarga itu tidak keluar rumah sampai sembuh",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Ikut menjaga jarak agar tidak menyinggung kepercayaan warga",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Menjenguk keluarga itu dan mengajak petugas kesehatan menjelaskan penyakitnya kepada warga",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Membawakan bantuan makanan kepada keluarga itu tanpa diketahui oleh warga yang lain",
+          "points": 3
+        }
+      ],
+      "explanation": "Memberi teladan dan menghadirkan ahli mengubah pandangan tanpa merendahkan kepercayaan. Penjelasan Anda sendiri baik, tetapi belum tentu dipercaya."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p6-5",
+      "stem": "Rekan Anda yang bertubuh besar sering dijadikan bahan candaan dan ikut tertawa, tetapi Anda melihatnya sedih. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankannya menurunkan berat badan demi kesehatannya",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menanyakan perasaannya dan meminta rekan-rekan menghentikan candaan tentang tubuh",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengajaknya berbincang tentang hal lain agar ia dapat melupakan candaan tersebut",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengalihkan pembicaraan setiap kali candaan itu dimulai lagi",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Ikut bercanda karena ia sendiri juga tertawa",
+          "points": 1
+        }
+      ],
+      "explanation": "Tertawa tidak selalu berarti menerima. Memastikan perasaannya dan menghentikan candaan melindunginya, sedangkan mengalihkan pembicaraan hanya menunda."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p6-6",
+      "stem": "Kegiatan ronda malam hanya diikuti laki-laki. Beberapa perempuan ingin ikut menjaga lingkungan. Anda ketua RT. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyambut mereka dan menyusun jadwal ronda yang sesuai bagi mereka",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menanyakan pendapat suami mereka sebelum mengizinkannya",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengajak warga membahas pembagian peran agar perempuan dapat ikut dengan aman",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta mereka menyiapkan makanan bagi warga yang bertugas ronda setiap malam",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menolak karena ronda malam adalah tugas laki-laki",
+          "points": 1
+        }
+      ],
+      "explanation": "Pembahasan bersama menghasilkan pengaturan yang diterima seluruh warga. Menyambut mereka langsung juga setara, tetapi tanpa pembahasan dapat menimbulkan penolakan."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p6-7",
+      "stem": "Anda menerima undangan pernikahan rekan yang tata caranya bertentangan dengan keyakinan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan kepada rekan bahwa tata caranya tidak sesuai dengan keyakinan Anda",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Tidak hadir dan tidak memberi kabar agar tidak menyinggung",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan selamat secara langsung sebelum hari pernikahan disertai hadiah",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengirim ucapan melalui pesan singkat dan menjelaskan bahwa Anda berhalangan untuk hadir",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Hadir pada bagian resepsi dan memberi selamat dengan tulus",
+          "points": 5
+        }
+      ],
+      "explanation": "Menghadiri bagian yang bersifat sosial menjaga hubungan tanpa melanggar keyakinan. Mengomentari tata cara orang lain merusak kegembiraannya."
+    },
+    {
+      "slug": "tkp-sosial-budaya-p6-8",
+      "stem": "Menurut Anda, orang yang paling siap hidup dalam masyarakat majemuk adalah orang yang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menguasai beberapa bahasa daerah dan mengetahui banyak kebiasaan adat setempat",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Berpindah tempat tinggal agar tidak bosan dengan lingkungannya",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengenal dirinya dengan baik dan mau memahami orang lain",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Terbiasa berteman dengan orang dari berbagai daerah",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Tidak pernah menyatakan pendapat yang berbeda dari orang lain",
+          "points": 2
+        }
+      ],
+      "explanation": "Jati diri yang kuat membuat seseorang tidak merasa terancam oleh perbedaan. Pergaulan luas mendukungnya, sedangkan menghindari perbedaan pendapat bukan toleransi."
+    }
+  ]
+}

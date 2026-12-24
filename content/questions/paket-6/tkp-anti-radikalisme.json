@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Anti Radikalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-anti-radikalisme-p6-1",
+      "stem": "Seorang teman mengirim tautan grup tertutup yang menjanjikan \"kebenaran yang disembunyikan pemerintah\". Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak bergabung dan mengajak teman itu memeriksa siapa pengelola serta tujuannya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Tidak bergabung dan menyampaikan bahwa Anda lebih memercayai sumber terbuka",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Bergabung dan mengajak teman lain agar tidak ketinggalan informasi",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mencari ulasan tentang grup itu di internet sebelum memutuskan akan bergabung atau tidak",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Bergabung tanpa ikut berbicara untuk mengetahui isinya",
+          "points": 2
+        }
+      ],
+      "explanation": "Mengajak berpikir kritis melindungi Anda berdua. Menolak dengan alasan yang jelas juga baik, tetapi teman Anda tetap berada di dalamnya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p6-2",
+      "stem": "Pengurus rumah ibadah menemukan selebaran yang mengajak menolak pemimpin karena agamanya. Sebagai anggota pengurus, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menarik selebaran itu, menelusuri asalnya, dan mengingatkan jemaah bahwa hak setiap warga setara",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memasang pengumuman bahwa setiap selebaran harus memperoleh izin pengurus lebih dahulu",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menarik selebaran itu dan melaporkannya kepada ketua pengurus",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyimpan beberapa lembar untuk dibagikan kepada kenalan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Membiarkannya habis dibaca karena jemaah dapat menilai sendiri",
+          "points": 2
+        }
+      ],
+      "explanation": "Penarikan menghentikan penyebaran, dan penjelasan meluruskan pemahaman jemaah. Setiap warga memiliki kesempatan yang sama dalam pemerintahan."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p6-3",
+      "stem": "Siswa Anda menulis esai yang memuji negara tanpa hukum buatan manusia. Anda guru. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memuji keberaniannya menyampaikan pendapat dan tidak membahas isinya",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Meminta guru agama dan guru kewarganegaraan menjelaskan persoalan itu kepadanya di kelas",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memberi nilai rendah tanpa menjelaskan alasannya",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Memberi catatan pada esainya dan menyarankan bacaan yang berimbang",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengajaknya berdiskusi tentang sumber gagasannya dan peran hukum dalam melindungi semua orang",
+          "points": 5
+        }
+      ],
+      "explanation": "Diskusi menggali dari mana gagasan itu datang dan melatih berpikir kritis. Catatan dan bacaan membantu, tetapi percakapan membangun kepercayaan yang ia perlukan."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p6-4",
+      "stem": "Kelompok pemuda menawarkan bantuan bencana dengan syarat penerima mengikuti ajaran mereka. Anda koordinator posko. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan keputusan kepada setiap penerima bantuan",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menerima bantuannya dan membagikannya sendiri tanpa menyebutkan syarat dari kelompok tersebut",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menolak bantuan itu dan mencari penyumbang lain yang tidak mengajukan syarat",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Menerima syaratnya karena warga sangat membutuhkan bantuan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menolak syarat itu dan mempersilakan mereka membantu melalui posko tanpa membedakan penerima",
+          "points": 5
+        }
+      ],
+      "explanation": "Bantuan kemanusiaan tidak boleh dipakai untuk memaksakan keyakinan. Membuka jalan tanpa syarat menjaga prinsip itu tanpa menutup pintu bagi yang ingin menolong."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p6-5",
+      "stem": "Rekan Anda membenci seluruh pemeluk suatu agama karena keluarganya menjadi korban kekerasan oleh satu orang. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendengarkan dukanya dan perlahan membantunya membedakan pelaku dari kelompoknya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Menghindari pembicaraan tentang agama ketika bersamanya",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Membenarkan kebenciannya karena ia sudah mengalami hal yang berat",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengatakan bahwa kebenciannya keliru karena tidak semua pemeluk agama itu jahat",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyarankannya memperoleh pendampingan psikologis dan menawarkan diri menemaninya",
+          "points": 4
+        }
+      ],
+      "explanation": "Duka perlu didengarkan sebelum pandangannya dapat berubah. Pendampingan ahli juga berharga, sedangkan bantahan langsung terasa mengabaikan penderitaannya."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p6-6",
+      "stem": "Dalam permainan daring, seorang pemain dewasa mengajak anak-anak bergabung dengan \"pasukan\" di dunia nyata. Anak Anda menceritakannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menemani anak setiap kali ia memainkan permainan tersebut selama beberapa minggu ke depan",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Menganggapnya bagian dari cerita permainan",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Memuji kejujurannya, menyimpan bukti percakapan, dan melaporkannya kepada pihak berwenang",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Melarang anak bermain tanpa menjelaskan bahayanya",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Memintanya memblokir pemain itu dan memberi tahu orang tua teman-temannya",
+          "points": 4
+        }
+      ],
+      "explanation": "Ajakan itu dapat merupakan perekrutan anak. Bukti dan laporan melindungi anak lain, dan pujian membuat anak Anda tetap mau bercerita."
+    },
+    {
+      "slug": "tkp-anti-radikalisme-p6-7",
+      "stem": "Menurut Anda, sikap toleran tidak berarti ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghormati orang yang berbeda keyakinan dengan kita",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menerima setiap pendapat orang lain tanpa mengajukan pertanyaan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengikuti upacara keagamaan yang tidak sesuai dengan keyakinan sendiri",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan ajakan kekerasan atas nama kebebasan berpendapat",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Menganggap semua keyakinan sama sehingga boleh dicampuradukkan",
+          "points": 4
+        }
+      ],
+      "explanation": "Toleransi berhenti ketika keselamatan orang lain terancam. Toleransi juga tidak menuntut pencampuran ajaran, sedangkan menghormati orang yang berbeda justru merupakan intinya."
+    }
+  ]
+}

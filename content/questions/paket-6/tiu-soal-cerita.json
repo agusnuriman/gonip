@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Soal Cerita",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-soal-cerita-p6-1",
+      "stem": "Dalam kotak terdapat bola merah dan biru dengan perbandingan 3 : 5. Setelah 8 bola biru diambil, jumlah keduanya sama. Banyaknya bola merah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "20",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "12",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "8",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "15",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "24",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisih 5 − 3 = 2 bagian sama dengan 8 bola, jadi satu bagian 4 bola. Bola merah 3 × 4 = 12."
+    },
+    {
+      "slug": "tiu-soal-cerita-p6-2",
+      "stem": "Andi menempuh jarak 60 km dengan kecepatan 40 km/jam dan kembali dengan kecepatan 60 km/jam. Kecepatan rata-rata seluruh perjalanannya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "52 km/jam",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "45 km/jam",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "48 km/jam",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "50 km/jam",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "55 km/jam",
+          "points": 0
+        }
+      ],
+      "explanation": "Waktu pergi 1,5 jam dan pulang 1 jam. Kecepatan rata-rata adalah jarak total dibagi waktu total: 120 ÷ 2,5 = 48 km/jam, bukan rata-rata dari 40 dan 60."
+    },
+    {
+      "slug": "tiu-soal-cerita-p6-3",
+      "stem": "Sebuah persegi panjang memiliki keliling 54 cm. Panjangnya dua kali lebarnya. Luas persegi panjang itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "108 cm²",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "162 cm²",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "81 cm²",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "144 cm²",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "182 cm²",
+          "points": 0
+        }
+      ],
+      "explanation": "Keliling 2(p + l) = 54, jadi p + l = 27. Karena p = 2l, maka l = 9 dan p = 18. Luasnya 9 × 18 = 162 cm²."
+    },
+    {
+      "slug": "tiu-soal-cerita-p6-4",
+      "stem": "Harga 3 pensil dan 2 buku Rp19.000. Harga 1 pensil dan 2 buku Rp13.000. Harga 1 buku adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp5.000",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Rp5.500",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp4.000",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp3.000",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp6.500",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisih kedua pembelian adalah 2 pensil, yaitu Rp6.000, jadi satu pensil Rp3.000. Dua buku Rp13.000 − Rp3.000 = Rp10.000, sehingga satu buku Rp5.000."
+    }
+  ]
+}

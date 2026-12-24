@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Deret Angka",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-deret-angka-p6-1",
+      "stem": "4, 6, 12, 14, 28, 30, 60, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "62",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "120",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "90",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "118",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "64",
+          "points": 0
+        }
+      ],
+      "explanation": "Polanya berselang: tambah 2, lalu kali 2. Setelah 30 × 2 = 60, langkah berikutnya 60 + 2 = 62."
+    },
+    {
+      "slug": "tiu-deret-angka-p6-2",
+      "stem": "80; 40; 42; 21; 23; 11,5; ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "13,5",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "23",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "9,5",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "5,75",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "12,5",
+          "points": 0
+        }
+      ],
+      "explanation": "Polanya berselang: dibagi 2, lalu ditambah 2. Setelah 23 ÷ 2 = 11,5, langkah berikutnya 11,5 + 2 = 13,5."
+    },
+    {
+      "slug": "tiu-deret-angka-p6-3",
+      "stem": "1, 3, 7, 13, 21, 31, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "43",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "45",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "39",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "41",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "42",
+          "points": 0
+        }
+      ],
+      "explanation": "Selisihnya +2, +4, +6, +8, +10, jadi berikutnya +12: 31 + 12 = 43."
+    },
+    {
+      "slug": "tiu-deret-angka-p6-4",
+      "stem": "2, 3, 6, 18, 108, ... Angka berikutnya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.188",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "1.944",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "1.080",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "1.296",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "648",
+          "points": 0
+        }
+      ],
+      "explanation": "Setiap suku adalah hasil kali dua suku sebelumnya: 2 × 3 = 6, 3 × 6 = 18, 6 × 18 = 108. Berikutnya 18 × 108 = 1.944."
+    }
+  ]
+}

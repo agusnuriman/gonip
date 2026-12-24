@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Jejaring Kerja",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-jejaring-kerja-p6-1",
+      "stem": "Anda mewarisi kerja sama dengan mitra yang dibangun rekan sebelum ia pindah. Mitra merasa asing dengan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengirim surat resmi yang memberitahukan pergantian penanggung jawab",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Menemui mitra, mendengarkan harapan mereka, dan meneruskan kesepakatan yang sudah berjalan",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mempelajari seluruh berkas kerja sama terlebih dahulu sebelum menghubungi pihak mitra",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan lama memperkenalkan Anda melalui pertemuan daring singkat",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menunggu mitra menghubungi Anda ketika mereka membutuhkan sesuatu",
+          "points": 1
+        }
+      ],
+      "explanation": "Pertemuan langsung dan kesinambungan janji membangun kepercayaan baru. Perkenalan dari rekan lama memudahkan, tetapi hubungan tetap harus Anda bangun sendiri."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p6-2",
+      "stem": "Rapat bersama tiga instansi selalu berakhir tanpa keputusan karena masing-masing menunggu yang lain. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menawarkan instansi Anda mengerjakan langkah pertama agar yang lain mengikuti",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan rapat berikutnya dihadiri oleh para pimpinan yang berwenang memutuskan",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan daftar tindakan dengan penanggung jawab dan tenggat sebelum rapat ditutup",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Tidak menghadiri rapat berikutnya sampai ada hasil yang jelas",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan kekecewaan Anda tentang rapat yang tidak menghasilkan apa-apa",
+          "points": 2
+        }
+      ],
+      "explanation": "Pembagian tanggung jawab yang jelas menghilangkan kebiasaan saling menunggu. Memulai lebih dahulu memberi contoh, tetapi belum mengikat instansi lain."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p6-3",
+      "stem": "Dua anggota tim Anda berasal dari generasi yang berbeda dan saling meremehkan cara kerja masing-masing. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta mereka lebih dewasa di depan anggota tim yang lain",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Memindahkan salah satu dari mereka ke tim yang berbeda",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Membagi tugas menurut keahlian supaya mereka tidak perlu mengerjakan hal yang sama",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Berbicara dengan masing-masing dan menunjukkan kelebihan rekannya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Memasangkan keduanya dalam satu tugas yang memerlukan keahlian mereka berdua",
+          "points": 5
+        }
+      ],
+      "explanation": "Pengalaman saling membutuhkan mengubah penilaian lebih kuat daripada nasihat. Berbicara satu per satu membuka pintu, sedangkan memisahkan tugas membiarkan prasangka tetap ada."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p6-4",
+      "stem": "Instansi lain meminta Anda berbagi pengalaman, tetapi keberhasilan Anda diperoleh setelah beberapa kegagalan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan langkah-langkah yang berhasil beserta dokumen pendukungnya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menceritakan keberhasilan sekaligus kegagalan agar mereka dapat menghindarinya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan keberhasilannya dan menjawab soal kegagalan hanya apabila ada yang bertanya",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menolak karena khawatir instansi itu melampaui pencapaian Anda",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengirim bahan presentasi tanpa menghadiri pertemuannya",
+          "points": 2
+        }
+      ],
+      "explanation": "Pelajaran dari kegagalan sering lebih berharga bagi mitra. Berbagi langkah yang berhasil sudah bermanfaat, tetapi mereka dapat mengulangi kesalahan yang sama."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p6-5",
+      "stem": "Seorang rekan selalu membawa makanan untuk tim, tetapi sering lupa mengerjakan bagiannya. Rekan lain segan menegur. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan papan tugas bersama agar semua orang dapat melihat kemajuan pekerjaannya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Berterima kasih atas kebaikannya dan membicarakan tugasnya secara terpisah dan jujur",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengingatkannya tentang tenggat dengan nada bersahabat setiap beberapa hari",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengerjakan bagiannya karena ia sudah banyak berbuat baik",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengatakan di depan tim bahwa makanan tidak menggantikan pekerjaan",
+          "points": 1
+        }
+      ],
+      "explanation": "Kebaikan pribadi dan tanggung jawab kerja adalah dua hal yang berbeda. Pembicaraan jujur menghormatinya, sedangkan mengerjakan bagiannya membiarkan masalah berlanjut."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p6-6",
+      "stem": "Mitra swasta mengusulkan kegiatan bersama yang bagus, tetapi meminta logo perusahaannya lebih besar daripada logo pemerintah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyetujuinya karena perusahaan menanggung sebagian besar biaya",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan ukuran logo yang sama besar sambil menunggu persetujuan pimpinan",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan aturan pemakaian logo dan mencari bentuk pengakuan lain yang sesuai",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan permintaan itu kepada bagian hukum dan menunggu keputusannya lebih dahulu",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Membatalkan kerja sama karena permintaannya tidak pantas",
+          "points": 1
+        }
+      ],
+      "explanation": "Aturan tetap dijaga dan kepentingan mitra tetap dihargai. Meminta pertimbangan bagian hukum aman, tetapi Anda dapat lebih dahulu menawarkan jalan keluar."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p6-7",
+      "stem": "Anda mengetahui program unit lain akan gagal karena kesalahan data yang pernah Anda alami. Mereka tidak meminta pendapat Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengirim catatan singkat tentang kesalahan yang perlu mereka periksa kembali",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Membiarkannya agar mereka belajar dari kegagalan sendiri",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Menunggu mereka bertanya karena tidak ingin dianggap ikut campur",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Menemui penanggung jawabnya dan membagikan pengalaman serta data yang benar",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Memberi tahu atasan Anda agar disampaikan kepada pimpinan unit tersebut pada rapat berikutnya",
+          "points": 3
+        }
+      ],
+      "explanation": "Kepentingan bersama lebih penting daripada batas unit. Catatan singkat juga menolong, tetapi mudah terlewat atau disalahpahami."
+    },
+    {
+      "slug": "tkp-jejaring-kerja-p6-8",
+      "stem": "Menurut Anda, perbedaan pendapat di dalam tim menjadi bermanfaat apabila ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Disampaikan secara santun tanpa menyerang pribadi anggota yang lain",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Disimpan sampai pekerjaan selesai agar tidak mengganggu",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Diputuskan oleh anggota yang paling berpengalaman",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Diselesaikan secepat mungkin supaya pekerjaan tim tidak terlambat dari jadwal",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Dibahas dengan alasan yang jelas dan diakhiri dengan keputusan bersama",
+          "points": 5
+        }
+      ],
+      "explanation": "Perbedaan memperkaya pilihan bila dibahas sampai menghasilkan keputusan. Kesantunan menjadi syaratnya, tetapi pembahasan tanpa keputusan tidak membawa kemajuan."
+    }
+  ]
+}

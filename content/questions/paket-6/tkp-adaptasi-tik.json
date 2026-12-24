@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Adaptasi terhadap Perkembangan TIK",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-adaptasi-tik-p6-1",
+      "stem": "Kantor menerapkan rapat tanpa kertas, tetapi satu peserta memiliki gangguan penglihatan sehingga layar kecil sulit dibaca. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencetakkan bahan rapat berukuran besar khusus untuknya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Memintanya duduk di dekat layar utama agar dapat melihat bahan rapat dengan lebih jelas",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyiapkan berkas digital yang dapat diperbesar atau dibacakan dan mencobanya bersamanya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Memintanya mempelajari bahan rapat setelah rapat selesai",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Melanjutkan rapat karena aturan tanpa kertas berlaku untuk semua orang",
+          "points": 1
+        }
+      ],
+      "explanation": "Fitur aksesibilitas membuat teknologi bermanfaat bagi semua orang. Cetakan khusus menyelesaikan masalah hari itu dan tetap berguna sebagai cadangan."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p6-2",
+      "stem": "Anda diminta memakai aplikasi yang menurut Anda lebih rumit daripada lembar kerja buatan Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membagikan lembar kerja Anda agar rekan tidak memakai aplikasi itu",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memakainya sesuai ketentuan dan mengusulkan perbaikan berdasarkan kelebihan lembar kerja Anda",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Memakai keduanya bersamaan agar data Anda tetap tersimpan dengan cara yang sudah biasa",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mempelajarinya sampai mahir, lalu meninggalkan lembar kerja lama secara bertahap",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Memakai lembar kerja lama dan memindahkan hasilnya pada akhir bulan",
+          "points": 2
+        }
+      ],
+      "explanation": "Aplikasi bersama menyatukan data semua orang, dan masukan Anda dapat menyempurnakannya. Memakai dua cara menggandakan pekerjaan dan berisiko menghasilkan data berbeda."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p6-3",
+      "stem": "Rekan mengirim video buatan yang menampilkan pimpinan mengucapkan hal yang tidak pernah ia katakan, sebagai lelucon. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meneruskannya karena teman-teman lain juga perlu hiburan",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memintanya menghapus video itu dan menjelaskan bahwa orang lain dapat memercayainya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Tidak meneruskan video itu dan menyarankan rekan memberi tanda bahwa isinya tidak nyata",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Memberi tahu pimpinan agar dapat menyiapkan penjelasan bila video itu menyebar",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Menontonnya sendiri tanpa memberi tanggapan apa pun",
+          "points": 2
+        }
+      ],
+      "explanation": "Video tiruan mudah lepas dari konteks lelucon dan merusak nama orang. Penghapusan segera lebih aman daripada tanda keterangan yang dapat dihilangkan."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p6-4",
+      "stem": "Sistem baru mencatat waktu penyelesaian setiap tugas pegawai. Beberapa rekan merasa diawasi dan menolaknya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakainya dan menceritakan manfaat yang Anda rasakan kepada rekan-rekan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan penjelasan terbuka tentang tujuan dan pemakaian datanya, lalu mencobanya bersama",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyarankan rekan-rekan menyampaikan keberatannya kepada pimpinan secara tertulis",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Memakainya tanpa membicarakannya dengan rekan yang menolak",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengisi waktu penyelesaian secara asal agar pengawasan tidak berjalan",
+          "points": 1
+        }
+      ],
+      "explanation": "Keterbukaan tentang tujuan menjawab kekhawatiran yang wajar. Contoh pribadi membantu, tetapi belum menjelaskan bagaimana data dipakai."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p6-5",
+      "stem": "Warga lebih suka bertanya melalui media sosial daripada situs resmi kantor yang jarang dibuka. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjawab di media sosial dan menautkan informasi lengkap di situs yang sudah diperbarui",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Memindahkan informasi terpenting ke media sosial agar mudah ditemukan",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menjawab hanya pertanyaan yang belum tersedia di situs resmi",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengingatkan warga agar membuka situs resmi karena informasinya lebih lengkap dan akurat",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menutup kolom komentar agar warga beralih ke situs resmi",
+          "points": 1
+        }
+      ],
+      "explanation": "Layanan mengikuti kebiasaan warga, sedangkan situs menjadi rujukan yang lengkap. Hanya memindahkan informasi membuat dua sumber yang mudah berbeda isinya."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p6-6",
+      "stem": "Laptop kantor yang Anda pakai hilang di kereta. Di dalamnya terdapat data pekerjaan. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengganti semua kata sandi Anda dan menghubungi pihak stasiun",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Membeli laptop yang serupa agar kantor tidak mengetahuinya",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Segera melapor kepada pengelola teknologi agar aksesnya diblokir, lalu membuat laporan kehilangan",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Mencarinya lebih dahulu selama beberapa hari sebelum memberitahukannya kepada kantor",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menunggu sampai atasan menanyakan laptop itu",
+          "points": 1
+        }
+      ],
+      "explanation": "Pemblokiran cepat melindungi data, yang lebih berharga daripada perangkatnya. Mengganti kata sandi tepat, tetapi kantor tetap perlu tahu agar perlindungannya lengkap."
+    },
+    {
+      "slug": "tkp-adaptasi-tik-p6-7",
+      "stem": "Menurut Anda, sebuah inovasi digital di kantor layak disebut berhasil apabila ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengurangi waktu penyelesaian pekerjaan secara terukur",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Benar-benar dipakai dan memudahkan orang yang membutuhkannya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Memiliki tampilan yang menarik dan mengikuti tren",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Dibuat dengan anggaran yang paling besar",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Memperoleh penghargaan inovasi di tingkat nasional maupun tingkat internasional",
+          "points": 3
+        }
+      ],
+      "explanation": "Inovasi bernilai karena manfaatnya bagi pengguna. Penghematan waktu adalah salah satu buktinya, sedangkan penghargaan dan anggaran bukan ukuran manfaat."
+    }
+  ]
+}

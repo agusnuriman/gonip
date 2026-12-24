@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Penalaran Analitis",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-penalaran-analitis-p6-1",
+      "stem": "Lima pelari, yaitu Q, R, S, T, dan U, berlomba tanpa ada yang seri. Q finis tepat dua urutan di depan T. R finis terakhir. S finis setelah Q. U tidak finis pertama. Pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "T finis keempat",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "S finis kedua",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Q finis pertama",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "U finis keempat",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "S finis setelah T",
+          "points": 0
+        }
+      ],
+      "explanation": "R kelima, U tidak pertama, S dan T di belakang Q. Jadi hanya Q yang dapat finis pertama, dan T ketiga. S dan U mengisi urutan kedua dan keempat, tetapi letaknya bisa bertukar."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p6-2",
+      "stem": "Tiga dari enam lagu, yaitu J, K, L, M, N, dan O, akan dinyanyikan. Syaratnya: bila J dinyanyikan, K tidak dinyanyikan; tepat satu dari L dan M dinyanyikan; N dinyanyikan hanya bila O juga dinyanyikan. Susunan yang memenuhi semua syarat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "J, N, O",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "J, L, M",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "L, N, O",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "J, K, L",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "K, M, N",
+          "points": 0
+        }
+      ],
+      "explanation": "J bersama K melanggar syarat pertama. L bersama M, atau tanpa keduanya, melanggar syarat kedua. N tanpa O melanggar syarat ketiga. L, N, O memenuhi semuanya."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p6-3",
+      "stem": "Enam lantai gedung dihuni enam bagian: A, B, C, D, E, dan F, satu bagian per lantai. A di lantai 1. B tepat di atas C. D di lantai 6. E berada di atas B. F berada di bawah C, tetapi bukan di lantai 1. Bagian yang berada di lantai 4 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "A",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "B",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "C",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "E",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "F",
+          "points": 0
+        }
+      ],
+      "explanation": "A di lantai 1 dan D di lantai 6. F di bawah C, C tepat di bawah B, dan E di atas B. Urutan lantai 2 sampai 5 adalah F, C, B, E, jadi lantai 4 dihuni B."
+    },
+    {
+      "slug": "tiu-penalaran-analitis-p6-4",
+      "stem": "Empat guru, yaitu W, X, Y, dan Z, bertugas piket pada Senin sampai Kamis, satu guru per hari. W tidak bertugas hari Senin. X bertugas tepat sehari sebelum W. Z tidak bertugas hari Kamis. Bila Y bertugas hari Senin, guru yang bertugas hari Kamis adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "W",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "X",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Y",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Z",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "X atau Z",
+          "points": 0
+        }
+      ],
+      "explanation": "Y di hari Senin. X dan W berurutan, dan Z tidak boleh hari Kamis. Bila Z hari Selasa, X hari Rabu dan W hari Kamis. Susunan lain menempatkan Z di hari Kamis sehingga melanggar syarat."
+    }
+  ]
+}

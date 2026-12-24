@@ -1,4 +1,4 @@
-# Panduan soal paket-2 sampai paket-5
+# Panduan soal paket-2 dan seterusnya
 
 Ditulis 24 Desember 2026. Melengkapi [perbandingan kisi-kisi](2026-12-23-kisi-kisi-skd-2026.md).
 
@@ -19,6 +19,7 @@ Kaidah ejaan dicocokkan dengan [EYD Edisi V](https://ejaan.kemendikdasmen.go.id/
 - Deklarasi Djuanda, termasuk lintas damai: [Kompas](https://www.kompas.com/tren/read/2021/12/13/091500365/hari-ini-dalam-sejarah--deklarasi-djuanda-13-desember-1957-apa-saja-isinya-?page=all).
 - Perubahan sila pertama, 18 Agustus 1945: [KPU Kabupaten Tolikara](https://kab-tolikara.kpu.go.id/blog/read/7972_hasil-sidang-ppki-18-19-22-agustus-1945-lengkap-dan-rinci).
 - Berakhirnya RIS, 17 Agustus 1950: [jurnal Historia UPI](https://ejournal.upi.edu/index.php/historia/article/viewFile/15775/9463).
+- Konferensi Asia Afrika 1955 dan Dasasila Bandung (paket-6): [Kompas](https://bandung.kompas.com/read/2023/05/02/220805178/dasasila-bandung-isi-sejarah-dan-tokoh-penting-kaa-1955?page=all). Tanggal penutupannya berbeda antar sumber, jadi soalnya hanya menyebut April 1955.
 - Rumusan Sumpah Pemuda: [detikEdu](https://www.detik.com/edu/detikpedia/d-7004554/keputusan-kongres-pemuda-ii-awal-mula-sumpah-pemuda/amp).
 
 Situs latihan soal hanya dilihat untuk mengenali bentuk soal yang lazim, misalnya silogisme berkuantor, penempatan jadwal, dan dilema kerja TKP. Tidak ada soal yang disalin.

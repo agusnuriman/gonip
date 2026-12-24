@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Empat Konsensus Kebangsaan",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p6-1",
+      "stem": "Sebuah pabrik membuang limbah ke sungai yang menjadi sumber air warga. Pemilik beralasan pabrik membuka lapangan kerja. Menurut UUD NRI Tahun 1945, alasan itu tidak cukup karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "setiap orang berhak memperoleh lingkungan hidup yang baik dan sehat",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "pemilik pabrik seharusnya memberikan uang kepada setiap warga yang tinggal di tepi sungai",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "sungai tidak boleh dimanfaatkan untuk kegiatan ekonomi dalam bentuk apa pun",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "lapangan kerja hanya boleh disediakan oleh perusahaan milik negara dan daerah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "pabrik wajib dipindahkan ke provinsi yang penduduknya lebih sedikit",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 28H ayat (1) menjamin lingkungan hidup yang baik dan sehat. Hak atas pekerjaan tidak dipertentangkan dengan hak itu, karena kegiatan ekonomi harus berwawasan lingkungan.",
+      "reference": "UUD NRI Tahun 1945 Pasal 28H ayat (1) dan Pasal 33 ayat (4)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p6-2",
+      "stem": "Asas pemilihan umum yang dilanggar ketika seorang ketua RT meminta warga menunjukkan foto surat suara yang telah dicoblos adalah asas ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "langsung",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "umum",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "rahasia",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "jujur",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "adil",
+          "points": 0
+        }
+      ],
+      "explanation": "Pilihan setiap pemilih dijamin tidak diketahui orang lain. Permintaan foto surat suara membuka pilihan itu dan dapat menekan pemilih.",
+      "reference": "UUD NRI Tahun 1945 Pasal 22E ayat (1)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p6-3",
+      "stem": "Rancangan undang-undang telah disetujui DPR, tetapi Presiden tidak menyetujuinya dalam pembahasan. Menurut UUD NRI Tahun 1945, rancangan itu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "langsung berlaku untuk sementara sampai Presiden memberikan persetujuannya kemudian",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "tidak boleh diajukan lagi dalam persidangan DPR masa itu",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "diputuskan oleh Mahkamah Konstitusi yang menentukan perlu tidaknya rancangan itu",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "otomatis menjadi undang-undang karena DPR memegang kekuasaan membentuk undang-undang",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "diserahkan kepada MPR untuk disahkan melalui sidang istimewa",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 20 ayat (2) dan (3) mensyaratkan persetujuan bersama DPR dan Presiden. Tanpa persetujuan bersama, rancangan itu tidak boleh diajukan lagi dalam masa persidangan tersebut.",
+      "reference": "UUD NRI Tahun 1945 Pasal 20 ayat (2) dan (3)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p6-4",
+      "stem": "Gedung layanan kota tidak memiliki jalur kursi roda. Pengelola menyatakan semua warga sudah diperlakukan sama karena pintunya terbuka bagi siapa saja. Pandangan yang lebih sesuai dengan UUD NRI Tahun 1945 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "perlakuan khusus bagi penyandang disabilitas melanggar persamaan di dalam hukum",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "sebagian warga memerlukan perlakuan khusus agar memperoleh kesempatan yang sama",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "warga berkursi roda sebaiknya dilayani di rumah sehingga gedung tidak perlu diubah",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "pintu yang terbuka sudah cukup untuk mewujudkan keadilan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "kewajiban menyediakan jalur itu hanya berlaku bagi gedung milik perusahaan swasta",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 28H ayat (2) menjamin kemudahan dan perlakuan khusus guna mencapai persamaan dan keadilan. Keadilan tidak selalu berarti memperlakukan semua orang persis sama.",
+      "reference": "UUD NRI Tahun 1945 Pasal 28H ayat (2)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p6-5",
+      "stem": "Panitia perayaan nasional ingin menghapus lagu daerah dari acara karena dianggap mengurangi kesan persatuan. Keberatan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "lagu daerah harus dinyanyikan lebih banyak daripada lagu nasional dalam setiap perayaan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "perayaan nasional seharusnya diadakan secara terpisah oleh setiap daerah masing-masing",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "persatuan tidak berkaitan dengan kesenian dalam bentuk apa pun",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "lagu daerah hanya boleh dinyanyikan oleh orang yang berasal dari daerah lagu itu",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "lagu daerah adalah bagian dari keragaman yang justru menyusun persatuan Indonesia",
+          "points": 5
+        }
+      ],
+      "explanation": "Bhinneka Tunggal Ika memandang keragaman sebagai unsur persatuan, bukan penghalangnya. Menghapus lagu daerah menyamakan persatuan dengan keseragaman.",
+      "reference": "UUD NRI Tahun 1945 Pasal 36A dan Pasal 32 ayat (1)."
+    },
+    {
+      "slug": "twk-empat-konsensus-kebangsaan-p6-6",
+      "stem": "Hasil pemeriksaan keuangan sebuah kementerian menemukan penyimpangan. Lembaga yang menurut UUD NRI Tahun 1945 memeriksa pengelolaan keuangan negara secara bebas dan mandiri adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bank Indonesia",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Dewan Perwakilan Daerah",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Komisi Yudisial",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Badan Pemeriksa Keuangan",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mahkamah Agung",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 23E ayat (1) mengatur BPK sebagai lembaga yang bebas dan mandiri untuk memeriksa pengelolaan dan tanggung jawab keuangan negara. Hasilnya diserahkan kepada DPR, DPD, dan DPRD sesuai kewenangannya.",
+      "reference": "UUD NRI Tahun 1945 Pasal 23E ayat (1) dan (2)."
+    }
+  ]
+}

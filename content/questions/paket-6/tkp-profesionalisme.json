@@ -1,0 +1,231 @@
+{
+  "section": "TKP",
+  "topic": "Profesionalisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-profesionalisme-p6-1",
+      "stem": "Anda diminta menggantikan rekan mempresentasikan hal yang belum Anda kuasai dalam dua jam lagi. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak karena bukan Anda yang menyusun bahannya",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mempelajari pokok-pokoknya, menghubungi rekan itu, dan jujur bila ada pertanyaan yang belum dapat dijawab",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta panitia menunda presentasi sampai rekan Anda dapat hadir dan menyampaikannya sendiri",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Membacakan seluruh isi bahan presentasi tanpa membuka tanya jawab",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Mempelajari bahannya dan membatasi presentasi pada bagian yang Anda pahami",
+          "points": 4
+        }
+      ],
+      "explanation": "Persiapan singkat dan kejujuran menjaga acara sekaligus kepercayaan peserta. Membatasi isi juga bertanggung jawab, asalkan peserta diberi tahu."
+    },
+    {
+      "slug": "tkp-profesionalisme-p6-2",
+      "stem": "Hasil audit menyebut kelalaian di unit Anda. Kelalaian itu terjadi sebelum Anda menjabat. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun rencana perbaikan dan meminta masukan dari pejabat sebelumnya",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta pejabat sebelumnya menyelesaikan seluruh temuan tersebut",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan kepada auditor bahwa Anda belum menjabat ketika kelalaian itu terjadi",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menerima temuan itu, menyusun perbaikan, dan menjelaskan kronologinya secara jujur",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Membantah temuan itu demi menjaga nama baik unit",
+          "points": 1
+        }
+      ],
+      "explanation": "Jabatan membawa tanggung jawab atas perbaikan, siapa pun penyebabnya. Menjelaskan waktu kejadian boleh saja, tetapi tidak cukup bila tanpa perbaikan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p6-3",
+      "stem": "Anda bekerja dengan target yang menurut Anda terlalu rendah untuk kemampuan tim. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memperlambat pekerjaan agar target berikutnya tidak dinaikkan",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mencapai target sesuai ketentuan dan menjaga mutu hasil kerja tetap seperti biasanya",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memberi tahu rekan-rekan bahwa mereka tidak perlu bekerja terlalu keras",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mencapai target itu lebih cepat, lalu mengerjakan hal lain yang bermanfaat",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan target yang lebih menantang disertai rencana pencapaiannya",
+          "points": 5
+        }
+      ],
+      "explanation": "Usul yang disertai rencana menunjukkan komitmen pada kemajuan. Menyelesaikan lebih cepat juga baik, tetapi kemampuan tim tidak terlihat oleh pimpinan."
+    },
+    {
+      "slug": "tkp-profesionalisme-p6-4",
+      "stem": "Klien yang tidak puas mengirim surel dengan kata-kata kasar kepada Anda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membalas dengan nada yang sama agar ia menyadarinya",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Menunda balasan sebentar sampai Anda tenang, lalu menjawabnya dengan sopan",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Menanggapi pokok keluhannya dengan tenang dan menawarkan penyelesaian",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Meneruskan surel itu kepada atasan dan meminta petunjuk tentang cara menjawabnya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Memintanya memperbaiki bahasanya sebelum Anda menanggapi",
+          "points": 2
+        }
+      ],
+      "explanation": "Pokok keluhan lebih penting daripada nadanya. Menenangkan diri sebelum menjawab adalah langkah bijak, asalkan balasannya tidak terlalu lama."
+    },
+    {
+      "slug": "tkp-profesionalisme-p6-5",
+      "stem": "Anda diminta memilih antara dua calon anggota tim: teman yang cukup mampu dan orang asing yang lebih mampu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memilih teman Anda karena lebih mudah diajak bekerja sama",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Meminta panitia menilai keduanya dengan ujian yang sama",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memilih teman Anda dan tidak menyebutkan calon yang lain",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memilih yang lebih mampu dan meminta maaf kepada teman Anda secara pribadi sesudahnya",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Memilih yang lebih mampu dan menjelaskan kriterianya secara terbuka",
+          "points": 5
+        }
+      ],
+      "explanation": "Kriteria terbuka menjamin keadilan dan mudah dipertanggungjawabkan. Ujian bersama memperkuat objektivitas, terutama karena salah satu calon adalah teman Anda."
+    },
+    {
+      "slug": "tkp-profesionalisme-p6-6",
+      "stem": "Anda menyadari metode kerja yang Anda ajarkan kepada pegawai baru sudah tidak sesuai dengan aturan terbaru. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu pelatihan berikutnya untuk menyampaikan perubahan itu",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Membiarkannya karena mereka akan mengetahuinya sendiri",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Membagikan salinan aturan terbaru kepada mereka agar dapat dipelajari sendiri-sendiri",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Segera memberi tahu mereka, menjelaskan perubahannya, dan memperbaiki bahan ajar",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "Mempelajari aturan terbaru, lalu mengadakan pertemuan ulang dengan mereka",
+          "points": 4
+        }
+      ],
+      "explanation": "Kekeliruan yang sudah diajarkan akan menyebar bila tidak segera diluruskan. Mempelajari ulang memang perlu, tetapi pegawai sebaiknya diberi tahu lebih dahulu."
+    },
+    {
+      "slug": "tkp-profesionalisme-p6-7",
+      "stem": "Menurut Anda, tanda seseorang bekerja secara profesional adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mampu memisahkan urusan pribadi dari pekerjaan",
+          "points": 4
+        },
+        {
+          "key": "B",
+          "text": "Menerima setiap tugas tanpa pernah mengajukan pertanyaan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Berpakaian rapi, berbicara santun, dan selalu datang sebelum jam kerja dimulai",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengutamakan pekerjaan yang dilihat oleh pimpinan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mutunya tetap terjaga baik ketika dipuji maupun ketika tidak diperhatikan",
+          "points": 5
+        }
+      ],
+      "explanation": "Mutu yang konsisten menunjukkan bahwa dorongannya berasal dari dalam diri. Memisahkan urusan pribadi mendukungnya, sedangkan penampilan hanya bagian luarnya."
+    }
+  ]
+}

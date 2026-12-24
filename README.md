@@ -50,7 +50,7 @@ Next.js 16 (App Router), React 19, Tailwind CSS 4, PostgreSQL 16 (Neon in produc
 - **The server owns the clock.** Each attempt stores `ends_at` in UTC. The browser only shows a countdown based on the server's time, so a wrong device clock changes nothing.
 - **Concurrency is handled in the database.** A partial unique index allows one active simulation per user. Submitting and expiring lock the attempt row, so a double click produces one result. Each answer carries a revision number, so an old request cannot overwrite a newer answer.
 - **Questions are snapshotted.** When a simulation starts, each question is copied into the attempt, so editing a question later never changes an old result.
-- **Question content lives in JSON files**, one folder per pack (`content/questions/paket-N/`) and one file per topic, validated with Zod. Tests rebuild the answer to every figural question from its SVG, and check the logic and number questions in packs 2 to 5 by trying every possible case, so each has exactly one correct option.
+- **Question content lives in JSON files**, one folder per pack (`content/questions/paket-N/`) and one file per topic, validated with Zod. Tests rebuild the answer to every figural question from its SVG, and check the logic and number questions from pack 2 on by trying every possible case, so each has exactly one correct option.
 - **Each simulation draws different questions.** All published packs form one pool per topic. Questions the user has never seen come first, then the ones seen longest ago.
 
 ## Running locally
@@ -116,7 +116,7 @@ The Google button is decided at build time, so redeploy after adding the keys.
 
 Phase 1 is complete: accounts, the full simulation, results and explanations.
 
-The question bank has 550 published questions in five packs. Pack 1 was checked against the 2026 decree: the exam format and scoring match, topic names use the decree's terms, and five topics were revised so the questions test what the decree asks for (applying the four national consensuses, reading comprehension, adapting to ICT, constrained reasoning and comparing three quantities). Planned next: history and charts, practice by topic, retrying wrong answers, and an admin page for questions.
+The question bank has 550 published questions in five packs, and a sixth pack of 110 is a draft under review. Pack 1 was checked against the 2026 decree: the exam format and scoring match, topic names use the decree's terms, and five topics were revised so the questions test what the decree asks for (applying the four national consensuses, reading comprehension, adapting to ICT, constrained reasoning and comparing three quantities). Planned next: history and charts, practice by topic, retrying wrong answers, and an admin page for questions.
 
 ## Disclaimer
 

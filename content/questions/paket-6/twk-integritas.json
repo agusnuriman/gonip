@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Integritas",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-integritas-p6-1",
+      "stem": "Bagian keuangan salah mentransfer honor Anda dua kali. Rekan menyarankan Anda diam karena itu kesalahan mereka. Tindakan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menunggu sampai bagian keuangan menyadari dan meminta uang itu dikembalikan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menyumbangkan kelebihannya kepada panti asuhan atas nama seluruh pegawai kantor Anda",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "memakai kelebihannya untuk keperluan kantor supaya tidak dinikmati sendiri oleh Anda",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "memberi tahu bagian keuangan dan mengembalikan kelebihannya sesuai prosedur",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "membagi kelebihannya dengan rekan yang mengetahui kesalahan tersebut",
+          "points": 0
+        }
+      ],
+      "explanation": "Uang itu bukan hak Anda, siapa pun yang keliru. Memakainya untuk tujuan baik tanpa izin tetap berarti menggunakan uang negara di luar ketentuan.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 1."
+    },
+    {
+      "slug": "twk-integritas-p6-2",
+      "stem": "Beberapa penyelenggara negara bersepakat dengan seorang pengusaha untuk mengatur pemenang tender sehingga merugikan peserta lain. Menurut UU Nomor 28 Tahun 1999, perbuatan itu disebut ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kolusi",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "nepotisme",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "gratifikasi",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "pemerasan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "penggelapan",
+          "points": 0
+        }
+      ],
+      "explanation": "Kolusi adalah permufakatan atau kerja sama secara melawan hukum antarpenyelenggara negara atau dengan pihak lain yang merugikan orang lain, masyarakat, atau negara. Nepotisme berkaitan dengan keluarga atau kroni.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 1 angka 4."
+    },
+    {
+      "slug": "twk-integritas-p6-3",
+      "stem": "Seorang kepala sekolah menerima dana bantuan yang harus dipakai untuk buku, tetapi atap kelas bocor. Tindakan yang berintegritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengembalikan seluruh dana agar tidak perlu membuat laporan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mengajukan perubahan penggunaan dana secara resmi sebelum memperbaiki atap",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "meminta orang tua siswa merahasiakan pemakaian dana itu karena tujuannya sangat baik",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "memperbaiki atap dengan dana itu, lalu melaporkannya sebagai pembelian buku pelajaran",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "membeli buku seadanya dan memakai sisanya untuk memperbaiki atap tanpa melaporkannya",
+          "points": 0
+        }
+      ],
+      "explanation": "Kebutuhan mendesak tetap ditangani melalui jalur yang sah. Laporan yang tidak sesuai kenyataan adalah pemalsuan, meskipun uangnya dipakai untuk kepentingan siswa.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 4 ayat (2) huruf b angka 2."
+    },
+    {
+      "slug": "twk-integritas-p6-4",
+      "stem": "Pegawai yang memegang akses data kependudukan diminta tetangganya mencari alamat mantan istrinya. Alasan paling kuat untuk menolak adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "akses itu diberikan untuk tugas, dan setiap orang berhak atas perlindungan diri pribadinya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "mantan istri tetangga itu mungkin sudah pindah sehingga alamat di data tidak lagi sesuai",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "pencarian data memerlukan waktu lama dan akan mengganggu pekerjaan pegawai pada hari itu",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "tetangganya belum membayar biaya pencarian data yang ditetapkan oleh kantor kependudukan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "hanya pimpinan yang boleh membantu tetangga mencari alamat seseorang",
+          "points": 0
+        }
+      ],
+      "explanation": "Memakai akses jabatan untuk urusan pribadi adalah penyalahgunaan, dan membuka alamat dapat membahayakan orang itu. Larangan ini juga berlaku bagi pimpinan.",
+      "reference": "UUD NRI Tahun 1945 Pasal 28G ayat (1)."
+    },
+    {
+      "slug": "twk-integritas-p6-5",
+      "stem": "Tim Anda memperoleh penghargaan berdasarkan laporan yang ternyata memuat angka keliru. Setelah menyadarinya, tindakan tim yang berintegritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyimpan penghargaan itu karena kekeliruannya tidak disengaja oleh anggota tim",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menunggu sampai ada pihak lain yang mempersoalkan angka di dalam laporan tersebut",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "memperbaiki laporan di arsip kantor secara diam-diam tanpa mengabari panitia penghargaan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "memberi tahu panitia tentang kekeliruan itu dan siap menerima keputusannya",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "menyalahkan anggota yang menyusun angka agar tim tetap dihormati",
+          "points": 0
+        }
+      ],
+      "explanation": "Penghargaan diberikan atas dasar data yang tidak benar. Kejujuran menuntut pengakuan meskipun penghargaan dapat dicabut, sedangkan perbaikan diam-diam menyembunyikan masalah.",
+      "reference": "UU Nomor 28 Tahun 1999 Pasal 3."
+    },
+    {
+      "slug": "twk-integritas-p6-6",
+      "stem": "Seorang pejabat sering berkata \"Saya hanya menjalankan perintah\" ketika melanggar aturan. Pandangan yang paling sesuai dengan integritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bawahan sebaiknya melaksanakan perintah, lalu mengundurkan diri",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "melanggar aturan diperbolehkan apabila perintahnya disampaikan secara tertulis dan resmi",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "setiap orang tetap bertanggung jawab atas perbuatannya, termasuk ketika diperintah",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "tanggung jawab sepenuhnya berada pada atasan karena bawahan tidak memiliki pilihan lain",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "perintah atasan menghapus kesalahan selama pelaksananya tidak memperoleh keuntungan",
+          "points": 0
+        }
+      ],
+      "explanation": "Bawahan memiliki kewajiban menaati peraturan, sehingga perintah yang melanggar aturan perlu ditolak atau dilaporkan. Perintah tertulis tidak membuat pelanggaran menjadi benar.",
+      "reference": "UU Nomor 20 Tahun 2023 tentang ASN Pasal 24 ayat (1) huruf b."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "section": "TKP",
+  "topic": "Pelayanan Publik",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tkp-pelayanan-publik-p6-1",
+      "stem": "Warga datang membawa surat pengantar yang ternyata sudah kedaluwarsa kemarin. Ia mengambil cuti khusus hari ini. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak berkasnya karena surat pengantar sudah tidak berlaku",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Memproses bagian lain dari berkasnya hari ini dan meminta surat baru disusulkan kemudian",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memeriksa apakah aturan memberi kelonggaran dan menghubungi kelurahan agar surat baru dapat dikirim hari itu",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan aturan masa berlaku surat dan menyarankannya kembali setelah memperoleh surat yang baru dari kelurahan",
+          "points": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyarankannya meminta petugas kelurahan mengubah tanggal pada surat lama",
+          "points": 2
+        }
+      ],
+      "explanation": "Mencari jalan yang sah pada hari itu menghargai waktu warga. Memproses sebagian juga membantu, tetapi urusannya belum tentu selesai. Mengubah tanggal surat adalah pemalsuan."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p6-2",
+      "stem": "Di ruang tunggu, dua warga bertengkar karena berebut nomor antrean. Pengunjung lain mulai gelisah. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memisahkan keduanya dengan tenang, memeriksa urutan di sistem, dan menjelaskan hasilnya",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Melayani keduanya lebih dahulu secara bersamaan agar pertengkaran segera berakhir",
+          "points": 3
+        },
+        {
+          "key": "C",
+          "text": "Memanggil petugas keamanan untuk menenangkan keduanya, lalu melanjutkan pelayanan seperti biasa",
+          "points": 4
+        },
+        {
+          "key": "D",
+          "text": "Melanjutkan pelayanan dan menunggu pertengkaran itu reda",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta keduanya menyelesaikan persoalan di luar gedung sebelum kembali mengantre",
+          "points": 2
+        }
+      ],
+      "explanation": "Data urutan menjadi dasar yang adil, dan sikap tenang meredakan suasana. Mendahulukan keduanya mengakhiri pertengkaran, tetapi merugikan pengunjung yang tertib."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p6-3",
+      "stem": "Warga meminta bantuan mengisi formulir karena tidak dapat membaca. Ia terlihat malu mengatakannya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya membawa pulang formulir agar dapat diisi dengan bantuan anggota keluarganya",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Memintanya mengisi sebisanya dan memperbaikinya bila keliru",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengajaknya ke meja yang lebih tenang, membacakan isinya, dan menuliskan jawabannya",
+          "points": 5
+        },
+        {
+          "key": "D",
+          "text": "Membacakan pertanyaan di loket dan menuliskan jawaban yang ia sampaikan kepada Anda",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta pengunjung di sebelahnya membantu mengisi formulir tersebut",
+          "points": 2
+        }
+      ],
+      "explanation": "Bantuan yang menjaga martabat membuat warga nyaman datang kembali. Membantu di loket juga menyelesaikan urusannya, tetapi orang lain dapat mendengar dan ia bertambah malu."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p6-4",
+      "stem": "Kantor Anda menambah jam layanan malam, tetapi hampir tidak ada warga yang datang karena tidak mengetahuinya. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memakai jam layanan malam untuk menyelesaikan berkas yang tertunda",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengumumkannya melalui pengurus RT, tempat ibadah, dan media sosial, lalu memantau hasilnya",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan layanan malam dihentikan karena tidak diminati",
+          "points": 1
+        },
+        {
+          "key": "D",
+          "text": "Memasang spanduk pengumuman yang besar di depan kantor dan di papan informasi kelurahan",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan agar jam layanan malam dikurangi menjadi satu kali saja dalam seminggu",
+          "points": 3
+        }
+      ],
+      "explanation": "Masalahnya adalah informasi, jadi pengumuman perlu menjangkau warga di tempat mereka berkumpul. Spanduk membantu, tetapi hanya dilihat orang yang melewati kantor."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p6-5",
+      "stem": "Anda salah menghitung biaya layanan sehingga warga membayar Rp20.000 lebih banyak. Ia sudah pulang. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya karena jumlahnya kecil dan ia tidak menyadarinya",
+          "points": 1
+        },
+        {
+          "key": "B",
+          "text": "Mencatat kelebihan itu secara resmi dan mengembalikannya ketika ia datang lagi",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Melaporkannya kepada bendahara agar diputuskan tindak lanjutnya pada akhir bulan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Memasukkannya ke kotak amal kantor atas nama warga tersebut",
+          "points": 2
+        },
+        {
+          "key": "E",
+          "text": "Menghubunginya, meminta maaf, dan mengembalikan kelebihan itu dengan cara yang mudah baginya",
+          "points": 5
+        }
+      ],
+      "explanation": "Uang itu hak warga berapa pun jumlahnya, dan mengembalikannya tidak boleh merepotkan dia. Mencatatnya jujur, tetapi warga mungkin tidak pernah datang lagi."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p6-6",
+      "stem": "Pimpinan meminta loket ditutup lebih awal untuk rapat, sedangkan masih ada tujuh warga yang menunggu. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan satu petugas tetap melayani tujuh warga itu sementara yang lain mengikuti rapat",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta mereka kembali besok dengan nomor antrean yang didahulukan",
+          "points": 2
+        },
+        {
+          "key": "C",
+          "text": "Menerima semua berkas mereka dan berjanji memprosesnya setelah rapat selesai dilaksanakan",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Menutup loket karena perintah pimpinan harus segera dilaksanakan",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta izin datang terlambat ke rapat agar dapat menyelesaikan antrean yang tersisa",
+          "points": 4
+        }
+      ],
+      "explanation": "Usul itu memenuhi kebutuhan rapat dan pelayanan sekaligus. Meminta izin terlambat juga baik, tetapi Anda kehilangan sebagian rapat tanpa ada pembagian tugas."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p6-7",
+      "stem": "Seorang warga bersikeras bahwa datanya benar, padahal sistem menunjukkan tanggal lahir yang berbeda. Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan bahwa data di sistem berasal dari dokumen yang dahulu ia serahkan sendiri",
+          "points": 3
+        },
+        {
+          "key": "B",
+          "text": "Memintanya menunjukkan akta kelahiran untuk memastikan mana yang benar",
+          "points": 4
+        },
+        {
+          "key": "C",
+          "text": "Memproses permohonannya memakai tanggal lahir yang tercatat di sistem",
+          "points": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengubah data di sistem sesuai pengakuannya agar ia tidak marah",
+          "points": 1
+        },
+        {
+          "key": "E",
+          "text": "Mencocokkan dokumen aslinya bersama-sama dan menjelaskan cara memperbaiki data yang keliru",
+          "points": 5
+        }
+      ],
+      "explanation": "Pencocokan bersama menemukan kebenaran dan memberi jalan keluar. Mengubah data tanpa bukti melanggar aturan dan dapat merugikan warga itu sendiri."
+    },
+    {
+      "slug": "tkp-pelayanan-publik-p6-8",
+      "stem": "Menurut Anda, alasan terpenting petugas harus bersikap ramah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Warga yang diperlakukan ramah jarang mengajukan pengaduan",
+          "points": 2
+        },
+        {
+          "key": "B",
+          "text": "Petugas yang ramah lebih cepat dikenal oleh pimpinan",
+          "points": 1
+        },
+        {
+          "key": "C",
+          "text": "Keramahan meningkatkan nilai kantor dalam survei kepuasan masyarakat setiap tahun",
+          "points": 3
+        },
+        {
+          "key": "D",
+          "text": "Keramahan membuat warga lebih mudah menyampaikan kebutuhannya",
+          "points": 4
+        },
+        {
+          "key": "E",
+          "text": "Setiap warga berhak diperlakukan dengan hormat",
+          "points": 5
+        }
+      ],
+      "explanation": "Penghormatan kepada warga adalah kewajiban, terlepas dari manfaatnya bagi kantor. Kelancaran komunikasi merupakan akibat baiknya."
+    }
+  ]
+}

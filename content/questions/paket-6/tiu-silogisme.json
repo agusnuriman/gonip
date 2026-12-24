@@ -1,0 +1,135 @@
+{
+  "section": "TIU",
+  "topic": "Silogisme",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "tiu-silogisme-p6-1",
+      "stem": "Semua perawat jaga memakai tanda pengenal. Tidak ada tamu yang memakai tanda pengenal. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua yang bukan tamu memakai tanda pengenal",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Tidak ada tamu yang merupakan perawat jaga",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "Sebagian tamu adalah perawat jaga",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua yang memakai tanda pengenal adalah perawat jaga",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian perawat jaga tidak memakai tanda pengenal",
+          "points": 0
+        }
+      ],
+      "explanation": "Perawat jaga pasti memakai tanda pengenal, sedangkan tamu pasti tidak. Jadi kedua kelompok itu tidak mungkin beririsan."
+    },
+    {
+      "slug": "tiu-silogisme-p6-2",
+      "stem": "Jika persediaan habis, maka toko memesan barang. Jika toko memesan barang, maka gudang dibersihkan. Gudang tidak dibersihkan atau pemilik marah. Pemilik tidak marah. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Persediaan tidak habis",
+          "points": 5
+        },
+        {
+          "key": "B",
+          "text": "Persediaan habis, tetapi toko tidak memesan barang",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Gudang dibersihkan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Toko memesan barang dan pemilik tidak marah",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Toko memesan barang",
+          "points": 0
+        }
+      ],
+      "explanation": "Pemilik tidak marah, jadi gudang tidak dibersihkan. Artinya toko tidak memesan barang, sehingga persediaan tidak habis."
+    },
+    {
+      "slug": "tiu-silogisme-p6-3",
+      "stem": "Semua peserta lomba adalah pelajar. Sebagian peserta lomba bukan warga kota ini. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian warga kota ini bukan pelajar",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua pelajar adalah peserta lomba",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebagian pelajar adalah warga kota ini",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua pelajar bukan warga kota ini",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian pelajar bukan warga kota ini",
+          "points": 5
+        }
+      ],
+      "explanation": "Peserta lomba yang bukan warga kota ini adalah pelajar, jadi ada pelajar yang bukan warga kota ini. Pelajar lain tidak diketahui."
+    },
+    {
+      "slug": "tiu-silogisme-p6-4",
+      "stem": "Pak Tono hadir jika dan hanya jika Bu Rita hadir. Bu Rita hadir atau rapat dibatalkan. Rapat tidak dibatalkan. Simpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hanya Bu Rita yang hadir",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Pak Tono dan Bu Rita sama-sama tidak hadir",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "Hanya Pak Tono yang hadir",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Salah satu dari mereka hadir, tetapi tidak keduanya",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "Pak Tono dan Bu Rita sama-sama hadir",
+          "points": 5
+        }
+      ],
+      "explanation": "Rapat tidak dibatalkan, jadi Bu Rita hadir. Karena kehadiran keduanya selalu bersamaan, Pak Tono juga hadir."
+    }
+  ]
+}

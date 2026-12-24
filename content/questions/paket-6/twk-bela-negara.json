@@ -1,0 +1,205 @@
+{
+  "section": "TWK",
+  "topic": "Bela Negara",
+  "status": "draft",
+  "questions": [
+    {
+      "slug": "twk-bela-negara-p6-1",
+      "stem": "Peredaran narkoba di kalangan pelajar digolongkan sebagai ancaman bagi bangsa karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hanya merugikan keluarga pelajar yang memakai narkoba dan tidak berdampak lebih luas",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "menyebabkan harga obat di apotek naik sehingga masyarakat sulit membelinya",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "termasuk serangan militer dari negara yang memproduksinya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "merusak generasi yang akan meneruskan pembangunan dan menjaga ketahanan negara",
+          "points": 5
+        },
+        {
+          "key": "E",
+          "text": "membuat sekolah harus menambah jumlah guru olahraga dan kegiatan di luar kelas",
+          "points": 0
+        }
+      ],
+      "explanation": "Kerusakan pada generasi muda melemahkan bangsa dalam jangka panjang. Karena itu, pencegahannya melibatkan keluarga, sekolah, dan masyarakat, bukan hanya aparat.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3)."
+    },
+    {
+      "slug": "twk-bela-negara-p6-2",
+      "stem": "Pembinaan Kesadaran Bela Negara di lingkup pendidikan dilaksanakan melalui ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pelatihan militer wajib",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "sistem pendidikan nasional",
+          "points": 5
+        },
+        {
+          "key": "C",
+          "text": "organisasi politik",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "kegiatan perusahaan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "lembaga peradilan",
+          "points": 0
+        }
+      ],
+      "explanation": "Pasal 8 ayat (1) menetapkan bahwa pembinaan di lingkup pendidikan dilaksanakan melalui sistem pendidikan nasional. Lingkup masyarakat dan pekerjaan memiliki pengaturan tersendiri.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 8 ayat (1)."
+    },
+    {
+      "slug": "twk-bela-negara-p6-3",
+      "stem": "Seorang apoteker menemukan obat palsu beredar di daerahnya. Tindakan yang mencerminkan bela negara sesuai profesinya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengumumkan nama toko yang dicurigai di media sosial sebelum ada hasil pemeriksaan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "membeli semua obat palsu itu dengan uangnya sendiri agar tidak sampai kepada warga",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "menutup apoteknya sementara sampai peredaran obat palsu di daerah itu berhenti sepenuhnya",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "menurunkan harga obat asli agar pembeli meninggalkan obat palsu",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "melaporkan temuannya kepada instansi pengawas dan mengedukasi warga cara mengenalinya",
+          "points": 5
+        }
+      ],
+      "explanation": "Ia memakai keahliannya untuk melindungi masyarakat melalui jalur yang benar. Mengumumkan nama toko sebelum pemeriksaan berisiko menuduh pihak yang tidak bersalah.",
+      "reference": "UUD NRI Tahun 1945 Pasal 27 ayat (3)."
+    },
+    {
+      "slug": "twk-bela-negara-p6-4",
+      "stem": "Dalam sistem pertahanan dan keamanan rakyat semesta, kekuatan utamanya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "rakyat dan pemerintah daerah",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "Presiden dan Dewan Perwakilan Rakyat",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "komponen cadangan dan relawan",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "Kejaksaan dan Mahkamah Agung",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "TNI dan Kepolisian Negara Republik Indonesia",
+          "points": 5
+        }
+      ],
+      "explanation": "Pasal 30 ayat (2) menyebut TNI dan Polri sebagai kekuatan utama, sedangkan rakyat sebagai kekuatan pendukung.",
+      "reference": "UUD NRI Tahun 1945 Pasal 30 ayat (2)."
+    },
+    {
+      "slug": "twk-bela-negara-p6-5",
+      "stem": "Warga menemukan benda mencurigakan di stasiun. Tindakan yang menunjukkan kemampuan awal bela negara adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melanjutkan perjalanan karena petugas pasti sudah mengetahuinya",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "mengambil gambar dari dekat supaya petugas dapat mengenali jenis bendanya dengan jelas",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "memindahkannya ke tempat sepi seorang diri agar tidak membahayakan penumpang yang lain",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "membuka benda itu dengan hati-hati untuk memastikan isinya sebelum melapor",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menjauh, memperingatkan orang di sekitar, dan segera melapor kepada petugas",
+          "points": 5
+        }
+      ],
+      "explanation": "Kesiapsiagaan berarti tahu tindakan yang aman dan benar. Menyentuh atau mendekati benda itu membahayakan diri sendiri dan orang lain.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf e."
+    },
+    {
+      "slug": "twk-bela-negara-p6-6",
+      "stem": "Sebuah komunitas memungut sampah di pantai pulau terdepan setiap bulan. Hubungan kegiatan itu dengan nilai cinta tanah air adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "komunitas itu menggantikan tugas TNI menjaga wilayah perairan",
+          "points": 0
+        },
+        {
+          "key": "B",
+          "text": "pantai yang bersih membuat pulau itu tidak dapat diakui sebagai milik negara lain",
+          "points": 0
+        },
+        {
+          "key": "C",
+          "text": "kegiatan itu tidak berhubungan karena cinta tanah air hanya diwujudkan ketika perang",
+          "points": 0
+        },
+        {
+          "key": "D",
+          "text": "pemungutan sampah merupakan syarat agar suatu pulau tercatat sebagai pulau terdepan",
+          "points": 0
+        },
+        {
+          "key": "E",
+          "text": "menjaga kelestarian wilayah negara adalah wujud nyata kecintaan kepada tanah air",
+          "points": 5
+        }
+      ],
+      "explanation": "Tanah air mencakup lingkungan yang harus dirawat. Merawat pantai tidak menentukan kepemilikan wilayah, tetapi menunjukkan kepedulian kepada tanah air dan warganya.",
+      "reference": "UU Nomor 23 Tahun 2019 tentang PSDN untuk Pertahanan Negara Pasal 7 ayat (3) huruf a."
+    }
+  ]
+}
