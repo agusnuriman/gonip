@@ -549,7 +549,7 @@ const PAKET_BARU: Record<number, PaketFigural> = {
     ],
   },
   6: {
-    status: "draft",
+    status: "published",
     serial: [
       { putar: [270, -90], ulang: { fill: ["penuh", "setengah", "kosong"] } },
       { tetap: { count: 2 }, ulang: { shape: ["lingkaran", "segienam"], fill: ["kosong", "penuh", "setengah"] } },

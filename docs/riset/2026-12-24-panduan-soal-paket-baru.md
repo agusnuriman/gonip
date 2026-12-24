@@ -35,4 +35,4 @@ Situs latihan soal hanya dilihat untuk mengenali bentuk soal yang lazim, misalny
 
 ## Menerbitkan paket
 
-Paket-2 sampai paket-5 diterbitkan pada 24 Desember 2026. Paket berikutnya dimulai sebagai `draft`. Setelah ditinjau, ubah `status` di berkas paket itu menjadi `published`, termasuk `status` paket yang sama di `scripts/generate-figural.ts`, lalu jalankan `pnpm prod:seed`.
+Paket-2 sampai paket-6 diterbitkan pada 24 Desember 2026. Paket berikutnya dimulai sebagai `draft`. Setelah ditinjau, ubah `status` di berkas paket itu menjadi `published`, termasuk `status` paket yang sama di `scripts/generate-figural.ts`, lalu jalankan `pnpm prod:seed`.
